@@ -1,0 +1,28 @@
+{
+  "checks_passed": [
+    "15 source/cell/registration products reproduce exactly",
+    "12 distinct transparent complete canvases, no clipped silhouettes",
+    "Normal GIF800ms and quarter-speed GIF3200ms,12 drawings each",
+    "Native videos contain all240/180 display frames at60FPS",
+    "Production sampler exposes each drawing for four60Hz ticks and retains formation/phase",
+    "Observed planted-boot pixels progress backward through both stance halves",
+    "Production scene and ordinary-character files remain unchanged"
+  ],
+  "support_sole_centers_native_x": {
+    "0": 78.0,
+    "1": 68.66666666666667,
+    "2": 61.0,
+    "6": 80.0,
+    "7": 68.66666666666667,
+    "8": 67.125
+  },
+  "visual_review": [
+    "Profile identity and costume sides; complete pose sheets; both anatomical limb exchanges; rejected extra-hand and overextended-foot drawings excluded; normal/slow frame ordering and source-batch/loop boundaries; native bridge-camera stills.",
+    "Far hand passes behind the torso at poses3/8 and is intentionally occluded, not present as an extra hand. Far swings remain visible at the opposite contacts."
+  ],
+  "limits": [
+    "Pixel observations and metadata checks do not prove artistic quality. Animation remains a user-review candidate.",
+    "Bridge clip is silent and uses the current production camera/travel calibration unchanged. Strict world-space foot locking is not claimed by this art review.",
+    "No full Gallery installation, other directional runs, soldier conversion, quest walkthrough or full repository test suite claimed."
+  ]
+}

@@ -1,7 +1,7 @@
 # Veinhold cinematic character models — review candidates
 
-Status: new Iselin and Crown soldier standing models awaiting user review.
-These are artwork proposals on a feature branch, not live cinematic replacements.
+Status: user-approved visual direction for Iselin and the Crown soldier, including Iselin’s corrected torso orientation.
+These approved appearance references are retained on the review branch; live cinematic replacements are separate work.
 No animation bank, scene, portrait or overworld artwork is changed.
 
 [Comparison beside unchanged Lucan](models_beside_lucan.png)
@@ -47,5 +47,4 @@ Torso correction: Iselin now turns her shoulders, chest fastenings, waist and
 belt toward her anatomical right (screen left), matching her existing face,
 pelvis and feet. The edited complete source and exact prompt are retained
 separately. The Crown soldier continues to export from the original master;
-his PNG and the Lucan reference remain byte-identical. This revision awaits
-user review and has not been merged.
+his PNG and the Lucan reference remain byte-identical. The user approved this visual direction for both characters before authorizing Iselin’s side run. It has not been merged.
