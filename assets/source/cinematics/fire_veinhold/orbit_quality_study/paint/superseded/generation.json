@@ -1,0 +1,56 @@
+{
+  "generations": [
+    {
+      "view": "000",
+      "generation": "exec-2bd8ef5b-f577-42b1-8f28-b8de97ad59af",
+      "master": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/orbit_000_final.png",
+      "master_sha256": "3b38d6d2426cb417cedf643451e06dacb94aa57a695a539ae15cc4ed82eeb4d3",
+      "prompt": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/orbit_000_prompt.txt",
+      "prompt_sha256": "1ee4c9f5315ee9f583dd282629d4906b8fce82d0f32f21e2a3bbba14996fc6da",
+      "references": {
+        "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/guide_000.png": "a1026cdeb167fa2138cb0fa93e5f74db711b8b2351d26da6add0f25ef2f257b3",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png": "9e79586109c876ddd4eb0a729004b28cbffc2b0750eec38920825bcc6d834e29"
+      },
+      "operations": "Original generated painting copied unchanged; actual candidate geometry guide and approved style reference.",
+      "original_reference_paths": [
+        "docs/reviews/veinhold_orbit_quality_study/guides/1x/frame_0000.png",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png"
+      ]
+    },
+    {
+      "view": "090",
+      "generation": "exec-25475316-5c93-4988-bd8b-cd4b2d5b2803",
+      "master": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/orbit_090_final.png",
+      "master_sha256": "5a253cc99b223de87bc5412b9e28759fa3212b673ae9a4ae57d87b7b68312b56",
+      "prompt": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/orbit_090_prompt.txt",
+      "prompt_sha256": "5e415c2d16d0a87ca4ac55a83d0319154e5b24e05141e1e8378269b44db8d0b7",
+      "references": {
+        "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/guide_090.png": "36b10ec30cda731a0a2e49830c52b4d751dab46d5a110c42bba8d9fd75e53737",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png": "9e79586109c876ddd4eb0a729004b28cbffc2b0750eec38920825bcc6d834e29"
+      },
+      "operations": "Original generated painting copied unchanged; actual candidate geometry guide and approved style reference.",
+      "original_reference_paths": [
+        "docs/reviews/veinhold_orbit_quality_study/guides/1x/frame_0150.png",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png"
+      ]
+    },
+    {
+      "view": "180",
+      "generation": "exec-94100186-1f51-4466-82a2-118f2ba83973",
+      "master": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/orbit_180_final.png",
+      "master_sha256": "2ebc40bdaf96abf9df1b2db97bf78541d151d331998c61d69cc19647ae5e5cef",
+      "prompt": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/orbit_180_prompt.txt",
+      "prompt_sha256": "e42fc09b574295a68a81d032b74ff642281da88bee847e7904f3c2f553bba915",
+      "references": {
+        "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/superseded/guide_180.png": "1700a1eb19e35b854d12bbe10a380f22ffd97503e486032efd97b83f1acfe4a6",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png": "9e79586109c876ddd4eb0a729004b28cbffc2b0750eec38920825bcc6d834e29"
+      },
+      "operations": "Original generated painting copied unchanged; actual candidate geometry guide and approved style reference.",
+      "original_reference_paths": [
+        "docs/reviews/veinhold_orbit_quality_study/guides/1x/frame_0300.png",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png"
+      ]
+    }
+  ],
+  "status": "Superseded: source guide contained a platform-cut height discontinuity; not selected."
+}
