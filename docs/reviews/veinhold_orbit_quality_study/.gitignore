@@ -1,0 +1,11 @@
+# Rebuildable motion-source stills: retain the selected high-resolution proofs.
+candidate/1x/frame_*.png
+!candidate/1x/frame_0150.png
+candidate/2x/frame_*.png
+!candidate/2x/frame_0000.png
+!candidate/2x/frame_0043.png
+!candidate/2x/frame_0098.png
+!candidate/2x/frame_0150.png
+!candidate/2x/frame_0202.png
+!candidate/2x/frame_0300.png
+candidate/2x/initial_*.png

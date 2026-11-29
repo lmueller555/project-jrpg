@@ -1,0 +1,127 @@
+{
+  "scope": "Isolated source/artwork study only. Live Gallery and all 2665 protected production/source files unchanged.",
+  "tests": {
+    "command": "python -m unittest tests.test_orbit_quality_study tests.test_cinematic_perspective tests.test_fire_veinhold_opening tests.test_cinematic_smoke tests.test_cinematic_facility",
+    "passed": 56,
+    "seconds": 34.027,
+    "after_compact_gif_update": {
+      "command": "python -m unittest tests.test_orbit_quality_study",
+      "passed": 12,
+      "seconds": 2.996
+    }
+  },
+  "production_asset_check": "tools/build_prologue_orbit.py --check: 788 native images verified;301 orbit and61 rush perspectives, both bridge identities, four staged guards.",
+  "compilation": "All four changed/new Python modules pass py_compile.",
+  "whitespace": "git diff --check passed.",
+  "sources": {
+    "new_materials": 4,
+    "material_size": [
+      1254,
+      1254
+    ],
+    "previous_material_size": [
+      627,
+      627
+    ],
+    "selected_surface_paintings": 3,
+    "surface_paint_size": [
+      1536,
+      1024
+    ],
+    "superseded_paint_and_guides": "Retained as labeled raw history, not selected."
+  },
+  "renders": {
+    "candidate/2x": {
+      "size": [
+        1920,
+        1280
+      ],
+      "frames": 6,
+      "samples": 16,
+      "elapsed_render_seconds": 101.71222366008442,
+      "geometry_vertices": 407648
+    },
+    "candidate/1x": {
+      "size": [
+        960,
+        640
+      ],
+      "frames": 96,
+      "samples": 16,
+      "elapsed_render_seconds": 471.9291621330194,
+      "geometry_vertices": 407648
+    },
+    "control/2x": {
+      "size": [
+        1920,
+        1280
+      ],
+      "frames": 1,
+      "samples": 16,
+      "elapsed_render_seconds": 9.658497067983262,
+      "geometry_vertices": 212928
+    },
+    "control/1x": {
+      "size": [
+        960,
+        640
+      ],
+      "frames": 1,
+      "samples": 16,
+      "elapsed_render_seconds": 6.111674221931025,
+      "geometry_vertices": 212928
+    }
+  },
+  "gif": {
+    "size_bytes": 1654541,
+    "sample_fps": 20,
+    "source_samples": 30,
+    "seconds": 1.5
+  },
+  "motion": [
+    {
+      "file": "opening_motion.mp4",
+      "first_index": 0,
+      "terminal_index": 30,
+      "displayed_frames": 30,
+      "inclusive_samples": 31,
+      "fps": 60,
+      "render_size": [
+        960,
+        640
+      ],
+      "method": "Actual native candidate camera renders, not interpolated/synthesized views."
+    },
+    {
+      "file": "side_motion.mp4",
+      "first_index": 120,
+      "terminal_index": 180,
+      "displayed_frames": 60,
+      "inclusive_samples": 61,
+      "fps": 60,
+      "render_size": [
+        960,
+        640
+      ],
+      "method": "Actual native candidate camera renders, not interpolated/synthesized views."
+    }
+  ],
+  "original_native_control_matches_production_rgb": true,
+  "manual_inspection": [
+    "Four new native material masters",
+    "Final guide-aligned front/side/reverse source paintings",
+    "Six rendered checkpoints and primary before/after board",
+    "Four-way source/resolution comparison",
+    "Fixed-region crops and actual sampled motion filmstrip"
+  ],
+  "remaining_visual_limits": [
+    "Early distant Damar headland has a visible material boundary.",
+    "Opening painted-layout handoff, extraction seating and full-turn coverage require further review/polish before adoption."
+  ],
+  "not_claimed": [
+    "Complete 301-frame replacement or live Gallery activation",
+    "Full repository test suite",
+    "Hardware/audio playback measurement",
+    "User visual approval or exact parity with every detail of the establishing painting"
+  ]
+}
