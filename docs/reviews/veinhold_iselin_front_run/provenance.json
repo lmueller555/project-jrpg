@@ -1,0 +1,493 @@
+{
+  "status": "Frontal run source/review candidate; no live adoption",
+  "banks": {
+    "profile": {
+      "grid": [
+        1,
+        1
+      ],
+      "scale": 0.07613168724279835,
+      "generation": "exec-d76fe870-96fc-4de3-a9e5-8a354ee34935"
+    },
+    "keyposes": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.13,
+      "generation": "exec-3d06c819-536f-4901-8d3e-cd2541cd8c8e"
+    },
+    "between_a": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.13,
+      "generation": "exec-0a8b9571-26cb-4d5b-87e3-abacfbb871e4"
+    },
+    "between_b": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.134,
+      "generation": "exec-8e31cd79-d2ac-43fd-8d75-7f73e09f71fe"
+    },
+    "left_compression_lower": {
+      "grid": [
+        1,
+        1
+      ],
+      "scale": 0.067,
+      "generation": "exec-923df0d5-84c8-4f43-ba82-f83bdd352307"
+    }
+  },
+  "registrations": [
+    {
+      "cell": [
+        0,
+        0,
+        656,
+        600
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        378,
+        165
+      ],
+      "target_neck": [
+        64,
+        64
+      ],
+      "origin": [
+        15,
+        43
+      ],
+      "opaque_bounds": [
+        36,
+        48,
+        81,
+        117
+      ],
+      "frame": 0,
+      "phase": "right contact",
+      "source": "keyposes_master.png",
+      "sha256": "938784a5b9561eee7ba5a6b7bdcc551ca392604c2552bbf343ec4e8e4139776c",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        656,
+        600
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        378,
+        165
+      ],
+      "target_neck": [
+        64,
+        65
+      ],
+      "origin": [
+        15,
+        44
+      ],
+      "opaque_bounds": [
+        35,
+        49,
+        81,
+        117
+      ],
+      "frame": 1,
+      "phase": "right compression",
+      "source": "between_a_master.png",
+      "sha256": "256256e081c514672b577a5e8919b5b3beb4dce8ba33a584903a92420f7cbb34",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        656,
+        0,
+        1312,
+        600
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        313,
+        160
+      ],
+      "target_neck": [
+        64,
+        64
+      ],
+      "origin": [
+        23,
+        43
+      ],
+      "opaque_bounds": [
+        31,
+        47,
+        80,
+        114
+      ],
+      "frame": 2,
+      "phase": "right passing",
+      "source": "between_a_master.png",
+      "sha256": "7c88ef592aaeaf4b3f51a7cd7c108ca1aa3f41319646720755a888098f200f1f",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        656,
+        0,
+        1312,
+        600
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        320,
+        158
+      ],
+      "target_neck": [
+        64,
+        63
+      ],
+      "origin": [
+        22,
+        42
+      ],
+      "opaque_bounds": [
+        31,
+        46,
+        80,
+        106
+      ],
+      "frame": 3,
+      "phase": "right push / flight",
+      "source": "keyposes_master.png",
+      "sha256": "0e7dbd574e08479441bb32d4ea9fdb12c49a0f20e05eacba16796b231e3004e3",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        600,
+        656,
+        1199
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        378,
+        154
+      ],
+      "target_neck": [
+        64,
+        63
+      ],
+      "origin": [
+        15,
+        43
+      ],
+      "opaque_bounds": [
+        34,
+        47,
+        82,
+        113
+      ],
+      "frame": 4,
+      "phase": "left extension",
+      "source": "between_a_master.png",
+      "sha256": "c7630d8b9ec667f71a82fd8249489660a1264e705a779705fe4d5389745e8d3e",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        656,
+        600,
+        1312,
+        1199
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        313,
+        145
+      ],
+      "target_neck": [
+        64,
+        64
+      ],
+      "origin": [
+        23,
+        45
+      ],
+      "opaque_bounds": [
+        31,
+        47,
+        82,
+        118
+      ],
+      "frame": 5,
+      "phase": "left landing approach",
+      "source": "between_a_master.png",
+      "sha256": "cf71f8925ac4743d9b1139463665a77fd0fc602a2421475c3a124e178707265e",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        600,
+        656,
+        1199
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        378,
+        157
+      ],
+      "target_neck": [
+        64,
+        64
+      ],
+      "origin": [
+        15,
+        44
+      ],
+      "opaque_bounds": [
+        33,
+        48,
+        81,
+        117
+      ],
+      "frame": 6,
+      "phase": "left contact",
+      "source": "keyposes_master.png",
+      "sha256": "d62220af959eae0bf47863fcb17ebe2d10614be536bf5dd29ccb10cf97b67718",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        1199,
+        1312
+      ],
+      "scale": 0.067,
+      "source_neck": [
+        684,
+        377
+      ],
+      "target_neck": [
+        64,
+        65
+      ],
+      "origin": [
+        18,
+        40
+      ],
+      "opaque_bounds": [
+        34,
+        48,
+        81,
+        116
+      ],
+      "frame": 7,
+      "phase": "left compression",
+      "source": "left_compression_lower_master.png",
+      "sha256": "d29df83b2cb04511499a0bbbc7936bfb6f8fcafc131a2a8f3cc1a4c2018a6b71",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        600,
+        0,
+        1199,
+        656
+      ],
+      "scale": 0.134,
+      "source_neck": [
+        276,
+        190
+      ],
+      "target_neck": [
+        64,
+        64
+      ],
+      "origin": [
+        27,
+        39
+      ],
+      "opaque_bounds": [
+        33,
+        48,
+        81,
+        117
+      ],
+      "frame": 8,
+      "phase": "left passing",
+      "source": "between_b_master.png",
+      "sha256": "c7bb781ffbe592364b2c4431e60befba6226cf6ecf717aab7b1791a6f45ccdfd",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        656,
+        600,
+        1312,
+        1199
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        320,
+        145
+      ],
+      "target_neck": [
+        64,
+        63
+      ],
+      "origin": [
+        22,
+        44
+      ],
+      "opaque_bounds": [
+        30,
+        46,
+        81,
+        104
+      ],
+      "frame": 9,
+      "phase": "left push / flight",
+      "source": "keyposes_master.png",
+      "sha256": "688d25cc2d7ba5ce99335883c80c758fc7c258c3af14e84f79a9abdbace6cf02",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        656,
+        600,
+        1312
+      ],
+      "scale": 0.134,
+      "source_neck": [
+        353,
+        157
+      ],
+      "target_neck": [
+        64,
+        63
+      ],
+      "origin": [
+        17,
+        42
+      ],
+      "opaque_bounds": [
+        32,
+        46,
+        83,
+        114
+      ],
+      "frame": 10,
+      "phase": "right extension",
+      "source": "between_b_master.png",
+      "sha256": "a0061a4cd4c56cebf06ccdc36239a9abb99fb089553fe2fb82f1cc240c1cdbbd",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    },
+    {
+      "cell": [
+        600,
+        656,
+        1199,
+        1312
+      ],
+      "scale": 0.134,
+      "source_neck": [
+        276,
+        157
+      ],
+      "target_neck": [
+        64,
+        64
+      ],
+      "origin": [
+        27,
+        43
+      ],
+      "opaque_bounds": [
+        32,
+        47,
+        84,
+        117
+      ],
+      "frame": 11,
+      "phase": "right landing approach",
+      "source": "between_b_master.png",
+      "sha256": "4af39516e44ddafac7e959366c2d625139ab4d8090cef2c0893c85c2066ea737",
+      "registration": "Whole-image neck registration; no per-pose size fit or airborne floor clamp"
+    }
+  ],
+  "profile_registration": {
+    "cell": [
+      0,
+      0,
+      1312,
+      1199
+    ],
+    "scale": 0.07613168724279835,
+    "source_neck": [
+      654,
+      327
+    ],
+    "target_neck": [
+      64,
+      58
+    ],
+    "origin": [
+      14,
+      33
+    ],
+    "opaque_bounds": [
+      44,
+      42,
+      77,
+      116
+    ]
+  },
+  "construction": "ImageGen complete drawings. Uniform bank-wide nearest sampling and whole-image neck registration only. No limb transforms, temporal blending or occupied-height fitting.",
+  "source_sha256": {
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/approved_model_reference.png": "c0338f9e8b80badd74c0d528b6a5c51b198118a9daad10fb962c6cfb613c2298",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/between_a_master.png": "7ecc817e6019174c37d6497c2f54ecd0bf1d798fd548b069a5d82c93840a0c60",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/between_a_prompt.txt": "c4fa8651f5398073c885042fec1f9c90bfce3dc40bbab39978ad88de84263d54",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/between_b_master.png": "ebc715c780a260ca80ff923fc7534fce308f43c7a93003005db344859b2a80ef",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/between_b_prompt.txt": "c63a8926642b8a3d29f151f741930a963e56ec26a176dbf1503f368521053f8a",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/compression_reference.png": "850a59506b323f72d33150c0225d8b6cfd4f19f59b6c1ee4555ce39a9a41bfb5",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/generation.json": "46c5d5c5ed27860dccf140a0035d412881fd2ad6f814ae4da48ccf71bd28aad4",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/key_reference_0.png": "e26d6bf1060e87127c6dd5788bfc432b916aea21762ae30f7a51137ea0d8f95f",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/key_reference_1.png": "f88e3edce43f0bfd444c3c8d482e81ecd1ab43e5dbe040aca60153aac402657f",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/key_reference_2.png": "8a17f0064db8957144c5270b0ce8e4bfdf9feee4df3464f27b078bb769969b44",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/key_reference_3.png": "c4be1d552498af7b752d31117b634746aee4de88e64e2430df6811624d641fd1",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/keyposes_master.png": "9eaf101ebf35f27146c05376865d700ff01708b1dbf527fddb583d645cf30f7b",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/keyposes_prompt.txt": "8a7d35750ab7c688074584b52151b2f90b77924f4201312920a3d4a8484f3c2a",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/left_compression_lower_master.png": "d0bbacb385bdea58ca13e50266ec73570bc5c583eeb7c9b61f248614f4afabd6",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/left_compression_lower_prompt.txt": "b99d0a3bb011553228e30f6d352095927aebe1cf92546ca04481c85a4ddd7b82",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/left_compression_master.png": "fd8cf409e6687537033522689bafe00ef7c940315ac691d333e455a8251be9e4",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/left_compression_prompt.txt": "0e76f2a030ec5343c93b1d81154ab6d0f1537f1471fcf118e9ccb81b9a2a5aee",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/lucan_front_reference.png": "ac2b5341c3d1cd6491b4f8e29a9e85f3b32407544686d8af34fe7396bf4ca99f",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/profile_master.png": "779a87de35f70165947763f2d3598d01d04fb238b41cb965b641a9cde40cb26b",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/profile_prompt.txt": "de99906974461e56ea592030ad7bda4a71e74eee476b2a8d5037a9df9c6ff862",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/protected_references.json": "5149e9907d08cfd8ac987e1ae92e388afd06c40d790846ec7bf344b21b0fd1f8",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_front_run/side_run_reference.png": "a3db1aad2937808eb2d15cfc08a78059a46abaecf317ef47b57891e1588d2eaa"
+  },
+  "exporter_sha256": "91bb172b08517baa8017202b0513f90d3de315b5c3e2426eac5799563b71531c",
+  "selection": "Original between_b cell0 dropped the forward right hand too early. The first compression redraw held it too high; the complete lower-clasp redraw supplies phase7. Both original source drawings are retained as history.",
+  "sides": "Mantle anatomical right/viewer left; braid anatomical left/viewer right; empty hands.",
+  "registration": "Recorded neck landmarks preserve body scale and a small two-pixel bob. Front-view boot height also represents depth; the logical ground anchor is not fitted to the lowest opaque pixel.",
+  "wind": "Baseline trails behind with a modest viewer-left component; braid, mantle and coat responses remain attached in each complete drawing.",
+  "limits": [
+    "Live Shot7, Shot8 and their baked banks are unchanged.",
+    "Candidate previews use fresh raw environment and the production source compositor, not Game.draw Gallery playback.",
+    "Elevated entry/turn artwork and coordinated baked-bank adoption are subsequent work."
+  ]
+}
