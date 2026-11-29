@@ -21,8 +21,10 @@ on anatomical right and braid forward over anatomical left. The soldier retains
 his open-face steel helmet, blue-grey cloth, right-hand sword and left-arm plain
 round shield. Settled standing poses expose the silhouette and equipment before
 motion authoring. Iselin’s approved right-facing run is recorded in
-[its source review](../veinhold_iselin_side_run/README.md). The soldier’s run and
-remaining directional/elevated appearances are subsequent work.
+[its source review](../veinhold_iselin_side_run/README.md). The soldier’s right-facing run now has a
+[review candidate](../veinhold_crown_soldier_side_run/README.md); artwork approval
+and live adoption remain pending. Remaining directional/elevated appearances
+are subsequent work.
 
 The raw ImageGen master and exact prompt are in
 `assets/source/cinematics/fire_veinhold/cast_model_review/`. The generation ID,
