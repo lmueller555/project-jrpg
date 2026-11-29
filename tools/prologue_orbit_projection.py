@@ -214,7 +214,8 @@ def create_frozen_stage(bpy,camera,background_path,guard_paths,
         output=nodes.new("ShaderNodeOutputMaterial")
         emission=nodes.new("ShaderNodeEmission"); emission.inputs["Strength"].default_value=1
         texture=nodes.new("ShaderNodeTexImage"); texture.image=image
-        texture.interpolation="Linear"; texture.extension="CLIP" if index else "EXTEND"
+        texture.interpolation="Closest" if index else "Linear"
+        texture.extension="CLIP" if index else "EXTEND"
         texcoord=nodes.new("ShaderNodeUVMap"); texcoord.uv_map=uv.name
         links.new(texcoord.outputs["UV"],texture.inputs["Vector"])
         links.new(texture.outputs["Color"],emission.inputs["Color"])

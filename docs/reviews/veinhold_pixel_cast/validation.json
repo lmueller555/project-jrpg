@@ -1,0 +1,97 @@
+{
+  "targeted_tests": {
+    "contract_tests": 77,
+    "production_tests": 50,
+    "total": 127,
+    "result": "passed",
+    "modules": [
+      "tests.test_prologue_ascent_bank",
+      "tests.test_prologue_ascent_integration",
+      "tests.test_prologue_ascent_camera",
+      "tests.test_prologue_ascent_audio",
+      "tests.test_prologue_alert_audio",
+      "tests.test_prologue_capture",
+      "tests.test_prologue_face_export",
+      "tests.test_cinematic_bridge_run",
+      "tests.test_cinematic_face_reveal",
+      "tests.test_prologue_ascent_production",
+      "tests.test_prologue_pixel_cast"
+    ]
+  },
+  "exports": {
+    "pixel_cast_products": 119,
+    "continuation_pngs_validated": 788,
+    "face_bank_files": 304,
+    "ascent_bank_files": 634,
+    "ascent_samples_each_mode": 481,
+    "source_and_output_ledgers": "verified against current bytes",
+    "environment_cache": "original source hashes authenticated, unchanged non-figure AST and five fresh normal/reduced/depth witnesses; see world_cache_adoption.json"
+  },
+  "gallery": {
+    "shot06_capture.json": {
+      "fps": 60,
+      "frames": 180,
+      "duration": 3.0,
+      "render_size": [
+        960,
+        640
+      ],
+      "video_sha256": "df0b2ff8bcf4c32f9e0942467e9500917a4dca75c873db84fe9bb290608786f9"
+    },
+    "shot07_capture.json": {
+      "fps": 60,
+      "frames": 300,
+      "duration": 5.0,
+      "render_size": [
+        960,
+        640
+      ],
+      "video_sha256": "1990e8e430f246fac9efff758e3b53b7a2934317dcb5d21437fa404180ac76df"
+    },
+    "shot08_capture.json": {
+      "fps": 60,
+      "frames": 480,
+      "duration": 8.0,
+      "render_size": [
+        960,
+        640
+      ],
+      "video_sha256": "0c4a6fa4165cfec62680ee83422c5b0434e1023a5483adce4088b0e808de7b50"
+    },
+    "shot08_reduced_motion_capture.json": {
+      "fps": 60,
+      "frames": 480,
+      "duration": 8.0,
+      "render_size": [
+        960,
+        640
+      ],
+      "video_sha256": "1aa7063982e28b33bf5f413584427f8a612ab71e0ea48be2f3ea842e1860d253"
+    }
+  },
+  "gallery_thumbnails": [
+    "fire_veinhold_opening",
+    "fire_veinhold_shot_05",
+    "fire_veinhold_shot_06",
+    "fire_veinhold_shot_07",
+    "fire_veinhold_shot_08"
+  ],
+  "visual_review": [
+    "Native source run contact sheets: alternating limbs, complete sword/shield ownership and no visible extra limbs.",
+    "Frozen layout and actual native reveal: distinct helmet/armor silhouettes, bounded faceted ice, established deck positions.",
+    "Five native camera-view join pairs inspected. A frontal near-overhead bank was rejected and replaced; projected head registration was corrected.",
+    "Actual native hair witness at ticks53/54 changes approximately seven pixels, matching camera travel; added actual-pixel regression gate.",
+    "Actual production Gallery side-run and ascent filmstrips inspected. Gallery MP4 captures retain all60Hz intervals, audio reconstructed offline rather than hardware listening."
+  ],
+  "preserved": [
+    "Original Ice Reaper PNGs/action manifests unchanged.",
+    "Iselin/Crown escort and live reinforcement artwork unchanged.",
+    "Shot1, orbit and alarm-hold output bytes unchanged.",
+    "Historical approval/proof images restored; current evidence lives in this review."
+  ],
+  "limitations": [
+    "This converts Lucan and frozen guards only; other cast and environmental treatments await their own passes.",
+    "Elevated pixel-art views switch between six authored directions; no anatomy interpolation or claim of a volumetric character.",
+    "Targeted checks only; no full repository test suite or subjective audio listening claimed."
+  ]
+}

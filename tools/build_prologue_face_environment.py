@@ -212,6 +212,9 @@ def _sources():
     paths += sorted(SOURCE.glob('*_generated.png'))+sorted(SOURCE.glob('*_prompt.txt'))
     paths += sorted((OUTPUT.parent/'characters').glob('*/*.json'))
     paths += sorted((OUTPUT.parent/'characters').glob('*/*.png'))
+    pixel_source = ROOT/'assets/source/cinematics/fire_veinhold/pixel_cast'
+    paths += sorted(path for path in pixel_source.iterdir() if path.suffix in ('.png','.json','.txt'))
+    paths.append(ROOT/'tools/export_prologue_pixel_cast.py')
     return {path.relative_to(ROOT).as_posix():_entry(path.read_bytes()) for path in paths}
 
 
