@@ -344,6 +344,16 @@ through the full cycle.
 The source drawings and the visible frontal performance receive their own
 review; the preceding boot-height review does not establish frontal quality.
 
+Iselin now has a separate [pixel-art frontal source candidate](../../reviews/veinhold_iselin_front_run/README.md):
+12 whole drawings / 800 ms on 128×128 with the `[64,116]` anchor and Lucan's frontal
+artwork density. `tools/export_prologue_iselin_front_run.py` owns its reproducible
+review-only exports. Its five-second previews composite fresh raw scenery with
+the actual source renderer, preserving phase 0.766666… and all camera/formation
+settings. It is not selected by the live scene. The terminal reference records
+phase 0.166666… / row 10 / drawing 02 at 47s. Compatible ascent-entry/turn artwork and
+a coordinated rebake are required before adoption; this candidate does not
+replace the painted sources or shipped picture banks.
+
 The frontal party starts at the explicit bridge-local marker 34.26 metres and
 travels at 4 m/s. `starting_party_metres` is independent of speed, so retiming
 the run does not relocate its opening camera or party position. The existing

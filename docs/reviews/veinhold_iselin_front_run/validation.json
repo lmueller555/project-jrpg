@@ -1,0 +1,88 @@
+{
+  "scope": "Iselin frontal source/review candidate; live scenes and bakes unchanged",
+  "automated_tests": {
+    "command": "python -m unittest tests.test_prologue_iselin_front_run tests.test_cinematic_face_reveal tests.test_prologue_ascent_production tests.test_prologue_iselin_side_run",
+    "passed": 38
+  },
+  "reproduction": {
+    "command": "python tools/export_prologue_iselin_front_run.py --check",
+    "products": 19,
+    "result": "passed"
+  },
+  "protected_live_and_reference_files": 528,
+  "compile_and_whitespace_checks": "passed",
+  "artwork_sha256": {
+    "pose_00.png": "938784a5b9561eee7ba5a6b7bdcc551ca392604c2552bbf343ec4e8e4139776c",
+    "pose_01.png": "256256e081c514672b577a5e8919b5b3beb4dce8ba33a584903a92420f7cbb34",
+    "pose_02.png": "7c88ef592aaeaf4b3f51a7cd7c108ca1aa3f41319646720755a888098f200f1f",
+    "pose_03.png": "0e7dbd574e08479441bb32d4ea9fdb12c49a0f20e05eacba16796b231e3004e3",
+    "pose_04.png": "c7630d8b9ec667f71a82fd8249489660a1264e705a779705fe4d5389745e8d3e",
+    "pose_05.png": "cf71f8925ac4743d9b1139463665a77fd0fc602a2421475c3a124e178707265e",
+    "pose_06.png": "d62220af959eae0bf47863fcb17ebe2d10614be536bf5dd29ccb10cf97b67718",
+    "pose_07.png": "d29df83b2cb04511499a0bbbc7936bfb6f8fcafc131a2a8f3cc1a4c2018a6b71",
+    "pose_08.png": "c7bb781ffbe592364b2c4431e60befba6226cf6ecf717aab7b1791a6f45ccdfd",
+    "pose_09.png": "688d25cc2d7ba5ce99335883c80c758fc7c258c3af14e84f79a9abdbace6cf02",
+    "pose_10.png": "a0061a4cd4c56cebf06ccdc36239a9abb99fb089553fe2fb82f1cc240c1cdbbd",
+    "pose_11.png": "4af39516e44ddafac7e959366c2d625139ab4d8090cef2c0893c85c2066ea737"
+  },
+  "videos": [
+    {
+      "file": "front_run.mp4",
+      "fps": 60,
+      "frames": 240,
+      "seconds": 4.0,
+      "size": [
+        720,
+        432
+      ],
+      "sha256": "38e949b20f0973ab8bcbfb6cf6a3c31b9c9314ff72508e90d32e5a8dd92911d0"
+    },
+    {
+      "file": "face_preview.mp4",
+      "fps": 60,
+      "frames": 300,
+      "seconds": 5.0,
+      "size": [
+        960,
+        640
+      ],
+      "sha256": "96d458892fd89d09ba1da0f02346e83d819f70108f43470bf6dac23e63cd9d33"
+    },
+    {
+      "file": "face_preview_reduced_motion.mp4",
+      "fps": 60,
+      "frames": 300,
+      "seconds": 5.0,
+      "size": [
+        960,
+        640
+      ],
+      "sha256": "96d458892fd89d09ba1da0f02346e83d819f70108f43470bf6dac23e63cd9d33"
+    }
+  ],
+  "camera": {
+    "displayed_frames": 300,
+    "inclusive_samples": 301,
+    "seconds": 5,
+    "normal_reduced_camera_and_pixels_equal": true,
+    "raw_original_cast_terminal_reconstruction": "byte-identical to the current baked terminal",
+    "cache_after_close_bytes": 0
+  },
+  "handoff": {
+    "global_seconds": 47,
+    "cycle_phase": 0.1666666666666663,
+    "logical_frame": 10,
+    "drawing": 2,
+    "live_ascent_artwork": "still painted; candidate terminal is a future integration reference, not a completed join"
+  },
+  "hand_repair": "Image-bound 06/07/08 skin observations preserve a return through the new intermediate after neck-bob correction; the old07 fails the selected-window negative control. See fixture JSON and hand_progression.png.",
+  "inspection": [
+    "Source keys, chronological native exports and source joins inspected for face/costume sides, complete limb connections and exchanges, body registration, hair/braid/mantle/coat contours and loop seam.",
+    "Native camera checkpoints, cast comparison and terminal/ascent comparison inspected for scale, formation/occlusion, disclosure and remaining style transition."
+  ],
+  "limits": [
+    "Source camera clips are silent diagnostic compositor previews, not Game.draw Gallery captures.",
+    "Movie generation and technical checks are not user visual approval or perceptual playback/audio review.",
+    "No live adoption, new elevated views, shipped-bank rebuild or full repository test suite."
+  ]
+}
