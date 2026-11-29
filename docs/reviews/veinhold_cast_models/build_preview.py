@@ -67,7 +67,7 @@ def main():
             ROOT/'assets/portraits/eldenmere/iselin_neutral.png',
             ROOT/'assets/characters/iselin/cinematic/ground/gate_stand_left.png',
             ROOT/'assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png']
-    record = {'status':'candidate character models awaiting user review',
+    record = {'status':'user-approved character visual direction, including Iselin torso correction; live integration pending',
         'generation_id':'exec-7bc98346-ce9e-42ad-b433-e299c3506bcc',
         'raw_master':(SOURCE/'models_master.png').relative_to(ROOT).as_posix(),
         'raw_sha256':digest(SOURCE/'models_master.png'),
