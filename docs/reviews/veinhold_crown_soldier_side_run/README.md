@@ -1,8 +1,10 @@
 # Crown soldier — right-facing cinematic run candidate
 
-Status: artwork/source PR, ready for user visual review. Merging this pack does
-not approve the artwork or activate it in the live Gallery. The approved
-[standing model](../veinhold_cast_models/README.md) remains the appearance owner.
+Status: the reviewed actor bank is now adopted by the live side-running Gallery
+shot and seconds39–42 of the complete opening.
+[Live integration evidence](../veinhold_crown_soldier_side_integration/README.md)
+records production playback. The original source previews below keep their
+historical candidate labels; the standing model remains the appearance owner.
 
 - [Normal-speed loop](side_run.gif) · [60 FPS MP4](side_run.mp4)
 - [Quarter-speed diagnostic](side_run_slow.gif)
@@ -62,12 +64,12 @@ a separate helmet-crown curve registers airborne drawings. The preview utility
 calls this exporter rather than maintaining a second artwork recipe.
 
 ```sh
-python tools/export_prologue_crown_soldier_side_run.py --check
+python tools/export_prologue_crown_soldier_side_run.py --review --check
 python docs/reviews/veinhold_crown_soldier_side_run/build_preview.py --previews
 python -m unittest tests.test_prologue_crown_soldier_side_run tests.test_cinematic_bridge_run
 ```
 
-## Candidate bridge presentation and scope
+## Original candidate bridge presentation and source-PR scope
 
 The two silent3-second bridge clips use the actual `CinematicBridgeRun` owner
 at960×640 /60 FPS /180 frames. `bridge_scene.json` substitutes only the soldier's
@@ -77,14 +79,16 @@ reaches the soldier late in the shot, these clips cannot replace full-body
 review of his arm/upper-body motion. Reduced Motion is sampled through its
 actual renderer option. Neither clip is a live Gallery capture.
 
-No production scene, shared renderer, ordinary sprite, portrait or Gallery
-thumbnail is modified. The old soldier bank remains active everywhere. The
+The original source PR modified no production scene, shared renderer, ordinary
+sprite, portrait or Gallery thumbnail. Its candidate captures retained the old
+soldier bank in the live Gallery; subsequent adoption is documented separately. The
 existing travel calibration is inherited; exact world-space support-foot
 locking is not claimed by this source-art review. Frontal/elevated performances
 and legacy deletion are separate work. The abandoned orbit experiment is
-excluded. After artwork approval, a small integration PR can adopt the exact
-accepted drawing bank in the live side shot and complete reel.
+excluded. The integration PR now adopts the exact reviewed drawing bank in the live side
+shot and complete reel; frontal/elevated appearances remain separate.
 
-Focused verification and counts are recorded in `validation.json`. No full
-repository suite, new live Gallery integration or hardware/audio review is
-claimed.
+The original source PR's focused verification and23-test record remain in
+`validation.json`. Current Gallery captures and adoption checks are recorded
+in the separate integration review. No full repository suite or hardware/audio
+review is claimed.

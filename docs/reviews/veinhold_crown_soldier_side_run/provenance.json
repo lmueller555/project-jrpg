@@ -1,5 +1,5 @@
 {
-  "status": "Review candidate; merge is not visual approval or live adoption",
+  "status": "Reviewed side run adopted by live shot06; source previews retained as history",
   "banks": {
     "profile": {
       "grid": [
@@ -586,12 +586,12 @@
     "docs/reviews/veinhold_cast_models/exports/crown_soldier_model.png": "31ea33f1b1e25647b2ed5f5906f8ab685a894d3dfa35609822e5682dc4abe5c0",
     "assets/story/ice_reaper_rescue/actors/lucan/ready_side_01.png": "a3b0fc5206c484418acde4fb4d1fe47eaf86bcde86936db8eb8bbc3338c10c1a"
   },
-  "live_scene_sha256": "a0e03370ddf63111bcade450a9b81ded5af03cc74bcd6adf468b5ba6dbd85066",
-  "exporter_sha256": "583962e8b02db8814c53404dfc0f30032e4b9d24eed84cd967c5168aacb19e40",
+  "live_scene_sha256": "51cb781319de0446ef6915cea004f012f55ee61e235a1ac2815675af1200227a",
+  "exporter_sha256": "ac65d3ac081acc9a58ddb2cffc36648be564e7f479f3d785ec4ebcd7f6153503",
   "selection": "Key contacts0/6 retained; early arm extremes in source2/3/7/9 superseded by complete redraws. Revised phase2 comes from arm_progression_v2 cell0;7 has its own complete compression drawing. Flight_midpoints cells0/1 supply neutral arm passes3/9. Other arm_progression_v2 cells1/2/3 are rejected; original sources retained.",
   "occlusion": "Shield remains on far left arm. Broad exposed shield at forward contacts becomes a side/rear rim during its backward/passing sweep; obscured wrist is annotated rather than invented.",
   "limits": [
-    "Artwork requires user review. Live Gallery remains unchanged.",
+    "Live Gallery uses the identical reviewed drawings; original candidate clips remain historical evidence.",
     "Candidate bridge clip uses inherited production travel calibration; strict world-space foot locking is not claimed.",
     "No frontal/elevated soldier conversion or ordinary gameplay changes."
   ]

@@ -96,17 +96,18 @@ review remain historical. Cadence comes from the current source profile rather
 than a requirement to finish the gait in 24 display ticks. Shot 6 retains its
 painted lower-body banks with the separate `bridge_running/playback.json`
 timing recipe, exported by `tools/export_prologue_runners.py`. These remain
-reproducible historical exports for Lucan and Iselin; the Crown soldier still
-uses his painted bank live. Lucan's live pixel bank is owned by
+reproducible historical exports for all three runners; the live side shot
+uses their reviewed pixel banks. Lucan's live pixel bank is owned by
 `tools/export_prologue_pixel_cast.py`. Iselin's approved live side run is owned
 by `tools/export_prologue_iselin_side_run.py` (`--check` verifies all 14
 production products). Its source-review builder delegates to that same recipe,
 while the Gallery loads only `shot06/characters/iselin_pixel/`. The current run
 cycle is 800 ms in both shots; contact audio reads that same exported timing.
-`tools/export_prologue_crown_soldier_side_run.py --check` verifies the separate
-review-only soldier bank. Its preview utility under
-`docs/reviews/veinhold_crown_soldier_side_run/` renders normal/Reduced Motion
-bridge candidates; it does not switch the live scene.
+`tools/export_prologue_crown_soldier_side_run.py --check` verifies all14
+production soldier products; add `--review` to verify the16 retained source-review
+products instead. Its preview utility under
+`docs/reviews/veinhold_crown_soldier_side_run/` calls the same recipe and never
+switches the live scene. Gallery playback uses `shot06/characters/crown_soldier_pixel/`.
 The [motion continuity review](../docs/reviews/veinhold_motion_continuity/README.md)
 records the approved 47-second baseline's construction, Gallery validation and
 reproduction commands. Its Shot 7 art remains approved and reusable; Shot 8's

@@ -86,7 +86,7 @@ def main():
  outputs,frames,registrations=exporter.products()
  for path,payload in outputs.items():path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(payload)
  if args.previews:previews(frames,registrations)
- print('Soldier review bank ready; live Gallery unchanged.')
+ print('Soldier source-review bank ready; production scene not modified by this utility.')
 
 
 if __name__=='__main__':main()
