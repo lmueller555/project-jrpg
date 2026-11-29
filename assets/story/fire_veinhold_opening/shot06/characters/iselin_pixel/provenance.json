@@ -1,0 +1,528 @@
+{
+  "status": "user-approved side run; adopted by live shot06",
+  "profile_generation": "exec-f73d6764-11c5-4fb4-9a09-6a0ad241fb8a",
+  "banks": {
+    "keyposes": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.14,
+      "generation": "exec-c92d54ba-3455-40f4-adef-39109bd14ab9"
+    },
+    "passing": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.134,
+      "generation": "exec-2ca417b4-bb1f-4c30-85e1-628ae0ec45c3"
+    },
+    "arm_midpoints": {
+      "grid": [
+        3,
+        1
+      ],
+      "scale": 0.108,
+      "generation": "exec-4b2f5f3b-244d-48b6-9600-18c42db40519"
+    },
+    "inbetweens": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.136,
+      "generation": "exec-b7601148-1959-4cce-ba81-f05229894e46"
+    },
+    "early_wrist_correction": {
+      "grid": [
+        2,
+        1
+      ],
+      "scale": 0.096,
+      "generation": "exec-df648554-817b-41c6-8ef4-5f46c804c6dc"
+    },
+    "occluded_far_hands": {
+      "grid": [
+        3,
+        1
+      ],
+      "scale": 0.108,
+      "generation": "exec-f63b4433-0c5c-43cd-a977-cf2acb19f7f6"
+    },
+    "near_recovery": {
+      "grid": [
+        2,
+        1
+      ],
+      "scale": 0.096,
+      "generation": "exec-c24bdbfe-a3de-4d28-8f2b-aa3ca7507e60"
+    }
+  },
+  "superseded_generations": {
+    "midpoint_wrist_correction": "exec-6c6fcb64-0a01-44e2-87b4-b80c9a1a93ee",
+    "left_stance_foot": "exec-50841c66-d7af-4ce1-9e78-4ac4b7bf86cc",
+    "left_stance_small": "exec-c0e2493f-763c-4e85-b340-e8ab238a0452"
+  },
+  "source_sha256": {
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/approved_model_nearest_4x.png": "c0338f9e8b80badd74c0d528b6a5c51b198118a9daad10fb962c6cfb613c2298",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/approved_model_source_cell.png": "e69b1511ffb5125f58cf0707db239637ced22759bd39b5a5b550f461dc6c1fb2",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/arm_midpoints_master.png": "a081efad1f3d4bf63697e50b3539f0e8f0c19a5fa1051aa277ed72547c84e099",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/arm_midpoints_prompt.txt": "6985142d7a57b84c4af09ec902ed07536f667839e14e1c9acd3fb362396c0403",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/early_pose_pair.png": "802b5ed1e00b39d0b4626ec8088a58b6af76ff0978a4fd298a5c22e0cb9b59a9",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/early_wrist_correction_master.png": "ed98af90d052be16cef8337fb14537d9236beda4d86b30453abcd6729c29233c",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/early_wrist_correction_prompt.txt": "676e897b37a0a03dc1cbc6e3ef2c4d99ab4823c7b9e9d2763a05b750b08b74d6",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/early_wrist_guide.png": "f0768e6c066a5cfe77cbaecdcb9b59248d320104928a891b867c32f0dfc4740e",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/inbetweens_master.png": "1c35b38048722917677aace166c4e373d7f55450b482d142d7043134dd9ffa39",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/inbetweens_prompt.txt": "703893ba6b6888bfa51e852f1a9818d2ac0af217185b58008dab14cf90f9f112",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/keyposes_master.png": "508a1a6ed48fa6a4fe30f7de83fd2e486463cd93a8a976facac9ece08cdc8ddc",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/keyposes_prompt.txt": "5dcc35886eb7570c2460cad7e687c05ac0dc97739a2f498cd54beb8eb66a30f5",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/left_stance_foot_master.png": "7defdf956cc4d269eb4abc63784e3d07c723c2bd0680e10ec1d1c19488cff063",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/left_stance_foot_prompt.txt": "b7bdadc41c16c14febd9125f5bc2265d392cff76c898f80f1f18d402b017c643",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/left_stance_small_guide.png": "4fb574a41f2226e5648b232f7a6821598fc8f0cb437a9da2b90236a99b8aa29b",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/left_stance_small_master.png": "733d93275fd7a66b2d547b8ac036d1c480da6bc33ad28db6d3e6c8e2d1b04bb3",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/left_stance_small_prompt.txt": "0366538b4c442a9774fbf7553bdd3d90b36764e02f47acf34c1d549661e5d5b8",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/midpoint_wrist_correction_master.png": "1ac136b92731bb1d6ac7b3af606d9fc92cb6b2b4aa149e39e8ec320f4a7e964d",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/midpoint_wrist_correction_prompt.txt": "06f19686d10f5adceeb75463db9dab863006a28b9568c3a4020c80fdb575174a",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/midpoint_wrist_guide.png": "58192522a9bb0f3aeb4bf0aeee5cf1bf3d3ab4f4af7bc75cc5ec0d3603f19a8f",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/near_recovery_master.png": "93e672050f3cc5f340b29c9bfa24c04b77f2ec8892b82eca25a3e80a2846f701",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/near_recovery_pair.png": "dd3714b5c57075677613b0704b8d1a420e0cae0d561b888bcc7b85fb02ead13b",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/near_recovery_prompt.txt": "688fd04fb3259a2eb605fba16ea57f208cebf7c7883fb9e898b4e57980d164e2",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/occluded_far_hands_master.png": "15893ba6100d6e36ae5d1776c3742d18b75b5c0f5fea6d6f6482d7c02b620794",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/occluded_far_hands_prompt.txt": "26a658449bf31dc5a3c4ebd664e052178607b6a732c4d0adabce0598c7385c83",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/passing_master.png": "9504756312f13b90608388b6857911079ec420666cea5e7075cd1b997048d3c1",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/passing_prompt.txt": "0fc099f8f1a32a57a47318eecb4fb16e82092dd6fd0b75ff537894035c2cc2ce",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/profile_master.png": "355e395bc8812107471838efdc1361823d592fd5195ed6f8c209aaab8c1183b5",
+    "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/profile_prompt.txt": "3eae94c34e1a5abaad4f5234f1941b57d37b055ae9b623980520d77499d58785",
+    "docs/reviews/veinhold_cast_models/exports/iselin_model.png": "e63a54473b39404ae98552bd51a81d2d2b395fe048072c0f38d3feccbcfa2126",
+    "assets/story/fire_veinhold_opening/shot06/scene.json": "a0e03370ddf63111bcade450a9b81ded5af03cc74bcd6adf468b5ba6dbd85066",
+    "assets/story/fire_veinhold_opening/shot06/characters/lucan_pixel/animation.json": "75be47232ae15f021019483e60a94c0f17cbdc92b3f54b78df7df6031e3001ac"
+  },
+  "registrations": [
+    {
+      "frame": 0,
+      "phase": "right contact",
+      "source": "keyposes_master.png",
+      "cell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "scale": 0.14,
+      "source_hip": [
+        371,
+        309
+      ],
+      "origin": [
+        17,
+        36
+      ],
+      "opaque_bounds": [
+        34,
+        48,
+        89,
+        116
+      ],
+      "source_head_center_x": 364.0,
+      "head_registration_x": 68,
+      "source_crown": 84,
+      "hip_exported": [
+        68.94,
+        79.26
+      ],
+      "registration": "Observed support sole on116",
+      "sha256": "e00b9731d67b8bbb4e0b74ff90be6baa036670d0c4666c22f29fb64ed6228dfb"
+    },
+    {
+      "frame": 1,
+      "phase": "right compression",
+      "source": "early_wrist_correction_master.png",
+      "cell": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "scale": 0.096,
+      "source_hip": [
+        527,
+        430
+      ],
+      "origin": [
+        19,
+        40
+      ],
+      "opaque_bounds": [
+        39,
+        51,
+        82,
+        116
+      ],
+      "source_head_center_x": 512.0,
+      "head_registration_x": 68,
+      "source_crown": 110,
+      "hip_exported": [
+        69.592,
+        81.28
+      ],
+      "registration": "Observed support sole on116",
+      "sha256": "494abe9ddef26cd1bc57014bdeea2dfc718df63a2af3b2c7e8d23204a410b526"
+    },
+    {
+      "frame": 2,
+      "phase": "right stance passing",
+      "source": "early_wrist_correction_master.png",
+      "cell": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "scale": 0.096,
+      "source_hip": [
+        495,
+        422
+      ],
+      "origin": [
+        23,
+        40
+      ],
+      "opaque_bounds": [
+        38,
+        50,
+        81,
+        116
+      ],
+      "source_head_center_x": 473.5,
+      "head_registration_x": 68,
+      "source_crown": 100,
+      "hip_exported": [
+        70.52,
+        80.512
+      ],
+      "registration": "Observed support sole on116",
+      "sha256": "77a19d5942ad6fd8621cd07e406a81715681116675c76a120632416ede09e493"
+    },
+    {
+      "frame": 3,
+      "phase": "right push / flight",
+      "source": "occluded_far_hands_master.png",
+      "cell": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "scale": 0.108,
+      "source_hip": [
+        440,
+        350
+      ],
+      "origin": [
+        22,
+        40
+      ],
+      "opaque_bounds": [
+        37,
+        47,
+        81,
+        113
+      ],
+      "source_head_center_x": 426.5,
+      "head_registration_x": 68,
+      "source_crown": 61,
+      "hip_exported": [
+        69.52,
+        77.8
+      ],
+      "registration": "Body crown flight curve, no floor snap",
+      "sha256": "b2177a5345902ada41044e5c4a3e7b33864028b43e2b3c6cd74392ec0acf6537"
+    },
+    {
+      "frame": 4,
+      "phase": "left extension",
+      "source": "near_recovery_master.png",
+      "cell": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "scale": 0.096,
+      "source_hip": [
+        438,
+        431
+      ],
+      "origin": [
+        30,
+        37
+      ],
+      "opaque_bounds": [
+        37,
+        47,
+        93,
+        105
+      ],
+      "source_head_center_x": 395.0,
+      "head_registration_x": 68,
+      "source_crown": 101,
+      "hip_exported": [
+        72.048,
+        78.376
+      ],
+      "registration": "Body crown flight curve, no floor snap",
+      "sha256": "473e2315f70fdcbd98f9a6249e4028c9a0bb377664a8187337b110b7c6c47d57"
+    },
+    {
+      "frame": 5,
+      "phase": "left landing approach",
+      "source": "passing_master.png",
+      "cell": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "scale": 0.134,
+      "source_hip": [
+        313,
+        297
+      ],
+      "origin": [
+        29,
+        38
+      ],
+      "opaque_bounds": [
+        38,
+        48,
+        91,
+        110
+      ],
+      "source_head_center_x": 289.5,
+      "head_registration_x": 68,
+      "source_crown": 77,
+      "hip_exported": [
+        70.942,
+        77.798
+      ],
+      "registration": "Body crown flight curve, no floor snap",
+      "sha256": "aa5df5a3e483007bda0037438d34590cbb6aaa3531950d1d9078cbb07b7d6a70"
+    },
+    {
+      "frame": 6,
+      "phase": "left contact",
+      "source": "keyposes_master.png",
+      "cell": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "scale": 0.14,
+      "source_hip": [
+        359,
+        301
+      ],
+      "origin": [
+        17,
+        39
+      ],
+      "opaque_bounds": [
+        33,
+        50,
+        91,
+        116
+      ],
+      "source_head_center_x": 362.5,
+      "head_registration_x": 68,
+      "source_crown": 75,
+      "hip_exported": [
+        67.26,
+        81.14
+      ],
+      "registration": "Observed support sole on116",
+      "sha256": "9c39f815fa2a2e95829aa55113914041689d15039ecd16c6f1017ebd0e456d46"
+    },
+    {
+      "frame": 7,
+      "phase": "left compression",
+      "source": "near_recovery_master.png",
+      "cell": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "scale": 0.096,
+      "source_hip": [
+        523,
+        430
+      ],
+      "origin": [
+        21,
+        44
+      ],
+      "opaque_bounds": [
+        35,
+        52,
+        79,
+        116
+      ],
+      "source_head_center_x": 492.5,
+      "head_registration_x": 68,
+      "source_crown": 85,
+      "hip_exported": [
+        71.208,
+        85.28
+      ],
+      "registration": "Observed support sole on116",
+      "sha256": "8e063b2b0d8396b8d56bab84a5e4a26e614a016cfdefd92ede78811b120e23c7"
+    },
+    {
+      "frame": 8,
+      "phase": "left stance passing",
+      "source": "occluded_far_hands_master.png",
+      "cell": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "scale": 0.108,
+      "source_hip": [
+        444,
+        350
+      ],
+      "origin": [
+        23,
+        42
+      ],
+      "opaque_bounds": [
+        36,
+        49,
+        78,
+        116
+      ],
+      "source_head_center_x": 414.0,
+      "head_registration_x": 68,
+      "source_crown": 62,
+      "hip_exported": [
+        70.952,
+        79.8
+      ],
+      "registration": "Observed support sole on116",
+      "sha256": "361b5421dfb4a1afd4aee9ea65334106d4b827e4069b5a62b3f1dcbc0bfc7256"
+    },
+    {
+      "frame": 9,
+      "phase": "left push / flight",
+      "source": "occluded_far_hands_master.png",
+      "cell": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "scale": 0.108,
+      "source_hip": [
+        420,
+        338
+      ],
+      "origin": [
+        23,
+        39
+      ],
+      "opaque_bounds": [
+        35,
+        46,
+        81,
+        111
+      ],
+      "source_head_center_x": 415.5,
+      "head_registration_x": 68,
+      "source_crown": 61,
+      "hip_exported": [
+        68.36,
+        75.504
+      ],
+      "registration": "Body crown flight curve, no floor snap",
+      "sha256": "b8f7bce7dd80c74cf1b64f4d5c04aa3cb5cac79e23455a2a7b9177982467a109"
+    },
+    {
+      "frame": 10,
+      "phase": "right extension",
+      "source": "inbetweens_master.png",
+      "cell": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "scale": 0.136,
+      "source_hip": [
+        322,
+        278
+      ],
+      "origin": [
+        25,
+        38
+      ],
+      "opaque_bounds": [
+        32,
+        46,
+        90,
+        103
+      ],
+      "source_head_center_x": 317.0,
+      "head_registration_x": 68,
+      "source_crown": 61,
+      "hip_exported": [
+        68.792,
+        75.808
+      ],
+      "registration": "Body crown flight curve, no floor snap",
+      "sha256": "1d0bba791d73d4aa85c373d5475dde6cf461691c46583f72d73878dcfdb8492b"
+    },
+    {
+      "frame": 11,
+      "phase": "right landing approach",
+      "source": "passing_master.png",
+      "cell": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "scale": 0.134,
+      "source_hip": [
+        344,
+        301
+      ],
+      "origin": [
+        27,
+        37
+      ],
+      "opaque_bounds": [
+        34,
+        47,
+        90,
+        109
+      ],
+      "source_head_center_x": 307.5,
+      "head_registration_x": 68,
+      "source_crown": 74,
+      "hip_exported": [
+        73.096,
+        77.334
+      ],
+      "registration": "Body crown flight curve, no floor snap",
+      "sha256": "92577b09b66c98d804ff4ec7338905b82731ea0f9ed3e124903ec20a622e35ad"
+    }
+  ],
+  "exporter_sha256": "c9a67103d7d934e3266e069e2bbbd3345063a8a1cf6aa83fa2e7027fa696d745",
+  "construction": "Complete ImageGen-authored drawings. Recorded cell extraction, bank-wide uniform nearest sampling and whole-figure translation only. No limb transforms, part cutouts, frame blending or occupied-height fitting.",
+  "selection": "Original key3/key9, passing8 and early wrong-phase arms are superseded by complete redraws. Poses3/8 naturally occlude the far hand behind the torso; both far-arm extremes remain visible elsewhere. Rejected three-hand intermediate retained in sources and never exported. Early source1/2 labels corrected to actual stance order.",
+  "rejected_foot_revisions": "The extra stance-foot candidates overextended the leg or hid the recovering boot, and are not selected. Active pose8 remains the complete two-leg stance drawing from occluded_far_hands.",
+  "production_scene": "shot06/scene.json; original formation, camera calibration and phase retained."
+}
