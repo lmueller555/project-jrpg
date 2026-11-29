@@ -1,0 +1,5430 @@
+{
+  "fps": 60,
+  "displayed_frames": 300,
+  "inclusive_samples": 301,
+  "seconds": 5,
+  "normal_reduced_pixels_equal": true,
+  "method": "Fresh PaintedBridge raw projection plus production CinematicFaceReveal.draw_unbaked with candidate Iselin only. Not a live Gallery capture; silent.",
+  "peak_diagnostic_cache_bytes": 155025408,
+  "cache_after_close_bytes": 0,
+  "samples": [
+    {
+      "tick": 0,
+      "local_seconds": 0.0,
+      "global_seconds": 42.0,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666667,
+      "ground_anchor": [
+        235.09942727618804,
+        1446.9454939759448
+      ],
+      "scale": 7.220987036605232,
+      "world_position_metres": [
+        0.65,
+        33.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 1,
+      "local_seconds": 0.016666666666666666,
+      "global_seconds": 42.016666666666666,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.7833333333333334,
+      "ground_anchor": [
+        235.16253722947397,
+        1446.4698242976863
+      ],
+      "scale": 7.219824972311291,
+      "world_position_metres": [
+        0.65,
+        33.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 2,
+      "local_seconds": 0.03333333333333333,
+      "global_seconds": 42.03333333333333,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        235.34973048344025,
+        1445.0584584130302
+      ],
+      "scale": 7.216377474682999,
+      "world_position_metres": [
+        0.65,
+        33.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 3,
+      "local_seconds": 0.05,
+      "global_seconds": 42.05,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.01666666666666672,
+      "ground_anchor": [
+        235.65744702309686,
+        1442.736889534317
+      ],
+      "scale": 7.210708226914617,
+      "world_position_metres": [
+        0.65,
+        33.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 4,
+      "local_seconds": 0.06666666666666667,
+      "global_seconds": 42.06666666666667,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.033333333333333326,
+      "ground_anchor": [
+        236.0816885682891,
+        1439.533112960651
+      ],
+      "scale": 7.202887900122962,
+      "world_position_metres": [
+        0.65,
+        34.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 5,
+      "local_seconds": 0.08333333333333333,
+      "global_seconds": 42.083333333333336,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.050000000000000044,
+      "ground_anchor": [
+        236.61806445194415,
+        1435.477361544801
+      ],
+      "scale": 7.192993470133824,
+      "world_position_metres": [
+        0.65,
+        34.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 6,
+      "local_seconds": 0.1,
+      "global_seconds": 42.1,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666665,
+      "ground_anchor": [
+        237.26183908418477,
+        1430.6018314528003
+      ],
+      "scale": 7.1811075201024765,
+      "world_position_metres": [
+        0.65,
+        34.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 7,
+      "local_seconds": 0.11666666666666667,
+      "global_seconds": 42.11666666666667,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.08333333333333337,
+      "ground_anchor": [
+        238.00798025878862,
+        1424.9404026382533
+      ],
+      "scale": 7.167317536833118,
+      "world_position_metres": [
+        0.65,
+        34.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 8,
+      "local_seconds": 0.13333333333333333,
+      "global_seconds": 42.13333333333333,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.09999999999999998,
+      "ground_anchor": [
+        238.85120759410196,
+        1418.5283582401853
+      ],
+      "scale": 7.151715208276546,
+      "world_position_metres": [
+        0.65,
+        34.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 9,
+      "local_seconds": 0.15,
+      "global_seconds": 42.15,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.1166666666666667,
+      "ground_anchor": [
+        239.78604044979528,
+        1411.4021068199327
+      ],
+      "scale": 7.1343957291906905,
+      "world_position_metres": [
+        0.65,
+        34.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 10,
+      "local_seconds": 0.16666666666666666,
+      "global_seconds": 42.166666666666664,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.1333333333333333,
+      "ground_anchor": [
+        240.8068447211016,
+        1403.5989109948662
+      ],
+      "scale": 7.115457121365096,
+      "world_position_metres": [
+        0.65,
+        34.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 11,
+      "local_seconds": 0.18333333333333332,
+      "global_seconds": 42.18333333333333,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.15000000000000002,
+      "ground_anchor": [
+        241.90787798064443,
+        1395.1566256208416
+      ],
+      "scale": 7.094999574159017,
+      "world_position_metres": [
+        0.65,
+        34.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 12,
+      "local_seconds": 0.2,
+      "global_seconds": 42.2,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.16666666666666674,
+      "ground_anchor": [
+        243.08333251189552,
+        1386.1134482373952
+      ],
+      "scale": 7.073124810403707,
+      "world_position_metres": [
+        0.65,
+        34.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 13,
+      "local_seconds": 0.21666666666666667,
+      "global_seconds": 42.21666666666667,
+      "drawing": 2,
+      "frame_index": 11,
+      "cycle_phase": 0.18333333333333335,
+      "ground_anchor": [
+        244.3273758550739,
+        1376.5076840352529
+      ],
+      "scale": 7.049935481992699,
+      "world_position_metres": [
+        0.65,
+        34.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 14,
+      "local_seconds": 0.23333333333333334,
+      "global_seconds": 42.233333333333334,
+      "drawing": 3,
+      "frame_index": 12,
+      "cycle_phase": 0.19999999999999996,
+      "ground_anchor": [
+        245.63418856350884,
+        1366.3775271488444
+      ],
+      "scale": 7.025534598747539,
+      "world_position_metres": [
+        0.65,
+        34.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 15,
+      "local_seconds": 0.25,
+      "global_seconds": 42.25,
+      "drawing": 3,
+      "frame_index": 13,
+      "cycle_phase": 0.21666666666666656,
+      "ground_anchor": [
+        246.99799894401372,
+        1355.760859629704
+      ],
+      "scale": 7.000024993417184,
+      "world_position_metres": [
+        0.65,
+        34.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 16,
+      "local_seconds": 0.26666666666666666,
+      "global_seconds": 42.266666666666666,
+      "drawing": 3,
+      "frame_index": 14,
+      "cycle_phase": 0.2333333333333334,
+      "ground_anchor": [
+        248.41311462686036,
+        1344.6950690304554
+      ],
+      "scale": 6.97350882496149,
+      "world_position_metres": [
+        0.65,
+        34.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 17,
+      "local_seconds": 0.2833333333333333,
+      "global_seconds": 42.28333333333333,
+      "drawing": 3,
+      "frame_index": 15,
+      "cycle_phase": 0.25,
+      "ground_anchor": [
+        249.87395087804904,
+        1333.2168851320723
+      ],
+      "scale": 6.946087121595451,
+      "world_position_metres": [
+        0.65,
+        34.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 18,
+      "local_seconds": 0.3,
+      "global_seconds": 42.3,
+      "drawing": 4,
+      "frame_index": 16,
+      "cycle_phase": 0.2666666666666666,
+      "ground_anchor": [
+        251.37505562765512,
+        1321.362235985672
+      ],
+      "scale": 6.917859364440561,
+      "world_position_metres": [
+        0.65,
+        34.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 19,
+      "local_seconds": 0.31666666666666665,
+      "global_seconds": 42.31666666666667,
+      "drawing": 4,
+      "frame_index": 17,
+      "cycle_phase": 0.28333333333333344,
+      "ground_anchor": [
+        252.91113124232325,
+        1309.1661231187359
+      ],
+      "scale": 6.888923112051215,
+      "world_position_metres": [
+        0.65,
+        35.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 20,
+      "local_seconds": 0.3333333333333333,
+      "global_seconds": 42.333333333333336,
+      "drawing": 4,
+      "frame_index": 18,
+      "cycle_phase": 0.30000000000000004,
+      "ground_anchor": [
+        254.47705311705502,
+        1296.6625154769108
+      ],
+      "scale": 6.859373665562166,
+      "world_position_metres": [
+        0.65,
+        35.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 21,
+      "local_seconds": 0.35,
+      "global_seconds": 42.35,
+      "drawing": 4,
+      "frame_index": 19,
+      "cycle_phase": 0.31666666666666665,
+      "ground_anchor": [
+        256.06788520111195,
+        1283.8842614373823
+      ],
+      "scale": 6.82930377374181,
+      "world_position_metres": [
+        0.65,
+        35.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 22,
+      "local_seconds": 0.36666666666666664,
+      "global_seconds": 42.36666666666667,
+      "drawing": 5,
+      "frame_index": 20,
+      "cycle_phase": 0.33333333333333326,
+      "ground_anchor": [
+        257.67889260523856,
+        1270.863018037734
+      ],
+      "scale": 6.798803376836538,
+      "world_position_metres": [
+        0.65,
+        35.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 23,
+      "local_seconds": 0.38333333333333336,
+      "global_seconds": 42.38333333333333,
+      "drawing": 5,
+      "frame_index": 21,
+      "cycle_phase": 0.3500000000000001,
+      "ground_anchor": [
+        259.30555146275196,
+        1257.6291964135808
+      ],
+      "scale": 6.7679593877537725,
+      "world_position_metres": [
+        0.65,
+        35.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 24,
+      "local_seconds": 0.4,
+      "global_seconds": 42.4,
+      "drawing": 5,
+      "frame_index": 22,
+      "cycle_phase": 0.3666666666666667,
+      "ground_anchor": [
+        260.9435562358058,
+        1244.2119223264904
+      ],
+      "scale": 6.7368555088540685,
+      "world_position_metres": [
+        0.65,
+        35.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 25,
+      "local_seconds": 0.4166666666666667,
+      "global_seconds": 42.416666666666664,
+      "drawing": 5,
+      "frame_index": 23,
+      "cycle_phase": 0.3833333333333333,
+      "ground_anchor": [
+        262.58882467084436,
+        1230.639010587589
+      ],
+      "scale": 6.705572082403168,
+      "world_position_metres": [
+        0.65,
+        35.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 26,
+      "local_seconds": 0.43333333333333335,
+      "global_seconds": 42.43333333333333,
+      "drawing": 6,
+      "frame_index": 24,
+      "cycle_phase": 0.40000000000000013,
+      "ground_anchor": [
+        264.23750061455644,
+        1216.9369521380747
+      ],
+      "scale": 6.674185972569694,
+      "world_position_metres": [
+        0.65,
+        35.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 27,
+      "local_seconds": 0.45,
+      "global_seconds": 42.45,
+      "drawing": 6,
+      "frame_index": 25,
+      "cycle_phase": 0.41666666666666674,
+      "ground_anchor": [
+        265.88595490417316,
+        1203.1309125316961
+      ],
+      "scale": 6.642770476739073,
+      "world_position_metres": [
+        0.65,
+        35.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 28,
+      "local_seconds": 0.4666666666666667,
+      "global_seconds": 42.46666666666667,
+      "drawing": 6,
+      "frame_index": 26,
+      "cycle_phase": 0.43333333333333335,
+      "ground_anchor": [
+        267.5307845444259,
+        1189.2447405721164
+      ],
+      "scale": 6.6113952638446865,
+      "world_position_metres": [
+        0.65,
+        35.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 29,
+      "local_seconds": 0.48333333333333334,
+      "global_seconds": 42.483333333333334,
+      "drawing": 6,
+      "frame_index": 27,
+      "cycle_phase": 0.44999999999999996,
+      "ground_anchor": [
+        269.1688103785348,
+        1175.3009858859796
+      ],
+      "scale": 6.5801263373882035,
+      "world_position_metres": [
+        0.65,
+        35.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 30,
+      "local_seconds": 0.5,
+      "global_seconds": 42.5,
+      "drawing": 7,
+      "frame_index": 28,
+      "cycle_phase": 0.46666666666666656,
+      "ground_anchor": [
+        270.7970734529067,
+        1161.3209242566727
+      ],
+      "scale": 6.549026020827675,
+      "world_position_metres": [
+        0.65,
+        35.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 31,
+      "local_seconds": 0.5166666666666667,
+      "global_seconds": 42.516666666666666,
+      "drawing": 7,
+      "frame_index": 29,
+      "cycle_phase": 0.4833333333333334,
+      "ground_anchor": [
+        272.4128302653571,
+        1147.3245896006893
+      ],
+      "scale": 6.518152963049172,
+      "world_position_metres": [
+        0.65,
+        35.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 32,
+      "local_seconds": 0.5333333333333333,
+      "global_seconds": 42.53333333333333,
+      "drawing": 7,
+      "frame_index": 30,
+      "cycle_phase": 0.5,
+      "ground_anchor": [
+        274.01354707518965,
+        1133.3308115349425
+      ],
+      "scale": 6.487562161700881,
+      "world_position_metres": [
+        0.65,
+        35.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 33,
+      "local_seconds": 0.55,
+      "global_seconds": 42.55,
+      "drawing": 7,
+      "frame_index": 31,
+      "cycle_phase": 0.5166666666666668,
+      "ground_anchor": [
+        275.59689344086576,
+        1119.357257556434
+      ],
+      "scale": 6.457305002252911,
+      "world_position_metres": [
+        0.65,
+        35.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 34,
+      "local_seconds": 0.5666666666666667,
+      "global_seconds": 42.56666666666667,
+      "drawing": 8,
+      "frame_index": 32,
+      "cycle_phase": 0.5333333333333334,
+      "ground_anchor": [
+        277.1607351376858,
+        1105.4204789328849
+      ],
+      "scale": 6.427429310747448,
+      "world_position_metres": [
+        0.65,
+        36.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 35,
+      "local_seconds": 0.5833333333333334,
+      "global_seconds": 42.583333333333336,
+      "drawing": 8,
+      "frame_index": 33,
+      "cycle_phase": 0.55,
+      "ground_anchor": [
+        278.70312659426054,
+        1091.5359594820654
+      ],
+      "scale": 6.397979418318464,
+      "world_position_metres": [
+        0.65,
+        36.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 36,
+      "local_seconds": 0.6,
+      "global_seconds": 42.6,
+      "drawing": 8,
+      "frame_index": 34,
+      "cycle_phase": 0.5666666666666667,
+      "ground_anchor": [
+        280.2223029728853,
+        1077.7181664968552
+      ],
+      "scale": 6.368996235684211,
+      "world_position_metres": [
+        0.65,
+        36.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 37,
+      "local_seconds": 0.6166666666666667,
+      "global_seconds": 42.61666666666667,
+      "drawing": 8,
+      "frame_index": 35,
+      "cycle_phase": 0.5833333333333333,
+      "ground_anchor": [
+        281.71667200548166,
+        1063.9806031509888
+      ],
+      "scale": 6.3405173359463465,
+      "world_position_metres": [
+        0.65,
+        36.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 38,
+      "local_seconds": 0.6333333333333333,
+      "global_seconds": 42.63333333333333,
+      "drawing": 9,
+      "frame_index": 36,
+      "cycle_phase": 0.5999999999999999,
+      "ground_anchor": [
+        283.184805683753,
+        1050.3358617958606
+      ],
+      "scale": 6.312577044163783,
+      "world_position_metres": [
+        0.65,
+        36.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 39,
+      "local_seconds": 0.65,
+      "global_seconds": 42.65,
+      "drawing": 9,
+      "frame_index": 37,
+      "cycle_phase": 0.6166666666666667,
+      "ground_anchor": [
+        284.62543188975974,
+        1036.7956776307233
+      ],
+      "scale": 6.285206532304966,
+      "world_position_metres": [
+        0.65,
+        36.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 40,
+      "local_seconds": 0.6666666666666666,
+      "global_seconds": 42.666666666666664,
+      "drawing": 9,
+      "frame_index": 38,
+      "cycle_phase": 0.6333333333333333,
+      "ground_anchor": [
+        286.0374260413704,
+        1023.3709822964838
+      ],
+      "scale": 6.258433918317274,
+      "world_position_metres": [
+        0.65,
+        36.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 41,
+      "local_seconds": 0.6833333333333333,
+      "global_seconds": 42.68333333333333,
+      "drawing": 9,
+      "frame_index": 39,
+      "cycle_phase": 0.6500000000000001,
+      "ground_anchor": [
+        287.4198028160663,
+        1010.0719570065935
+      ],
+      "scale": 6.232284368184937,
+      "world_position_metres": [
+        0.65,
+        36.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 42,
+      "local_seconds": 0.7,
+      "global_seconds": 42.7,
+      "drawing": 10,
+      "frame_index": 40,
+      "cycle_phase": 0.6666666666666667,
+      "ground_anchor": [
+        288.77170800641716,
+        996.9080848869858
+      ],
+      "scale": 6.206780199975872,
+      "world_position_metres": [
+        0.65,
+        36.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 43,
+      "local_seconds": 0.7166666666666667,
+      "global_seconds": 42.71666666666667,
+      "drawing": 10,
+      "frame_index": 41,
+      "cycle_phase": 0.6833333333333333,
+      "ground_anchor": [
+        290.0924105512223,
+        983.888202250492
+      ],
+      "scale": 6.181940989002241,
+      "world_position_metres": [
+        0.65,
+        36.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 44,
+      "local_seconds": 0.7333333333333333,
+      "global_seconds": 42.733333333333334,
+      "drawing": 10,
+      "frame_index": 42,
+      "cycle_phase": 0.7,
+      "ground_anchor": [
+        291.38129477782866,
+        971.0205485796736
+      ],
+      "scale": 6.157783673338382,
+      "world_position_metres": [
+        0.65,
+        36.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 45,
+      "local_seconds": 0.75,
+      "global_seconds": 42.75,
+      "drawing": 10,
+      "frame_index": 43,
+      "cycle_phase": 0.7166666666666666,
+      "ground_anchor": [
+        292.6378528834855,
+        958.3128150356171
+      ],
+      "scale": 6.134322659052566,
+      "world_position_metres": [
+        0.65,
+        36.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 46,
+      "local_seconds": 0.7666666666666667,
+      "global_seconds": 42.766666666666666,
+      "drawing": 11,
+      "frame_index": 44,
+      "cycle_phase": 0.7333333333333334,
+      "ground_anchor": [
+        293.8616776767317,
+        945.7721913491401
+      ],
+      "scale": 6.111569924615394,
+      "world_position_metres": [
+        0.65,
+        36.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 47,
+      "local_seconds": 0.7833333333333333,
+      "global_seconds": 42.78333333333333,
+      "drawing": 11,
+      "frame_index": 45,
+      "cycle_phase": 0.75,
+      "ground_anchor": [
+        295.0524555937196,
+        933.4054109852555
+      ],
+      "scale": 6.089535124047242,
+      "world_position_metres": [
+        0.65,
+        36.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 48,
+      "local_seconds": 0.8,
+      "global_seconds": 42.8,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666668,
+      "ground_anchor": [
+        296.2099599989917,
+        921.2187945019255
+      ],
+      "scale": 6.068225688460144,
+      "world_position_metres": [
+        0.65,
+        36.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 49,
+      "local_seconds": 0.8166666666666667,
+      "global_seconds": 42.81666666666667,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.7833333333333334,
+      "ground_anchor": [
+        297.3340447755155,
+        909.2182910503811
+      ],
+      "scale": 6.047646925735527,
+      "world_position_metres": [
+        0.65,
+        37.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 50,
+      "local_seconds": 0.8333333333333334,
+      "global_seconds": 42.833333333333336,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        298.42463820468276,
+        897.409517986921
+      ],
+      "scale": 6.027802118158769,
+      "world_position_metres": [
+        0.65,
+        37.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 51,
+      "local_seconds": 0.85,
+      "global_seconds": 42.85,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.016666666666666607,
+      "ground_anchor": [
+        299.4817371334426,
+        885.7977985854247
+      ],
+      "scale": 6.008692617904533,
+      "world_position_metres": [
+        0.65,
+        37.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 52,
+      "local_seconds": 0.8666666666666667,
+      "global_seconds": 42.86666666666667,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.033333333333333215,
+      "ground_anchor": [
+        300.5054014227191,
+        874.3881978561764
+      ],
+      "scale": 5.990317940333586,
+      "world_position_metres": [
+        0.65,
+        37.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 53,
+      "local_seconds": 0.8833333333333333,
+      "global_seconds": 42.88333333333333,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.04999999999999982,
+      "ground_anchor": [
+        301.4957486687021,
+        863.1855564902586
+      ],
+      "scale": 5.972675855122626,
+      "world_position_metres": [
+        0.65,
+        37.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 54,
+      "local_seconds": 0.9,
+      "global_seconds": 42.9,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666665,
+      "ground_anchor": [
+        302.45294918645527,
+        852.1945229600994
+      ],
+      "scale": 5.955762475303673,
+      "world_position_metres": [
+        0.65,
+        37.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 55,
+      "local_seconds": 0.9166666666666666,
+      "global_seconds": 42.916666666666664,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.08333333333333326,
+      "ground_anchor": [
+        303.37722124350734,
+        841.4195838159692
+      ],
+      "scale": 5.9395723443392265,
+      "world_position_metres": [
+        0.65,
+        37.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 56,
+      "local_seconds": 0.9333333333333333,
+      "global_seconds": 42.93333333333333,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.10000000000000009,
+      "ground_anchor": [
+        304.2688265296411,
+        830.8650922256486
+      ],
+      "scale": 5.924098521403918,
+      "world_position_metres": [
+        0.65,
+        37.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 57,
+      "local_seconds": 0.95,
+      "global_seconds": 42.95,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.1166666666666667,
+      "ground_anchor": [
+        305.1280658479286,
+        820.5352948103557
+      ],
+      "scale": 5.909332665082971,
+      "world_position_metres": [
+        0.65,
+        37.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 58,
+      "local_seconds": 0.9666666666666667,
+      "global_seconds": 42.96666666666667,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.1333333333333333,
+      "ground_anchor": [
+        305.9552750111454,
+        810.4343568345607
+      ],
+      "scale": 5.895265115732864,
+      "world_position_metres": [
+        0.65,
+        37.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 59,
+      "local_seconds": 0.9833333333333333,
+      "global_seconds": 42.983333333333334,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.1499999999999999,
+      "ground_anchor": [
+        306.75082092699785,
+        800.5663858107798
+      ],
+      "scale": 5.88188497678023,
+      "world_position_metres": [
+        0.65,
+        37.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 60,
+      "local_seconds": 1.0,
+      "global_seconds": 43.0,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.16666666666666652,
+      "ground_anchor": [
+        307.5150978550853,
+        790.9354535830009
+      ],
+      "scale": 5.869180195261559,
+      "world_position_metres": [
+        0.65,
+        37.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 61,
+      "local_seconds": 1.0166666666666666,
+      "global_seconds": 43.016666666666666,
+      "drawing": 2,
+      "frame_index": 11,
+      "cycle_phase": 0.18333333333333313,
+      "ground_anchor": [
+        308.24852381816527,
+        781.5456169542589
+      ],
+      "scale": 5.857137641928848,
+      "world_position_metres": [
+        0.65,
+        37.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 62,
+      "local_seconds": 1.0333333333333334,
+      "global_seconds": 43.03333333333333,
+      "drawing": 3,
+      "frame_index": 12,
+      "cycle_phase": 0.20000000000000018,
+      "ground_anchor": [
+        308.95153715007757,
+        772.4009369252078
+      ],
+      "scale": 5.845743191265205,
+      "world_position_metres": [
+        0.65,
+        37.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 63,
+      "local_seconds": 1.05,
+      "global_seconds": 43.05,
+      "drawing": 3,
+      "frame_index": 13,
+      "cycle_phase": 0.21666666666666679,
+      "ground_anchor": [
+        309.62459316257576,
+        763.5054966114992
+      ],
+      "scale": 5.834981801769543,
+      "world_position_metres": [
+        0.65,
+        37.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 64,
+      "local_seconds": 1.0666666666666667,
+      "global_seconds": 43.06666666666667,
+      "drawing": 3,
+      "frame_index": 14,
+      "cycle_phase": 0.2333333333333334,
+      "ground_anchor": [
+        310.26816091331426,
+        754.8634179085054
+      ],
+      "scale": 5.82483759688129,
+      "world_position_metres": [
+        0.65,
+        38.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 65,
+      "local_seconds": 1.0833333333333333,
+      "global_seconds": 43.083333333333336,
+      "drawing": 3,
+      "frame_index": 15,
+      "cycle_phase": 0.25,
+      "ground_anchor": [
+        310.88272005730573,
+        746.4788769725649
+      ],
+      "scale": 5.81529394692432,
+      "world_position_metres": [
+        0.65,
+        38.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 66,
+      "local_seconds": 1.1,
+      "global_seconds": 43.1,
+      "drawing": 4,
+      "frame_index": 16,
+      "cycle_phase": 0.2666666666666666,
+      "ground_anchor": [
+        311.4687577643013,
+        738.3561185885807
+      ],
+      "scale": 5.806333552454454,
+      "world_position_metres": [
+        0.65,
+        38.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 67,
+      "local_seconds": 1.1166666666666667,
+      "global_seconds": 43.11666666666667,
+      "drawing": 4,
+      "frame_index": 17,
+      "cycle_phase": 0.2833333333333332,
+      "ground_anchor": [
+        312.02676568473044,
+        730.4994694946047
+      ],
+      "scale": 5.79793852939668,
+      "world_position_metres": [
+        0.65,
+        38.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 68,
+      "local_seconds": 1.1333333333333333,
+      "global_seconds": 43.13333333333333,
+      "drawing": 4,
+      "frame_index": 18,
+      "cycle_phase": 0.2999999999999998,
+      "ground_anchor": [
+        312.55723694705534,
+        722.913350735061
+      ],
+      "scale": 5.790090496357115,
+      "world_position_metres": [
+        0.65,
+        38.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 69,
+      "local_seconds": 1.15,
+      "global_seconds": 43.15,
+      "drawing": 4,
+      "frame_index": 19,
+      "cycle_phase": 0.31666666666666643,
+      "ground_anchor": [
+        313.060663169643,
+        715.6022891156401
+      ],
+      "scale": 5.782770664490447,
+      "world_position_metres": [
+        0.65,
+        38.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 70,
+      "local_seconds": 1.1666666666666667,
+      "global_seconds": 43.166666666666664,
+      "drawing": 5,
+      "frame_index": 20,
+      "cycle_phase": 0.3333333333333335,
+      "ground_anchor": [
+        313.5375314705186,
+        708.570927834658
+      ],
+      "scale": 5.7759599302965015,
+      "world_position_metres": [
+        0.65,
+        38.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 71,
+      "local_seconds": 1.1833333333333333,
+      "global_seconds": 43.18333333333333,
+      "drawing": 5,
+      "frame_index": 21,
+      "cycle_phase": 0.3500000000000001,
+      "ground_anchor": [
+        313.98832145862275,
+        701.8240363679729
+      ],
+      "scale": 5.769638971709604,
+      "world_position_metres": [
+        0.65,
+        38.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 72,
+      "local_seconds": 1.2,
+      "global_seconds": 43.2,
+      "drawing": 5,
+      "frame_index": 22,
+      "cycle_phase": 0.3666666666666667,
+      "ground_anchor": [
+        314.41350219045853,
+        695.3665196873947
+      ],
+      "scale": 5.7637883478318495,
+      "world_position_metres": [
+        0.65,
+        38.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 73,
+      "local_seconds": 1.2166666666666666,
+      "global_seconds": 43.21666666666667,
+      "drawing": 5,
+      "frame_index": 23,
+      "cycle_phase": 0.3833333333333333,
+      "ground_anchor": [
+        314.8135290762441,
+        689.2034268960429
+      ],
+      "scale": 5.758388602646264,
+      "world_position_metres": [
+        0.65,
+        38.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 74,
+      "local_seconds": 1.2333333333333334,
+      "global_seconds": 43.233333333333334,
+      "drawing": 6,
+      "frame_index": 24,
+      "cycle_phase": 0.3999999999999999,
+      "ground_anchor": [
+        315.1888407199017,
+        683.3399593683223
+      ],
+      "scale": 5.7534203730284945,
+      "world_position_metres": [
+        0.65,
+        38.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 75,
+      "local_seconds": 1.25,
+      "global_seconds": 43.25,
+      "drawing": 6,
+      "frame_index": 25,
+      "cycle_phase": 0.4166666666666665,
+      "ground_anchor": [
+        315.53985567737504,
+        677.7814784872126
+      ],
+      "scale": 5.748864501356291,
+      "world_position_metres": [
+        0.65,
+        38.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 76,
+      "local_seconds": 1.2666666666666666,
+      "global_seconds": 43.266666666666666,
+      "drawing": 6,
+      "frame_index": 26,
+      "cycle_phase": 0.4333333333333331,
+      "ground_anchor": [
+        315.86696911787817,
+        672.5335130774303
+      ],
+      "scale": 5.744702152994945,
+      "world_position_metres": [
+        0.65,
+        38.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 77,
+      "local_seconds": 1.2833333333333334,
+      "global_seconds": 43.28333333333333,
+      "drawing": 6,
+      "frame_index": 27,
+      "cycle_phase": 0.4500000000000002,
+      "ground_anchor": [
+        316.17054937271666,
+        667.6017666398245
+      ],
+      "scale": 5.740914938914515,
+      "world_position_metres": [
+        0.65,
+        38.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 78,
+      "local_seconds": 1.3,
+      "global_seconds": 43.3,
+      "drawing": 7,
+      "frame_index": 28,
+      "cycle_phase": 0.4666666666666668,
+      "ground_anchor": [
+        316.4509343562705,
+        662.9921245001585
+      ],
+      "scale": 5.737485043671493,
+      "world_position_metres": [
+        0.65,
+        38.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 79,
+      "local_seconds": 1.3166666666666667,
+      "global_seconds": 43.31666666666667,
+      "drawing": 7,
+      "frame_index": 29,
+      "cycle_phase": 0.4833333333333334,
+      "ground_anchor": [
+        316.7084278435663,
+        658.7106609942931
+      ],
+      "scale": 5.734395358964106,
+      "world_position_metres": [
+        0.65,
+        39.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 80,
+      "local_seconds": 1.3333333333333333,
+      "global_seconds": 43.333333333333336,
+      "drawing": 7,
+      "frame_index": 30,
+      "cycle_phase": 0.5,
+      "ground_anchor": [
+        316.94329558857453,
+        654.7636468218129
+      ],
+      "scale": 5.731629622947466,
+      "world_position_metres": [
+        0.65,
+        39.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 81,
+      "local_seconds": 1.35,
+      "global_seconds": 43.35,
+      "drawing": 7,
+      "frame_index": 31,
+      "cycle_phase": 0.5166666666666666,
+      "ground_anchor": [
+        317.15576126691786,
+        651.1575567113916
+      ],
+      "scale": 5.729172565472904,
+      "world_position_metres": [
+        0.65,
+        39.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 82,
+      "local_seconds": 1.3666666666666667,
+      "global_seconds": 43.36666666666667,
+      "drawing": 8,
+      "frame_index": 32,
+      "cycle_phase": 0.5333333333333332,
+      "ground_anchor": [
+        317.34600222603626,
+        647.8990775538098
+      ],
+      "scale": 5.727010059396056,
+      "world_position_metres": [
+        0.65,
+        39.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 83,
+      "local_seconds": 1.3833333333333333,
+      "global_seconds": 43.38333333333333,
+      "drawing": 8,
+      "frame_index": 33,
+      "cycle_phase": 0.5499999999999998,
+      "ground_anchor": [
+        317.51414502499676,
+        644.9951171726022
+      ],
+      "scale": 5.725129278081488,
+      "world_position_metres": [
+        0.65,
+        39.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 84,
+      "local_seconds": 1.4,
+      "global_seconds": 43.4,
+      "drawing": 8,
+      "frame_index": 34,
+      "cycle_phase": 0.5666666666666664,
+      "ground_anchor": [
+        317.660260745012,
+        642.4528139179895
+      ],
+      "scale": 5.723518859219194,
+      "world_position_metres": [
+        0.65,
+        39.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 85,
+      "local_seconds": 1.4166666666666667,
+      "global_seconds": 43.416666666666664,
+      "drawing": 8,
+      "frame_index": 35,
+      "cycle_phase": 0.5833333333333335,
+      "ground_anchor": [
+        317.7843600503095,
+        640.2795472871658
+      ],
+      "scale": 5.722169075061105,
+      "world_position_metres": [
+        0.65,
+        39.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 86,
+      "local_seconds": 1.4333333333333333,
+      "global_seconds": 43.43333333333333,
+      "drawing": 9,
+      "frame_index": 36,
+      "cycle_phase": 0.6000000000000001,
+      "ground_anchor": [
+        317.8863879772036,
+        638.4829497933995
+      ],
+      "scale": 5.7210720091855904,
+      "world_position_metres": [
+        0.65,
+        39.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 87,
+      "local_seconds": 1.45,
+      "global_seconds": 43.45,
+      "drawing": 9,
+      "frame_index": 37,
+      "cycle_phase": 0.6166666666666667,
+      "ground_anchor": [
+        317.96621842702973,
+        637.0709203279428
+      ],
+      "scale": 5.720221739906082,
+      "world_position_metres": [
+        0.65,
+        39.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 88,
+      "local_seconds": 1.4666666666666666,
+      "global_seconds": 43.46666666666667,
+      "drawing": 9,
+      "frame_index": 38,
+      "cycle_phase": 0.6333333333333333,
+      "ground_anchor": [
+        318.0236483359125,
+        636.0516392827501
+      ],
+      "scale": 5.719614530458263,
+      "world_position_metres": [
+        0.65,
+        39.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 89,
+      "local_seconds": 1.4833333333333334,
+      "global_seconds": 43.483333333333334,
+      "drawing": 9,
+      "frame_index": 39,
+      "cycle_phase": 0.6499999999999999,
+      "ground_anchor": [
+        318.0583914910993,
+        635.4335857287597
+      ],
+      "scale": 5.719249026130593,
+      "world_position_metres": [
+        0.65,
+        39.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 90,
+      "local_seconds": 1.5,
+      "global_seconds": 43.5,
+      "drawing": 10,
+      "frame_index": 40,
+      "cycle_phase": 0.6666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        39.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 91,
+      "local_seconds": 1.5166666666666666,
+      "global_seconds": 43.516666666666666,
+      "drawing": 10,
+      "frame_index": 41,
+      "cycle_phase": 0.6833333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        39.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 92,
+      "local_seconds": 1.5333333333333334,
+      "global_seconds": 43.53333333333333,
+      "drawing": 10,
+      "frame_index": 42,
+      "cycle_phase": 0.7000000000000002,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        39.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 93,
+      "local_seconds": 1.55,
+      "global_seconds": 43.55,
+      "drawing": 10,
+      "frame_index": 43,
+      "cycle_phase": 0.7166666666666668,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        39.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 94,
+      "local_seconds": 1.5666666666666667,
+      "global_seconds": 43.56666666666667,
+      "drawing": 11,
+      "frame_index": 44,
+      "cycle_phase": 0.7333333333333334,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 95,
+      "local_seconds": 1.5833333333333333,
+      "global_seconds": 43.583333333333336,
+      "drawing": 11,
+      "frame_index": 45,
+      "cycle_phase": 0.75,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 96,
+      "local_seconds": 1.6,
+      "global_seconds": 43.6,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 97,
+      "local_seconds": 1.6166666666666667,
+      "global_seconds": 43.61666666666667,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.7833333333333332,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 98,
+      "local_seconds": 1.6333333333333333,
+      "global_seconds": 43.63333333333333,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 99,
+      "local_seconds": 1.65,
+      "global_seconds": 43.65,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.016666666666666385,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 100,
+      "local_seconds": 1.6666666666666667,
+      "global_seconds": 43.666666666666664,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.03333333333333344,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 101,
+      "local_seconds": 1.6833333333333333,
+      "global_seconds": 43.68333333333333,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.050000000000000044,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 102,
+      "local_seconds": 1.7,
+      "global_seconds": 43.7,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 103,
+      "local_seconds": 1.7166666666666666,
+      "global_seconds": 43.71666666666667,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.08333333333333326,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 104,
+      "local_seconds": 1.7333333333333334,
+      "global_seconds": 43.733333333333334,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.09999999999999987,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 105,
+      "local_seconds": 1.75,
+      "global_seconds": 43.75,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.11666666666666647,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 106,
+      "local_seconds": 1.7666666666666666,
+      "global_seconds": 43.766666666666666,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.13333333333333308,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 107,
+      "local_seconds": 1.7833333333333334,
+      "global_seconds": 43.78333333333333,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.15000000000000013,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 108,
+      "local_seconds": 1.8,
+      "global_seconds": 43.8,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.16666666666666674,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        40.96,
+        0.0
+      ]
+    },
+    {
+      "tick": 109,
+      "local_seconds": 1.8166666666666667,
+      "global_seconds": 43.81666666666667,
+      "drawing": 2,
+      "frame_index": 11,
+      "cycle_phase": 0.18333333333333335,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 110,
+      "local_seconds": 1.8333333333333333,
+      "global_seconds": 43.833333333333336,
+      "drawing": 3,
+      "frame_index": 12,
+      "cycle_phase": 0.19999999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 111,
+      "local_seconds": 1.85,
+      "global_seconds": 43.85,
+      "drawing": 3,
+      "frame_index": 13,
+      "cycle_phase": 0.21666666666666656,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 112,
+      "local_seconds": 1.8666666666666667,
+      "global_seconds": 43.86666666666667,
+      "drawing": 3,
+      "frame_index": 14,
+      "cycle_phase": 0.23333333333333317,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 113,
+      "local_seconds": 1.8833333333333333,
+      "global_seconds": 43.88333333333333,
+      "drawing": 3,
+      "frame_index": 15,
+      "cycle_phase": 0.24999999999999978,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 114,
+      "local_seconds": 1.9,
+      "global_seconds": 43.9,
+      "drawing": 4,
+      "frame_index": 16,
+      "cycle_phase": 0.2666666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 115,
+      "local_seconds": 1.9166666666666667,
+      "global_seconds": 43.916666666666664,
+      "drawing": 4,
+      "frame_index": 17,
+      "cycle_phase": 0.28333333333333344,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 116,
+      "local_seconds": 1.9333333333333333,
+      "global_seconds": 43.93333333333333,
+      "drawing": 4,
+      "frame_index": 18,
+      "cycle_phase": 0.30000000000000004,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 117,
+      "local_seconds": 1.95,
+      "global_seconds": 43.95,
+      "drawing": 4,
+      "frame_index": 19,
+      "cycle_phase": 0.31666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.559999999999995,
+        0.0
+      ]
+    },
+    {
+      "tick": 118,
+      "local_seconds": 1.9666666666666666,
+      "global_seconds": 43.96666666666667,
+      "drawing": 5,
+      "frame_index": 20,
+      "cycle_phase": 0.33333333333333326,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 119,
+      "local_seconds": 1.9833333333333334,
+      "global_seconds": 43.983333333333334,
+      "drawing": 5,
+      "frame_index": 21,
+      "cycle_phase": 0.34999999999999987,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 120,
+      "local_seconds": 2.0,
+      "global_seconds": 44.0,
+      "drawing": 5,
+      "frame_index": 22,
+      "cycle_phase": 0.3666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 121,
+      "local_seconds": 2.0166666666666666,
+      "global_seconds": 44.016666666666666,
+      "drawing": 5,
+      "frame_index": 23,
+      "cycle_phase": 0.3833333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 122,
+      "local_seconds": 2.033333333333333,
+      "global_seconds": 44.03333333333333,
+      "drawing": 6,
+      "frame_index": 24,
+      "cycle_phase": 0.3999999999999997,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 123,
+      "local_seconds": 2.05,
+      "global_seconds": 44.05,
+      "drawing": 6,
+      "frame_index": 25,
+      "cycle_phase": 0.4166666666666663,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        41.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 124,
+      "local_seconds": 2.066666666666667,
+      "global_seconds": 44.06666666666667,
+      "drawing": 6,
+      "frame_index": 26,
+      "cycle_phase": 0.43333333333333335,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 125,
+      "local_seconds": 2.0833333333333335,
+      "global_seconds": 44.083333333333336,
+      "drawing": 6,
+      "frame_index": 27,
+      "cycle_phase": 0.44999999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 126,
+      "local_seconds": 2.1,
+      "global_seconds": 44.1,
+      "drawing": 7,
+      "frame_index": 28,
+      "cycle_phase": 0.46666666666666656,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 127,
+      "local_seconds": 2.1166666666666667,
+      "global_seconds": 44.11666666666667,
+      "drawing": 7,
+      "frame_index": 29,
+      "cycle_phase": 0.48333333333333317,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 128,
+      "local_seconds": 2.1333333333333333,
+      "global_seconds": 44.13333333333333,
+      "drawing": 7,
+      "frame_index": 30,
+      "cycle_phase": 0.4999999999999998,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 129,
+      "local_seconds": 2.15,
+      "global_seconds": 44.15,
+      "drawing": 7,
+      "frame_index": 31,
+      "cycle_phase": 0.5166666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 130,
+      "local_seconds": 2.1666666666666665,
+      "global_seconds": 44.166666666666664,
+      "drawing": 8,
+      "frame_index": 32,
+      "cycle_phase": 0.533333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 131,
+      "local_seconds": 2.183333333333333,
+      "global_seconds": 44.18333333333333,
+      "drawing": 8,
+      "frame_index": 33,
+      "cycle_phase": 0.5499999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 132,
+      "local_seconds": 2.2,
+      "global_seconds": 44.2,
+      "drawing": 8,
+      "frame_index": 34,
+      "cycle_phase": 0.5666666666666667,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 133,
+      "local_seconds": 2.216666666666667,
+      "global_seconds": 44.21666666666667,
+      "drawing": 8,
+      "frame_index": 35,
+      "cycle_phase": 0.5833333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 134,
+      "local_seconds": 2.2333333333333334,
+      "global_seconds": 44.233333333333334,
+      "drawing": 9,
+      "frame_index": 36,
+      "cycle_phase": 0.5999999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 135,
+      "local_seconds": 2.25,
+      "global_seconds": 44.25,
+      "drawing": 9,
+      "frame_index": 37,
+      "cycle_phase": 0.6166666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 136,
+      "local_seconds": 2.2666666666666666,
+      "global_seconds": 44.266666666666666,
+      "drawing": 9,
+      "frame_index": 38,
+      "cycle_phase": 0.6333333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 137,
+      "local_seconds": 2.283333333333333,
+      "global_seconds": 44.28333333333333,
+      "drawing": 9,
+      "frame_index": 39,
+      "cycle_phase": 0.6499999999999997,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 138,
+      "local_seconds": 2.3,
+      "global_seconds": 44.3,
+      "drawing": 10,
+      "frame_index": 40,
+      "cycle_phase": 0.6666666666666663,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        42.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 139,
+      "local_seconds": 2.316666666666667,
+      "global_seconds": 44.31666666666667,
+      "drawing": 10,
+      "frame_index": 41,
+      "cycle_phase": 0.6833333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 140,
+      "local_seconds": 2.3333333333333335,
+      "global_seconds": 44.333333333333336,
+      "drawing": 10,
+      "frame_index": 42,
+      "cycle_phase": 0.7,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 141,
+      "local_seconds": 2.35,
+      "global_seconds": 44.35,
+      "drawing": 10,
+      "frame_index": 43,
+      "cycle_phase": 0.7166666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 142,
+      "local_seconds": 2.3666666666666667,
+      "global_seconds": 44.36666666666667,
+      "drawing": 11,
+      "frame_index": 44,
+      "cycle_phase": 0.7333333333333332,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 143,
+      "local_seconds": 2.3833333333333333,
+      "global_seconds": 44.38333333333333,
+      "drawing": 11,
+      "frame_index": 45,
+      "cycle_phase": 0.7499999999999998,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 144,
+      "local_seconds": 2.4,
+      "global_seconds": 44.4,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 145,
+      "local_seconds": 2.4166666666666665,
+      "global_seconds": 44.416666666666664,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.783333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 146,
+      "local_seconds": 2.433333333333333,
+      "global_seconds": 44.43333333333333,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 147,
+      "local_seconds": 2.45,
+      "global_seconds": 44.45,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.016666666666666607,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 148,
+      "local_seconds": 2.466666666666667,
+      "global_seconds": 44.46666666666667,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.033333333333333215,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 149,
+      "local_seconds": 2.4833333333333334,
+      "global_seconds": 44.483333333333334,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.04999999999999982,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 150,
+      "local_seconds": 2.5,
+      "global_seconds": 44.5,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666643,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 151,
+      "local_seconds": 2.5166666666666666,
+      "global_seconds": 44.516666666666666,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.08333333333333304,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 152,
+      "local_seconds": 2.533333333333333,
+      "global_seconds": 44.53333333333333,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.09999999999999964,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 153,
+      "local_seconds": 2.55,
+      "global_seconds": 44.55,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.11666666666666625,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        43.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 154,
+      "local_seconds": 2.566666666666667,
+      "global_seconds": 44.56666666666667,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.1333333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 155,
+      "local_seconds": 2.5833333333333335,
+      "global_seconds": 44.583333333333336,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.1499999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 156,
+      "local_seconds": 2.6,
+      "global_seconds": 44.6,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.16666666666666652,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 157,
+      "local_seconds": 2.6166666666666667,
+      "global_seconds": 44.61666666666667,
+      "drawing": 2,
+      "frame_index": 11,
+      "cycle_phase": 0.18333333333333313,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 158,
+      "local_seconds": 2.6333333333333333,
+      "global_seconds": 44.63333333333333,
+      "drawing": 3,
+      "frame_index": 12,
+      "cycle_phase": 0.19999999999999973,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 159,
+      "local_seconds": 2.65,
+      "global_seconds": 44.65,
+      "drawing": 3,
+      "frame_index": 13,
+      "cycle_phase": 0.21666666666666634,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 160,
+      "local_seconds": 2.6666666666666665,
+      "global_seconds": 44.666666666666664,
+      "drawing": 3,
+      "frame_index": 14,
+      "cycle_phase": 0.23333333333333295,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 161,
+      "local_seconds": 2.683333333333333,
+      "global_seconds": 44.68333333333333,
+      "drawing": 3,
+      "frame_index": 15,
+      "cycle_phase": 0.24999999999999956,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 162,
+      "local_seconds": 2.7,
+      "global_seconds": 44.7,
+      "drawing": 4,
+      "frame_index": 16,
+      "cycle_phase": 0.2666666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 163,
+      "local_seconds": 2.716666666666667,
+      "global_seconds": 44.71666666666667,
+      "drawing": 4,
+      "frame_index": 17,
+      "cycle_phase": 0.2833333333333332,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 164,
+      "local_seconds": 2.7333333333333334,
+      "global_seconds": 44.733333333333334,
+      "drawing": 4,
+      "frame_index": 18,
+      "cycle_phase": 0.2999999999999998,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 165,
+      "local_seconds": 2.75,
+      "global_seconds": 44.75,
+      "drawing": 4,
+      "frame_index": 19,
+      "cycle_phase": 0.31666666666666643,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 166,
+      "local_seconds": 2.7666666666666666,
+      "global_seconds": 44.766666666666666,
+      "drawing": 5,
+      "frame_index": 20,
+      "cycle_phase": 0.33333333333333304,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 167,
+      "local_seconds": 2.783333333333333,
+      "global_seconds": 44.78333333333333,
+      "drawing": 5,
+      "frame_index": 21,
+      "cycle_phase": 0.34999999999999964,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 168,
+      "local_seconds": 2.8,
+      "global_seconds": 44.8,
+      "drawing": 5,
+      "frame_index": 22,
+      "cycle_phase": 0.36666666666666625,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        44.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 169,
+      "local_seconds": 2.816666666666667,
+      "global_seconds": 44.81666666666667,
+      "drawing": 5,
+      "frame_index": 23,
+      "cycle_phase": 0.3833333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 170,
+      "local_seconds": 2.8333333333333335,
+      "global_seconds": 44.833333333333336,
+      "drawing": 6,
+      "frame_index": 24,
+      "cycle_phase": 0.3999999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 171,
+      "local_seconds": 2.85,
+      "global_seconds": 44.85,
+      "drawing": 6,
+      "frame_index": 25,
+      "cycle_phase": 0.4166666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 172,
+      "local_seconds": 2.8666666666666667,
+      "global_seconds": 44.86666666666667,
+      "drawing": 6,
+      "frame_index": 26,
+      "cycle_phase": 0.4333333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 173,
+      "local_seconds": 2.8833333333333333,
+      "global_seconds": 44.88333333333333,
+      "drawing": 6,
+      "frame_index": 27,
+      "cycle_phase": 0.44999999999999973,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 174,
+      "local_seconds": 2.9,
+      "global_seconds": 44.9,
+      "drawing": 7,
+      "frame_index": 28,
+      "cycle_phase": 0.46666666666666634,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 175,
+      "local_seconds": 2.9166666666666665,
+      "global_seconds": 44.916666666666664,
+      "drawing": 7,
+      "frame_index": 29,
+      "cycle_phase": 0.48333333333333295,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 176,
+      "local_seconds": 2.933333333333333,
+      "global_seconds": 44.93333333333333,
+      "drawing": 7,
+      "frame_index": 30,
+      "cycle_phase": 0.49999999999999956,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 177,
+      "local_seconds": 2.95,
+      "global_seconds": 44.95,
+      "drawing": 7,
+      "frame_index": 31,
+      "cycle_phase": 0.5166666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 178,
+      "local_seconds": 2.966666666666667,
+      "global_seconds": 44.96666666666667,
+      "drawing": 8,
+      "frame_index": 32,
+      "cycle_phase": 0.5333333333333332,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 179,
+      "local_seconds": 2.9833333333333334,
+      "global_seconds": 44.983333333333334,
+      "drawing": 8,
+      "frame_index": 33,
+      "cycle_phase": 0.5499999999999998,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 180,
+      "local_seconds": 3.0,
+      "global_seconds": 45.0,
+      "drawing": 8,
+      "frame_index": 34,
+      "cycle_phase": 0.5666666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 181,
+      "local_seconds": 3.0166666666666666,
+      "global_seconds": 45.016666666666666,
+      "drawing": 8,
+      "frame_index": 35,
+      "cycle_phase": 0.583333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 182,
+      "local_seconds": 3.033333333333333,
+      "global_seconds": 45.03333333333333,
+      "drawing": 9,
+      "frame_index": 36,
+      "cycle_phase": 0.5999999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 183,
+      "local_seconds": 3.05,
+      "global_seconds": 45.05,
+      "drawing": 9,
+      "frame_index": 37,
+      "cycle_phase": 0.6166666666666663,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        45.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 184,
+      "local_seconds": 3.066666666666667,
+      "global_seconds": 45.06666666666667,
+      "drawing": 9,
+      "frame_index": 38,
+      "cycle_phase": 0.6333333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 185,
+      "local_seconds": 3.0833333333333335,
+      "global_seconds": 45.083333333333336,
+      "drawing": 9,
+      "frame_index": 39,
+      "cycle_phase": 0.6499999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 186,
+      "local_seconds": 3.1,
+      "global_seconds": 45.1,
+      "drawing": 10,
+      "frame_index": 40,
+      "cycle_phase": 0.6666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 187,
+      "local_seconds": 3.1166666666666667,
+      "global_seconds": 45.11666666666667,
+      "drawing": 10,
+      "frame_index": 41,
+      "cycle_phase": 0.6833333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 188,
+      "local_seconds": 3.1333333333333333,
+      "global_seconds": 45.13333333333333,
+      "drawing": 10,
+      "frame_index": 42,
+      "cycle_phase": 0.6999999999999997,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 189,
+      "local_seconds": 3.15,
+      "global_seconds": 45.15,
+      "drawing": 10,
+      "frame_index": 43,
+      "cycle_phase": 0.7166666666666663,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 190,
+      "local_seconds": 3.1666666666666665,
+      "global_seconds": 45.166666666666664,
+      "drawing": 11,
+      "frame_index": 44,
+      "cycle_phase": 0.733333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 191,
+      "local_seconds": 3.183333333333333,
+      "global_seconds": 45.18333333333333,
+      "drawing": 11,
+      "frame_index": 45,
+      "cycle_phase": 0.7499999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 192,
+      "local_seconds": 3.2,
+      "global_seconds": 45.2,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 193,
+      "local_seconds": 3.216666666666667,
+      "global_seconds": 45.21666666666667,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.7833333333333332,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 194,
+      "local_seconds": 3.2333333333333334,
+      "global_seconds": 45.233333333333334,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 195,
+      "local_seconds": 3.25,
+      "global_seconds": 45.25,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.016666666666666385,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 196,
+      "local_seconds": 3.2666666666666666,
+      "global_seconds": 45.266666666666666,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.03333333333333299,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 197,
+      "local_seconds": 3.283333333333333,
+      "global_seconds": 45.28333333333333,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.0499999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 198,
+      "local_seconds": 3.3,
+      "global_seconds": 45.3,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666621,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        46.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 199,
+      "local_seconds": 3.316666666666667,
+      "global_seconds": 45.31666666666667,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.0833333333333337,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 200,
+      "local_seconds": 3.3333333333333335,
+      "global_seconds": 45.333333333333336,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.10000000000000031,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 201,
+      "local_seconds": 3.35,
+      "global_seconds": 45.35,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.11666666666666692,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 202,
+      "local_seconds": 3.3666666666666667,
+      "global_seconds": 45.36666666666667,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.13333333333333353,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 203,
+      "local_seconds": 3.3833333333333333,
+      "global_seconds": 45.38333333333333,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.15000000000000013,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 204,
+      "local_seconds": 3.4,
+      "global_seconds": 45.4,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.16666666666666674,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 205,
+      "local_seconds": 3.4166666666666665,
+      "global_seconds": 45.416666666666664,
+      "drawing": 2,
+      "frame_index": 11,
+      "cycle_phase": 0.18333333333333335,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 206,
+      "local_seconds": 3.433333333333333,
+      "global_seconds": 45.43333333333333,
+      "drawing": 3,
+      "frame_index": 12,
+      "cycle_phase": 0.19999999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 207,
+      "local_seconds": 3.45,
+      "global_seconds": 45.45,
+      "drawing": 3,
+      "frame_index": 13,
+      "cycle_phase": 0.21666666666666656,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 208,
+      "local_seconds": 3.466666666666667,
+      "global_seconds": 45.46666666666667,
+      "drawing": 3,
+      "frame_index": 14,
+      "cycle_phase": 0.23333333333333317,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 209,
+      "local_seconds": 3.4833333333333334,
+      "global_seconds": 45.483333333333334,
+      "drawing": 3,
+      "frame_index": 15,
+      "cycle_phase": 0.24999999999999978,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 210,
+      "local_seconds": 3.5,
+      "global_seconds": 45.5,
+      "drawing": 4,
+      "frame_index": 16,
+      "cycle_phase": 0.2666666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 211,
+      "local_seconds": 3.5166666666666666,
+      "global_seconds": 45.516666666666666,
+      "drawing": 4,
+      "frame_index": 17,
+      "cycle_phase": 0.283333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 212,
+      "local_seconds": 3.533333333333333,
+      "global_seconds": 45.53333333333333,
+      "drawing": 4,
+      "frame_index": 18,
+      "cycle_phase": 0.2999999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 213,
+      "local_seconds": 3.55,
+      "global_seconds": 45.55,
+      "drawing": 4,
+      "frame_index": 19,
+      "cycle_phase": 0.3166666666666662,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        47.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 214,
+      "local_seconds": 3.566666666666667,
+      "global_seconds": 45.56666666666667,
+      "drawing": 5,
+      "frame_index": 20,
+      "cycle_phase": 0.3333333333333337,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 215,
+      "local_seconds": 3.5833333333333335,
+      "global_seconds": 45.583333333333336,
+      "drawing": 5,
+      "frame_index": 21,
+      "cycle_phase": 0.3500000000000003,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 216,
+      "local_seconds": 3.6,
+      "global_seconds": 45.6,
+      "drawing": 5,
+      "frame_index": 22,
+      "cycle_phase": 0.3666666666666669,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 217,
+      "local_seconds": 3.6166666666666667,
+      "global_seconds": 45.61666666666667,
+      "drawing": 5,
+      "frame_index": 23,
+      "cycle_phase": 0.3833333333333335,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 218,
+      "local_seconds": 3.6333333333333333,
+      "global_seconds": 45.63333333333333,
+      "drawing": 6,
+      "frame_index": 24,
+      "cycle_phase": 0.40000000000000013,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 219,
+      "local_seconds": 3.65,
+      "global_seconds": 45.65,
+      "drawing": 6,
+      "frame_index": 25,
+      "cycle_phase": 0.41666666666666674,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 220,
+      "local_seconds": 3.6666666666666665,
+      "global_seconds": 45.666666666666664,
+      "drawing": 6,
+      "frame_index": 26,
+      "cycle_phase": 0.43333333333333335,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 221,
+      "local_seconds": 3.683333333333333,
+      "global_seconds": 45.68333333333333,
+      "drawing": 6,
+      "frame_index": 27,
+      "cycle_phase": 0.44999999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 222,
+      "local_seconds": 3.7,
+      "global_seconds": 45.7,
+      "drawing": 7,
+      "frame_index": 28,
+      "cycle_phase": 0.46666666666666656,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 223,
+      "local_seconds": 3.716666666666667,
+      "global_seconds": 45.71666666666667,
+      "drawing": 7,
+      "frame_index": 29,
+      "cycle_phase": 0.48333333333333317,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 224,
+      "local_seconds": 3.7333333333333334,
+      "global_seconds": 45.733333333333334,
+      "drawing": 7,
+      "frame_index": 30,
+      "cycle_phase": 0.4999999999999998,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 225,
+      "local_seconds": 3.75,
+      "global_seconds": 45.75,
+      "drawing": 7,
+      "frame_index": 31,
+      "cycle_phase": 0.5166666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 226,
+      "local_seconds": 3.7666666666666666,
+      "global_seconds": 45.766666666666666,
+      "drawing": 8,
+      "frame_index": 32,
+      "cycle_phase": 0.533333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 227,
+      "local_seconds": 3.783333333333333,
+      "global_seconds": 45.78333333333333,
+      "drawing": 8,
+      "frame_index": 33,
+      "cycle_phase": 0.5499999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 228,
+      "local_seconds": 3.8,
+      "global_seconds": 45.8,
+      "drawing": 8,
+      "frame_index": 34,
+      "cycle_phase": 0.5666666666666662,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        48.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 229,
+      "local_seconds": 3.816666666666667,
+      "global_seconds": 45.81666666666667,
+      "drawing": 8,
+      "frame_index": 35,
+      "cycle_phase": 0.5833333333333337,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 230,
+      "local_seconds": 3.8333333333333335,
+      "global_seconds": 45.833333333333336,
+      "drawing": 9,
+      "frame_index": 36,
+      "cycle_phase": 0.6000000000000003,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 231,
+      "local_seconds": 3.85,
+      "global_seconds": 45.85,
+      "drawing": 9,
+      "frame_index": 37,
+      "cycle_phase": 0.6166666666666669,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 232,
+      "local_seconds": 3.8666666666666667,
+      "global_seconds": 45.86666666666667,
+      "drawing": 9,
+      "frame_index": 38,
+      "cycle_phase": 0.6333333333333335,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.22666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 233,
+      "local_seconds": 3.8833333333333333,
+      "global_seconds": 45.88333333333333,
+      "drawing": 9,
+      "frame_index": 39,
+      "cycle_phase": 0.6500000000000001,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.29333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 234,
+      "local_seconds": 3.9,
+      "global_seconds": 45.9,
+      "drawing": 10,
+      "frame_index": 40,
+      "cycle_phase": 0.6666666666666667,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 235,
+      "local_seconds": 3.9166666666666665,
+      "global_seconds": 45.916666666666664,
+      "drawing": 10,
+      "frame_index": 41,
+      "cycle_phase": 0.6833333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 236,
+      "local_seconds": 3.933333333333333,
+      "global_seconds": 45.93333333333333,
+      "drawing": 10,
+      "frame_index": 42,
+      "cycle_phase": 0.7,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 237,
+      "local_seconds": 3.95,
+      "global_seconds": 45.95,
+      "drawing": 10,
+      "frame_index": 43,
+      "cycle_phase": 0.7166666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 238,
+      "local_seconds": 3.966666666666667,
+      "global_seconds": 45.96666666666667,
+      "drawing": 11,
+      "frame_index": 44,
+      "cycle_phase": 0.7333333333333332,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 239,
+      "local_seconds": 3.9833333333333334,
+      "global_seconds": 45.983333333333334,
+      "drawing": 11,
+      "frame_index": 45,
+      "cycle_phase": 0.7499999999999998,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 240,
+      "local_seconds": 4.0,
+      "global_seconds": 46.0,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666664,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 241,
+      "local_seconds": 4.016666666666667,
+      "global_seconds": 46.016666666666666,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.783333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 242,
+      "local_seconds": 4.033333333333333,
+      "global_seconds": 46.03333333333333,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 243,
+      "local_seconds": 4.05,
+      "global_seconds": 46.05,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.016666666666666163,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        49.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 244,
+      "local_seconds": 4.066666666666666,
+      "global_seconds": 46.06666666666666,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.03333333333333277,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 245,
+      "local_seconds": 4.083333333333333,
+      "global_seconds": 46.083333333333336,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.04999999999999938,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 246,
+      "local_seconds": 4.1,
+      "global_seconds": 46.1,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666599,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 247,
+      "local_seconds": 4.116666666666666,
+      "global_seconds": 46.11666666666667,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.0833333333333326,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.22666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 248,
+      "local_seconds": 4.133333333333334,
+      "global_seconds": 46.13333333333333,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.10000000000000009,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.29333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 249,
+      "local_seconds": 4.15,
+      "global_seconds": 46.15,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.1166666666666667,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 250,
+      "local_seconds": 4.166666666666667,
+      "global_seconds": 46.166666666666664,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.1333333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 251,
+      "local_seconds": 4.183333333333334,
+      "global_seconds": 46.18333333333334,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.1499999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 252,
+      "local_seconds": 4.2,
+      "global_seconds": 46.2,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.16666666666666652,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 253,
+      "local_seconds": 4.216666666666667,
+      "global_seconds": 46.21666666666667,
+      "drawing": 2,
+      "frame_index": 11,
+      "cycle_phase": 0.18333333333333313,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 254,
+      "local_seconds": 4.233333333333333,
+      "global_seconds": 46.233333333333334,
+      "drawing": 3,
+      "frame_index": 12,
+      "cycle_phase": 0.19999999999999973,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 255,
+      "local_seconds": 4.25,
+      "global_seconds": 46.25,
+      "drawing": 3,
+      "frame_index": 13,
+      "cycle_phase": 0.21666666666666634,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 256,
+      "local_seconds": 4.266666666666667,
+      "global_seconds": 46.266666666666666,
+      "drawing": 3,
+      "frame_index": 14,
+      "cycle_phase": 0.23333333333333295,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 257,
+      "local_seconds": 4.283333333333333,
+      "global_seconds": 46.28333333333333,
+      "drawing": 3,
+      "frame_index": 15,
+      "cycle_phase": 0.24999999999999956,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 258,
+      "local_seconds": 4.3,
+      "global_seconds": 46.3,
+      "drawing": 4,
+      "frame_index": 16,
+      "cycle_phase": 0.26666666666666616,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        50.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 259,
+      "local_seconds": 4.316666666666666,
+      "global_seconds": 46.31666666666666,
+      "drawing": 4,
+      "frame_index": 17,
+      "cycle_phase": 0.28333333333333277,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 260,
+      "local_seconds": 4.333333333333333,
+      "global_seconds": 46.333333333333336,
+      "drawing": 4,
+      "frame_index": 18,
+      "cycle_phase": 0.2999999999999994,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 261,
+      "local_seconds": 4.35,
+      "global_seconds": 46.35,
+      "drawing": 4,
+      "frame_index": 19,
+      "cycle_phase": 0.316666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 262,
+      "local_seconds": 4.366666666666666,
+      "global_seconds": 46.36666666666667,
+      "drawing": 5,
+      "frame_index": 20,
+      "cycle_phase": 0.3333333333333326,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.22666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 263,
+      "local_seconds": 4.383333333333334,
+      "global_seconds": 46.38333333333333,
+      "drawing": 5,
+      "frame_index": 21,
+      "cycle_phase": 0.3500000000000001,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.29333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 264,
+      "local_seconds": 4.4,
+      "global_seconds": 46.4,
+      "drawing": 5,
+      "frame_index": 22,
+      "cycle_phase": 0.3666666666666667,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 265,
+      "local_seconds": 4.416666666666667,
+      "global_seconds": 46.416666666666664,
+      "drawing": 5,
+      "frame_index": 23,
+      "cycle_phase": 0.3833333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 266,
+      "local_seconds": 4.433333333333334,
+      "global_seconds": 46.43333333333334,
+      "drawing": 6,
+      "frame_index": 24,
+      "cycle_phase": 0.3999999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 267,
+      "local_seconds": 4.45,
+      "global_seconds": 46.45,
+      "drawing": 6,
+      "frame_index": 25,
+      "cycle_phase": 0.4166666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 268,
+      "local_seconds": 4.466666666666667,
+      "global_seconds": 46.46666666666667,
+      "drawing": 6,
+      "frame_index": 26,
+      "cycle_phase": 0.4333333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 269,
+      "local_seconds": 4.483333333333333,
+      "global_seconds": 46.483333333333334,
+      "drawing": 6,
+      "frame_index": 27,
+      "cycle_phase": 0.44999999999999973,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 270,
+      "local_seconds": 4.5,
+      "global_seconds": 46.5,
+      "drawing": 7,
+      "frame_index": 28,
+      "cycle_phase": 0.46666666666666634,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 271,
+      "local_seconds": 4.516666666666667,
+      "global_seconds": 46.516666666666666,
+      "drawing": 7,
+      "frame_index": 29,
+      "cycle_phase": 0.48333333333333295,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 272,
+      "local_seconds": 4.533333333333333,
+      "global_seconds": 46.53333333333333,
+      "drawing": 7,
+      "frame_index": 30,
+      "cycle_phase": 0.49999999999999956,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 273,
+      "local_seconds": 4.55,
+      "global_seconds": 46.55,
+      "drawing": 7,
+      "frame_index": 31,
+      "cycle_phase": 0.5166666666666662,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        51.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 274,
+      "local_seconds": 4.566666666666666,
+      "global_seconds": 46.56666666666666,
+      "drawing": 8,
+      "frame_index": 32,
+      "cycle_phase": 0.5333333333333328,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 275,
+      "local_seconds": 4.583333333333333,
+      "global_seconds": 46.583333333333336,
+      "drawing": 8,
+      "frame_index": 33,
+      "cycle_phase": 0.5499999999999994,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 276,
+      "local_seconds": 4.6,
+      "global_seconds": 46.6,
+      "drawing": 8,
+      "frame_index": 34,
+      "cycle_phase": 0.566666666666666,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 277,
+      "local_seconds": 4.616666666666666,
+      "global_seconds": 46.61666666666667,
+      "drawing": 8,
+      "frame_index": 35,
+      "cycle_phase": 0.5833333333333326,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.22666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 278,
+      "local_seconds": 4.633333333333334,
+      "global_seconds": 46.63333333333333,
+      "drawing": 9,
+      "frame_index": 36,
+      "cycle_phase": 0.6000000000000001,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.29333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 279,
+      "local_seconds": 4.65,
+      "global_seconds": 46.65,
+      "drawing": 9,
+      "frame_index": 37,
+      "cycle_phase": 0.6166666666666667,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 280,
+      "local_seconds": 4.666666666666667,
+      "global_seconds": 46.666666666666664,
+      "drawing": 9,
+      "frame_index": 38,
+      "cycle_phase": 0.6333333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 281,
+      "local_seconds": 4.683333333333334,
+      "global_seconds": 46.68333333333334,
+      "drawing": 9,
+      "frame_index": 39,
+      "cycle_phase": 0.6499999999999999,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 282,
+      "local_seconds": 4.7,
+      "global_seconds": 46.7,
+      "drawing": 10,
+      "frame_index": 40,
+      "cycle_phase": 0.6666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 283,
+      "local_seconds": 4.716666666666667,
+      "global_seconds": 46.71666666666667,
+      "drawing": 10,
+      "frame_index": 41,
+      "cycle_phase": 0.6833333333333331,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 284,
+      "local_seconds": 4.733333333333333,
+      "global_seconds": 46.733333333333334,
+      "drawing": 10,
+      "frame_index": 42,
+      "cycle_phase": 0.6999999999999997,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 285,
+      "local_seconds": 4.75,
+      "global_seconds": 46.75,
+      "drawing": 10,
+      "frame_index": 43,
+      "cycle_phase": 0.7166666666666663,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.76,
+        0.0
+      ]
+    },
+    {
+      "tick": 286,
+      "local_seconds": 4.766666666666667,
+      "global_seconds": 46.766666666666666,
+      "drawing": 11,
+      "frame_index": 44,
+      "cycle_phase": 0.733333333333333,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.82666666666667,
+        0.0
+      ]
+    },
+    {
+      "tick": 287,
+      "local_seconds": 4.783333333333333,
+      "global_seconds": 46.78333333333333,
+      "drawing": 11,
+      "frame_index": 45,
+      "cycle_phase": 0.7499999999999996,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.89333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 288,
+      "local_seconds": 4.8,
+      "global_seconds": 46.8,
+      "drawing": 11,
+      "frame_index": 46,
+      "cycle_phase": 0.7666666666666662,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        52.959999999999994,
+        0.0
+      ]
+    },
+    {
+      "tick": 289,
+      "local_seconds": 4.816666666666666,
+      "global_seconds": 46.81666666666666,
+      "drawing": 11,
+      "frame_index": 47,
+      "cycle_phase": 0.7833333333333328,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.026666666666664,
+        0.0
+      ]
+    },
+    {
+      "tick": 290,
+      "local_seconds": 4.833333333333333,
+      "global_seconds": 46.833333333333336,
+      "drawing": 0,
+      "frame_index": 0,
+      "cycle_phase": 0.0,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.093333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 291,
+      "local_seconds": 4.85,
+      "global_seconds": 46.85,
+      "drawing": 0,
+      "frame_index": 1,
+      "cycle_phase": 0.01666666666666594,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.16,
+        0.0
+      ]
+    },
+    {
+      "tick": 292,
+      "local_seconds": 4.866666666666666,
+      "global_seconds": 46.86666666666667,
+      "drawing": 0,
+      "frame_index": 2,
+      "cycle_phase": 0.03333333333333255,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.22666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 293,
+      "local_seconds": 4.883333333333334,
+      "global_seconds": 46.88333333333333,
+      "drawing": 0,
+      "frame_index": 3,
+      "cycle_phase": 0.050000000000000044,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.29333333333334,
+        0.0
+      ]
+    },
+    {
+      "tick": 294,
+      "local_seconds": 4.9,
+      "global_seconds": 46.9,
+      "drawing": 1,
+      "frame_index": 4,
+      "cycle_phase": 0.06666666666666665,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.36,
+        0.0
+      ]
+    },
+    {
+      "tick": 295,
+      "local_seconds": 4.916666666666667,
+      "global_seconds": 46.916666666666664,
+      "drawing": 1,
+      "frame_index": 5,
+      "cycle_phase": 0.08333333333333326,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.42666666666666,
+        0.0
+      ]
+    },
+    {
+      "tick": 296,
+      "local_seconds": 4.933333333333334,
+      "global_seconds": 46.93333333333334,
+      "drawing": 1,
+      "frame_index": 6,
+      "cycle_phase": 0.09999999999999987,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.49333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 297,
+      "local_seconds": 4.95,
+      "global_seconds": 46.95,
+      "drawing": 1,
+      "frame_index": 7,
+      "cycle_phase": 0.11666666666666647,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.56,
+        0.0
+      ]
+    },
+    {
+      "tick": 298,
+      "local_seconds": 4.966666666666667,
+      "global_seconds": 46.96666666666667,
+      "drawing": 2,
+      "frame_index": 8,
+      "cycle_phase": 0.13333333333333308,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.626666666666665,
+        0.0
+      ]
+    },
+    {
+      "tick": 299,
+      "local_seconds": 4.983333333333333,
+      "global_seconds": 46.983333333333334,
+      "drawing": 2,
+      "frame_index": 9,
+      "cycle_phase": 0.1499999999999997,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.69333333333333,
+        0.0
+      ]
+    },
+    {
+      "tick": 300,
+      "local_seconds": 5.0,
+      "global_seconds": 47.0,
+      "drawing": 2,
+      "frame_index": 10,
+      "cycle_phase": 0.1666666666666663,
+      "ground_anchor": [
+        318.070071959696,
+        635.2255569744403
+      ],
+      "scale": 5.719126458547246,
+      "world_position_metres": [
+        0.65,
+        53.76,
+        0.0
+      ]
+    }
+  ]
+}
