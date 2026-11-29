@@ -1,17 +1,27 @@
 # Cinder Isles crest — 25-second opening shot
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 The eagle now starts closer to the summit, flies faster, clears the ridge by
 15 seconds and leaves ten full seconds to take in the Cinder Isles. Both the
 individual Shot 1 and complete-cutscene Gallery entries use this sequence.
 New Game still retains the bedroom morning while the full prologue is unfinished.
 
-- [Normal-speed production preview with reconstructed audio](shot01.mp4)
-- [Reduced Motion preview](shot01_reduced_motion.mp4)
+- [Normal-speed production preview with reconstructed audio](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_crest/shot01.mp4)
+- [Reduced Motion preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_crest/shot01_reduced_motion.mp4)
 - [Six-frame filmstrip](filmstrip.png)
-- [View at the 15-second crest](shot01_450.png)
-- [Actual Gallery replay](gallery_replay.png)
-- [Complete Gallery entry](gallery/complete_selected.png)
-- [Individual Gallery entry](gallery/shot_selected.png)
+- [View at the 15-second crest](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_crest/shot01_450.png)
+- [Actual Gallery replay](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_crest/gallery_replay.png)
+- [Complete Gallery entry](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_crest/gallery/complete_selected.png)
+- [Individual Gallery entry](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_crest/gallery/shot_selected.png)
 
 The canonical map was inspected before authoring. Facing east-southeast from
 Merovar's mountains southeast of Eldenmere, the painting shows mainland rock,

@@ -1,15 +1,25 @@
 # Eagle exit after the crest
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 After cresting at 15s, the eagle descends through the lower edge at full sprite
 scale. It has fully cleared the frame by 17s, leaving the rest of the ten-second
 vista unobstructed. The camera continues a restrained forward push through 25s
 instead of following the eagle down. There is no bird fade or shrink-away.
 
-- [Updated production preview](shot01.mp4)
-- [Reduced Motion preview](shot01_reduced_motion.mp4)
+- [Updated production preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/eagle_exit/shot01.mp4)
+- [Reduced Motion preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/eagle_exit/shot01_reduced_motion.mp4)
 - [Exit frames at 15/15.5/16/16.5/17/20s](exit_filmstrip.png)
-- [Unobstructed fortress at 20s](shot01_600.png)
-- [Actual Gallery replay](gallery_replay.png)
+- [Unobstructed fortress at 20s](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/eagle_exit/shot01_600.png)
+- [Actual Gallery replay](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/eagle_exit/gallery_replay.png)
 
 The completed shot remains 25 seconds, with the same fortress, smoke, beacons,
 wind and Gallery fixtures. Both individual and complete Gallery entries use

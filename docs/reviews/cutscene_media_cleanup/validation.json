@@ -1,0 +1,148 @@
+{
+  "baseline_commit": "b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b",
+  "scope": {
+    "baseline_commit": "b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b",
+    "archived_files": 943,
+    "archived_bytes": 1257865866,
+    "retained_candidate_files": 162,
+    "retained_candidate_bytes": 73303134,
+    "rewritten_markdown_targets": 91,
+    "local_abandoned_bytes": 150600400,
+    "local_ignored_scratch_bytes": 180292073
+  },
+  "preserved_tracked_assets": {
+    "tracked_assets_checked": 23464,
+    "bytes_checked": 4489607763,
+    "changed_assets": [],
+    "baseline_inventory_sha256": "00366ec9c2033b40a94ec2e2d7e018003081f5b978c47b12491a94a87ccc010e"
+  },
+  "asset_audit_method": "Before deletion, inventory every git ls-files assets path with byte count and SHA-256; recompute from the working tree and require identical paths, counts and hashes. The inventory digest is SHA-256 of the sorted compact JSON mapping path to {bytes,sha256}. No tracked files under assets/ changed.",
+  "archive_checks": {
+    "inventory_entries": 1105,
+    "archived_paths_verified_absent": 943,
+    "retained_media_hashes_verified": 162,
+    "stale_local_markdown_links_to_archived_files": []
+  },
+  "reference_check": {
+    "code_and_config_files_scanned": 2723,
+    "remaining_direct_references_to_archived_media": []
+  },
+  "export_and_bake_checks": [
+    {
+      "command": [
+        "tools/export_prologue_pixel_cast.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 0.99,
+      "output": "119 whole-drawing pixel cast products reproduce.\n"
+    },
+    {
+      "command": [
+        "tools/export_prologue_runners.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 5.41,
+      "output": "lucan: 24 complete poses, 800 ms, 60 Hz presentation; registration and alpha exports match.\niselin: 24 complete poses, 800 ms, 60 Hz presentation; registration and alpha exports match.\ncrown_soldier: 24 complete poses, 800 ms, 60 Hz presentation; registration and alpha exports match.\n"
+    },
+    {
+      "command": [
+        "tools/export_prologue_faces.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 28.55,
+      "output": "lucan: 48 complete poses, 800 ms; registration and alpha exports match.\niselin: 48 complete poses, 800 ms; registration and alpha exports match.\ncrown_soldier: 48 complete poses, 800 ms; registration and alpha exports match.\n"
+    },
+    {
+      "command": [
+        "tools/export_prologue_iselin_side_run.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 0.32,
+      "output": "14 production products reproduce;12 approved drawings,800ms cycle.\n"
+    },
+    {
+      "command": [
+        "tools/export_prologue_crown_soldier_side_run.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 0.32,
+      "output": "14 soldier products reproduce;12 complete drawings /800ms.\n"
+    },
+    {
+      "command": [
+        "tools/export_prologue_crown_soldier_side_run.py",
+        "--review",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 0.3,
+      "output": "16 soldier products reproduce;12 complete drawings /800ms.\n"
+    },
+    {
+      "command": [
+        "tools/build_prologue_orbit.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "seconds": 0.48,
+      "output": "Validated 788 native images, 301 orbit / 61 rush geometry perspectives, four guards and both bridge identities.\n"
+    },
+    {
+      "command": [
+        "tools/build_prologue_bridge_ascent.py",
+        "--verify"
+      ],
+      "returncode": 0,
+      "seconds": 3.52,
+      "output": "Verified actual raw/export sources and all634 native bank files; both481-sample segments match current rig and art.\n"
+    }
+  ],
+  "tests": {
+    "command": [
+      "python",
+      "-m",
+      "unittest",
+      "tests.test_cinematic_perspective",
+      "tests.test_fire_veinhold_opening",
+      "tests.test_cinematic_bridge_run",
+      "tests.test_cinematic_face_reveal",
+      "tests.test_prologue_ascent_production",
+      "tests.test_prologue_ascent_world",
+      "tests.test_gallery_catalogue",
+      "tests.test_gallery_session",
+      "tests.test_gallery_ui",
+      "tests.test_prologue_pixel_cast",
+      "tests.test_prologue_motion",
+      "tests.test_prologue_face_export",
+      "tests.test_prologue_iselin_side_run",
+      "tests.test_prologue_crown_soldier_side_run",
+      "tests.test_prologue_iselin_front_run",
+      "tests.test_prologue_crown_soldier_front_run",
+      "tests.test_orbit_quality_study"
+    ],
+    "environment": {
+      "SDL_VIDEODRIVER": "dummy",
+      "SDL_AUDIODRIVER": "dummy",
+      "PYGAME_HIDE_SUPPORT_PROMPT": "1"
+    },
+    "tests_run": 223,
+    "seconds": 254.899,
+    "result": "OK",
+    "log": "tests.log",
+    "scope": "Targeted Gallery/cinematic/export/source-pack tests, including inherited test cases; not the full repository suite or a new visual approval."
+  },
+  "whitespace_check": {
+    "command": "git diff b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b --check",
+    "result": "pass"
+  },
+  "limitations": [
+    "Git history is retained; removed previews are still recoverable from the baseline commit. This does not reduce the historical Git object store.",
+    "Local untracked experiment and ignored scratch removals are outside the tracked PR diff.",
+    "Conditional legacy source/export retirement remains deferred; live art and source provenance are preserved."
+  ]
+}
