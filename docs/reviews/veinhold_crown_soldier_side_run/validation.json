@@ -1,0 +1,73 @@
+{
+  "status": "Source/review candidate; user visual approval and live adoption pending",
+  "tests": {
+    "command": "python -m unittest tests.test_prologue_crown_soldier_side_run tests.test_cinematic_bridge_run",
+    "passed": 23
+  },
+  "export": {
+    "command": "python tools/export_prologue_crown_soldier_side_run.py --check",
+    "products": 16,
+    "result": "pass"
+  },
+  "other_checks": [
+    "Python compilation passes",
+    "git diff --check passes",
+    "No changes under assets/story, assets/characters or assets/portraits"
+  ],
+  "observed_support_sole_centers_native_x": {
+    "0": 74.0,
+    "1": 61.0,
+    "2": 46.0,
+    "6": 75.5,
+    "7": 62.5,
+    "8": 45.5
+  },
+  "gif": {
+    "normal_frames": 12,
+    "normal_ms": 800,
+    "diagnostic_frames": 12,
+    "diagnostic_ms": 3200
+  },
+  "videos": {
+    "side_run.mp4": {
+      "fps": 60,
+      "frames": 240,
+      "seconds": 4
+    },
+    "bridge_preview.mp4": {
+      "fps": 60,
+      "frames": 180,
+      "seconds": 3
+    },
+    "bridge_preview_reduced_motion.mp4": {
+      "fps": 60,
+      "frames": 180,
+      "seconds": 3
+    }
+  },
+  "artwork_sha256": {
+    "pose_00.png": "c4dfe4bf7930dfe6922287d2dcc128a6b713b863f947b58afed94503c316e30b",
+    "pose_01.png": "b12a314a627e3df57490a578e8640e533f3ad4a313811ba8d46b019b6af643c9",
+    "pose_02.png": "fe01923dedadded61fc2022b3a047f676b86ffc2bad0249405d41d5548b99706",
+    "pose_03.png": "3f3cfc7bf6b29a57b644782d3028b81fe8ab67f5dbe6c0acbe0e412129fdabdd",
+    "pose_04.png": "bf65e88e42860442a6091f12943084ee8e8e48042476999fc5dddaa22a18a4e0",
+    "pose_05.png": "c8f071fe921bf33448328e6068a400dbfcbf815f8943406bdb747b5a7dbf54a1",
+    "pose_06.png": "775adb5f7d13059d9af1ed2765787cf2f39231f60c767953db8592ccf57c4d46",
+    "pose_07.png": "70555359253822d9129e721f753454e64a5920e1ad3c001d05628ded5aa98bc5",
+    "pose_08.png": "64bd9382df1f73ea371102f5b2bb39bcc1419d21c2de4abaffed18ed4e1f58a4",
+    "pose_09.png": "1603666858fcc8a290de66cc846a30a36decbdc9927416656285fce361841159",
+    "pose_10.png": "169aa66d44b523c4ca12eaaf10072b323cb6b7876c47c12f95a3bf076631f8bb",
+    "pose_11.png": "cbe038c8566676d5e70db4ecfb978da5b91add51418a4cf845140e9fb04c94c1"
+  },
+  "inspection": [
+    "Full chronological native drawing sheet and source keys/in-betweens reviewed for connections, equipment ownership, silhouette, phase progression, source-batch transitions and loop boundary.",
+    "Model/profile/cast comparison and normal/reduced production-renderer bridge filmstrips inspected.",
+    "Near wrist and hip source annotations are review aids, not an anatomical solver or proof of perfect monotonic arm motion."
+  ],
+  "limits": [
+    "Source pack is merged for review, not user-approved art. No live Gallery adoption.",
+    "Silent candidate-renderer captures, not Game.draw Gallery sessions or hardware audio recordings.",
+    "Inherited travel calibration retained; strict world-space support-foot locking is not established.",
+    "No frontal/elevated drawings, gameplay changes or full repository test suite."
+  ]
+}

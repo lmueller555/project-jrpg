@@ -103,6 +103,10 @@ by `tools/export_prologue_iselin_side_run.py` (`--check` verifies all 14
 production products). Its source-review builder delegates to that same recipe,
 while the Gallery loads only `shot06/characters/iselin_pixel/`. The current run
 cycle is 800 ms in both shots; contact audio reads that same exported timing.
+`tools/export_prologue_crown_soldier_side_run.py --check` verifies the separate
+review-only soldier bank. Its preview utility under
+`docs/reviews/veinhold_crown_soldier_side_run/` renders normal/Reduced Motion
+bridge candidates; it does not switch the live scene.
 The [motion continuity review](../docs/reviews/veinhold_motion_continuity/README.md)
 records the approved 47-second baseline's construction, Gallery validation and
 reproduction commands. Its Shot 7 art remains approved and reusable; Shot 8's
