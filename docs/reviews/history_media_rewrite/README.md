@@ -52,10 +52,13 @@ current history and remain directly available at a mapped commit. Blobs that
 were actually purged require the original archive.
 
 The independently verified original bare repository is the complete backup.
-A smaller recovery pack contains only original objects absent from the clean
-history, along with the original reference snapshot. Paired with a full clean
-mirror, importing that pack reconstructs the original commit IDs, trees and
-media. The restoration rehearsal verifies the recovered graph with `git fsck`.
+A smaller recovery pack contains original objects absent from the clean history,
+along with the original reference snapshot. A separate 8.8 MB supplement also
+preserves original local-only objects that a clone of the advertised branches
+would not supply. Paired with a full clean mirror, importing both packs
+reconstructs the original commit IDs, trees and media. The restoration rehearsal
+verifies the recovered graph with `git fsck`, and an object-closure audit verifies
+coverage using only advertised remote history plus the two recovery packs.
 Delivery locations and archive checksums must be recorded before publication.
 
 ## Existing clones and branches

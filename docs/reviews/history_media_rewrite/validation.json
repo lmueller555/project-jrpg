@@ -22,7 +22,8 @@
     "restored_original_full_fsck": true,
     "candidate_blobs_absent_from_independent_clean_object_store": 19410,
     "historical_file_inputs_byte_verified": 5,
-    "fixed_dungeon_tree_entries_byte_verified": 862
+    "fixed_dungeon_tree_entries_byte_verified": 862,
+    "original_graph_covered_by_remote_clone_and_both_packs": true
   },
   "publication_blocker": "GitHub releases can be created, but release-asset uploads return HTTP 401 with the current connection. Awaiting durable archive destination/delivery; original remote refs have not been rewritten.",
   "tests": {
@@ -76,5 +77,12 @@
     "mapped_retained_media_links": 5,
     "archived_media_guide_links": 86,
     "cleanup_inventory_recovery_rows": 1105
+  },
+  "supplement": {
+    "filename": "history-local-supplement.pack",
+    "objects": 127,
+    "bytes": 8784593,
+    "sha256": "21bc84c856e35538c591db42e59807f0d55eb84263008b92f1124645e70ed74c",
+    "purpose": "Original locally retained objects not supplied by a clone of the advertised remote branches"
   }
 }
