@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "artwork_status": "review candidate; merge does not imply visual approval",
+  "authoring": "Complete ImageGen-authored figures. Generation IDs, selected cells and scales are owned by tools/export_prologue_crown_soldier_side_run.py. References are unchanged crops or nearest enlargements.",
+  "generations": [
+    {
+      "master": "profile_master.png",
+      "master_sha256": "58c674148b5c84d709ea4dd191a4a6da886a4e177e62d39b0c757d277b3e5237",
+      "prompt": "profile_prompt.txt",
+      "prompt_sha256": "6c18bb0b28662935a4f919593d89cd4b66fbb7996f02e9cebc80a08ae04686c5",
+      "reference_sha256": {
+        "approved_model_reference.png": "3a598db949f230a638421b7f2ba48d0c8a04920e3f5f66f0a3250103aa901fab",
+        "lucan_style_reference.png": "f998f5a150c00aedbf7b2ea69a0f6d3728dc93d971eeb3f2a1a94f0ee80f8258"
+      }
+    },
+    {
+      "master": "keyposes_master.png",
+      "master_sha256": "e2bd06de0974375cf27ce2f397722c9f48db988d15e947353793a604050975dd",
+      "prompt": "keyposes_prompt.txt",
+      "prompt_sha256": "9f79c40f6c049ff89e3ecf910b48c1452a4cfa7d3926ffc2d37693e99dd296dd",
+      "reference_sha256": {
+        "profile_master.png": "58c674148b5c84d709ea4dd191a4a6da886a4e177e62d39b0c757d277b3e5237",
+        "lucan_style_reference.png": "f998f5a150c00aedbf7b2ea69a0f6d3728dc93d971eeb3f2a1a94f0ee80f8258"
+      }
+    },
+    {
+      "master": "between_a_master.png",
+      "master_sha256": "fd16ec40ba6ec2a45b9811e1f887358fa6c4899970ab830597f55f8ed0c47b29",
+      "prompt": "between_a_prompt.txt",
+      "prompt_sha256": "2d34b2123e4bbe88ad0311042539c501b158dae1088d1c1c3499befd5c228ca5",
+      "reference_sha256": {
+        "keyposes_master.png": "e2bd06de0974375cf27ce2f397722c9f48db988d15e947353793a604050975dd",
+        "profile_master.png": "58c674148b5c84d709ea4dd191a4a6da886a4e177e62d39b0c757d277b3e5237"
+      }
+    },
+    {
+      "master": "between_b_master.png",
+      "master_sha256": "95457131dde3a8d3c8d23fb7d7f4dafdeeb21b9aa2ab2fc810e4ffd940615f41",
+      "prompt": "between_b_prompt.txt",
+      "prompt_sha256": "a4f1f493b66466bce7e5962b2f35b148273901efae668df03fb0a9da37d2a0a6",
+      "reference_sha256": {
+        "keyposes_master.png": "e2bd06de0974375cf27ce2f397722c9f48db988d15e947353793a604050975dd",
+        "profile_master.png": "58c674148b5c84d709ea4dd191a4a6da886a4e177e62d39b0c757d277b3e5237"
+      }
+    },
+    {
+      "master": "flight_midpoints_master.png",
+      "master_sha256": "d73e039e220bdb01b65912b47d94617004a42899f65e9aef56228e8fadc32625",
+      "prompt": "flight_midpoints_prompt.txt",
+      "prompt_sha256": "1606420626d50cfda1edb22d6d4183198d081649de182d42f52d4e9f6bc614f2",
+      "reference_sha256": {
+        "key_reference_1.png": "e80c133996079fc982d3598f515aaab2465f485170ef3d24c5fc493a96ed8455",
+        "key_reference_3.png": "c8f5677138485d5d68c2a105cb73e4c864d8920d8a2ec693998bb85b574f7dcd"
+      }
+    },
+    {
+      "master": "arm_progression_v2_master.png",
+      "master_sha256": "e8b2b89fabb25de00a693f249f3c137e4ee0aefbf67cfab4cc97203dba418135",
+      "prompt": "arm_progression_v2_prompt.txt",
+      "prompt_sha256": "9a75a91e10b90c365959d3922f267b8d6d3c5e40532a1e8e8a3a7f8e6045bfd1",
+      "reference_sha256": {
+        "repair_02_reference.png": "533eb06801b3cd181ac524933135332f53827d27348c3f8e4e0bf247027fcefb",
+        "repair_07_reference.png": "02a2286783ea32ec5c7b779cf8979974745be818c77424e138a5f5b250cc58a3",
+        "repair_09_reference.png": "c8f5677138485d5d68c2a105cb73e4c864d8920d8a2ec693998bb85b574f7dcd",
+        "repair_10_reference.png": "6b3328110073acc6b6670f62d3a0ace65d27e164f07b6ccf00733d7b9afda5ec"
+      }
+    },
+    {
+      "master": "left_compression_master.png",
+      "master_sha256": "2a625ef39b8d9fcaecff9516976b8fbf0ee1e74f4e602c382bee38191051975c",
+      "prompt": "left_compression_prompt.txt",
+      "prompt_sha256": "2ff6ab09d02ada9df08e3331311449a13acc0bdc94187bf57439f224539eae19",
+      "reference_sha256": {
+        "repair_07_reference.png": "02a2286783ea32ec5c7b779cf8979974745be818c77424e138a5f5b250cc58a3",
+        "key_reference_2.png": "0828d58c92ef908ad10bf7f4008896c10cf8f403ff70f95f1056024e8cd58204"
+      }
+    }
+  ],
+  "rejected_request": {
+    "prompt": "arm_progression_prompt.txt",
+    "result": "Generator input moderation rejected the non-combat pose-edit request; no image produced. Rephrased brief retained separately as arm_progression_v2_prompt.txt."
+  }
+}
