@@ -1,5 +1,15 @@
 # Fire Veinhold running shot and faction identity
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 The production Gallery film now contains six shots over 42 seconds. The new
 39–42s shot tracks the party's legs running across the steel bridge toward the
 Veinhold. The [scene owner](../../narrative/scenes/FIRE_VEINHOLD_PROLOGUE.md)
@@ -9,26 +19,26 @@ its original film length and guard/banner palette.
 
 ## Review outputs
 
-- [Small complete preview, 2.9 MB, 600×400 at 60 FPS](complete_small.mp4)
-- [Complete production film, 960×640 at 60 FPS](complete.mp4)
-- [Complete Reduced Motion film](complete_reduced_motion.mp4)
-- [Complete sequence contact sheet](complete_filmstrip.png)
-- [Reduced Motion contact sheet](complete_reduced_motion_filmstrip.png)
-- [Running-party shot](shot06.mp4)
-- [Running-party Reduced Motion shot](shot06_reduced_motion.mp4)
-- [Silent quarter-speed running inspection](shot06_slow.mp4)
+- [Small complete preview, 2.9 MB, 600×400 at 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/complete_small.mp4)
+- [Complete production film, 960×640 at 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/complete.mp4)
+- [Complete Reduced Motion film](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/complete_reduced_motion.mp4)
+- [Complete sequence contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/complete_filmstrip.png)
+- [Reduced Motion contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/complete_reduced_motion_filmstrip.png)
+- [Running-party shot](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot06.mp4)
+- [Running-party Reduced Motion shot](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot06_reduced_motion.mp4)
+- [Silent quarter-speed running inspection](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot06_slow.mp4)
 - [Running-shot production stills](shot06_filmstrip.png)
-- [Eagle approach and updated fortress banners](shot01.mp4)
-- [Island orbit and updated fortress banners](shot02.mp4)
-- [Orbit camera checkpoints](shot02_camera_contact_sheet.png)
-- [Four-second alarm lead-in](shot03.mp4)
-- [One-second bridge rush](shot04.mp4)
-- [Revised Carcovian frozen guards](shot05.mp4)
+- [Eagle approach and updated fortress banners](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot01.mp4)
+- [Island orbit and updated fortress banners](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot02.mp4)
+- [Orbit camera checkpoints](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot02_camera_contact_sheet.png)
+- [Four-second alarm lead-in](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot03.mp4)
+- [One-second bridge rush](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot04.mp4)
+- [Revised Carcovian frozen guards](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/shot05.mp4)
 - [Faction banner comparison](faction_banner_comparison.png)
 - [Faction uniform comparison](faction_uniform_comparison.png)
-- [Lucan's numbered drawings](lucan_drawn_contact_sheet.png) and [boots](lucan_boots_contact_sheet.png)
-- [Iselin's numbered drawings](iselin_drawn_contact_sheet.png) and [boots](iselin_boots_contact_sheet.png)
-- [Crown soldier's numbered drawings](crown_soldier_drawn_contact_sheet.png) and [boots](crown_soldier_boots_contact_sheet.png)
+- [Lucan's numbered drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/lucan_drawn_contact_sheet.png) and [boots](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/lucan_boots_contact_sheet.png)
+- [Iselin's numbered drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/iselin_drawn_contact_sheet.png) and [boots](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/iselin_boots_contact_sheet.png)
+- [Crown soldier's numbered drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/crown_soldier_drawn_contact_sheet.png) and [boots](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_run/crown_soldier_boots_contact_sheet.png)
 
 The small video retains all 42 seconds, 2,520 displayed frames, 60 FPS and audio.
 Download it and open it in QuickTime, VLC or a browser to review outside the

@@ -1,5 +1,15 @@
 # Fire Veinhold frontal running-party reveal
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 Historical review of the original 24-pose/400 ms implementation. The player
 subsequently identified insufficient arm action, excessive cadence and poor
 hair/cloth follow-through. The [running correction](../veinhold_running_polish/README.md)
@@ -16,26 +26,26 @@ historical evidence of the side-on performance and faction revision.
 
 ## Review outputs
 
-- [Five-second face reveal, 0.8 MB](shot07_small.mp4)
-- [Small complete preview, 2.8 MB, 600×400 at 60 FPS](complete_small.mp4)
-- [Complete production film, 960×640 at 60 FPS](complete.mp4)
-- [Complete Reduced Motion film](complete_reduced_motion.mp4)
-- [Complete sequence contact sheet](complete_filmstrip.png)
-- [Reduced Motion contact sheet](complete_reduced_motion_filmstrip.png)
-- [Frontal face reveal](shot07.mp4)
-- [Frontal Reduced Motion reveal](shot07_reduced_motion.mp4)
-- [Silent quarter-speed frontal inspection](shot07_slow.mp4)
+- [Five-second face reveal, 0.8 MB](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07_small.mp4)
+- [Small complete preview, 2.8 MB, 600×400 at 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_small.mp4)
+- [Complete production film, 960×640 at 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete.mp4)
+- [Complete Reduced Motion film](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_reduced_motion.mp4)
+- [Complete sequence contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_filmstrip.png)
+- [Reduced Motion contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_reduced_motion_filmstrip.png)
+- [Frontal face reveal](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07.mp4)
+- [Frontal Reduced Motion reveal](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07_reduced_motion.mp4)
+- [Silent quarter-speed frontal inspection](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07_slow.mp4)
 - [Frontal production stills](shot07_filmstrip.png)
-- [Eagle approach and fortress](shot01.mp4)
-- [Island orbit](shot02.mp4)
-- [Orbit camera checkpoints](shot02_camera_contact_sheet.png)
-- [Four-second alarm lead-in](shot03.mp4)
-- [One-second bridge rush](shot04.mp4)
-- [Frozen Carcovian guards](shot05.mp4)
-- [Side-on running-party shot](shot06.mp4)
-- [Lucan's numbered frontal drawings](lucan_drawn_contact_sheet.jpg) and [face details](lucan_faces_contact_sheet.png)
-- [Iselin's numbered frontal drawings](iselin_drawn_contact_sheet.jpg) and [face details](iselin_faces_contact_sheet.png)
-- [Crown soldier's numbered frontal drawings](crown_soldier_drawn_contact_sheet.jpg) and [face details](crown_soldier_faces_contact_sheet.png)
+- [Eagle approach and fortress](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot01.mp4)
+- [Island orbit](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot02.mp4)
+- [Orbit camera checkpoints](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot02_camera_contact_sheet.png)
+- [Four-second alarm lead-in](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot03.mp4)
+- [One-second bridge rush](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot04.mp4)
+- [Frozen Carcovian guards](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot05.mp4)
+- [Side-on running-party shot](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot06.mp4)
+- [Lucan's numbered frontal drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/lucan_drawn_contact_sheet.jpg) and [face details](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/lucan_faces_contact_sheet.png)
+- [Iselin's numbered frontal drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/iselin_drawn_contact_sheet.jpg) and [face details](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/iselin_faces_contact_sheet.png)
+- [Crown soldier's numbered frontal drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/crown_soldier_drawn_contact_sheet.jpg) and [face details](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/crown_soldier_faces_contact_sheet.png)
 - [Environment camera checkpoints](environment_contact.jpg)
 - [Environment reproduction validation](environment_validation.json)
 

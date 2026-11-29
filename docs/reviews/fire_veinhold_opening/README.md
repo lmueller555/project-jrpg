@@ -1,5 +1,15 @@
 # Fire Veinhold opening — Shot 1
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 Implemented the ten-second eagle ascent, with detailed source art and a new
 production renderer. The Gallery offers the individual shot and a complete
 cutscene entry driven by the same implemented-shot list. There is currently
@@ -10,14 +20,14 @@ owns the storyboard, shot boundaries and later-shot integration contract.
 
 ## Review captures
 
-- [Normal-speed shot with reconstructed audio](shot01.mp4)
-- [Reduced Motion with reconstructed audio](shot01_reduced_motion.mp4)
+- [Normal-speed shot with reconstructed audio](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/shot01.mp4)
+- [Reduced Motion with reconstructed audio](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/shot01_reduced_motion.mp4)
 - [Six-frame ascent filmstrip](filmstrip.png)
-- [Actual Gallery replay](gallery_replay.png)
-- [Complete entry selected](gallery/gallery_complete_selected.png)
-- [Individual entry selected](gallery/gallery_shot_01_selected.png)
-- [Complete-entry replay frame](gallery/regional_fire_veinhold_opening.png)
-- [Individual-entry replay frame](gallery/regional_fire_veinhold_shot_01.png)
+- [Actual Gallery replay](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/gallery_replay.png)
+- [Complete entry selected](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/gallery/gallery_complete_selected.png)
+- [Individual entry selected](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/gallery/gallery_shot_01_selected.png)
+- [Complete-entry replay frame](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/gallery/regional_fire_veinhold_opening.png)
+- [Individual-entry replay frame](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/fire_veinhold_opening/gallery/regional_fire_veinhold_shot_01.png)
 
 Both movies contain 300 actual production `Game.draw` frames at 30 Hz, with an
 exact 960×640 replay viewport inside the isolated Gallery session. The toolbar
