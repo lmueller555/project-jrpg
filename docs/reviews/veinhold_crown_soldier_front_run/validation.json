@@ -1,0 +1,68 @@
+{
+  "scope": "Source and review candidates only. No live scene, renderer, portrait, overworld sprite or shipped picture-bank changes.",
+  "tests": {
+    "command": "python -m unittest tests.test_prologue_crown_soldier_front_run tests.test_prologue_iselin_front_run tests.test_cinematic_face_reveal tests.test_prologue_ascent_production",
+    "passed": 44,
+    "seconds": 24.979
+  },
+  "source_reproduction": {
+    "soldier_products": 16,
+    "existing_iselin_products": 19,
+    "exact": true
+  },
+  "protected_reference_files": 524,
+  "compilation": "New exporter, preview utility and focused test module pass py_compile.",
+  "whitespace": "git diff --check passed.",
+  "preview": {
+    "fps": 60,
+    "unique_drawings": 12,
+    "loop_ms": 800,
+    "ticks_per_drawing": 4,
+    "loop_video_frames": 240,
+    "camera_displayed_frames": 300,
+    "camera_inclusive_samples": 301,
+    "normal_reduced_pixels_equal": true,
+    "source_cache_after_close_bytes": 0,
+    "capture": "Fresh raw scenery plus production source compositor; silent, not live Gallery/hardware capture."
+  },
+  "manual_review": [
+    "Raw complete-figure source sheets and selected native exports",
+    "Model/cast proportions, helmet, costume and anatomical equipment sides",
+    "Contacts, passing/flight limb exchanges and two-pixel neck bob",
+    "Corrected sword-hand progression and shield rotation crops",
+    "Combined camera checkpoints, overlaps, framing and terminal comparison"
+  ],
+  "image_observation": "Hash-bound glove/grip pixels verify the repaired 04/07 hand progression; retained faulty poses fail their corresponding tests. This local observation does not certify the full gait or shield attachment.",
+  "handoff": {
+    "global_seconds": 47,
+    "local_seconds": 5,
+    "cycle_phase": 0.3,
+    "logical_row": 18,
+    "drawing": 4,
+    "camera_matches_existing_ascent_entry": true,
+    "live_adoption": "Pending compatible Iselin/soldier elevated-entry and turn banks, then coordinated frontal/ascent rebake."
+  },
+  "not_claimed": [
+    "Full repository test suite",
+    "Live Gallery playback or audio review",
+    "User visual approval",
+    "Completed elevated art or seamless new-art ascent"
+  ],
+  "artifact_sha256": {
+    "actor/animation.json": "96c7df594b62466d2144a180e72ada44e919445d8b1d548554b6a825216ee284",
+    "face_scene.json": "afd2e9c3590a1ddefeab592e283ecc25fc9f039efe8596076a036e1c56180dc2",
+    "contact_sheet.png": "c61e644a640a7417392e6f3c0a1ebef6f739e497cc0ab89f9f85857bb36c6abc",
+    "cast_comparison.png": "c7474588cdef60f83786e16a536390cd4e9bd8a9eeef6a8884a15d3ed64eae7a",
+    "front_run.gif": "984a2ef0315df4ebcdfd45172631597916308865516e5af110bab2bc44c5bd6f",
+    "front_run_slow.gif": "646e22818cd9088e6187d69c4c77527c55afb0772485052f8271508fe45a5e9c",
+    "front_run.mp4": "59f028bdbd93ec6579145fac7858b895ed03850773ecd103c52629d2af1bc78b",
+    "face_preview.mp4": "e73859a9a282ef4040828ee931349ba207abed8f398208f16bab798610029804",
+    "face_preview_reduced_motion.mp4": "e73859a9a282ef4040828ee931349ba207abed8f398208f16bab798610029804",
+    "camera_filmstrip.png": "7a8a1d61ff35f260e4a0d0f8a2c5da50f96d9f3feb32ea9679d4b532ab386da0",
+    "handoff.json": "dc05d9964c5e1e464dccbf41b1b7e2e280b3102e91c3d359b39954c91c3b6f0f",
+    "terminal_actor.png": "cce22b71e3ba4a5fe0f412b72ac887b49906f472896236fec35dab9c946a1ae8",
+    "playback_samples.json": "7f3220a52de754330a3aab4ca8dd89dbc88131575087f661f6db9a6b2c33c009",
+    "sword_arm_progression.png": "5f8bd66dad715947eb175b282988828cf7771cffe6853f3411da947cbb705e76",
+    "shield_motion.png": "05cb69248c85c9c553382086ed95ab642b505f4050fc59cbc7683a1f62a4a878"
+  }
+}

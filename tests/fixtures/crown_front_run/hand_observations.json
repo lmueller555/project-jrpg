@@ -1,0 +1,84 @@
+{
+  "identity": "Brown right-glove/grip pixels (viewer left) in manually inspected native RGBA windows; not anatomical joint solving.",
+  "box": [
+    44,
+    62,
+    64,
+    85
+  ],
+  "selection": "alpha>0;r>55;g>35;b>20;r-g>12;g-b>5",
+  "frames": [
+    {
+      "drawing": 4,
+      "neck_y": 58,
+      "png_sha256": "cce22b71e3ba4a5fe0f412b72ac887b49906f472896236fec35dab9c946a1ae8",
+      "pixels": 37,
+      "centroid": [
+        56.270270270270274,
+        71.51351351351352
+      ]
+    },
+    {
+      "drawing": 5,
+      "neck_y": 59,
+      "png_sha256": "03178cfeeb416deeea99a2a99f1a6191f6add54ed4d576c0fcc8bc713ee42292",
+      "pixels": 44,
+      "centroid": [
+        56.93181818181818,
+        69.11363636363636
+      ]
+    },
+    {
+      "drawing": 6,
+      "neck_y": 59,
+      "png_sha256": "e26128042e9c718a68cdd734f53446284f512a9c85eb9d5b7301dea3ad348e7b",
+      "pixels": 41,
+      "centroid": [
+        55.829268292682926,
+        69.26829268292683
+      ]
+    },
+    {
+      "drawing": 7,
+      "neck_y": 60,
+      "png_sha256": "31abebd30f807d578ead9c4b184a5b09f1399a4933bbe328e95e2c97e57d74c5",
+      "pixels": 46,
+      "centroid": [
+        57.78260869565217,
+        70.6304347826087
+      ]
+    },
+    {
+      "drawing": 8,
+      "neck_y": 59,
+      "png_sha256": "944c8b273f149d0d7ac1e20bcdc6f8055fdafdb91d032eec55e0074a53fce345",
+      "pixels": 43,
+      "centroid": [
+        54.02325581395349,
+        73.37209302325581
+      ]
+    }
+  ],
+  "before": {
+    "4": {
+      "file": "docs/reviews/veinhold_crown_soldier_front_run/before_extension_pose.png",
+      "png_sha256": "55e1a586efd1f7ec1127e9b42a2970cf4e0fcc62abc34952bbf69104119a366a",
+      "neck_y": 58,
+      "pixels": 37,
+      "centroid": [
+        57.648648648648646,
+        67.48648648648648
+      ]
+    },
+    "7": {
+      "file": "docs/reviews/veinhold_crown_soldier_front_run/before_compression_pose.png",
+      "png_sha256": "94cf5ff22e08cb77938254f6b5c23ba9d078db192fc012c3452aab1656319d22",
+      "neck_y": 60,
+      "pixels": 45,
+      "centroid": [
+        56.577777777777776,
+        73.4
+      ]
+    }
+  }
+}
