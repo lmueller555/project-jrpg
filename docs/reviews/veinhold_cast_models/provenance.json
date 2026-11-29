@@ -1,0 +1,94 @@
+{
+  "status": "candidate character models awaiting user review",
+  "generation_id": "exec-7bc98346-ce9e-42ad-b433-e299c3506bcc",
+  "raw_master": "assets/source/cinematics/fire_veinhold/cast_model_review/models_master.png",
+  "raw_sha256": "cb651b8eed008023fc6edd50bd0b661aebeba00827e29f619b3045c8b621b2b6",
+  "prompt": "assets/source/cinematics/fire_veinhold/cast_model_review/models_prompt.txt",
+  "prompt_sha256": "9ede1aa9c57d77726e212c97668b629bdca131a359738efd2e224bb9ef2636e1",
+  "reference_sha256": {
+    "assets/story/ice_reaper_rescue/actors/lucan/ready_side_01.png": "a3b0fc5206c484418acde4fb4d1fe47eaf86bcde86936db8eb8bbc3338c10c1a",
+    "assets/source/cinematics/fire_veinhold/cast_model_review/lucan_reference_nearest_4x.png": "289c780a577f2e78ad21470c854803e45f67ca5bb74009c64ba1bd00c5b5d66f",
+    "assets/portraits/eldenmere/iselin_neutral.png": "87fde9a882f90457885575cb5d6c318d688dde116ec87b7b187bfb78c1e38250",
+    "assets/characters/iselin/cinematic/ground/gate_stand_left.png": "d4bda7cf98e0952df883aabb64b8a42e219a4807000c980025e44b2842d5d578",
+    "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
+  },
+  "construction": "New complete ImageGen-authored figures. Technical cell extraction, alpha threshold128, single uniform standing-model sampling, canvas translation and layout only. Lucan original RGBA pixels unchanged. No anatomy generation in code, part warping or per-limb changes.",
+  "registration": [
+    {
+      "actor": "iselin",
+      "source_cell": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "source_alpha_bounds": [
+        384,
+        162,
+        686,
+        803
+      ],
+      "uniform_scale": 0.11544461778471139,
+      "sampled_size": [
+        35,
+        74
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "origin": [
+        46,
+        42
+      ],
+      "standing_height": 74,
+      "output": "docs/reviews/veinhold_cast_models/exports/iselin_model.png",
+      "sha256": "85d4ccf69b98bc6691fe2354d462aa1fe28d93419026792471c8c2e78b5c3fa1"
+    },
+    {
+      "actor": "crown_soldier",
+      "source_cell": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "source_alpha_bounds": [
+        50,
+        128,
+        512,
+        803
+      ],
+      "uniform_scale": 0.11555555555555555,
+      "sampled_size": [
+        53,
+        78
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "origin": [
+        38,
+        38
+      ],
+      "standing_height": 78,
+      "output": "docs/reviews/veinhold_cast_models/exports/crown_soldier_model.png",
+      "sha256": "31ea33f1b1e25647b2ed5f5906f8ab685a894d3dfa35609822e5682dc4abe5c0"
+    }
+  ],
+  "preview": {
+    "file": "models_beside_lucan.png",
+    "enlargement": 4,
+    "sampling": "nearest",
+    "ground_line": 470
+  }
+}
