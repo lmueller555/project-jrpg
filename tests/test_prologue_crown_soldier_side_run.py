@@ -1,4 +1,4 @@
-"""Source-review export and timing gates, not automatic artistic acceptance."""
+"""Reviewed source preservation, live adoption and timing contracts."""
 import json
 import os
 from hashlib import sha256
@@ -15,6 +15,22 @@ from tools import export_prologue_crown_soldier_side_run as exporter
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=exporter.OUT
+
+# Frozen from the reviewed source pack before live adoption.
+REVIEWED_SHA256=(
+    'c4dfe4bf7930dfe6922287d2dcc128a6b713b863f947b58afed94503c316e30b',
+    'b12a314a627e3df57490a578e8640e533f3ad4a313811ba8d46b019b6af643c9',
+    'fe01923dedadded61fc2022b3a047f676b86ffc2bad0249405d41d5548b99706',
+    '3f3cfc7bf6b29a57b644782d3028b81fe8ab67f5dbe6c0acbe0e412129fdabdd',
+    'bf65e88e42860442a6091f12943084ee8e8e48042476999fc5dddaa22a18a4e0',
+    'c8f071fe921bf33448328e6068a400dbfcbf815f8943406bdb747b5a7dbf54a1',
+    '775adb5f7d13059d9af1ed2765787cf2f39231f60c767953db8592ccf57c4d46',
+    '70555359253822d9129e721f753454e64a5920e1ad3c001d05628ded5aa98bc5',
+    '64bd9382df1f73ea371102f5b2bb39bcc1419d21c2de4abaffed18ed4e1f58a4',
+    '1603666858fcc8a290de66cc846a30a36decbdc9927416656285fce361841159',
+    '169aa66d44b523c4ca12eaaf10072b323cb6b7876c47c12f95a3bf076631f8bb',
+    'cbe038c8566676d5e70db4ecfb978da5b91add51418a4cf845140e9fb04c94c1',
+)
 
 
 class CrownSoldierSideRunTests(unittest.TestCase):
@@ -41,12 +57,42 @@ class CrownSoldierSideRunTests(unittest.TestCase):
                 signatures.append(sha256(im.tobytes()).hexdigest())
         self.assertEqual(len(set(signatures)),12)
 
-    def test_approved_references_and_live_scene_are_unchanged(self):
+    def test_protected_references_and_only_the_soldier_scene_path_change(self):
         protected=json.loads((exporter.SOURCE/'protected_references.json').read_text())
+        live_path=ROOT/'assets/story/fire_veinhold_opening/shot06/scene.json'
+        live=json.loads(live_path.read_text())
+        row=next(a for a in live['actors'] if a['id']=='crown_soldier')
+        self.assertEqual(row['animation'],'characters/crown_soldier_pixel/animation.json')
+        # Reconstruct the pre-adoption scene and compare to its retained hash:
+        # no camera, formation, timing or other-actor change can hide here.
+        row['animation']='characters/crown_soldier/animation.json'
         for name,expected in protected.items():
-            with self.subTest(path=name):self.assertEqual(sha256((ROOT/name).read_bytes()).hexdigest(),expected)
-        live=json.loads((ROOT/'assets/story/fire_veinhold_opening/shot06/scene.json').read_text())
-        self.assertEqual(next(a for a in live['actors'] if a['id']=='crown_soldier')['animation'],'characters/crown_soldier/animation.json')
+            payload=exporter.encoded(live) if ROOT/name==live_path else (ROOT/name).read_bytes()
+            with self.subTest(path=name):self.assertEqual(sha256(payload).hexdigest(),expected)
+
+    def test_production_export_reproduces_exact_reviewed_pngs_and_manifest(self):
+        products=exporter.production_products()
+        self.assertEqual(len(products),14)
+        for path,payload in products.items():
+            with self.subTest(path=path.name):
+                self.assertEqual(path.read_bytes(),payload)
+                if path.name!='provenance.json':self.assertEqual(payload,(OUT/'actor'/path.name).read_bytes())
+        self.assertEqual(tuple(sha256((exporter.ACTOR/f'pose_{i:02d}.png').read_bytes()).hexdigest()
+                               for i in range(12)),REVIEWED_SHA256)
+
+    def test_live_pixels_match_review_candidate_in_both_presentations(self):
+        candidate=self.owner();live=self.owner(False)
+        for reduced in (False,True):
+            for tick in (0,4,12,24,36,48,72,108,144,156,168,174,179):
+                at=tick/60;state=live.samples(at,reduced_motion=reduced)
+                self.assertEqual(state,candidate.samples(at,reduced_motion=reduced))
+                pictures=[]
+                for owner in (live,candidate):
+                    owner.preload(at,reduced_motion=reduced,blocking=True)
+                    target=pygame.Surface((960,640));owner.draw(target,state)
+                    pictures.append(pygame.image.tobytes(target,'RGB'))
+                self.assertEqual(*pictures)
+        live.close();self.assertEqual(live.cache_info['bytes'],0)
 
     def test_actual_sampler_holds_each_drawing_for_four_display_ticks(self):
         owner=self.owner();row=next(a for a in owner.data['actors'] if a['id']=='crown_soldier')

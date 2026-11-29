@@ -1,0 +1,76 @@
+{
+  "scope": "Exact reviewed soldier side-run adoption; all three side runners use pixel banks",
+  "automated_tests": [
+    {
+      "command": "python -m unittest tests.test_prologue_crown_soldier_side_run tests.test_prologue_iselin_side_run tests.test_cinematic_bridge_run tests.test_prologue_pixel_cast tests.test_prologue_alert_audio tests.test_prologue_capture",
+      "tests": 74,
+      "result": "passed"
+    },
+    {
+      "command": "python -m unittest tests.test_fire_veinhold_opening tests.test_prologue_ascent_production tests.test_gallery_catalogue tests.test_gallery_session",
+      "tests": 91,
+      "result": "passed"
+    }
+  ],
+  "exports": {
+    "production_soldier": 14,
+    "source_review_soldier": 16,
+    "production_iselin": 14,
+    "review_iselin": 15,
+    "existing_pixel_cast": 119,
+    "result": "all reproduce"
+  },
+  "baked_integrity": {
+    "frontal": "source hashes and all304 output hashes match existing recipe",
+    "ascent": "--verify passes all634 native bank files and both481-sample segments"
+  },
+  "gallery": [
+    {
+      "file": "shot06.mp4",
+      "frames": 180,
+      "fps": 60,
+      "seconds": 3.0,
+      "normal_completion": true,
+      "no_persistent_writes": true,
+      "runner_cache_after_completion_bytes": 0
+    },
+    {
+      "file": "shot06_reduced_motion.mp4",
+      "frames": 180,
+      "fps": 60,
+      "seconds": 3.0,
+      "normal_completion": true,
+      "no_persistent_writes": true,
+      "runner_cache_after_completion_bytes": 0
+    },
+    {
+      "file": "complete.mp4",
+      "frames": 3300,
+      "fps": 60,
+      "seconds": 55.0,
+      "normal_completion": true,
+      "no_persistent_writes": true,
+      "runner_cache_after_completion_bytes": 0
+    },
+    {
+      "file": "complete_reduced_motion.mp4",
+      "frames": 3300,
+      "fps": 60,
+      "seconds": 55.0,
+      "normal_completion": true,
+      "no_persistent_writes": true,
+      "runner_cache_after_completion_bytes": 0
+    }
+  ],
+  "visual_inspection": [
+    "Actual Gallery native checkpoints and45-sample side-shot sheet inspected for entry/overlap/feet/framing.",
+    "Normal/reduced filmstrips and side-to-front boundary inspected; later frontal art remains unchanged."
+  ],
+  "thumbnail": "Recaptured; pixel-identical because the selected cue precedes soldier entry. Current scene hashes refreshed.",
+  "scope_audit": "Production scene differs only in the soldier asset reference; old scene hash reconstructed in regression test. All source PNGs/manifests preserved exactly. Legacy side exports retained for historical exporter/audit consumers.",
+  "limits": [
+    "No full repository test suite or fresh frontal/ascent bake.",
+    "Inherited travel calibration retained; exact world-space foot locking not established.",
+    "Recorded audio is offline reconstruction, not mixer loopback or a listening review."
+  ]
+}
