@@ -1,5 +1,15 @@
 # Cinder Isles — dormant main volcano, bridges and billowing smoke
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 The main isle now has substantial coastal terraces around its dormant volcano,
 with space for the future Veinhold and reservoir. The main crater has no lava
 or eruptive fire because the facility is draining its Fire-aspected aether.
@@ -7,14 +17,14 @@ The smaller distant volcano remains active. Two large steel bridges connect
 the main island to Merovar and Othara's Damar Drylands, with landings and piers
 scaled to their respective perspectives.
 
-- [Updated production preview](shot01.mp4)
-- [Reduced Motion preview](shot01_reduced_motion.mp4)
+- [Updated production preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_bridges_smoke/shot01.mp4)
+- [Reduced Motion preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_bridges_smoke/shot01_reduced_motion.mp4)
 - [Full sequence filmstrip](filmstrip.png)
 - [Animated-plume detail filmstrip](smoke_filmstrip.png)
-- [Vista at 20 seconds](shot01_600.png)
-- [Actual Gallery replay](gallery_replay.png)
-- [Complete entry](gallery/complete_selected.png)
-- [Individual entry](gallery/shot_selected.png)
+- [Vista at 20 seconds](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_bridges_smoke/shot01_600.png)
+- [Actual Gallery replay](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_bridges_smoke/gallery_replay.png)
+- [Complete entry](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_bridges_smoke/gallery/complete_selected.png)
+- [Individual entry](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/cinder_bridges_smoke/gallery/shot_selected.png)
 
 The sequence still lasts **25 seconds**: 15 seconds to crest and ten seconds
 for the island view. The vista source window shifts down to y50 to retain the

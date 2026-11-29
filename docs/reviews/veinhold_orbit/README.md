@@ -1,5 +1,15 @@
 # Fire Veinhold orbit, alarm and frozen bridge
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 The complete Gallery presentation extends the existing eagle opening to 39
 seconds. Its production controller uses the same five-shot list for the complete
 film and individual previews. The [scene owner](../../narrative/scenes/FIRE_VEINHOLD_PROLOGUE.md)
@@ -7,17 +17,17 @@ records the approved staging and future party-reveal shots.
 
 ## Review outputs
 
-- [Small complete preview, 2.5 MB, 60 FPS](complete_small.mp4)
-- [Complete production film, 60 FPS](complete.mp4)
-- [Complete Reduced Motion film, 60 FPS](complete_reduced_motion.mp4)
-- [Complete sequence contact sheet](complete_filmstrip.png)
-- [Reduced Motion contact sheet](complete_reduced_motion_filmstrip.png)
-- [Eagle approach and vista](shot01.mp4)
-- [301-perspective island orbit](shot02.mp4)
+- [Small complete preview, 2.5 MB, 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_small.mp4)
+- [Complete production film, 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete.mp4)
+- [Complete Reduced Motion film, 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_reduced_motion.mp4)
+- [Complete sequence contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_filmstrip.png)
+- [Reduced Motion contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_reduced_motion_filmstrip.png)
+- [Eagle approach and vista](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot01.mp4)
+- [301-perspective island orbit](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot02.mp4)
 - [Orbit checkpoints, including both endpoints](shot02_camera_contact_sheet.png)
-- [Four-second alarm lead-in](shot03.mp4)
-- [One-second bridge rush](shot04.mp4)
-- [Frozen Carcovian guards](shot05.mp4)
+- [Four-second alarm lead-in](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot03.mp4)
+- [One-second bridge rush](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot04.mp4)
+- [Frozen Carcovian guards](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot05.mp4)
 
 The small preview is a compressed 600×400 copy of the complete production film,
 retaining all 39 seconds, 60 FPS and audio. Download it and open it in QuickTime,

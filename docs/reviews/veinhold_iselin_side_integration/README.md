@@ -1,5 +1,15 @@
 # Iselin side run — live Gallery integration
 
+> Historical capture archive: redundant media from this review was pruned.
+> Linked removed captures open the preserved Git revision; capture JSON, logs
+> and claims below describe that original run. Local output paths in those
+> records may therefore refer to archived files. See the
+> [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
+> The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
+> and separately reviewed [frontal candidates](../veinhold_crown_soldier_front_run/README.md)
+> remain local. Re-run capture commands into a fresh review directory, or
+> inspect the recorded Git revision to reproduce historical evidence.
+
 The approved source pack now drives Iselin in Shot 6 and seconds 39–42 of the
 55-second complete Fire Veinhold opening. All twelve PNGs and the animation
 manifest are byte-identical to the [approved source review](../veinhold_iselin_side_run/README.md).
@@ -21,8 +31,8 @@ and a JSON record of state, source hashes, performance and resource cleanup.
 
 | Entry | Normal | Reduced Motion | Frames at 60 FPS |
 | --- | --- | --- | --- |
-| Side-running shot | [MP4](shot06.mp4) | [MP4](shot06_reduced_motion.mp4) | 180 each / 3 seconds |
-| Complete opening | [MP4](complete.mp4) | [MP4](complete_reduced_motion.mp4) | 3300 each / 55 seconds |
+| Side-running shot | [MP4](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_iselin_side_integration/shot06.mp4) | [MP4](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_iselin_side_integration/shot06_reduced_motion.mp4) | 180 each / 3 seconds |
+| Complete opening | [MP4](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_iselin_side_integration/complete.mp4) | [MP4](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_iselin_side_integration/complete_reduced_motion.mp4) | 3300 each / 55 seconds |
 
 All four sessions naturally complete, return to the Gallery and write no journey
 or settings files. Runner caches release all surfaces. Normal/reduced side-shot
@@ -34,7 +44,7 @@ Audio is reconstructed from production cues and WAVs, not recorded SDL loopback.
 The actual side-shot filmstrip and [45-sample motion sheet](shot06_motion_sheet.jpg)
 were inspected for source identity, near/far exchange, ground placement, coat
 movement, lane overlap and framing as the camera drifts to the soldier. The
-[shot boundary comparison](side_to_front_boundary.png) and complete-reel
+[shot boundary comparison](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_iselin_side_integration/side_to_front_boundary.png) and complete-reel
 checkpoints document the existing cut into the frontal camera. This is sampled
 frame inspection and technical playback evidence, not a claim of perceptual
 hardware audio review or a new approval of the unchanged source animation.
