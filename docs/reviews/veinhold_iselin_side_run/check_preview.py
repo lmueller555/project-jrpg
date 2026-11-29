@@ -53,15 +53,17 @@ def main():
    centers.append(sum(xs)/len(xs));sole_observations[str(index)]=centers[-1]
   assert centers[0]>centers[1]>centers[2],centers
  checks.append('Observed planted-boot pixels progress backward through both stance halves')
- changed=subprocess.check_output(['git','diff','--name-only','--','assets/story','assets/characters'],cwd=ROOT,text=True)
- assert not changed,changed
- checks.append('Production scene and ordinary-character files remain unchanged')
+ from tools.export_prologue_iselin_side_run import ACTOR,products as production_products
+ for path,payload in production_products().items():assert path.read_bytes()==payload,path
+ for path in (OUT/'actor').iterdir():
+  if path.suffix in ('.png','.json'):assert path.read_bytes()==(ACTOR/path.name).read_bytes(),path
+ checks.append('Live production bank reproduces and matches all approved actor PNG/manifest bytes')
  record={'checks_passed':checks,'support_sole_centers_native_x':sole_observations,
   'visual_review':['Profile identity and costume sides; complete pose sheets; both anatomical limb exchanges; rejected extra-hand and overextended-foot drawings excluded; normal/slow frame ordering and source-batch/loop boundaries; native bridge-camera stills.',
    'Far hand passes behind the torso at poses3/8 and is intentionally occluded, not present as an extra hand. Far swings remain visible at the opposite contacts.'],
-  'limits':['Pixel observations and metadata checks do not prove artistic quality. The user approved the animation artwork; live integration is pending.',
+  'limits':['Pixel observations and metadata checks do not prove artistic quality. The user approved the animation artwork; actual Gallery evidence is recorded separately in veinhold_iselin_side_integration.',
    'Bridge clip is silent and uses the current production camera/travel calibration unchanged. Strict world-space foot locking is not claimed by this art review.',
-   'No full Gallery installation, other directional runs, soldier conversion, quest walkthrough or full repository test suite claimed.']}
+   'This source-review check does not claim other directional runs, soldier conversion, a quest walkthrough or the full repository test suite.']}
  (OUT/'validation.json').write_text(json.dumps(record,indent=2)+'\n')
  for check in checks:print('PASS:',check)
 

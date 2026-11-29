@@ -4,8 +4,10 @@ The user approved the corrected Iselin and Crown soldier models and then
 approved Iselin’s right-facing side run for merging on 2026-11-29. This source
 pack retains the approved blue/silver costume, right-shoulder mantle, left-front
 braid and unarmed hands. It contains the accepted artwork, reproducible export
-and preview evidence. Live Gallery adoption is a separate integration step;
-ordinary overworld actors are unaffected.
+and preview evidence. The identical actor bank is now adopted by the live side-running Gallery shot.
+[Integration evidence](../veinhold_iselin_side_integration/README.md) records
+actual Gallery playback; the source previews below retain their original labels.
+Ordinary overworld actors are unaffected.
 
 - [Normal-speed loop](side_run.gif) · [60 FPS MP4](side_run.mp4)
 - [Quarter-speed diagnostic](side_run_slow.gif)
@@ -36,7 +38,8 @@ ImageGen masters are retained under
 `assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/`.
 `provenance.json` records the selected source cell for every drawing, bank-wide
 sampling density, body registration, source/reference hashes and generation IDs.
-The builder only extracts complete cells, nearest-samples each authored bank
+The canonical builder, `tools/export_prologue_iselin_side_run.py`, only
+extracts complete cells, nearest-samples each authored bank
 uniformly and translates whole drawings onto their canvases. It never draws
 anatomy, deforms limbs, interpolates images or fits each pose to occupied height.
 Support drawings use their observed boot sole on the ground anchor; flight
@@ -63,11 +66,13 @@ identity, overlap and source/loop joins. These checks protect technical
 contracts; visual acceptance comes from the user’s approval of the previews.
 
 ```sh
+python tools/export_prologue_iselin_side_run.py --check
 python docs/reviews/veinhold_iselin_side_run/build_preview.py --previews
 python docs/reviews/veinhold_iselin_side_run/build_preview.py --check
 python docs/reviews/veinhold_iselin_side_run/check_preview.py
 ```
 
-The next step is scoped integration of this approved source bank, followed
-by the soldier's side run and the remaining frontal/elevated appearances. No
-production scene or shared exporter should adopt this candidate implicitly.
+The review builder delegates artwork export to the canonical production builder.
+The source clip remains a historical candidate-renderer capture; current live
+Gallery evidence is separate. The next artwork work is the soldier's side run
+and the remaining frontal/elevated appearances.

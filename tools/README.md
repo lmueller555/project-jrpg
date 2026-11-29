@@ -94,8 +94,14 @@ First export complete frontal drawings with `tools/export_prologue_faces.py`
 `face_reveal/<actor>/source_art_48.json`; the old 24-pose profiles and their
 review remain historical. Cadence comes from the current source profile rather
 than a requirement to finish the gait in 24 display ticks. Shot 6 retains its
-complete lower-body drawings with the separate `bridge_running/playback.json`
-timing recipe, exported by `tools/export_prologue_runners.py`. The current run
+painted lower-body banks with the separate `bridge_running/playback.json`
+timing recipe, exported by `tools/export_prologue_runners.py`. These remain
+reproducible historical exports for Lucan and Iselin; the Crown soldier still
+uses his painted bank live. Lucan's live pixel bank is owned by
+`tools/export_prologue_pixel_cast.py`. Iselin's approved live side run is owned
+by `tools/export_prologue_iselin_side_run.py` (`--check` verifies all 14
+production products). Its source-review builder delegates to that same recipe,
+while the Gallery loads only `shot06/characters/iselin_pixel/`. The current run
 cycle is 800 ms in both shots; contact audio reads that same exported timing.
 The [motion continuity review](../docs/reviews/veinhold_motion_continuity/README.md)
 records the approved 47-second baseline's construction, Gallery validation and

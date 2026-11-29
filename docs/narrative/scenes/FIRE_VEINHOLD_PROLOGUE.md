@@ -258,9 +258,12 @@ Each runner uses complete authored drawings with both near and far legs resolved
 in the source pose. Contact, compression, push-off, flight and recovery must
 progress through the cycle with a coherent loop seam. Foot contact metadata
 drives the corresponding metal footfalls. Each side-view production cycle has
-24 sampling rows over 800 ms. Iselin and the Crown soldier retain24 complete
-poses, holding each for two60Hz ticks. Lucan now uses12 Ice Reaper-style
-128×128 drawings, each held four60Hz display ticks.
+24 sampling rows over 800 ms. The Crown soldier retains24 complete poses,
+holding each for two60Hz ticks. Lucan and Iselin each use12 Ice Reaper-style
+128×128 drawings, each held four60Hz display ticks. Iselin uses the approved
+blue/silver model with her right-shoulder mantle and left-front braid.
+`tools/export_prologue_iselin_side_run.py` owns her reproducible whole-drawing
+export to `shot06/characters/iselin_pixel/`; the review utility delegates to it.
 Lucan starts at phase zero; Iselin is offset 0.166666… seconds and the Crown
 soldier 0.3 seconds. These phase differences keep their steps from becoming a
 synchronized march. Display FPS and authored drawing cadence are separate.
