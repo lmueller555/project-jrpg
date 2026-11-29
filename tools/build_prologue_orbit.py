@@ -124,6 +124,10 @@ def write_recipe():
     inputs.extend(sorted((SOURCE/'materials').glob('*.png')))
     inputs.extend(sorted((SOURCE/'materials').glob('*.json')))
     inputs.extend(sorted((SOURCE/'materials').glob('*.txt')))
+    pixel_source=ROOT/'assets/source/cinematics/fire_veinhold/pixel_cast'
+    inputs.extend(sorted(pixel_source.glob('frozen_*.png')))
+    inputs.extend(sorted(pixel_source.glob('frozen_*_prompt.txt')))
+    inputs.append(ROOT/'tools/export_prologue_pixel_cast.py')
     guard_exporter=ROOT/'tools/export_frozen_guard_layers.py'
     if guard_exporter.exists(): inputs.append(guard_exporter)
     faction_exporter=ROOT/'tools/export_prologue_faction.py'
@@ -149,6 +153,8 @@ def parse_args():
     parser.add_argument('--rush-proof-frames', default='30,60')
     parser.add_argument('--write-recipe', action='store_true')
     parser.add_argument('--patch-continuation', action='store_true')
+    parser.add_argument('--patch-frozen-cast', action='store_true',
+                        help='Render only late rush and frozen hold after replacing complete guard art')
     parser.add_argument('--blender', default='/usr/bin/blender')
     args = sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else sys.argv[1:]
     return parser.parse_args(args)
@@ -746,7 +752,8 @@ def build(bpy, args):
     metadata('orbit',0,0)
     opening_stage=create_depth_stage(bpy,camera,plate_path,'Approved first vista spatial relief','opening')
     metadata('reveal',0,0)
-    final_stage=create_frozen_stage(bpy,camera,SOURCE/'materials/frozen_bridge_background.png',[SOURCE/'materials'/name for name in ('frozen_guard_left_back.png','frozen_guard_left_front.png','frozen_guard_right_mid.png','frozen_guard_right_back.png')])
+    pixel_source=ROOT/'assets/source/cinematics/fire_veinhold/pixel_cast'
+    final_stage=create_frozen_stage(bpy,camera,SOURCE/'materials/frozen_bridge_background.png',[pixel_source/name for name in ('frozen_guard_left_back.png','frozen_guard_left_front.png','frozen_guard_right_mid.png','frozen_guard_right_back.png')])
     for obj in (opening_stage,final_stage):
         for collection in list(obj.users_collection): collection.objects.unlink(obj)
         projection_collection.objects.link(obj)
@@ -795,6 +802,7 @@ def build(bpy, args):
             if args.segment not in ('all',segment): continue
             for i in range(max(0,args.start),min(count,args.stop)):
                 if args.patch_continuation and not ((segment=='orbit' and i<23) or (segment=='rush' and i>=33) or segment=='reveal'): continue
+                if args.patch_frozen_cast and not ((segment=='rush' and i>=33) or segment=='reveal'): continue
                 jobs.append((segment,i,DEST/manifest['segments'][segment]['frames'][i]))
     start=time.monotonic()
     for segment,i,path in jobs:

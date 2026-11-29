@@ -1,0 +1,59 @@
+{
+  "cache_metadata_before_sha256": "ba6384fde2d2a73509889902498964f264502547564b17004210f1ea8c909040",
+  "base_commit": "cccc0f74cf5c3e032dde6da04b607451d6c2bb3d",
+  "method": "Original cache source hashes authenticated against committed source. AST outside explicitly listed figure/provenance functions must remain identical. All environment textures/constants/renderer methods remain unchanged. Existing cache output hashes remain enforced. Five environment+depth samples rerender independently.",
+  "changed_sources": {
+    "cinematic_face_reveal.py": {
+      "before": {
+        "sha256": "f11972772d8168f2cb05c5fe0924af194fcc01b06a7b8b40ed176e0dadfca671",
+        "bytes": 20307
+      },
+      "after": {
+        "sha256": "b97f0ddd127933ea1e556a82479d9888f7daf1f1535538992b4fd32bdcdce96b",
+        "bytes": 20442
+      },
+      "figure_only_functions": [
+        "CinematicFaceReveal.draw_unbaked",
+        "CinematicFaceReveal.samples"
+      ]
+    },
+    "tools/build_prologue_bridge_ascent.py": {
+      "before": {
+        "sha256": "d0084853b78bac0429a1447727af39a9c10dc25a31fc4bbae3e120961fce3b9d",
+        "bytes": 52970
+      },
+      "after": {
+        "sha256": "40ecd4d0aaef236cc992b15df1cfb362139234c7c6413d5ff853b61d99eba348",
+        "bytes": 53596
+      },
+      "figure_only_functions": [
+        "FigureCompositor.compose",
+        "_figure_record",
+        "_sources",
+        "guard_records",
+        "party_records",
+        "scene_data"
+      ]
+    },
+    "tools/build_prologue_face_environment.py": {
+      "before": {
+        "sha256": "3c1f342ef9d379466d7a01389fa37dddd089241dbf541c2f3e8c69773c3f6261",
+        "bytes": 16895
+      },
+      "after": {
+        "sha256": "ad9ed16b99889636d2f929cedb7582244555294c43ced6e552fc3d7d4a24ea74",
+        "bytes": 17135
+      },
+      "figure_only_functions": [
+        "_sources"
+      ]
+    }
+  },
+  "fresh_witnesses": [
+    0,
+    65,
+    83,
+    180,
+    480
+  ]
+}

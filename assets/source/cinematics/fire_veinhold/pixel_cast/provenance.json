@@ -1,0 +1,2694 @@
+{
+  "version": 1,
+  "style_reference": "assets/story/ice_reaper_rescue/actors/lucan/ready_side_01.png",
+  "reference_canvas": [
+    128,
+    128
+  ],
+  "reference_anchor": [
+    64,
+    116
+  ],
+  "standing_height_pixels": 80,
+  "construction": "Complete ImageGen drawings. Only recorded cell extraction, bank-wide uniform nearest sampling and whole-figure registration. No articulated anatomy, silhouette warping, frame blending or per-frame height fitting.",
+  "animation": "12 unique drawings per800ms; four60Hz display ticks per drawing. Source-sample manifests retain the existing shot clocks.",
+  "generations": {
+    "frozen_front": "exec-99e80b66-a33f-4bcd-ac2f-5db4abe802b4",
+    "frozen_high": "exec-710f4d85-4cc5-41b5-b101-ca229e61650c",
+    "lucan_side": "exec-58bd3849-3477-4eb8-8364-e43c822f0018",
+    "lucan_front": "exec-197917e8-34c7-4c1a-80c0-23174ccac0c1",
+    "lucan_30": "exec-81eedeb7-174d-427c-bfd8-ed4ff873df4e",
+    "lucan_45": "exec-006c5431-76f8-4df9-92b4-2829ba69fb31",
+    "lucan_60": "exec-f3ef0aca-196c-4c53-8ed4-1703efff9ae5",
+    "lucan_80": "exec-60c87b09-3d33-4aff-9a8c-d61e339c738b",
+    "rejected_front_bias_80": "exec-23b651a0-578c-4602-a2f3-f4cfc087562b",
+    "lucan_top": "exec-575e1360-37e8-49d1-804e-52ce215a3b9a"
+  },
+  "sources": {
+    "assets/story/ice_reaper_rescue/actors/lucan/ready_side_01.png": "a3b0fc5206c484418acde4fb4d1fe47eaf86bcde86936db8eb8bbc3338c10c1a",
+    "assets/story/ice_reaper_rescue/actors/lucan/dash_03.png": "04fcc595465c15da6bd7a8131c4aa6632a23668dfcb6b25b175de61959089243",
+    "assets/source/cinematics/fire_veinhold/continuation/materials/frozen_bridge_final.png": "1d4fdb04052bfc7af50566a258df3fbac2f95c7f7d026e7236841fa2d403a2a9",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_60_camera_reference.png": "122173dea613f44081235ecd2b2406f02a709b46d2f47d9f206292923e188241",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_80_camera_reference.png": "1d9548283702426f3c369c43d9d0bc6f2d32e9f5ccbc7b0fb508fa22c6d02db9",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_top_camera_reference.png": "5204c17c15060eaef75fed67768dc75a4a15a35fe655eb7a9b998fc21d3f200a",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/frozen_front_master.png": "9b7f9dc03099e57674a7fc543e9840e45253817366be4abe706130381661339d",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/frozen_high_master.png": "9f145b7ae5b29e57454a06df668856a81d2a760b2eb5fe4cc00ea22af4185d08",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_30_master.png": "d5fc352a30aa02d8a4e0fb565f8ff80b94e785efca0297cfa896e2e73729e7d1",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_45_master.png": "240fc773bf1e60fb4b7defa17109459c360e3c95ec80fd1c5241245329916828",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_60_master.png": "af4a01d70ada7b76959d55d20d4d36ae8b9e734a567286bca2b6c9be14dd00d9",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_80_master.png": "15cc45ad9f3a10add469ab712b04747ce5f29b4a1e9337351ca7bc40fb9a47d1",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_front_master.png": "133fbedc8c11a6a5187a45935cdf1e1be529db408be2f70a836e1663f98fdd35",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_side_master.png": "4170b85198e7bae42ae2f0682c2b03c8069d27203930339bb2bf355631185677",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_top_master.png": "8977435219cb417658fe96986adeffbc662791e58d73e3882a57418256e80dfd",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/rejected_front_bias_80_master.png": "9aa6b74856002723985b48e85c9d1185dfc6a162355da107949026d7a0918b60",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/frozen_front_prompt.txt": "3d6e1fc129a05ca19fdb7d7cb1f4959cfc0b7709f48c65c9431822f702466aa3",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/frozen_high_prompt.txt": "255b1571b2da9a4e55efe6dcd9e749dae3ca5d217aff15302a922faa0890a0d1",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_30_prompt.txt": "1df36f21a13377d5cafdf8764a8c4735870136335d986f3dad356f604dd3a4b2",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_45_prompt.txt": "d73061f2d9acfca316d7aae50c6529e9f894c1417b83f0471af44551b5ae6f2e",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_60_prompt.txt": "effddea55ec54ce170464aa951d5a0ed5c143d6d73eecb9335a0d9fcc798a8bf",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_80_prompt.txt": "f309059035d875fefd83691bc3cc11fc4ee40e40a33ab05bcf8c5d88704d9fb4",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_front_prompt.txt": "1145641e3b1e50f8f78048305566f759a20f0101d2d6cd84d35dec692a88eda2",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_side_prompt.txt": "9fc4839fad38b0ba8d40c35df86ad90cd39466693013ef799fd422afb238fa2b",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/lucan_top_prompt.txt": "7aa1cecc4c2abebc4e2b888fb7bf564dc9795f821847cd2be897cdc22f76a1dc",
+    "assets/source/cinematics/fire_veinhold/pixel_cast/rejected_front_bias_80_prompt.txt": "711cd0fd6b3ad7da8fcc9f7bb6a0fabbb0871362a1f059bfcee8d45095511001"
+  },
+  "exporter_sha256": "73237877fb72720ae9e7c2bdd3e83f10c4ddd900c6a0196a87d62639553f4a4e",
+  "registrations": [
+    {
+      "view": "side",
+      "drawing": 0,
+      "source": "lucan_side_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        232.5,
+        76
+      ],
+      "origin": [
+        -10,
+        12
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "a3f84983e6c701e3cfedbdfd6d2486de4f768699752e3de250ab8110f26d8683"
+    },
+    {
+      "view": "side",
+      "drawing": 1,
+      "source": "lucan_side_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        220.0,
+        74
+      ],
+      "origin": [
+        -6,
+        13
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "0e201b9b82af42ea7938f1a9b370a03c34abf3ee384859b4b7de7473a8391e4f"
+    },
+    {
+      "view": "side",
+      "drawing": 2,
+      "source": "lucan_side_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        207.0,
+        73
+      ],
+      "origin": [
+        -2,
+        13
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "7b675d87c72f7588a6da293fd7fcfd1468eed88ba884cfe019c07541e1e7f20f"
+    },
+    {
+      "view": "side",
+      "drawing": 3,
+      "source": "lucan_side_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        194.5,
+        66
+      ],
+      "origin": [
+        2,
+        14
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "08617f2d4c16147b59e4e712c2778fe4c3014ce716c43a3a1f1668a7cbb1f28a"
+    },
+    {
+      "view": "side",
+      "drawing": 4,
+      "source": "lucan_side_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        222.0,
+        47
+      ],
+      "origin": [
+        -7,
+        19
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "73077324327c2268814b1f16d7066e70bf15ea38c86ab1a537114bca147a7f28"
+    },
+    {
+      "view": "side",
+      "drawing": 5,
+      "source": "lucan_side_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        214.5,
+        51
+      ],
+      "origin": [
+        -5,
+        19
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "8dfa6c7c74ee22853152691dbbb4d9417e2ea100f60881d387a961ee1ed3c458"
+    },
+    {
+      "view": "side",
+      "drawing": 6,
+      "source": "lucan_side_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        208.0,
+        52
+      ],
+      "origin": [
+        -3,
+        19
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "d363721ddc5eb1c0ba1cd04b9b5d048d2a492002a69cfdf4b7a338386841c944"
+    },
+    {
+      "view": "side",
+      "drawing": 7,
+      "source": "lucan_side_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        198.0,
+        51
+      ],
+      "origin": [
+        1,
+        21
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "38b1218b7e94c454539e8cc208dcee5c963261f89ea4ed29f05f6408d3e2ded4"
+    },
+    {
+      "view": "side",
+      "drawing": 8,
+      "source": "lucan_side_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        229.0,
+        32
+      ],
+      "origin": [
+        -9,
+        26
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "e52aad41e558eaeb0e3b69b42a0531bc91a7f0848479f0a8e77f75604309a3ef"
+    },
+    {
+      "view": "side",
+      "drawing": 9,
+      "source": "lucan_side_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        218.0,
+        32
+      ],
+      "origin": [
+        -6,
+        25
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "c018ac755293e99ffe442c06e16ab6219cea7940477bcf5f5e747c1d5f9f5eb1"
+    },
+    {
+      "view": "side",
+      "drawing": 10,
+      "source": "lucan_side_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        207.0,
+        32
+      ],
+      "origin": [
+        -2,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "62a4ae17fc24847bc33ac4bd3f6ba9ba05c61e9c9c7c6c593c6af0484d35e98b"
+    },
+    {
+      "view": "side",
+      "drawing": 11,
+      "source": "lucan_side_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.32,
+      "source_crown": [
+        201.0,
+        36
+      ],
+      "origin": [
+        0,
+        23
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "4421b4ead7752c42629c1e08fa210a125735bf74eda2af4bfe5cef7d82f9ed65"
+    },
+    {
+      "view": "front",
+      "drawing": 0,
+      "source": "lucan_front_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        220.0,
+        58
+      ],
+      "origin": [
+        0,
+        19
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479"
+    },
+    {
+      "view": "front",
+      "drawing": 1,
+      "source": "lucan_front_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        199.0,
+        64
+      ],
+      "origin": [
+        6,
+        18
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "01f3417c1b20966e081beb9765111fff15c83d91801645d9acdbc698d35e11d6"
+    },
+    {
+      "view": "front",
+      "drawing": 2,
+      "source": "lucan_front_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        177.0,
+        61
+      ],
+      "origin": [
+        13,
+        18
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "4be880dcd7c07676ac54c52ee94752d76f96e7e260c3f81069e56f38faa74d99"
+    },
+    {
+      "view": "front",
+      "drawing": 3,
+      "source": "lucan_front_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        162.5,
+        50
+      ],
+      "origin": [
+        17,
+        20
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "2829f7a9cfa04510544f3e191e8be8bdf2f7f0c25dfc0ef55fbca0048c2e0c64"
+    },
+    {
+      "view": "front",
+      "drawing": 4,
+      "source": "lucan_front_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        213.0,
+        36
+      ],
+      "origin": [
+        2,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "63dd21916ca8b476ac8ddc2457adb0a63c376591ddf1aba6f8a13eee5e0cdea7"
+    },
+    {
+      "view": "front",
+      "drawing": 5,
+      "source": "lucan_front_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        195.0,
+        39
+      ],
+      "origin": [
+        7,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "447a1d95806a6f780fa31b9da3261777f5f5daf6d741dcd4217fb175e40c48ec"
+    },
+    {
+      "view": "front",
+      "drawing": 6,
+      "source": "lucan_front_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        177.0,
+        42
+      ],
+      "origin": [
+        13,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "e77114e156583749630912e519c17bbb1fd27bc4dbf7e289493ab34e8ce47aa4"
+    },
+    {
+      "view": "front",
+      "drawing": 7,
+      "source": "lucan_front_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        165.0,
+        44
+      ],
+      "origin": [
+        16,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "b977adfa3c316fa5889ba4eb0345aa7d6152155bef5a93e7f3c82a0095b22c58"
+    },
+    {
+      "view": "front",
+      "drawing": 8,
+      "source": "lucan_front_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        212.0,
+        30
+      ],
+      "origin": [
+        3,
+        27
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "21768a5860833be51570b5bb5c7f99d8d7074cac7aa96993d10c164a78ad0874"
+    },
+    {
+      "view": "front",
+      "drawing": 9,
+      "source": "lucan_front_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        195.0,
+        22
+      ],
+      "origin": [
+        7,
+        29
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "cfb868914c6df660ca69b5f645e5466a89d22d6f85c5a74aede981cedf7f8476"
+    },
+    {
+      "view": "front",
+      "drawing": 10,
+      "source": "lucan_front_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        175.0,
+        22
+      ],
+      "origin": [
+        13,
+        28
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "8283086f95017e1d58c297b9c35c9507c8e69741abfa81c88e1bb84adb6b0cdb"
+    },
+    {
+      "view": "front",
+      "drawing": 11,
+      "source": "lucan_front_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.29,
+      "source_crown": [
+        165.0,
+        24
+      ],
+      "origin": [
+        16,
+        28
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "5f3c6f3249676344ee71c1f98fbf0f46d214aaf7c2e8e2224a507dce84ac2732"
+    },
+    {
+      "view": "30",
+      "drawing": 0,
+      "source": "lucan_30_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        210.5,
+        49
+      ],
+      "origin": [
+        5,
+        23
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "25dbc1bfe663d04b549cb1de806d3630463f456a8ed442ba4d9fed8a85ee5047"
+    },
+    {
+      "view": "30",
+      "drawing": 1,
+      "source": "lucan_30_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        198.5,
+        54
+      ],
+      "origin": [
+        8,
+        23
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "8b56799d21864aae967fe8038b156718c9aad37a4a06e31d957a93846ecc16b7"
+    },
+    {
+      "view": "30",
+      "drawing": 2,
+      "source": "lucan_30_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        184.5,
+        51
+      ],
+      "origin": [
+        12,
+        23
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "231302984e159eb1adecc43c0b2b0fa6572923241295cc23f15119212cb4a6f2"
+    },
+    {
+      "view": "30",
+      "drawing": 3,
+      "source": "lucan_30_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        170.0,
+        44
+      ],
+      "origin": [
+        16,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "1dbf9ea7001ed769d70efabc3d6fd44637202738c5be3c5076d76f04aab8ae53"
+    },
+    {
+      "view": "30",
+      "drawing": 4,
+      "source": "lucan_30_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        210.5,
+        31
+      ],
+      "origin": [
+        5,
+        26
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "d1e9db7ab68c9bc5a535171fdf40cec35d4c31b14cf5e2164a6f3d32a206083a"
+    },
+    {
+      "view": "30",
+      "drawing": 5,
+      "source": "lucan_30_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        192.5,
+        33
+      ],
+      "origin": [
+        10,
+        27
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "0e22dca7d0f970296ffaed93cac2b8f638f040496b665cf615c7d05a5b5b47e3"
+    },
+    {
+      "view": "30",
+      "drawing": 6,
+      "source": "lucan_30_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        178.0,
+        33
+      ],
+      "origin": [
+        14,
+        28
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "563cdf7e3e5436f5af1091d845841d86f94cc58f5fd6c7677e7eca5bec53a270"
+    },
+    {
+      "view": "30",
+      "drawing": 7,
+      "source": "lucan_30_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        164.5,
+        37
+      ],
+      "origin": [
+        18,
+        28
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "b136bef31b911feb7ca1a65aea4f7503a9f60ef9aac3605a91e99cad44b56abf"
+    },
+    {
+      "view": "30",
+      "drawing": 8,
+      "source": "lucan_30_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        210.0,
+        23
+      ],
+      "origin": [
+        5,
+        31
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "5f25379eaed34978c647ce49f7cbb8e7444b3d3275af3ab0424042276bccb38c"
+    },
+    {
+      "view": "30",
+      "drawing": 9,
+      "source": "lucan_30_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        195.0,
+        19
+      ],
+      "origin": [
+        9,
+        31
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "6d1f47e18e32671b5ff48790ec44c241f9d36b418cbc5df6d3135e81b4c49da3"
+    },
+    {
+      "view": "30",
+      "drawing": 10,
+      "source": "lucan_30_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        175.5,
+        23
+      ],
+      "origin": [
+        15,
+        29
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "428c4037af8884c2325976049682c68bf23e634d521634db12944dadd4b47238"
+    },
+    {
+      "view": "30",
+      "drawing": 11,
+      "source": "lucan_30_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.28,
+      "source_crown": [
+        165.0,
+        22
+      ],
+      "origin": [
+        18,
+        30
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "9536d1a0cd4a01e754efc6c3ddc57c671360353378562071fc6efafd4ec9b206"
+    },
+    {
+      "view": "45",
+      "drawing": 0,
+      "source": "lucan_45_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        204.5,
+        72
+      ],
+      "origin": [
+        13,
+        25
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "65293ce15d075e4cd6d29348010db33e754565b8d3a231449ad857128592d0dd"
+    },
+    {
+      "view": "45",
+      "drawing": 1,
+      "source": "lucan_45_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        196.0,
+        75
+      ],
+      "origin": [
+        15,
+        25
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "066925e2f077502d4abb0dd3d97c5147cbb00f5f1e96798bd2a400e6c477aa57"
+    },
+    {
+      "view": "45",
+      "drawing": 2,
+      "source": "lucan_45_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        180.5,
+        74
+      ],
+      "origin": [
+        19,
+        24
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "274746f55d94fc45f550f4014acce70dba9b20dbb1252ee06a24b62897f66316"
+    },
+    {
+      "view": "45",
+      "drawing": 3,
+      "source": "lucan_45_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        165.5,
+        66
+      ],
+      "origin": [
+        23,
+        26
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "b26ab9dd5cf36c43414143250fe88b7d9296f2824045c16ae3f2eea40889542b"
+    },
+    {
+      "view": "45",
+      "drawing": 4,
+      "source": "lucan_45_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        206.5,
+        47
+      ],
+      "origin": [
+        12,
+        29
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "a4410bf3c0fe0059b4b9dca1e10df803e7112925da0d1c1238ac660e80d68a25"
+    },
+    {
+      "view": "45",
+      "drawing": 5,
+      "source": "lucan_45_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        193.0,
+        51
+      ],
+      "origin": [
+        16,
+        29
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "35e2ffa464d4b8a185bffde0b3c7858207da08784c87cf71348c84b9d9f5ffeb"
+    },
+    {
+      "view": "45",
+      "drawing": 6,
+      "source": "lucan_45_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        179.5,
+        57
+      ],
+      "origin": [
+        19,
+        29
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "82a4da0f15b286594b230ac1e260fe131fbfc1a4aaa98cc86ba158b41ac27e07"
+    },
+    {
+      "view": "45",
+      "drawing": 7,
+      "source": "lucan_45_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        168.5,
+        56
+      ],
+      "origin": [
+        22,
+        30
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "21957cc66239d63ed7232b18a7a72825b5ab84a46c1556a94058b0f039bb71a0"
+    },
+    {
+      "view": "45",
+      "drawing": 8,
+      "source": "lucan_45_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        205.5,
+        45
+      ],
+      "origin": [
+        13,
+        32
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "a951af340a4093a82a1c3c45e4c77322e3604c70f6bb022dd6703cc37e318760"
+    },
+    {
+      "view": "45",
+      "drawing": 9,
+      "source": "lucan_45_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        195.0,
+        46
+      ],
+      "origin": [
+        15,
+        30
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "88cb5873d380a05df46a5a6c6b324d43d0c20c6753fb69d4c430b40cd540be61"
+    },
+    {
+      "view": "45",
+      "drawing": 10,
+      "source": "lucan_45_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        181.0,
+        47
+      ],
+      "origin": [
+        19,
+        29
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "25924c6a4339f9ae657607127c1059d4b98d593972325653df19b1a2af4a8a6f"
+    },
+    {
+      "view": "45",
+      "drawing": 11,
+      "source": "lucan_45_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.25,
+      "source_crown": [
+        166.5,
+        45
+      ],
+      "origin": [
+        22,
+        31
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "62c248ca116c3b61bcc227dfcfcaa9c606993082f4e5042d9013d8fa2eb709dc"
+    },
+    {
+      "view": "60",
+      "drawing": 0,
+      "source": "lucan_60_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        209.5,
+        45
+      ],
+      "origin": [
+        18,
+        45
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "60a63cc2ae6ae121c65d156e11b997fc1cc7cb9ac60c1cad467eb75cb8712fd5"
+    },
+    {
+      "view": "60",
+      "drawing": 1,
+      "source": "lucan_60_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        197.5,
+        49
+      ],
+      "origin": [
+        21,
+        45
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "26d8eea005ce05ab95728b5b2c85108b917a5c9804cba0c149de5a99d6903c17"
+    },
+    {
+      "view": "60",
+      "drawing": 2,
+      "source": "lucan_60_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        172.5,
+        52
+      ],
+      "origin": [
+        26,
+        44
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "0fcd5bb5a023eefd0ea7e1a9d808b02aa0d8f7b1b885793f5e4ac27a4088efcf"
+    },
+    {
+      "view": "60",
+      "drawing": 3,
+      "source": "lucan_60_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        165.5,
+        44
+      ],
+      "origin": [
+        28,
+        44
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "cf14ccb26512b2d8d51cd83332fa4c416aa0899ce8a9234b18c7136eecc9f581"
+    },
+    {
+      "view": "60",
+      "drawing": 4,
+      "source": "lucan_60_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        208.0,
+        42
+      ],
+      "origin": [
+        18,
+        44
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "4e16ec1f647da0516a03c0100236f5b235a1f61cd2e08669f1174443d073cde3"
+    },
+    {
+      "view": "60",
+      "drawing": 5,
+      "source": "lucan_60_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        201.5,
+        41
+      ],
+      "origin": [
+        20,
+        45
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "07aa8282a5764cbc52a7cfce99743b8aa75a8fc2179521ddc06128826a3dbc6d"
+    },
+    {
+      "view": "60",
+      "drawing": 6,
+      "source": "lucan_60_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        185.5,
+        48
+      ],
+      "origin": [
+        23,
+        44
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "305341a41a54fbbe97c451ae0599081d210529ab3abe917af460023c51d1db98"
+    },
+    {
+      "view": "60",
+      "drawing": 7,
+      "source": "lucan_60_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        183.5,
+        47
+      ],
+      "origin": [
+        24,
+        46
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "e52f1d8883f06a45064ef20de49d018f860001c5fbf5bc81f176f9b5eb17c406"
+    },
+    {
+      "view": "60",
+      "drawing": 8,
+      "source": "lucan_60_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        214.5,
+        44
+      ],
+      "origin": [
+        17,
+        45
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "083236d1532dee593e8f871673629a74c17f917179a2c7b888ba38a8ad54d1ad"
+    },
+    {
+      "view": "60",
+      "drawing": 9,
+      "source": "lucan_60_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        209.5,
+        40
+      ],
+      "origin": [
+        18,
+        45
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "3ce09637d7244d5cc515965d40d4cac4792f86ce46fddeb30b9f83bd61d0a0e7"
+    },
+    {
+      "view": "60",
+      "drawing": 10,
+      "source": "lucan_60_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        189.5,
+        48
+      ],
+      "origin": [
+        22,
+        42
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "ed101318ae8e2105e9158ecd60069dfaee4695279c48771a30e6fb357a68eebe"
+    },
+    {
+      "view": "60",
+      "drawing": 11,
+      "source": "lucan_60_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.22,
+      "source_crown": [
+        190.5,
+        48
+      ],
+      "origin": [
+        22,
+        43
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "e290ce63fc8a51b680aa64f15b04087985354b72e71880e25549ecc31e681599"
+    },
+    {
+      "view": "80",
+      "drawing": 0,
+      "source": "lucan_80_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        222.0,
+        49
+      ],
+      "origin": [
+        20,
+        55
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "019ce3640321bdb26bd9d861af9627ccf7cfeab31a72b45672cd378df53a681c"
+    },
+    {
+      "view": "80",
+      "drawing": 1,
+      "source": "lucan_80_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        213.0,
+        60
+      ],
+      "origin": [
+        21,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "0ece55ba4490ce7b5484f796d972176fc578fa36c5bac0a53e3934f1541b1e9e"
+    },
+    {
+      "view": "80",
+      "drawing": 2,
+      "source": "lucan_80_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        194.0,
+        51
+      ],
+      "origin": [
+        25,
+        55
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "1d5646893b48c78c8b084996fc4588bec4f8a03df85c8afa6230d08c9729bfaa"
+    },
+    {
+      "view": "80",
+      "drawing": 3,
+      "source": "lucan_80_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        185.0,
+        49
+      ],
+      "origin": [
+        27,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "3f4e3fd7b946f3d185b000e3b30e975cff6e1ed849dcd7ee6886fc27baefcea0"
+    },
+    {
+      "view": "80",
+      "drawing": 4,
+      "source": "lucan_80_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        208.5,
+        41
+      ],
+      "origin": [
+        22,
+        55
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "94524b9b0096a06d4f73af50a1cb898e696dc3dea7eae4d9b06322951ca601e7"
+    },
+    {
+      "view": "80",
+      "drawing": 5,
+      "source": "lucan_80_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        203.5,
+        47
+      ],
+      "origin": [
+        23,
+        55
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "d2be8b9d15fed8cc66f24f53d85e828377e09069094260eec998de549f18f43d"
+    },
+    {
+      "view": "80",
+      "drawing": 6,
+      "source": "lucan_80_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        187.5,
+        53
+      ],
+      "origin": [
+        26,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "c0de1ad04d68fa21aa75158bc3b457ec2d8fc96e7ba2f7ade2d33e1647885dec"
+    },
+    {
+      "view": "80",
+      "drawing": 7,
+      "source": "lucan_80_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        180.0,
+        63
+      ],
+      "origin": [
+        28,
+        53
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "eb2bafdd4399c43ce790dbbbf9280f6a241a26c2b948260dca18a7e280e30adc"
+    },
+    {
+      "view": "80",
+      "drawing": 8,
+      "source": "lucan_80_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        210.5,
+        54
+      ],
+      "origin": [
+        22,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "5d4cf5c05eaf62b36e79cb63a04166ce995498308c04d087fe48e223dd16db78"
+    },
+    {
+      "view": "80",
+      "drawing": 9,
+      "source": "lucan_80_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        211.0,
+        41
+      ],
+      "origin": [
+        22,
+        56
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "2521095c30f69cb0c59d306e0d5b8fd9816abb71ac1d7ffb099890e4cbdc5785"
+    },
+    {
+      "view": "80",
+      "drawing": 10,
+      "source": "lucan_80_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        189.5,
+        52
+      ],
+      "origin": [
+        26,
+        53
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "c45c865248cfc38b217c9d94a42bff235e559064436deff4a50e1d62b14076ed"
+    },
+    {
+      "view": "80",
+      "drawing": 11,
+      "source": "lucan_80_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        191.0,
+        58
+      ],
+      "origin": [
+        26,
+        52
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "0b38f0141d496dd8905b71a83426842ac15a36d91db90e68e15c265420b34cc7"
+    },
+    {
+      "view": "top",
+      "drawing": 0,
+      "source": "lucan_top_master.png",
+      "cell": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        224.5,
+        57
+      ],
+      "origin": [
+        19,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "08aa8dbe7e71980be22d650e9196b50b8fe8ca6681d7b03a3b89a4b8aa847e51"
+    },
+    {
+      "view": "top",
+      "drawing": 1,
+      "source": "lucan_top_master.png",
+      "cell": [
+        362,
+        0,
+        724,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        211.0,
+        72
+      ],
+      "origin": [
+        22,
+        52
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "dd6c3105d4cf2c9112820048658cbb697f4db73173843ec8eb0d339af8cdeb66"
+    },
+    {
+      "view": "top",
+      "drawing": 2,
+      "source": "lucan_top_master.png",
+      "cell": [
+        724,
+        0,
+        1086,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        192.5,
+        57
+      ],
+      "origin": [
+        26,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "0ee17bf2845e385d36ebe3300b00b0089ac861587ca159efae26bf4518daf5cd"
+    },
+    {
+      "view": "top",
+      "drawing": 3,
+      "source": "lucan_top_master.png",
+      "cell": [
+        1086,
+        0,
+        1448,
+        362
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        191.0,
+        53
+      ],
+      "origin": [
+        26,
+        53
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "63d8af81fb449879eaae97a71e4c9c6bcbf17ef0d26518c6e88be72a88096660"
+    },
+    {
+      "view": "top",
+      "drawing": 4,
+      "source": "lucan_top_master.png",
+      "cell": [
+        0,
+        362,
+        362,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        214.5,
+        42
+      ],
+      "origin": [
+        21,
+        55
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "f068e1e3bd89ced212f53a67c183b13a74e88dbf05f275225ac75a9ed8d38d29"
+    },
+    {
+      "view": "top",
+      "drawing": 5,
+      "source": "lucan_top_master.png",
+      "cell": [
+        362,
+        362,
+        724,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        201.5,
+        49
+      ],
+      "origin": [
+        24,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "bb771752468ddd659e5cf1c3cc7f94ee12b04f5af6524622766d2ced34deea52"
+    },
+    {
+      "view": "top",
+      "drawing": 6,
+      "source": "lucan_top_master.png",
+      "cell": [
+        724,
+        362,
+        1086,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        186.0,
+        57
+      ],
+      "origin": [
+        27,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "3363326fffaeae0483abeb44e13512862e662b85df6322a39cd3243d68f00ead"
+    },
+    {
+      "view": "top",
+      "drawing": 7,
+      "source": "lucan_top_master.png",
+      "cell": [
+        1086,
+        362,
+        1448,
+        724
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        179.5,
+        69
+      ],
+      "origin": [
+        28,
+        52
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "f8204d8022bfb63f2011d472bd6f99c3ca4f05aed8ff176ed06316e651a6f060"
+    },
+    {
+      "view": "top",
+      "drawing": 8,
+      "source": "lucan_top_master.png",
+      "cell": [
+        0,
+        724,
+        362,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        225.5,
+        54
+      ],
+      "origin": [
+        19,
+        54
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "3099f3f1b170e9f61c4fb2b4434349fa585fd3c7bfa5c6d9ae1de989102eabb5"
+    },
+    {
+      "view": "top",
+      "drawing": 9,
+      "source": "lucan_top_master.png",
+      "cell": [
+        362,
+        724,
+        724,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        210.0,
+        40
+      ],
+      "origin": [
+        22,
+        56
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "61ee1872a55d3c842c3ee23f2ef64099df3d6e7f8f5c31fa2f73b730a6da2f15"
+    },
+    {
+      "view": "top",
+      "drawing": 10,
+      "source": "lucan_top_master.png",
+      "cell": [
+        724,
+        724,
+        1086,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        197.5,
+        51
+      ],
+      "origin": [
+        24,
+        53
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "6c1c7181d1a177309a32c61ca2f70710a79ad21d6bda4d47c3a7b5bf5d6492ed"
+    },
+    {
+      "view": "top",
+      "drawing": 11,
+      "source": "lucan_top_master.png",
+      "cell": [
+        1086,
+        724,
+        1448,
+        1086
+      ],
+      "uniform_scale": 0.2,
+      "source_crown": [
+        186.5,
+        61
+      ],
+      "origin": [
+        27,
+        52
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "sha256": "5512c465ff23d3360bb04b15dfb904c7dd7efdbe7d6206e0e91fc237ab576e98"
+    },
+    {
+      "view": "front",
+      "guard": "left_back",
+      "source": "frozen_front_master.png",
+      "cell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "uniform_scale": 0.19,
+      "origin": [
+        16,
+        31
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "e87f0f0f3a1ffffa11e1640e955dcb0072668d7ff4e79af667cdd3c9887da1d9"
+    },
+    {
+      "view": "front",
+      "guard": "left_front",
+      "source": "frozen_front_master.png",
+      "cell": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "uniform_scale": 0.19,
+      "origin": [
+        22,
+        29
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "9f360709a6b7959fe58aec087c310375f10922669d0a4aa834c442051e89d31b"
+    },
+    {
+      "view": "front",
+      "guard": "right_mid",
+      "source": "frozen_front_master.png",
+      "cell": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "uniform_scale": 0.19,
+      "origin": [
+        20,
+        32
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "ac83eaf5fa94cb7a833349a9f7ccc581dc51ddc6a8c17bc03eb44d79fffa0045"
+    },
+    {
+      "view": "front",
+      "guard": "right_back",
+      "source": "frozen_front_master.png",
+      "cell": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "uniform_scale": 0.19,
+      "origin": [
+        26,
+        36
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "236370ddbccfe847e3eaf203adcc83a89e98738178c1b58e939f0d87fa8c3c93"
+    },
+    {
+      "view": "high",
+      "guard": "left_back",
+      "source": "frozen_high_master.png",
+      "cell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "uniform_scale": 0.15,
+      "origin": [
+        28,
+        57
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "f617f5d7e2b3809b02cb43c98b1818e3fe0cdc1c87dea32254564ffd0857c91b"
+    },
+    {
+      "view": "high",
+      "guard": "left_front",
+      "source": "frozen_high_master.png",
+      "cell": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "uniform_scale": 0.15,
+      "origin": [
+        37,
+        55
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "fd222a499f2cecda39c9f57afd63dded1a7e848cc379c52bd42a5e263c9acbd3"
+    },
+    {
+      "view": "high",
+      "guard": "right_mid",
+      "source": "frozen_high_master.png",
+      "cell": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "uniform_scale": 0.15,
+      "origin": [
+        31,
+        55
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "84e515bce326be7dae904260db79701a2948c16f4e8c2416f559190238559f2a"
+    },
+    {
+      "view": "high",
+      "guard": "right_back",
+      "source": "frozen_high_master.png",
+      "cell": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "uniform_scale": 0.15,
+      "origin": [
+        38,
+        56
+      ],
+      "canvas": [
+        160,
+        160
+      ],
+      "anchor": [
+        80,
+        144
+      ],
+      "sha256": "5922ce49a9ce49e7b9fdaed75838ed0ff701964461258ae85f93b0ced8b34d44"
+    }
+  ]
+}

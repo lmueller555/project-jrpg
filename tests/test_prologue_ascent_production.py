@@ -90,8 +90,10 @@ class AscentProductionTests(unittest.TestCase):
 
     def test_shipped_party_exports_have_transparent_figure_silhouettes(self):
         root = Path(__file__).resolve().parents[1]
+        scene_path = root/'assets/story/fire_veinhold_opening/shot08/scene.json'
+        scene = json.loads(scene_path.read_text())
         for actor in ('lucan','iselin','crown_soldier'):
-            profile = root/f'assets/story/fire_veinhold_opening/shot08/characters/{actor}/actorperformance.json'
+            profile = scene_path.parent/scene['party_performances'][actor]
             data = json.loads(profile.read_text())
             files = {row.get('file',row.get('source')) for row in
                      data['transition_frames']+data['overhead_cycle']['frames']}
