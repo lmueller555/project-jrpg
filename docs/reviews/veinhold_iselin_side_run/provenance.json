@@ -1,5 +1,5 @@
 {
-  "status": "user-approved side run and character visual direction; live integration pending",
+  "status": "user-approved side run; adopted by live shot06",
   "profile_generation": "exec-f73d6764-11c5-4fb4-9a09-6a0ad241fb8a",
   "banks": {
     "keyposes": {
@@ -95,7 +95,7 @@
     "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/profile_master.png": "355e395bc8812107471838efdc1361823d592fd5195ed6f8c209aaab8c1183b5",
     "assets/source/cinematics/fire_veinhold/iselin_pixel_side_run/profile_prompt.txt": "3eae94c34e1a5abaad4f5234f1941b57d37b055ae9b623980520d77499d58785",
     "docs/reviews/veinhold_cast_models/exports/iselin_model.png": "e63a54473b39404ae98552bd51a81d2d2b395fe048072c0f38d3feccbcfa2126",
-    "assets/story/fire_veinhold_opening/shot06/scene.json": "ef4ce72f9671ce8b3135309478b8f55c3ea89642412f483b11faf563cc2c46b1",
+    "assets/story/fire_veinhold_opening/shot06/scene.json": "a0e03370ddf63111bcade450a9b81ded5af03cc74bcd6adf468b5ba6dbd85066",
     "assets/story/fire_veinhold_opening/shot06/characters/lucan_pixel/animation.json": "75be47232ae15f021019483e60a94c0f17cbdc92b3f54b78df7df6031e3001ac"
   },
   "registrations": [
@@ -520,9 +520,10 @@
       "sha256": "92577b09b66c98d804ff4ec7338905b82731ea0f9ed3e124903ec20a622e35ad"
     }
   ],
-  "exporter_sha256": "ccec6cf943140d86fd9ac7f1d001914a4f59024404d506af0b8e1f27d7c55ed0",
+  "exporter_sha256": "c9a67103d7d934e3266e069e2bbbd3345063a8a1cf6aa83fa2e7027fa696d745",
   "construction": "Complete ImageGen-authored drawings. Recorded cell extraction, bank-wide uniform nearest sampling and whole-figure translation only. No limb transforms, part cutouts, frame blending or occupied-height fitting.",
   "selection": "Original key3/key9, passing8 and early wrong-phase arms are superseded by complete redraws. Poses3/8 naturally occlude the far hand behind the torso; both far-arm extremes remain visible elsewhere. Rejected three-hand intermediate retained in sources and never exported. Early source1/2 labels corrected to actual stance order.",
   "rejected_foot_revisions": "The extra stance-foot candidates overextended the leg or hid the recovering boot, and are not selected. Active pose8 remains the complete two-leg stance drawing from occluded_far_hands.",
-  "candidate_scene": "Production side-shot renderer/camera/environment/formation with Iselin candidate reference only; not live Gallery adoption."
+  "production_scene": "shot06/scene.json; original formation, camera calibration and phase retained.",
+  "review_scene": "Approved source-review copy; live Gallery uses the identical production bank."
 }
