@@ -1,7 +1,7 @@
-"""Export complete Crown soldier drawings into a review-only runtime-format bank.
+"""Export the reviewed Crown soldier run for production and source review.
 
 ImageGen owns all artwork. This recipe only extracts cells, nearest-samples at
-recorded bank density and translates whole drawings. It never writes live art.
+recorded bank density and translates whole drawings; approved pixels are retained.
 """
 from __future__ import annotations
 import argparse
@@ -15,7 +15,8 @@ from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/'assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run'
 OUT=ROOT/'docs/reviews/veinhold_crown_soldier_side_run'
-ACTOR=OUT/'actor'
+REVIEW_ACTOR=OUT/'actor'
+ACTOR=ROOT/'assets/story/fire_veinhold_opening/shot06/characters/crown_soldier_pixel'
 BANKS={
  'profile':{'grid':[1,1],'scale':78/852,'generation':'exec-16f4f1b1-1104-48e5-8af4-2a484d5a72c3'},
  'keyposes':{'grid':[2,2],'scale':.16,'generation':'exec-2b706229-a7cc-4ab1-ba3b-df6bef77c049'},
@@ -81,7 +82,7 @@ def products():
  outputs={};frames=[];registrations=[]
  for i,(bank,cell,phase,hip,wrist) in enumerate(POSES):
   frame,reg=extract(masters[bank],BANKS[bank],cell,flight_crown=FLIGHT_CROWNS.get(i))
-  payload=png(frame);outputs[ACTOR/f'pose_{i:02d}.png']=payload;frames.append(frame)
+  payload=png(frame);outputs[REVIEW_ACTOR/f'pose_{i:02d}.png']=payload;frames.append(frame)
   scale=reg['scale'];ox,oy=reg['origin']
   reg.update({'frame':i,'phase':phase,'source':bank+'_master.png','source_hip':hip,'source_near_wrist':wrist,
    'hip_exported':[hip[0]*scale+ox,hip[1]*scale+oy],
@@ -96,34 +97,43 @@ def products():
   'loop':True,'sampling':'nearest','drawing_scale':343/80,'art_pixels_per_metre':80/1.8,
   'contacts':[{'frame':0,'foot':'near'},{'frame':12,'foot':'far'}],
   'frames':[{'file':f'pose_{i//2:02d}.png','duration_ms':800/24} for i in range(24)]}
- outputs[ACTOR/'animation.json']=encoded(animation)
+ outputs[REVIEW_ACTOR/'animation.json']=encoded(animation)
  live=ROOT/'assets/story/fire_veinhold_opening/shot06/scene.json';scene=json.loads(live.read_text())
  for row in scene['actors']:
-  path=ACTOR/'animation.json' if row['id']=='crown_soldier' else live.parent/row['animation']
+  path=REVIEW_ACTOR/'animation.json' if row['id']=='crown_soldier' else live.parent/row['animation']
   row['animation']=os.path.relpath(path,OUT)
  for layer in scene['layers']:layer['file']=os.path.relpath(live.parent/layer['file'],OUT)
  outputs[OUT/'bridge_scene.json']=encoded(scene)
  source_paths=sorted(p for p in SOURCE.iterdir() if p.suffix in ('.png','.txt','.json'))
- provenance={'status':'Review candidate; merge is not visual approval or live adoption','banks':BANKS,
+ provenance={'status':'Reviewed side run adopted by live shot06; source previews retained as history','banks':BANKS,
   'construction':'ImageGen-authored complete drawings. Technical cell extraction, bank-wide uniform nearest sampling and whole-image translation only. No limb transforms, in-between blending or occupied-height fitting.',
   'registrations':registrations,'source_sha256':{str(p.relative_to(ROOT)):digest(p.read_bytes()) for p in source_paths},
   'protected_reference_sha256':PROTECTED,'live_scene_sha256':digest(live.read_bytes()),
   'exporter_sha256':digest(Path(__file__).read_bytes()),
   'selection':'Key contacts0/6 retained; early arm extremes in source2/3/7/9 superseded by complete redraws. Revised phase2 comes from arm_progression_v2 cell0;7 has its own complete compression drawing. Flight_midpoints cells0/1 supply neutral arm passes3/9. Other arm_progression_v2 cells1/2/3 are rejected; original sources retained.',
   'occlusion':'Shield remains on far left arm. Broad exposed shield at forward contacts becomes a side/rear rim during its backward/passing sweep; obscured wrist is annotated rather than invented.',
-  'limits':['Artwork requires user review. Live Gallery remains unchanged.','Candidate bridge clip uses inherited production travel calibration; strict world-space foot locking is not claimed.','No frontal/elevated soldier conversion or ordinary gameplay changes.']}
+  'limits':['Live Gallery uses the identical reviewed drawings; original candidate clips remain historical evidence.','Candidate bridge clip uses inherited production travel calibration; strict world-space foot locking is not claimed.','No frontal/elevated soldier conversion or ordinary gameplay changes.']}
  outputs[OUT/'provenance.json']=encoded(provenance)
  return outputs,frames,registrations
 
 
+def production_products():
+ review,_,_=products()
+ outputs={ACTOR/path.name:payload for path,payload in review.items() if path.parent==REVIEW_ACTOR}
+ provenance=json.loads(review[OUT/'provenance.json'])
+ provenance['production_scene']='shot06/scene.json; camera, formation, phase and contacts retained'
+ outputs[ACTOR/'provenance.json']=encoded(provenance)
+ return outputs
+
+
 def main():
- parser=argparse.ArgumentParser(__doc__);parser.add_argument('--check',action='store_true');args=parser.parse_args()
- outputs,_,_=products()
+ parser=argparse.ArgumentParser(__doc__);parser.add_argument('--check',action='store_true');parser.add_argument('--review',action='store_true',help='Verify/write the historical source-review copy instead of production assets');args=parser.parse_args()
+ outputs=products()[0] if args.review else production_products()
  for path,payload in outputs.items():
   if args.check:
-   if not path.is_file() or path.read_bytes()!=payload:raise ValueError('Stale soldier candidate export: '+str(path.relative_to(ROOT)))
+   if not path.is_file() or path.read_bytes()!=payload:raise ValueError('Stale soldier export: '+str(path.relative_to(ROOT)))
   else:path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(payload)
- print(f'{len(outputs)} soldier review products reproduce;12 complete drawings /800ms.')
+ print(f'{len(outputs)} soldier products reproduce;12 complete drawings /800ms.')
 
 
 if __name__=='__main__':main()

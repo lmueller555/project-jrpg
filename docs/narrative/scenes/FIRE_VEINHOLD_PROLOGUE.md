@@ -258,9 +258,12 @@ Each runner uses complete authored drawings with both near and far legs resolved
 in the source pose. Contact, compression, push-off, flight and recovery must
 progress through the cycle with a coherent loop seam. Foot contact metadata
 drives the corresponding metal footfalls. Each side-view production cycle has
-24 sampling rows over 800 ms. The Crown soldier retains24 complete poses,
-holding each for two60Hz ticks. Lucan and Iselin each use12 Ice Reaper-style
-128×128 drawings, each held four60Hz display ticks. Iselin uses the approved
+24 sampling rows over 800 ms. All three runners now use12 Ice Reaper-style
+128×128 drawings each, held four60Hz display ticks per drawing. The Crown
+soldier retains his open steel helmet, silver armor, blue-grey tunic, right-hand
+sword and far left-arm round shield. His canonical exporter is
+`tools/export_prologue_crown_soldier_side_run.py`, writing the production
+`shot06/characters/crown_soldier_pixel/` bank. Iselin uses the approved
 blue/silver model with her right-shoulder mantle and left-front braid.
 `tools/export_prologue_iselin_side_run.py` owns her reproducible whole-drawing
 export to `shot06/characters/iselin_pixel/`; the review utility delegates to it.
