@@ -97,6 +97,15 @@ scenery through the production source compositor. It writes no live assets or
 bakes. The exact terminal pose is recorded for later coordinated ascent-entry
 adoption.
 
+`tools/export_prologue_crown_soldier_front_run.py --check` verifies sixteen
+review-only Crown soldier frontal products, reusing the unchanged whole-image
+extraction helper from the Iselin exporter.
+`python docs/reviews/veinhold_crown_soldier_front_run/build_preview.py --camera`
+creates soldier loops and combined camera previews with Iselin's frontal
+candidate and production Lucan. It renders fresh raw scenery, preserves camera,
+formation and phase, and records the soldier's terminal drawing 04 for later
+ascent-entry work. It writes no live assets or shipped bakes.
+
 First export complete frontal drawings with `tools/export_prologue_faces.py`
 (`--actor` selects one, `--check` verifies). Current source profiles are
 `face_reveal/<actor>/source_art_48.json`; the old 24-pose profiles and their

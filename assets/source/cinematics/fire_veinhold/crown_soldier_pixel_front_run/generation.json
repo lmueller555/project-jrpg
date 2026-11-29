@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "status": "Frontal soldier candidate; no live activation",
+  "authoring": "Complete ImageGen-authored figures. Exact prompts and PNG masters retained; generation IDs/selected cells/densities are in the exporter. Reference enlargements/crops are mechanical layout only.",
+  "generations": [
+    {
+      "master": "profile_master.png",
+      "master_sha256": "712cfb7062514077a2973a4dd18f0c54b3b7aea98ba42150c76763fc5e56260c",
+      "prompt": "profile_prompt.txt",
+      "prompt_sha256": "6123722524d4b7853c88407a5897de05c885f52aac4941214a8b549de7d10e0b",
+      "reference_sha256": {
+        "approved_model_reference.png": "3a598db949f230a638421b7f2ba48d0c8a04920e3f5f66f0a3250103aa901fab",
+        "side_run_reference.png": "f8f31fb725872e4237a9c7b5ab0f1d1a45473cc185e901097c1d70c09cdf7581",
+        "lucan_front_reference.png": "ac2b5341c3d1cd6491b4f8e29a9e85f3b32407544686d8af34fe7396bf4ca99f"
+      }
+    },
+    {
+      "master": "keyposes_master.png",
+      "master_sha256": "b2877805c40f74102ab0b5e6c2307dfc41ec6da018cfa27442607bcdb95842d8",
+      "prompt": "keyposes_prompt.txt",
+      "prompt_sha256": "198cdf5ae0c7badcda2bf3c9510183286dc043abda3ec354dfbab1efacc96262",
+      "reference_sha256": {
+        "profile_master.png": "712cfb7062514077a2973a4dd18f0c54b3b7aea98ba42150c76763fc5e56260c",
+        "lucan_front_reference.png": "ac2b5341c3d1cd6491b4f8e29a9e85f3b32407544686d8af34fe7396bf4ca99f"
+      }
+    },
+    {
+      "master": "between_a_master.png",
+      "master_sha256": "f2a8a506e5f4aae6cf3f46b2170521243ed8372dd56a16b57a54fd646f0b7b40",
+      "prompt": "between_a_prompt.txt",
+      "prompt_sha256": "c66b571e3a0ca3eac6243a81c89587b5231718d28cc6bdb89021693d5a764962",
+      "reference_sha256": {
+        "keyposes_master.png": "b2877805c40f74102ab0b5e6c2307dfc41ec6da018cfa27442607bcdb95842d8",
+        "profile_master.png": "712cfb7062514077a2973a4dd18f0c54b3b7aea98ba42150c76763fc5e56260c"
+      }
+    },
+    {
+      "master": "between_b_master.png",
+      "master_sha256": "2e9d84cd1421fbdd573d4f99dc855d66f90f23d3a1c8e1eff89f0e1e0c8393b4",
+      "prompt": "between_b_prompt.txt",
+      "prompt_sha256": "756a541542cfff0c620eb64a7624c94cc73806d1a2e2a518eef4c94345a4335a",
+      "reference_sha256": {
+        "keyposes_master.png": "b2877805c40f74102ab0b5e6c2307dfc41ec6da018cfa27442607bcdb95842d8",
+        "profile_master.png": "712cfb7062514077a2973a4dd18f0c54b3b7aea98ba42150c76763fc5e56260c"
+      }
+    },
+    {
+      "master": "arm_correction_master.png",
+      "master_sha256": "7f52a8fb7bb18a1aa1064017156a88cfba4cd864e794a3c986bec57d1226fae7",
+      "prompt": "arm_correction_prompt.txt",
+      "prompt_sha256": "f75c7360acd6464895d1819c58098404fe33aed9b03ff29d615a2b6f6a11945b",
+      "reference_sha256": {
+        "arm_reference_04.png": "a1cdf266b6719e1097c3c9fc1351be98c99b52b77a712efcd322ee3d17be2001",
+        "arm_reference_10.png": "54fbb1a86a98336c02beaa9614308cb77f8636186fb2af20b1dffe56618b38c1",
+        "arm_reference_11.png": "61cb20ed48c791bf78cdc7a3d802048e97d4e37408952affd6544258428c71a2"
+      }
+    },
+    {
+      "master": "left_compression_master.png",
+      "master_sha256": "f658d8deb1311b177775d462636f915f83fcf890e92880cac66806cdc4c9be00",
+      "prompt": "left_compression_prompt.txt",
+      "prompt_sha256": "4aa3e259d66696eacce94efe9a5b12b47adf1352dfa6fce4b26e5cf7f655fefb",
+      "reference_sha256": {
+        "compression_reference.png": "e1983cca9dc9131be1ff32e7808e9ba2ca4c4a04c1357e87993a02b47215945d",
+        "key_reference_2.png": "a1f37b069d2214096e22d103a6f9b6d6bc2909e762dde19d8b025880f5ad7b77"
+      }
+    }
+  ]
+}
