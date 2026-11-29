@@ -42,3 +42,10 @@ reference SHA-256 is unchanged. Native exports and the enlarged board were
 visually inspected for costume sides, complete limbs, equipment ownership,
 outline readability and face/hair separation. No gameplay behavior changed,
 so no gameplay test suite was run for this art-only review.
+
+Torso correction: Iselin now turns her shoulders, chest fastenings, waist and
+belt toward her anatomical right (screen left), matching her existing face,
+pelvis and feet. The edited complete source and exact prompt are retained
+separately. The Crown soldier continues to export from the original master;
+his PNG and the Lucan reference remain byte-identical. This revision awaits
+user review and has not been merged.
