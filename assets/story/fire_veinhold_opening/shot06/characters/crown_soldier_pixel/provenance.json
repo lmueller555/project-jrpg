@@ -1,0 +1,599 @@
+{
+  "status": "Reviewed side run adopted by live shot06; source previews retained as history",
+  "banks": {
+    "profile": {
+      "grid": [
+        1,
+        1
+      ],
+      "scale": 0.09154929577464789,
+      "generation": "exec-16f4f1b1-1104-48e5-8af4-2a484d5a72c3"
+    },
+    "keyposes": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.16,
+      "generation": "exec-2b706229-a7cc-4ab1-ba3b-df6bef77c049"
+    },
+    "between_a": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.154,
+      "generation": "exec-512e099e-046f-432f-8558-30916b186637"
+    },
+    "between_b": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.154,
+      "generation": "exec-8f2694b2-f7cb-4557-bb32-a0df04a064f7"
+    },
+    "flight_midpoints": {
+      "grid": [
+        2,
+        1
+      ],
+      "scale": 0.095,
+      "generation": "exec-5c7eedbd-c852-4659-8ce2-a4a462f6cf23"
+    },
+    "arm_progression_v2": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.14,
+      "generation": "exec-1716eb6b-fd10-4bf9-868c-75819427a996"
+    },
+    "left_compression": {
+      "grid": [
+        1,
+        1
+      ],
+      "scale": 0.08,
+      "generation": "exec-bdb7a4e8-9663-41f6-8b7f-bf0faeb67ad2"
+    }
+  },
+  "construction": "ImageGen-authored complete drawings. Technical cell extraction, bank-wide uniform nearest sampling and whole-image translation only. No limb transforms, in-between blending or occupied-height fitting.",
+  "registrations": [
+    {
+      "cell": [
+        0,
+        0,
+        656,
+        600
+      ],
+      "scale": 0.16,
+      "origin": [
+        1,
+        31
+      ],
+      "opaque_bounds": [
+        19,
+        46,
+        82,
+        116
+      ],
+      "source_head_center_x": 417.0,
+      "frame": 0,
+      "phase": "right contact",
+      "source": "keyposes_master.png",
+      "source_hip": [
+        345,
+        321
+      ],
+      "source_near_wrist": [
+        220,
+        290
+      ],
+      "hip_exported": [
+        56.2,
+        82.36
+      ],
+      "near_wrist_exported": [
+        36.2,
+        77.4
+      ],
+      "registration": "Reviewed supporting boot sole on116",
+      "sha256": "c4dfe4bf7930dfe6922287d2dcc128a6b713b863f947b58afed94503c316e30b"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        656,
+        600
+      ],
+      "scale": 0.154,
+      "origin": [
+        4,
+        33
+      ],
+      "opaque_bounds": [
+        29,
+        47,
+        79,
+        116
+      ],
+      "source_head_center_x": 414.0,
+      "frame": 1,
+      "phase": "right compression",
+      "source": "between_a_master.png",
+      "source_hip": [
+        345,
+        323
+      ],
+      "source_near_wrist": [
+        245,
+        318
+      ],
+      "hip_exported": [
+        57.13,
+        82.74199999999999
+      ],
+      "near_wrist_exported": [
+        41.73,
+        81.97200000000001
+      ],
+      "registration": "Reviewed supporting boot sole on116",
+      "sha256": "b12a314a627e3df57490a578e8640e533f3ad4a313811ba8d46b019b6af643c9"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        656,
+        600
+      ],
+      "scale": 0.14,
+      "origin": [
+        10,
+        37
+      ],
+      "opaque_bounds": [
+        37,
+        42,
+        83,
+        116
+      ],
+      "source_head_center_x": 412.0,
+      "frame": 2,
+      "phase": "right stance passing",
+      "source": "arm_progression_v2_master.png",
+      "source_hip": [
+        390,
+        300
+      ],
+      "source_near_wrist": [
+        373,
+        300
+      ],
+      "hip_exported": [
+        64.60000000000001,
+        79.0
+      ],
+      "near_wrist_exported": [
+        62.220000000000006,
+        79.0
+      ],
+      "registration": "Reviewed supporting boot sole on116",
+      "sha256": "fe01923dedadded61fc2022b3a047f676b86ffc2bad0249405d41d5548b99706"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "scale": 0.095,
+      "origin": [
+        11,
+        35
+      ],
+      "opaque_bounds": [
+        24,
+        42,
+        79,
+        112
+      ],
+      "source_head_center_x": 602.0,
+      "frame": 3,
+      "phase": "right toe-off / flight",
+      "source": "flight_midpoints_master.png",
+      "source_hip": [
+        542,
+        443
+      ],
+      "source_near_wrist": [
+        470,
+        480
+      ],
+      "hip_exported": [
+        62.49,
+        77.08500000000001
+      ],
+      "near_wrist_exported": [
+        55.65,
+        80.6
+      ],
+      "registration": "Helmet crown curve; airborne feet not floor-clamped",
+      "sha256": "3f3cfc7bf6b29a57b644782d3028b81fe8ab67f5dbe6c0acbe0e412129fdabdd"
+    },
+    {
+      "cell": [
+        0,
+        600,
+        656,
+        1199
+      ],
+      "scale": 0.154,
+      "origin": [
+        5,
+        34
+      ],
+      "opaque_bounds": [
+        36,
+        43,
+        90,
+        108
+      ],
+      "source_head_center_x": 411.5,
+      "frame": 4,
+      "phase": "left extension",
+      "source": "between_a_master.png",
+      "source_hip": [
+        345,
+        285
+      ],
+      "source_near_wrist": [
+        405,
+        286
+      ],
+      "hip_exported": [
+        58.13,
+        77.89
+      ],
+      "near_wrist_exported": [
+        67.37,
+        78.044
+      ],
+      "registration": "Helmet crown curve; airborne feet not floor-clamped",
+      "sha256": "bf65e88e42860442a6091f12943084ee8e8e48042476999fc5dddaa22a18a4e0"
+    },
+    {
+      "cell": [
+        656,
+        600,
+        1312,
+        1199
+      ],
+      "scale": 0.154,
+      "origin": [
+        10,
+        36
+      ],
+      "opaque_bounds": [
+        32,
+        45,
+        88,
+        112
+      ],
+      "source_head_center_x": 374.5,
+      "frame": 5,
+      "phase": "left landing approach",
+      "source": "between_a_master.png",
+      "source_hip": [
+        345,
+        285
+      ],
+      "source_near_wrist": [
+        399,
+        286
+      ],
+      "hip_exported": [
+        63.13,
+        79.89
+      ],
+      "near_wrist_exported": [
+        71.446,
+        80.044
+      ],
+      "registration": "Helmet crown curve; airborne feet not floor-clamped",
+      "sha256": "c8f071fe921bf33448328e6068a400dbfcbf815f8943406bdb747b5a7dbf54a1"
+    },
+    {
+      "cell": [
+        0,
+        600,
+        656,
+        1199
+      ],
+      "scale": 0.16,
+      "origin": [
+        1,
+        33
+      ],
+      "opaque_bounds": [
+        28,
+        44,
+        90,
+        116
+      ],
+      "source_head_center_x": 419.0,
+      "frame": 6,
+      "phase": "left contact",
+      "source": "keyposes_master.png",
+      "source_hip": [
+        345,
+        280
+      ],
+      "source_near_wrist": [
+        411,
+        289
+      ],
+      "hip_exported": [
+        56.2,
+        77.80000000000001
+      ],
+      "near_wrist_exported": [
+        66.76,
+        79.24000000000001
+      ],
+      "registration": "Reviewed supporting boot sole on116",
+      "sha256": "775adb5f7d13059d9af1ed2765787cf2f39231f60c767953db8592ccf57c4d46"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        1312,
+        1199
+      ],
+      "scale": 0.08,
+      "origin": [
+        1,
+        34
+      ],
+      "opaque_bounds": [
+        34,
+        46,
+        87,
+        116
+      ],
+      "source_head_center_x": 833.0,
+      "frame": 7,
+      "phase": "left compression",
+      "source": "left_compression_master.png",
+      "source_hip": [
+        710,
+        615
+      ],
+      "source_near_wrist": [
+        790,
+        600
+      ],
+      "hip_exported": [
+        57.800000000000004,
+        83.2
+      ],
+      "near_wrist_exported": [
+        64.2,
+        82.0
+      ],
+      "registration": "Reviewed supporting boot sole on116",
+      "sha256": "70555359253822d9129e721f753454e64a5920e1ad3c001d05628ded5aa98bc5"
+    },
+    {
+      "cell": [
+        656,
+        0,
+        1312,
+        600
+      ],
+      "scale": 0.154,
+      "origin": [
+        11,
+        33
+      ],
+      "opaque_bounds": [
+        37,
+        44,
+        84,
+        116
+      ],
+      "source_head_center_x": 367.5,
+      "frame": 8,
+      "phase": "left stance passing",
+      "source": "between_b_master.png",
+      "source_hip": [
+        320,
+        300
+      ],
+      "source_near_wrist": [
+        285,
+        320
+      ],
+      "hip_exported": [
+        60.28,
+        79.2
+      ],
+      "near_wrist_exported": [
+        54.89,
+        82.28
+      ],
+      "registration": "Reviewed supporting boot sole on116",
+      "sha256": "64bd9382df1f73ea371102f5b2bb39bcc1419d21c2de4abaffed18ed4e1f58a4"
+    },
+    {
+      "cell": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "scale": 0.095,
+      "origin": [
+        11,
+        35
+      ],
+      "opaque_bounds": [
+        23,
+        42,
+        79,
+        112
+      ],
+      "source_head_center_x": 602.5,
+      "frame": 9,
+      "phase": "left toe-off / flight",
+      "source": "flight_midpoints_master.png",
+      "source_hip": [
+        542,
+        443
+      ],
+      "source_near_wrist": [
+        470,
+        480
+      ],
+      "hip_exported": [
+        62.49,
+        77.08500000000001
+      ],
+      "near_wrist_exported": [
+        55.65,
+        80.6
+      ],
+      "registration": "Helmet crown curve; airborne feet not floor-clamped",
+      "sha256": "1603666858fcc8a290de66cc846a30a36decbdc9927416656285fce361841159"
+    },
+    {
+      "cell": [
+        0,
+        600,
+        656,
+        1199
+      ],
+      "scale": 0.154,
+      "origin": [
+        4,
+        34
+      ],
+      "opaque_bounds": [
+        29,
+        43,
+        88,
+        108
+      ],
+      "source_head_center_x": 414.0,
+      "frame": 10,
+      "phase": "right extension",
+      "source": "between_b_master.png",
+      "source_hip": [
+        345,
+        285
+      ],
+      "source_near_wrist": [
+        230,
+        280
+      ],
+      "hip_exported": [
+        57.13,
+        77.89
+      ],
+      "near_wrist_exported": [
+        39.42,
+        77.12
+      ],
+      "registration": "Helmet crown curve; airborne feet not floor-clamped",
+      "sha256": "169aa66d44b523c4ca12eaaf10072b323cb6b7876c47c12f95a3bf076631f8bb"
+    },
+    {
+      "cell": [
+        656,
+        600,
+        1312,
+        1199
+      ],
+      "scale": 0.154,
+      "origin": [
+        12,
+        36
+      ],
+      "opaque_bounds": [
+        30,
+        45,
+        86,
+        114
+      ],
+      "source_head_center_x": 363.0,
+      "frame": 11,
+      "phase": "right landing approach",
+      "source": "between_b_master.png",
+      "source_hip": [
+        330,
+        280
+      ],
+      "source_near_wrist": [
+        210,
+        286
+      ],
+      "hip_exported": [
+        62.82,
+        79.12
+      ],
+      "near_wrist_exported": [
+        44.339999999999996,
+        80.044
+      ],
+      "registration": "Helmet crown curve; airborne feet not floor-clamped",
+      "sha256": "cbe038c8566676d5e70db4ecfb978da5b91add51418a4cf845140e9fb04c94c1"
+    }
+  ],
+  "source_sha256": {
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/approved_model_reference.png": "3a598db949f230a638421b7f2ba48d0c8a04920e3f5f66f0a3250103aa901fab",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/arm_progression_prompt.txt": "62bd0d2d15ac253868260e300b8cbe10c028b8eda23c737ff4be074a9c83ad6d",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/arm_progression_v2_master.png": "e8b2b89fabb25de00a693f249f3c137e4ee0aefbf67cfab4cc97203dba418135",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/arm_progression_v2_prompt.txt": "9a75a91e10b90c365959d3922f267b8d6d3c5e40532a1e8e8a3a7f8e6045bfd1",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/between_a_master.png": "fd16ec40ba6ec2a45b9811e1f887358fa6c4899970ab830597f55f8ed0c47b29",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/between_a_prompt.txt": "2d34b2123e4bbe88ad0311042539c501b158dae1088d1c1c3499befd5c228ca5",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/between_b_master.png": "95457131dde3a8d3c8d23fb7d7f4dafdeeb21b9aa2ab2fc810e4ffd940615f41",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/between_b_prompt.txt": "a4f1f493b66466bce7e5962b2f35b148273901efae668df03fb0a9da37d2a0a6",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/flight_midpoints_master.png": "d73e039e220bdb01b65912b47d94617004a42899f65e9aef56228e8fadc32625",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/flight_midpoints_prompt.txt": "1606420626d50cfda1edb22d6d4183198d081649de182d42f52d4e9f6bc614f2",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/generation.json": "d1333f6d9142824457b8cd9f15ae97749137dbcbd0e23aa70cc0d7be29880137",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/key_reference_0.png": "a2532eb59e1cb9a7f7023319c0d84178af26bdec361e2c332e668794cdb0322d",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/key_reference_1.png": "e80c133996079fc982d3598f515aaab2465f485170ef3d24c5fc493a96ed8455",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/key_reference_2.png": "0828d58c92ef908ad10bf7f4008896c10cf8f403ff70f95f1056024e8cd58204",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/key_reference_3.png": "c8f5677138485d5d68c2a105cb73e4c864d8920d8a2ec693998bb85b574f7dcd",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/keyposes_master.png": "e2bd06de0974375cf27ce2f397722c9f48db988d15e947353793a604050975dd",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/keyposes_prompt.txt": "9f79c40f6c049ff89e3ecf910b48c1452a4cfa7d3926ffc2d37693e99dd296dd",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/left_compression_master.png": "2a625ef39b8d9fcaecff9516976b8fbf0ee1e74f4e602c382bee38191051975c",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/left_compression_prompt.txt": "2ff6ab09d02ada9df08e3331311449a13acc0bdc94187bf57439f224539eae19",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/lucan_style_reference.png": "f998f5a150c00aedbf7b2ea69a0f6d3728dc93d971eeb3f2a1a94f0ee80f8258",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/profile_master.png": "58c674148b5c84d709ea4dd191a4a6da886a4e177e62d39b0c757d277b3e5237",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/profile_prompt.txt": "6c18bb0b28662935a4f919593d89cd4b66fbb7996f02e9cebc80a08ae04686c5",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/protected_references.json": "d8737a922c4ab487811310655d1c5b52b0c09c3ef03f82be72036575520d06ea",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/repair_02_reference.png": "533eb06801b3cd181ac524933135332f53827d27348c3f8e4e0bf247027fcefb",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/repair_07_reference.png": "02a2286783ea32ec5c7b779cf8979974745be818c77424e138a5f5b250cc58a3",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/repair_09_reference.png": "c8f5677138485d5d68c2a105cb73e4c864d8920d8a2ec693998bb85b574f7dcd",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_side_run/repair_10_reference.png": "6b3328110073acc6b6670f62d3a0ace65d27e164f07b6ccf00733d7b9afda5ec"
+  },
+  "protected_reference_sha256": {
+    "docs/reviews/veinhold_cast_models/exports/crown_soldier_model.png": "31ea33f1b1e25647b2ed5f5906f8ab685a894d3dfa35609822e5682dc4abe5c0",
+    "assets/story/ice_reaper_rescue/actors/lucan/ready_side_01.png": "a3b0fc5206c484418acde4fb4d1fe47eaf86bcde86936db8eb8bbc3338c10c1a"
+  },
+  "live_scene_sha256": "51cb781319de0446ef6915cea004f012f55ee61e235a1ac2815675af1200227a",
+  "exporter_sha256": "ac65d3ac081acc9a58ddb2cffc36648be564e7f479f3d785ec4ebcd7f6153503",
+  "selection": "Key contacts0/6 retained; early arm extremes in source2/3/7/9 superseded by complete redraws. Revised phase2 comes from arm_progression_v2 cell0;7 has its own complete compression drawing. Flight_midpoints cells0/1 supply neutral arm passes3/9. Other arm_progression_v2 cells1/2/3 are rejected; original sources retained.",
+  "occlusion": "Shield remains on far left arm. Broad exposed shield at forward contacts becomes a side/rear rim during its backward/passing sweep; obscured wrist is annotated rather than invented.",
+  "limits": [
+    "Live Gallery uses the identical reviewed drawings; original candidate clips remain historical evidence.",
+    "Candidate bridge clip uses inherited production travel calibration; strict world-space foot locking is not claimed.",
+    "No frontal/elevated soldier conversion or ordinary gameplay changes."
+  ],
+  "production_scene": "shot06/scene.json; camera, formation, phase and contacts retained"
+}

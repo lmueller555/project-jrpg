@@ -23,11 +23,14 @@ The diagnostic GIF uses the same 12 drawings at one-quarter speed.
 
 The three-second bridge clip uses the actual `CinematicBridgeRun` renderer,
 production scenery/camera and actor formation, with only Iselin's source path
-replaced by this candidate. Lucan's existing pixel run and the soldier's current
-painted performance are unchanged. Source density matches Lucan's pixel bank.
+replaced by this candidate. Lucan's pixel run and the soldier's then-painted
+performance were unchanged in this original candidate capture. Source density matches Lucan's pixel bank.
 The camera drifts toward the trailing soldier as in the production shot, so this
 clip intentionally does not keep Iselin centered throughout. It is a silent
-candidate-renderer capture, not a claim of live Gallery adoption. The inherited
+candidate-renderer capture, not a live Gallery capture. Retained videos record
+the original source review; rebuilding the candidate now uses the current
+supporting cast. Current all-pixel side-shot Gallery evidence is recorded in
+[the soldier integration review](../veinhold_crown_soldier_side_integration/README.md). The inherited
 side-shot travel/scale calibration remains unchanged; strict world-space stance
 locking is not claimed by this art review.
 
