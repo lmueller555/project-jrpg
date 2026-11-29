@@ -1,0 +1,44 @@
+{
+  "status": "Selected final geometry-aligned source paintings. Superseded paint/guide set retained separately.",
+  "generations": [
+    {
+      "view": "000",
+      "generation": "exec-5aa32fca-1487-4ede-9394-727ac9f8382f",
+      "master": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/orbit_000_final.png",
+      "master_sha256": "b622dbae1e9a0bea7812a19145d77acc61930b6a27f0ba428ff37cdbd017a7e3",
+      "prompt": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/orbit_000_prompt.txt",
+      "prompt_sha256": "8add6a9f2d5b4dd7d0c4b99951b479f0ec11df8e50aa0ea52e79a75464568017",
+      "references": {
+        "docs/reviews/veinhold_orbit_quality_study/guides/1x/frame_0000.png": "2756158bb6899c6494b07c4eeb414f15b829c530bfba7cf274d89dfd3d59380c",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png": "9e79586109c876ddd4eb0a729004b28cbffc2b0750eec38920825bcc6d834e29"
+      },
+      "operations": "Original painting copied unchanged; final continuous-slope geometry guide plus approved style reference."
+    },
+    {
+      "view": "090",
+      "generation": "exec-48a8b697-f63d-44b9-b914-9c0e821e15f2",
+      "master": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/orbit_090_final.png",
+      "master_sha256": "f03d78e2132e8ba954681747c1b3dfdf39d1f799bb4c3ad96de237a6a4243037",
+      "prompt": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/orbit_090_prompt.txt",
+      "prompt_sha256": "a62e759140c8d80ef35f203949520b7701c3f2d84cef3042a0e9249b38d33505",
+      "references": {
+        "docs/reviews/veinhold_orbit_quality_study/guides/1x/frame_0150.png": "461110c4cd0fb6f4f15ba34cb1ca34edc800ff7d7ac9d22330a152540d6799d2",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png": "9e79586109c876ddd4eb0a729004b28cbffc2b0750eec38920825bcc6d834e29"
+      },
+      "operations": "Original painting copied unchanged; final continuous-slope geometry guide plus approved style reference."
+    },
+    {
+      "view": "180",
+      "generation": "exec-c993b9d4-b8f6-48fa-87fe-87a0485d6681",
+      "master": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/orbit_180_final.png",
+      "master_sha256": "42aec1d1b040446c92abb5cce7f526bd399fc51a539e486520a9673360239e87",
+      "prompt": "assets/source/cinematics/fire_veinhold/orbit_quality_study/paint/orbit_180_prompt.txt",
+      "prompt_sha256": "db46906d3efafedee3ff9e94ebf6e82d140f715409326933109326257574b8e5",
+      "references": {
+        "docs/reviews/veinhold_orbit_quality_study/guides/1x/frame_0300.png": "cbb1c3d6fa9c9914d3aa89f8b547d685c4cc1bc5e51559b5ba78bc3943447226",
+        "assets/source/cinematics/fire_veinhold/continuation/materials/approved_projection.png": "9e79586109c876ddd4eb0a729004b28cbffc2b0750eec38920825bcc6d834e29"
+      },
+      "operations": "Original painting copied unchanged; final continuous-slope geometry guide plus approved style reference."
+    }
+  ]
+}

@@ -3,8 +3,8 @@
 
 Run ``python tools/build_prologue_orbit.py --preview`` for composition proofs,
 then ``python tools/build_prologue_orbit.py --render`` for the complete bank.
-Every viewpoint is rendered from the saved shared scene; no image interpolation
-or independently generated perspective paintings are used.
+Every viewpoint is rendered from the shared scene. Source paintings are
+projected onto eligible visible faces; rendered frames are not interpolated.
 """
 from __future__ import annotations
 
@@ -145,6 +145,8 @@ def parse_args():
     parser.add_argument('--start', type=int, default=0)
     parser.add_argument('--stop', type=int, default=301)
     parser.add_argument('--segment', choices=('orbit', 'rush', 'alarm_hold', 'reveal', 'all'), default='all')
+    parser.add_argument('--quality-study', choices=('candidate','control','guides'), help='Isolated review outputs; never writes production files')
+    parser.add_argument('--study-frames', default='0,43,98,150,202,300')
     parser.add_argument('--samples', type=int, default=16)
     parser.add_argument('--scale', type=float, default=1.)
     parser.add_argument('--check', action='store_true')
@@ -162,6 +164,12 @@ def parse_args():
 
 def main():
     args = parse_args()
+    if args.quality_study:
+        sys.path.insert(0,str(ROOT/'tools'))
+        from prologue_orbit_quality import study_paths,frame_indices
+        study_paths(args.quality_study,args.scale);frame_indices(args.study_frames)
+        if args.check or args.write_recipe or args.preview or args.render or args.patch_continuation or args.patch_frozen_cast or args.base_only:
+            raise ValueError('Study mode cannot be combined with production export/check options')
     try:
         import bpy
     except ImportError:
@@ -170,11 +178,11 @@ def main():
         if args.write_recipe:
             write_recipe()
             return 0
-        prepare_projection_plate()
-        command = [args.blender, '--background', '--factory-startup', '--threads', '8', '--python', __file__, '--', *sys.argv[1:]]
+        if not args.quality_study: prepare_projection_plate()
+        command = [args.blender, '--background', '--factory-startup', '--threads', '8', '--python-exit-code', '1', '--python', __file__, '--', *sys.argv[1:]]
         environment=dict(os.environ, MESA_SHADER_CACHE_DIR='/tmp/veinhold-mesa-shader-cache', LP_NUM_THREADS='5')
         result=subprocess.call(command, cwd=ROOT, env=environment)
-        if result==0: finish_exports(args)
+        if result==0 and not args.quality_study: finish_exports(args)
         return result
     build(bpy, args)
     return 0
@@ -247,7 +255,14 @@ def build(bpy, args):
     from mathutils import Vector
     from bpy_extras.object_utils import world_to_camera_view
     sys.path.insert(0,str(ROOT/'tools'))
-    SOURCE.mkdir(parents=True,exist_ok=True); DEST.mkdir(parents=True,exist_ok=True)
+    study=bool(args.quality_study); candidate=args.quality_study in ('candidate','guides')
+    from prologue_orbit_quality import study_paths,frame_indices,island as quality_island,refine_materials,STUDY_SOURCE,render_inputs,reference_weights
+    work,study_output=study_paths(args.quality_study,args.scale) if study else (SOURCE,DEST)
+    work.mkdir(parents=True,exist_ok=True); study_output.mkdir(parents=True,exist_ok=True)
+    study_indices=frame_indices(args.study_frames) if study else []
+    input_signature=render_inputs(candidate) if study else {}
+    def material_path(name):
+        return STUDY_SOURCE/'materials'/name if candidate and name in ('schist.png','masonry.png','steel.png','ocean.png') else SOURCE/'materials'/name
     bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False)
     random.seed(307)
     scene=bpy.context.scene
@@ -322,7 +337,7 @@ def build(bpy, args):
     # Authored seamless paint textures preserve the approved navy/silver finish.
     texture_for={'rock':'schist','rock_dark':'schist','rock_rust':'schist','snow':'schist','basalt':'masonry','basalt_light':'masonry','steel':'steel','steel_light':'steel','roof':'masonry','roof_light':'masonry'}
     for key,filename in texture_for.items():
-        path=SOURCE/'materials'/f'{filename}.png'
+        path=material_path(f'{filename}.png')
         if not path.exists(): continue
         material=materials[key]; nodes=material.node_tree.nodes; links=material.node_tree.links
         p=nodes.get('Principled BSDF'); image=nodes.new('ShaderNodeTexImage'); image.image=bpy.data.images.load(str(path),check_existing=True); image.interpolation='Linear'; image.projection='BOX'; image.projection_blend=.18
@@ -342,6 +357,7 @@ def build(bpy, args):
 
     # A single rocky island with radial terraces and a recessed dormant crater.
     def island(cx,cy,rx,ry,height,volcanic=False,seed=5,material_override=None):
+        if candidate:return quality_island(terrain,cx,cy,rx,ry,height,volcanic,seed,material_override)
         rng=random.Random(seed); sectors=144; rings=40
         v=[]; f=[]; mi=[]
         jitter=[1+.042*math.sin(i*math.tau/sectors*7+seed)+.028*math.sin(i*math.tau/sectors*13+seed*.2) for i in range(sectors)]
@@ -415,17 +431,17 @@ def build(bpy, args):
     ramp=nodes.new('ShaderNodeValToRGB'); ramp.color_ramp.elements[0].position=.35; ramp.color_ramp.elements[0].color=(.008,.035,.085,1); ramp.color_ramp.elements[1].position=.72; ramp.color_ramp.elements[1].color=(.055,.20,.34,1)
     links.new(tex.outputs['Fac'],ramp.inputs[0]); links.new(ramp.outputs[0],p.inputs['Base Color'])
     bump=nodes.new('ShaderNodeBump'); bump.inputs['Strength'].default_value=.26; bump.inputs['Distance'].default_value=.15; links.new(tex.outputs['Fac'],bump.inputs['Height']); links.new(bump.outputs['Normal'],p.inputs['Normal'])
-    ocean_path=SOURCE/'materials/ocean.png'
+    ocean_path=material_path('ocean.png')
     if ocean_path.exists():
         image=nodes.new('ShaderNodeTexImage'); image.image=bpy.data.images.load(str(ocean_path)); image.interpolation='Linear'; scaling=nodes.new('ShaderNodeVectorMath'); scaling.operation='SCALE'; scaling.inputs['Scale'].default_value=.0019
         links.new(coord.outputs['Object'],scaling.inputs[0]); links.new(scaling.outputs[0],image.inputs['Vector']); links.new(image.outputs['Color'],p.inputs['Base Color']); p.inputs['Roughness'].default_value=.7; bump.inputs['Strength'].default_value=.08
     bpy.ops.mesh.primitive_plane_add(size=15000,location=(0,0,-1)); bpy.context.object.name='Continuous night ocean'; bpy.context.object.data.materials.append(water)
     rng=random.Random(44)
-    for i in range(950):
+    for i in range(180 if candidate else 950):
         x=rng.uniform(-900,900); y=rng.uniform(-800,900)
         if (x/216)**2+(y/175)**2<1: continue
         waterdetails.cube((x,y,-.35),(rng.uniform(.8,4),rng.uniform(.12,.38),.05),'foam')
-    for i in range(170):
+    for i in range(80 if candidate else 170):
         a=i*math.tau/170
         r=205+(i%4)*1.3
         waterdetails.cube((math.cos(a)*r,math.sin(a)*165,-.15),(2.5,.40,.06),'foam',a+math.pi/2)
@@ -433,6 +449,9 @@ def build(bpy, args):
     beacons=[]
     from prologue_orbit_architecture import build_fortress
     build_fortress(architecture,beacons)
+    if candidate:
+        from prologue_orbit_quality import fortress_refinements
+        fortress_refinements(architecture)
 
     def bridge(start,end,width,name):
         av,bv=Vector(start),Vector(end); delta=bv-av; direction=delta.normalized(); normal=Vector((-direction.y,direction.x,0)); length=delta.length
@@ -463,6 +482,13 @@ def build(bpy, args):
                     p=c+normal*side*width/2; q1=q+normal*side*width/2
                     architecture.beam(tuple(p-Vector((0,0,1))),tuple(q1-Vector((0,0,4))),.7,'steel')
                     architecture.beam(tuple(p-Vector((0,0,4))),tuple(q1-Vector((0,0,1))),.6,'steel_light')
+        if candidate:
+            # Dedicated bearing seats/abutments join the deck to its foundations.
+            for c in (av,bv):
+                architecture.cube(tuple(c+Vector((0,0,-1.2))),(10,width+3,2.5),'basalt',angle)
+                architecture.cube(tuple(c+Vector((0,0,-2.7))),(13,width+5,.7),'basalt_light',angle)
+            for side in (-1,1):
+                architecture.beam(tuple(av+normal*side*(width/2-.25)-Vector((0,0,.7))),tuple(bv+normal*side*(width/2-.25)-Vector((0,0,.7))),.48,'steel')
         return {'start':list(start),'end':list(end),'width':width,'length':length,'name':name}
 
     merovar=bridge((-275,-300,12),(-40,-115,12),14,'Merovar bridge')
@@ -625,6 +651,8 @@ def build(bpy, args):
             if not hit: lamps.append([round(projected.x*WIDTH,3),round((1-projected.y)*HEIGHT,3),round(max(2,min(24,1450/distance)),3)])
         return {'index':index,'time_seconds':t,'camera':{'position':list(position),'target':list(target),'up':[0,0,1],'fov_degrees':math.degrees(camera.data.angle),'orbit_degrees':degrees},'landmarks':visible,'alarm_points':lamps}
 
+    if candidate:refine_materials(bpy,materials)
+
     # Project the approved painting onto surfaces visible in the initial view.
     # Unseen faces retain the independently authored, continuous tiled materials.
     metadata('orbit',0,0)
@@ -687,9 +715,13 @@ def build(bpy, args):
     # visible faces. Occluded faces retain their tiled materials; projected
     # keep windows cannot accidentally be painted onto the ocean or far wall.
     from mathutils.bvhtree import BVHTree
+    paint_angle_nodes=[];paint_accumulators={}
     reference_specs=[('000',0.0),('090',2.5),('180',5.0)]
     for label,reference_time in reference_specs:
         reference_path=SOURCE/'materials'/f'orbit_{label}_final.png'
+        if args.quality_study=='guides':continue
+        candidate_plate=STUDY_SOURCE/'paint'/f'orbit_{label}_final.png'
+        if candidate and candidate_plate.exists():reference_path=candidate_plate
         if not reference_path.exists(): continue
         metadata('orbit',round(reference_time*60),reference_time)
         vertices=[]; polygons=[]
@@ -709,9 +741,9 @@ def build(bpy, args):
                 centre=obj.matrix_world@polygon.center; ray=centre-camera.location; distance=ray.length
                 direction=ray.normalized(); n=obj.matrix_world.to_3x3()@polygon.normal
                 facing=max(0,n.dot(-direction)); p=world_to_camera_view(scene,camera,centre)
-                minimum_facing=.001 if obj==geology else .08
+                minimum_facing=(.20 if obj==geology else .14) if candidate else (.001 if obj==geology else .08)
                 eligible=0<=p.x<=1 and 0<=p.y<=1 and p.z>0 and facing>minimum_facing
-                if (label=='000' and obj==geology and centre.z>40
+                if (not candidate and label=='000' and obj==geology and centre.z>40
                         and (centre.x/165)**2+((centre.y-65)/145)**2<1.25):
                     # The initial painting's low apron is broader than this
                     # surface: use dedicated schist here, never project its
@@ -721,6 +753,7 @@ def build(bpy, args):
                     hit=bvh.ray_cast(camera.location,direction,max(0,distance-.08))
                     eligible=hit[0] is None
                 weight=(1 if obj==geology else min(1,max(0,(facing-.08)/.18))) if eligible else 0
+                if candidate:weight*=.95*min(1,max(0,(facing-.18)/.42)) if obj==geology else .95
                 for loop_i in polygon.loop_indices:
                     point=world_to_camera_view(scene,camera,obj.matrix_world@obj.data.vertices[obj.data.loops[loop_i].vertex_index].co)
                     uv.data[loop_i].uv=(point.x,point.y); visibility.data[loop_i].value=weight
@@ -732,8 +765,12 @@ def build(bpy, args):
                 assert (actual-Vector((point.x,point.y))).length<1e-5,(label,obj.name,'UV registration')
         image=bpy.data.images.load(str(reference_path),check_existing=True)
         terrain_path=SOURCE/'materials'/f'orbit_{label}_terrain.png'
+        if candidate and candidate_plate.exists():terrain_path=candidate_plate
         terrain_image=bpy.data.images.load(str(terrain_path),check_existing=True) if terrain_path.exists() else None
+        seen_materials=set()
         for key,m in materials.items():
+            if candidate and m.as_pointer() in seen_materials:continue
+            seen_materials.add(m.as_pointer())
             if key in {'window','ember','ember_hot','ice','ice_edge','skin','leather','beacon','foam','rock_damar','banner_charcoal','guard_cloth','guard_gunmetal','faction_copper'}: continue
             is_geology=key in {'rock','rock_dark','rock_rust','snow'}
             if is_geology and terrain_image is None: continue
@@ -742,7 +779,23 @@ def build(bpy, args):
             uv=nodes.new('ShaderNodeUVMap'); uv.uv_map=uv_name; links.new(uv.outputs[0],tex.inputs[0])
             emission=nodes.new('ShaderNodeEmission'); links.new(tex.outputs['Color'],emission.inputs['Color'])
             visibility=nodes.new('ShaderNodeAttribute'); visibility.attribute_name=visibility_name
-            mix=nodes.new('ShaderNodeMixShader'); links.new(visibility.outputs['Fac'],mix.inputs[0]); links.new(original,mix.inputs[1]); links.new(emission.outputs[0],mix.inputs[2]); links.new(mix.outputs[0],output.inputs[0])
+            mix=nodes.new('ShaderNodeMixShader')
+            if candidate:
+                angle_weight=nodes.new('ShaderNodeValue');angle_weight.name='Study painted view '+label
+                angle_weight.outputs[0].default_value=1 if label=='000' else 0
+                paint_angle_nodes.append((label,angle_weight))
+                weighted=nodes.new('ShaderNodeMath');weighted.operation='MULTIPLY'
+                links.new(visibility.outputs['Fac'],weighted.inputs[0]);links.new(angle_weight.outputs[0],weighted.inputs[1])
+                accumulated=nodes.new('ShaderNodeMath');accumulated.operation='ADD'
+                previous=paint_accumulators.get(m.as_pointer())
+                if previous:links.new(previous,accumulated.inputs[0])
+                else:accumulated.inputs[0].default_value=.08
+                links.new(weighted.outputs[0],accumulated.inputs[1]);paint_accumulators[m.as_pointer()]=accumulated.outputs[0]
+                fraction=nodes.new('ShaderNodeMath');fraction.operation='DIVIDE'
+                links.new(weighted.outputs[0],fraction.inputs[0]);links.new(accumulated.outputs[0],fraction.inputs[1])
+                links.new(fraction.outputs[0],mix.inputs[0])
+            else:links.new(visibility.outputs['Fac'],mix.inputs[0])
+            links.new(original,mix.inputs[1]);links.new(emission.outputs[0],mix.inputs[2]);links.new(mix.outputs[0],output.inputs[0])
     # The approved front and final paintings are mapped to dense nonplanar
     # geometry, rendered from the SAME moving perspective camera. The separate
     # pass supplies original-view detail while the shared scene supplies unseen
@@ -772,61 +825,80 @@ def build(bpy, args):
     config['notes'].append('The final stage uses a rigid far backdrop, four separate RGBA guard planes and an actual horizontal deck; no final depth-field mesh is used.')
     config['frozen_stage']={'backdrop_depth_metres':700,'backdrop_overscan':3,'deck_elevation_metres':12.65,'deck_width_metres':17,'guard_depths_metres':[5.5,3.4,4.5,5.5],'ground_photo_polygon_native':[[0,640],[960,640],[960,425],[634,316],[396,316],[0,425]],'takeover_seconds':[.60,.82]}
     config['rush_eye_height_lock']={'start_seconds':.55,'complete_seconds':.80,'eye_elevation_metres':final.z,'focus_elevation_metres':final_target.z}
-    (SOURCE/'scene_config.json').write_text(json.dumps(config,indent=2)+'\n')
+    if candidate:
+        config['notes']=[n for n in config['notes'] if not n.startswith('Painted 0/90/180')]
+        config['notes'].append('Candidate blends retained face-visible painted detail with new world-space materials and continuous landforms; opening relief retained as a transition diagnostic.')
+    if study:
+        config['study']={'variant':args.quality_study,'scale':args.scale,'frames':study_indices,'scope':'Review only; production files unchanged','actual_render_size':[round(WIDTH*args.scale),round(HEIGHT*args.scale)],'geology_vertices':len(geology.data.vertices),'fortress_vertices':len(fortress.data.vertices)}
+    (work/'scene_config.json').write_text(json.dumps(config,indent=2)+'\n')
     for node in project_weights: node.outputs[0].default_value=0
     opening_stage.hide_render=False; final_stage.hide_render=True; alpha_over.inputs[0].default_value=1
     bpy.context.preferences.filepaths.save_version=0
-    bpy.ops.file.make_paths_relative()
-    bpy.ops.file.pack_all()
-    bpy.ops.wm.save_as_mainfile(filepath=str(SOURCE/'fire_veinhold_continuation.blend'),compress=True)
+    if not study or (candidate and args.scale==2):
+        bpy.ops.file.make_paths_relative()
+        bpy.ops.file.pack_all()
+        bpy.ops.wm.save_as_mainfile(filepath=str(work/'fire_veinhold_continuation.blend'),compress=True)
     segments={'orbit':(301,5000,None),'alarm_hold':(16,4000,4000),'rush':(61,1000,None),'reveal':(16,4000,4000)}
-    manifest={'version':1,'width':WIDTH,'height':HEIGHT,'fps':60,'segments':{}}
-    for segment,(count,duration,loop) in segments.items():
-        folder=DEST/segment; folder.mkdir(exist_ok=True)
-        frames=[f'{segment}/frame_{i:04d}.png' for i in range(count)]; alarms=[f'{segment}/alarm_{i:04d}.png' for i in range(count)]
-        record={'frames':frames,'alarm_frames':alarms,'duration_ms':duration,'metadata_path':f'{segment}/cameras.json','inclusive_end':not bool(loop)}
-        if loop: record['loop_ms']=loop
-        manifest['segments'][segment]=record
-        rows=[]
-        for i in range(count):
-            t=i/60 if not loop else i*loop/count/1000
-            rows.append(metadata(segment,i,t))
-        (folder/'cameras.json').write_text(json.dumps(rows,indent=2)+'\n')
-    (DEST/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+    if study:
+        jobs=[('orbit',i,study_output/f'frame_{i:04d}.png') for i in study_indices]
+    else:
+        manifest={'version':1,'width':WIDTH,'height':HEIGHT,'fps':60,'segments':{}}
+        for segment,(count,duration,loop) in segments.items():
+            folder=DEST/segment; folder.mkdir(exist_ok=True)
+            frames=[f'{segment}/frame_{i:04d}.png' for i in range(count)]; alarms=[f'{segment}/alarm_{i:04d}.png' for i in range(count)]
+            record={'frames':frames,'alarm_frames':alarms,'duration_ms':duration,'metadata_path':f'{segment}/cameras.json','inclusive_end':not bool(loop)}
+            if loop: record['loop_ms']=loop
+            manifest['segments'][segment]=record
+            rows=[]
+            for i in range(count):
+                t=i/60 if not loop else i*loop/count/1000
+                rows.append(metadata(segment,i,t))
+            (folder/'cameras.json').write_text(json.dumps(rows,indent=2)+'\n')
+        (DEST/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 
-    jobs=[]
-    if args.preview:
-        for segment,i in [('orbit',int(x)) for x in args.proof_frames.split(',') if x]+[('rush',int(x)) for x in args.rush_proof_frames.split(',') if x]: jobs.append((segment,i,SOURCE/f'{"base" if args.base_only else "preview"}_{segment}_{i:04d}.png'))
-    elif args.render:
-        for segment,(count,_,loop) in segments.items():
-            if args.segment not in ('all',segment): continue
-            for i in range(max(0,args.start),min(count,args.stop)):
-                if args.patch_continuation and not ((segment=='orbit' and i<23) or (segment=='rush' and i>=33) or segment=='reveal'): continue
-                if args.patch_frozen_cast and not ((segment=='rush' and i>=33) or segment=='reveal'): continue
-                jobs.append((segment,i,DEST/manifest['segments'][segment]['frames'][i]))
-    start=time.monotonic()
+        jobs=[]
+        if args.preview:
+            for segment,i in [('orbit',int(x)) for x in args.proof_frames.split(',') if x]+[('rush',int(x)) for x in args.rush_proof_frames.split(',') if x]: jobs.append((segment,i,SOURCE/f'{"base" if args.base_only else "preview"}_{segment}_{i:04d}.png'))
+        elif args.render:
+            for segment,(count,_,loop) in segments.items():
+                if args.segment not in ('all',segment): continue
+                for i in range(max(0,args.start),min(count,args.stop)):
+                    if args.patch_continuation and not ((segment=='orbit' and i<23) or (segment=='rush' and i>=33) or segment=='reveal'): continue
+                    if args.patch_frozen_cast and not ((segment=='rush' and i>=33) or segment=='reveal'): continue
+                    jobs.append((segment,i,DEST/manifest['segments'][segment]['frames'][i]))
+    start=time.monotonic(); study_rows=[]
     for segment,i,path in jobs:
         loop=segments[segment][2]; t=i/60 if not loop else i*loop/segments[segment][0]/1000
         row=metadata(segment,i,t); smoke_at(25+t+(5 if segment=='alarm_hold' else 9 if segment=='rush' else 10 if segment=='reveal' else 0))
+        if study:study_rows.append(row)
         angle=row['camera']['orbit_degrees']
+        if candidate:
+            weights=reference_weights(angle)
+            for label,node in paint_angle_nodes:node.outputs[0].default_value=weights[label]
+            if study:
+                row['study_paint_weights']={label:next(node.outputs[0].default_value for key,node in paint_angle_nodes if key==label) for label in weights} if paint_angle_nodes else {}
+                row['study_paint_weight_nodes']=len(paint_angle_nodes)
         # The front-view painting is a source texture, rather than a billboard.
         # As its grazing surfaces turn away, tile-authored rear surfaces take
         # over; this avoids stretching projected roofs across unseen terrain.
         for node in project_weights: node.outputs[0].default_value=0
-        opening_stage.hide_render=segment!='orbit' or angle>=3 or args.base_only
+        opening_stage.hide_render=segment!='orbit' or angle>=3 or args.base_only or args.quality_study=='guides'
         opening_stage.data.materials[0].node_tree.nodes['Opening boundary softness'].outputs[0].default_value=min(1,angle/.25)
         final_stage.hide_render=segment not in ('rush','reveal')
         if segment=='orbit': alpha_over.inputs[0].default_value=1-smooth(max(0,min(1,angle/3)))
         elif segment=='rush': alpha_over.inputs[0].default_value=smooth(max(0,min(1,(t-.60)/.22)))
         elif segment=='reveal': alpha_over.inputs[0].default_value=1
         else: alpha_over.inputs[0].default_value=0
-        if args.base_only: alpha_over.inputs[0].default_value=0
+        if args.base_only or args.quality_study=='guides': alpha_over.inputs[0].default_value=0
         # Most of the film uses only the shared spatial scene. Avoid tracing
         # an unused matte pass when the compositor's relief weight is zero.
         projection_layer.use=alpha_over.inputs[0].default_value>0
         main_layer.use=not (segment in ('rush','reveal') and alpha_over.inputs[0].default_value>=1)
         scene.render.filepath=str(path); bpy.ops.render.render(write_still=True)
         print(f'FRAME {segment} {i} {path} elapsed={time.monotonic()-start:.2f}',flush=True)
+    if study:
+        (study_output/'cameras.json').write_text(json.dumps(study_rows,indent=2)+'\n')
+        (study_output/'render_settings.json').write_text(json.dumps({'variant':args.quality_study,'render_size':[round(WIDTH*args.scale),round(HEIGHT*args.scale)],'samples':args.samples,'frames':study_indices,'elapsed_seconds':time.monotonic()-start,'blender_version':bpy.app.version_string,'source_inputs':input_signature,'geometry_vertices':len(geology.data.vertices),'fortress_vertices':len(fortress.data.vertices),'opening_paint_weight_degrees':[0,3],'painted_surface_weight':(.95 if candidate else 1),'candidate_textures':candidate,'candidate_geometry':candidate,'paint_view_blending':'Face-visibility and normalized angular weights on shared 3D surfaces; 8% base-material accumulator.' if candidate else 'Legacy ordered painted layers'},indent=2)+'\n')
     print('Spatial source and camera manifest complete.',flush=True)
 
 

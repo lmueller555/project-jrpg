@@ -77,6 +77,17 @@ against the retained generated masters.
 Runner drawing exports and their phase/registration metadata are separate from
 this environment-only export.
 
+The [orbit quality study](../docs/reviews/veinhold_orbit_quality_study/README.md)
+is an isolated review workflow. Use `tools/build_prologue_orbit.py --quality-study
+candidate --scale 2 --study-frames 0,43,98,150,202,300` for selected 1920×1280
+candidate views; `--quality-study control` renders original assets for comparison,
+and `--quality-study guides --scale 1` supplies geometry guides for surface art.
+Study mode writes only its dedicated source/review directories, without changing
+production scenes, manifests, camera banks or bakes. The legacy `--preview`
+command retains its historical production metadata writes. `tools/build_orbit_quality_previews.py`
+packages comparison boards and actual sampled native motion clips; it does not
+activate the candidate in the Gallery. Follow the review README for exact windows.
+
 `tools/build_prologue_face_environment.py` bakes the camera-registered frontal
 performance for Shot 7 from retained painted scenery, complete authored figures
 and the runtime's shared projection helper. `--proof` produces representative checkpoints;

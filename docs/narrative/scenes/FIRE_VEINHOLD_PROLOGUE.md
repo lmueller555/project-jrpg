@@ -185,6 +185,12 @@ and close-up movie review remain necessary alongside those checks.
 
 ## Shared island scene, orbit and bridge camera
 
+A separate [orbit quality study](../../reviews/veinhold_orbit_quality_study/README.md)
+provides doubled surface-texture dimensions, candidate geometry and selected
+1920×1280 renders for review. Its camera samples preserve this shot's timing and
+staging. It is not selected by the live cinematic; the production implementation
+below remains current until a coordinated full-turn/adjacent-shot adoption.
+
 The continuation is rendered offline from one spatial scene with painted
 surfaces; Pygame remains a 2D presentation. A limited nonplanar relief preserves
 the approved opening composition over the orbit's first three degrees, then
