@@ -354,6 +354,16 @@ phase 0.166666… / row 10 / drawing 02 at 47s. Compatible ascent-entry/turn art
 a coordinated rebake are required before adoption; this candidate does not
 replace the painted sources or shipped picture banks.
 
+The Crown soldier also has a separate [pixel-art frontal source candidate](../../reviews/veinhold_crown_soldier_front_run/README.md):
+12 complete drawings / 800 ms with the same anchor, density and four-tick holds.
+`tools/export_prologue_crown_soldier_front_run.py` owns its sixteen review-only
+products. Its five-second combined preview uses production Lucan and Iselin's
+unchanged frontal candidate over freshly rendered raw scenery. Camera, formation,
+phase 0.1 and ten-foot trailing distance stay intact. At 47s the soldier reaches
+phase 0.3 / row 18 / drawing 04, recorded for the next ascent-entry work. Both
+frontal candidates await compatible elevated/turn art and coordinated adoption;
+the live painted appearances above remain unchanged.
+
 The frontal party starts at the explicit bridge-local marker 34.26 metres and
 travels at 4 m/s. `starting_party_metres` is independent of speed, so retiming
 the run does not relocate its opening camera or party position. The existing

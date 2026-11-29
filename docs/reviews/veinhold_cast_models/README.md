@@ -25,7 +25,8 @@ motion authoring. Iselin’s approved right-facing run is recorded in
 [reviewed source pack](../veinhold_crown_soldier_side_run/README.md), now adopted
 by the live side-running shot. Iselin's
 [frontal run candidate](../veinhold_iselin_front_run/README.md) is available for
-review; live adoption and elevated appearances are subsequent work.
+review. The soldier's [frontal run candidate and combined cast previews](../veinhold_crown_soldier_front_run/README.md)
+are also available. Live frontal adoption and elevated appearances are subsequent work.
 
 The raw ImageGen master and exact prompt are in
 `assets/source/cinematics/fire_veinhold/cast_model_review/`. The generation ID,
