@@ -1,0 +1,504 @@
+{
+  "status": "Frontal soldier source/review candidate; combined preview only, no live adoption",
+  "banks": {
+    "profile": {
+      "grid": [
+        1,
+        1
+      ],
+      "scale": 0.0775347912524851,
+      "generation": "exec-5369901e-68db-4189-9c4f-d1a7e226a974"
+    },
+    "keyposes": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.132,
+      "generation": "exec-1e22f8f7-15cf-4b26-b889-5e43a573da08"
+    },
+    "between_a": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.13,
+      "generation": "exec-5b9ea4bc-f78c-4eae-abc1-03576a68858e"
+    },
+    "between_b": {
+      "grid": [
+        2,
+        2
+      ],
+      "scale": 0.132,
+      "generation": "exec-9ab0af06-8a65-4491-933a-b7f121c1773e"
+    },
+    "arm_correction": {
+      "grid": [
+        3,
+        1
+      ],
+      "scale": 0.11,
+      "generation": "exec-f3cb3dce-adde-4596-8292-bdd1b39f709c"
+    },
+    "left_compression": {
+      "grid": [
+        1,
+        1
+      ],
+      "scale": 0.066,
+      "generation": "exec-b7e118c3-6c46-42b4-a3d1-8ee8d4345621"
+    }
+  },
+  "registrations": [
+    {
+      "cell": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "scale": 0.132,
+      "source_neck": [
+        330,
+        165
+      ],
+      "target_neck": [
+        64,
+        59
+      ],
+      "origin": [
+        20,
+        37
+      ],
+      "opaque_bounds": [
+        40,
+        40,
+        83,
+        115
+      ],
+      "frame": 0,
+      "phase": "right contact",
+      "source": "keyposes_master.png",
+      "sha256": "1d4918e6b3dea257c43b892b9b45a9d7eb45dbc1b1de1aa5a672ca6430b2741a",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        630,
+        624
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        327,
+        167
+      ],
+      "target_neck": [
+        64,
+        60
+      ],
+      "origin": [
+        21,
+        38
+      ],
+      "opaque_bounds": [
+        39,
+        41,
+        83,
+        114
+      ],
+      "frame": 1,
+      "phase": "right compression",
+      "source": "between_a_master.png",
+      "sha256": "0dee3ee66c17e6fc4fc3a9810a28b39dcd21b0155e356947d0aec0036a06196f",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        630,
+        0,
+        1261,
+        624
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        304,
+        165
+      ],
+      "target_neck": [
+        64,
+        59
+      ],
+      "origin": [
+        24,
+        38
+      ],
+      "opaque_bounds": [
+        38,
+        41,
+        84,
+        108
+      ],
+      "frame": 2,
+      "phase": "right passing",
+      "source": "between_a_master.png",
+      "sha256": "8e431130a8014b60543f82db34d927ef947c66f91fcbade48fc2a551ea283a8e",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "scale": 0.132,
+      "source_neck": [
+        308,
+        163
+      ],
+      "target_neck": [
+        64,
+        58
+      ],
+      "origin": [
+        23,
+        36
+      ],
+      "opaque_bounds": [
+        38,
+        39,
+        84,
+        100
+      ],
+      "frame": 3,
+      "phase": "right push / flight",
+      "source": "keyposes_master.png",
+      "sha256": "0b6f4f2aa7f7fc18eeebc53a2d7c6ee94eb7ad4d17f47551027d2a3e301fd189",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "scale": 0.11,
+      "source_neck": [
+        418,
+        199
+      ],
+      "target_neck": [
+        64,
+        58
+      ],
+      "origin": [
+        18,
+        36
+      ],
+      "opaque_bounds": [
+        41,
+        39,
+        86,
+        113
+      ],
+      "frame": 4,
+      "phase": "left extension",
+      "source": "arm_correction_master.png",
+      "sha256": "cce22b71e3ba4a5fe0f412b72ac887b49906f472896236fec35dab9c946a1ae8",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        630,
+        624,
+        1261,
+        1247
+      ],
+      "scale": 0.13,
+      "source_neck": [
+        302,
+        168
+      ],
+      "target_neck": [
+        64,
+        59
+      ],
+      "origin": [
+        25,
+        37
+      ],
+      "opaque_bounds": [
+        42,
+        40,
+        86,
+        115
+      ],
+      "frame": 5,
+      "phase": "left landing approach",
+      "source": "between_a_master.png",
+      "sha256": "03178cfeeb416deeea99a2a99f1a6191f6add54ed4d576c0fcc8bc713ee42292",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "scale": 0.132,
+      "source_neck": [
+        330,
+        166
+      ],
+      "target_neck": [
+        64,
+        59
+      ],
+      "origin": [
+        20,
+        37
+      ],
+      "opaque_bounds": [
+        41,
+        40,
+        84,
+        115
+      ],
+      "frame": 6,
+      "phase": "left contact",
+      "source": "keyposes_master.png",
+      "sha256": "e26128042e9c718a68cdd734f53446284f512a9c85eb9d5b7301dea3ad348e7b",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "scale": 0.066,
+      "source_neck": [
+        652,
+        327
+      ],
+      "target_neck": [
+        64,
+        60
+      ],
+      "origin": [
+        21,
+        38
+      ],
+      "opaque_bounds": [
+        43,
+        41,
+        83,
+        117
+      ],
+      "frame": 7,
+      "phase": "left compression",
+      "source": "left_compression_master.png",
+      "sha256": "31abebd30f807d578ead9c4b184a5b09f1399a4933bbe328e95e2c97e57d74c5",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "scale": 0.132,
+      "source_neck": [
+        305,
+        166
+      ],
+      "target_neck": [
+        64,
+        59
+      ],
+      "origin": [
+        24,
+        37
+      ],
+      "opaque_bounds": [
+        39,
+        40,
+        86,
+        114
+      ],
+      "frame": 8,
+      "phase": "left passing",
+      "source": "between_b_master.png",
+      "sha256": "944c8b273f149d0d7ac1e20bcdc6f8055fdafdb91d032eec55e0074a53fce345",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "scale": 0.132,
+      "source_neck": [
+        309,
+        166
+      ],
+      "target_neck": [
+        64,
+        58
+      ],
+      "origin": [
+        23,
+        36
+      ],
+      "opaque_bounds": [
+        39,
+        39,
+        82,
+        101
+      ],
+      "frame": 9,
+      "phase": "left push / flight",
+      "source": "keyposes_master.png",
+      "sha256": "8968729e07e3b303a12135d2fc05ff6a9934815613338a8eb0d8a4d5ded0cc72",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "scale": 0.11,
+      "source_neck": [
+        353,
+        198
+      ],
+      "target_neck": [
+        64,
+        58
+      ],
+      "origin": [
+        25,
+        36
+      ],
+      "opaque_bounds": [
+        40,
+        39,
+        87,
+        113
+      ],
+      "frame": 10,
+      "phase": "right extension",
+      "source": "arm_correction_master.png",
+      "sha256": "34b978270b4b502f5209b1b60e5662e66eb66f1a985f8d6c3e2d94a81d16c4fa",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    },
+    {
+      "cell": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "scale": 0.11,
+      "source_neck": [
+        305,
+        198
+      ],
+      "target_neck": [
+        64,
+        59
+      ],
+      "origin": [
+        30,
+        37
+      ],
+      "opaque_bounds": [
+        38,
+        40,
+        87,
+        114
+      ],
+      "frame": 11,
+      "phase": "right landing approach",
+      "source": "arm_correction_master.png",
+      "sha256": "3070584248017583adaed08e6c236dbe2742efd044a9d7be721ca57cee4ebef6",
+      "registration": "Whole-image neck registration; no per-pose size fit, limb transform or airborne floor clamp"
+    }
+  ],
+  "profile_registration": {
+    "cell": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "scale": 0.0775347912524851,
+    "source_neck": [
+      633,
+      328
+    ],
+    "target_neck": [
+      64,
+      55
+    ],
+    "origin": [
+      15,
+      30
+    ],
+    "opaque_bounds": [
+      35,
+      38,
+      85,
+      116
+    ]
+  },
+  "construction": "ImageGen-authored complete figures. Shared technical helper only crops, uniformly nearest-samples each bank and translates whole drawings. No procedural limbs, warps, blends or per-pose occupied-height fitting.",
+  "source_sha256": {
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/approved_model_reference.png": "3a598db949f230a638421b7f2ba48d0c8a04920e3f5f66f0a3250103aa901fab",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/arm_correction_master.png": "7f52a8fb7bb18a1aa1064017156a88cfba4cd864e794a3c986bec57d1226fae7",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/arm_correction_prompt.txt": "f75c7360acd6464895d1819c58098404fe33aed9b03ff29d615a2b6f6a11945b",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/arm_reference_04.png": "a1cdf266b6719e1097c3c9fc1351be98c99b52b77a712efcd322ee3d17be2001",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/arm_reference_10.png": "54fbb1a86a98336c02beaa9614308cb77f8636186fb2af20b1dffe56618b38c1",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/arm_reference_11.png": "61cb20ed48c791bf78cdc7a3d802048e97d4e37408952affd6544258428c71a2",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/between_a_master.png": "f2a8a506e5f4aae6cf3f46b2170521243ed8372dd56a16b57a54fd646f0b7b40",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/between_a_prompt.txt": "c66b571e3a0ca3eac6243a81c89587b5231718d28cc6bdb89021693d5a764962",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/between_b_master.png": "2e9d84cd1421fbdd573d4f99dc855d66f90f23d3a1c8e1eff89f0e1e0c8393b4",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/between_b_prompt.txt": "756a541542cfff0c620eb64a7624c94cc73806d1a2e2a518eef4c94345a4335a",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/compression_reference.png": "e1983cca9dc9131be1ff32e7808e9ba2ca4c4a04c1357e87993a02b47215945d",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/generation.json": "91a1b535294d5f8081ce1d849591197f9d1ad9b1874433f801df76f6d8c56929",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/key_reference_0.png": "2712123605265f02b0748d67b2f6c1da2c8da12a23e6ad23ffc679ba70b35b76",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/key_reference_1.png": "5898b2370d6a1ebb9bf2487f095503f1feaa60b1720d882455477a7185d68eb5",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/key_reference_2.png": "a1f37b069d2214096e22d103a6f9b6d6bc2909e762dde19d8b025880f5ad7b77",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/key_reference_3.png": "9bb75f831656314f349c4649e9ad25680f7d5f0f6b609aa47ae34c464e61fe4a",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/keyposes_master.png": "b2877805c40f74102ab0b5e6c2307dfc41ec6da018cfa27442607bcdb95842d8",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/keyposes_prompt.txt": "198cdf5ae0c7badcda2bf3c9510183286dc043abda3ec354dfbab1efacc96262",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/left_compression_master.png": "f658d8deb1311b177775d462636f915f83fcf890e92880cac66806cdc4c9be00",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/left_compression_prompt.txt": "4aa3e259d66696eacce94efe9a5b12b47adf1352dfa6fce4b26e5cf7f655fefb",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/lucan_front_reference.png": "ac2b5341c3d1cd6491b4f8e29a9e85f3b32407544686d8af34fe7396bf4ca99f",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/profile_master.png": "712cfb7062514077a2973a4dd18f0c54b3b7aea98ba42150c76763fc5e56260c",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/profile_prompt.txt": "6123722524d4b7853c88407a5897de05c885f52aac4941214a8b549de7d10e0b",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/protected_references.json": "b7a4374c69aebe9d1899ed5aa1e9ec0e90619420ffd9ec3632aaae543b38a7f9",
+    "assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/side_run_reference.png": "f8f31fb725872e4237a9c7b5ab0f1d1a45473cc185e901097c1d70c09cdf7581"
+  },
+  "exporter_sha256": "5495d251a5fa1c4f984abf9e55fc4223548e78afcf4744f19f43c81cf878f33f",
+  "registration_helper_sha256": "91bb172b08517baa8017202b0513f90d3de315b5c3e2426eac5799563b71531c",
+  "selection": "Key contacts/flight retained. Original between_a cell2 reached the forward wrist extreme too early; arm_correction cell0 supplies04. Its cells1/2 moderate the low carry10/11; left_compression supplies07 return. Original cells remain raw history.",
+  "sides": "Sword anatomical right/viewer left; round shield anatomical left/viewer right; plate armor rigid, short cloth hem delayed.",
+  "preview_cast": "Production Lucan frontal bank, unchanged Iselin frontal candidate and this soldier candidate; same production camera, formation, offsets and contact clock.",
+  "limits": [
+    "Live Shot7/Shot8 and their shipped bakes are unchanged.",
+    "Silent source-compositor previews, not Game.draw Gallery playback or hardware audio review.",
+    "Compatible elevated-entry drawings and a coordinated rebake are required before adoption."
+  ]
+}
