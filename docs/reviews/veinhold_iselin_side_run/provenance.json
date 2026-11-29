@@ -1,5 +1,5 @@
 {
-  "status": "candidate side run awaiting animation review; approved character visual direction",
+  "status": "user-approved side run and character visual direction; live integration pending",
   "profile_generation": "exec-f73d6764-11c5-4fb4-9a09-6a0ad241fb8a",
   "banks": {
     "keyposes": {
@@ -520,7 +520,7 @@
       "sha256": "92577b09b66c98d804ff4ec7338905b82731ea0f9ed3e124903ec20a622e35ad"
     }
   ],
-  "exporter_sha256": "82eb3ec762f6084d8a1ff695dce926c4c76ccd3befa896040f887b52baf7bac8",
+  "exporter_sha256": "ccec6cf943140d86fd9ac7f1d001914a4f59024404d506af0b8e1f27d7c55ed0",
   "construction": "Complete ImageGen-authored drawings. Recorded cell extraction, bank-wide uniform nearest sampling and whole-figure translation only. No limb transforms, part cutouts, frame blending or occupied-height fitting.",
   "selection": "Original key3/key9, passing8 and early wrong-phase arms are superseded by complete redraws. Poses3/8 naturally occlude the far hand behind the torso; both far-arm extremes remain visible elsewhere. Rejected three-hand intermediate retained in sources and never exported. Early source1/2 labels corrected to actual stance order.",
   "rejected_foot_revisions": "The extra stance-foot candidates overextended the leg or hid the recovering boot, and are not selected. Active pose8 remains the complete two-leg stance drawing from occluded_far_hands.",

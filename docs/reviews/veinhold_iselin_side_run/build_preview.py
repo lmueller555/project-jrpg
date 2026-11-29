@@ -1,4 +1,4 @@
-"""Export whole authored candidate drawings and render review-only previews.
+"""Export approved whole drawings and render source-review previews.
 
 Only cell extraction, bank-wide nearest sampling and whole-image registration
 are used. This never draws anatomy, constructs limbs or modifies production art.
@@ -111,7 +111,7 @@ def products():
  references=[ROOT/'docs/reviews/veinhold_cast_models/exports/iselin_model.png',
              ROOT/'assets/story/fire_veinhold_opening/shot06/scene.json',
              ROOT/'assets/story/fire_veinhold_opening/shot06/characters/lucan_pixel/animation.json']
- provenance={'status':'candidate side run awaiting animation review; approved character visual direction',
+ provenance={'status':'user-approved side run and character visual direction; live integration pending',
   'profile_generation':'exec-f73d6764-11c5-4fb4-9a09-6a0ad241fb8a','banks':BANKS,
   'superseded_generations':{
     'midpoint_wrist_correction':'exec-6c6fcb64-0a01-44e2-87b4-b80c9a1a93ee',
@@ -136,7 +136,7 @@ def card(frame,*,slow=False):
  pen.text((360,53),label,font=small,fill='#b7c9db',anchor='mt')
  pen.line((90,360,630,360),fill='#42566c')
  big=frame.resize((512,512),Image.Resampling.NEAREST);image.paste(big,(360-256,360-116*4),big)
- pen.text((360,399),'Review candidate • not merged',font=small,fill='#b7c9db',anchor='mt')
+ pen.text((360,399),'Approved artwork • integration pending',font=small,fill='#b7c9db',anchor='mt')
  return image
 
 
@@ -181,7 +181,7 @@ def previews(frames,registrations):
  finally:scene.close();pygame.display.quit()
  film=Image.new('RGB',(960,702),'#172638');p=ImageDraw.Draw(film)
  for n,(tick,picture) in enumerate(stills.items()):
-  small=picture.resize((320,213),Image.Resampling.NEAREST);x=n%3*320;y=n//3*234;film.paste(small,(x,y));p.text((x+4,y+215),f'{tick/60:.2f}s / candidate',fill='white')
+  small=picture.resize((320,213),Image.Resampling.NEAREST);x=n%3*320;y=n//3*234;film.paste(small,(x,y));p.text((x+4,y+215),f'{tick/60:.2f}s / approved preview',fill='white')
  film.save(OUT/'bridge_filmstrip.png')
  (OUT/'playback_samples.json').write_bytes(encoded({'fps':60,'duration':3,'frames':180,'samples':records,
   'method':'Production CinematicBridgeRun with candidate manifest, unchanged native camera, scenery, actor root formation and contact phase. No claim of live Gallery installation.'}))
