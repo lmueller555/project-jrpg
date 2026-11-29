@@ -255,7 +255,8 @@ class CinematicFaceReveal(CinematicBridgeRun):
             body = project_world([world[0], world[1], .9], camera)
             if foot is None or body is None:
                 raise ValueError('Frontal actor has moved behind the camera')
-            scale = camera['focal_pixels']/body[2]/self.data['camera']['art_pixels_per_metre']
+            density = animation['art_pixels_per_metre'] or self.data['camera']['art_pixels_per_metre']
+            scale = camera['focal_pixels']/body[2]/density
             position = [foot[0]-animation['anchor'][0]*scale,
                         foot[1]-animation['anchor'][1]*scale]
             bounds = pygame.Rect(round(position[0]), round(position[1]),
@@ -330,7 +331,8 @@ class CinematicFaceReveal(CinematicBridgeRun):
                 animation = by_id[stage['id']]['animation']
                 record = animation['frames'][stage['frame_index']]
                 image = self._image(record['path'], canvas=animation['canvas'])
-                self._whole_drawing(target, image, stage['draw_position'], stage['scale'])
+                self._whole_drawing(target, image, stage['draw_position'], stage['scale'],
+                                    sampling=animation['sampling'])
 
     @property
     def cache_info(self):

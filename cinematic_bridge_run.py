@@ -78,6 +78,13 @@ def _decode_png(path, canvas):
 
 def _animation(path, root, *, check_images):
     data = _read(path)
+    sampling = data.get('sampling', 'smooth')
+    drawing_scale = data.get('drawing_scale', 1.)
+    density = data.get('art_pixels_per_metre')
+    if (sampling not in ('smooth', 'nearest')
+            or not _number(drawing_scale, positive=True)
+            or (density is not None and not _number(density, positive=True))):
+        raise ValueError('Invalid running artwork sampling or density')
     canvas, anchor = data.get('canvas'), data.get('anchor')
     if (data.get('version') != 1 or not _pair(canvas, integer=True)
             or any(not 0 < value <= 1024 for value in canvas)
@@ -116,7 +123,8 @@ def _animation(path, root, *, check_images):
                            'time_seconds':0. if index == 0 else boundaries[index-1]})
     return {'canvas':tuple(canvas), 'anchor':tuple(anchor), 'frames':tuple(frames),
             'boundaries':tuple(boundaries), 'cycle_seconds':duration,
-            'contacts':tuple(normalized)}
+            'contacts':tuple(normalized), 'sampling':sampling,
+            'drawing_scale':drawing_scale, 'art_pixels_per_metre':density}
 
 
 def _metadata(path, root, *, check_images):
@@ -252,7 +260,7 @@ class CinematicBridgeRun:
             index = min(len(animation['frames'])-1,
                         bisect_right(animation['boundaries'], phase+1e-10))
             depth = actor['depth_scale']
-            scale = camera['actor_scale']*depth
+            scale = camera['actor_scale']*depth*animation['drawing_scale']
             foot_x = camera['anchor_x']+(actor['offset_metres']+drift)*camera['pixels_per_metre']*depth
             position = [foot_x-animation['anchor'][0]*scale,
                         actor['ground_y']-animation['anchor'][1]*scale]
@@ -382,7 +390,7 @@ class CinematicBridgeRun:
                 tile += 1
 
     @staticmethod
-    def _whole_drawing(target, image, position, scale):
+    def _whole_drawing(target, image, position, scale, *, sampling='smooth'):
         # Crop only outside the output viewport before uniform sampling. This
         # preserves authored pixels and avoids allocating a mostly invisible
         # 1,200-pixel-tall body for a knees-down camera.
@@ -394,7 +402,10 @@ class CinematicBridgeRun:
             return
         source = image.subsurface((left, top, right-left, bottom-top))
         size = (max(1, round(source.get_width()*scale)), max(1, round(source.get_height()*scale)))
-        sampled = pygame.transform.smoothscale(source, size)
+        if sampling not in ('smooth', 'nearest'):
+            raise ValueError('Unknown whole-drawing sampling policy')
+        resize = pygame.transform.scale if sampling == 'nearest' else pygame.transform.smoothscale
+        sampled = resize(source, size)
         target.blit(sampled, (round(position[0]+left*scale), round(position[1]+top*scale)),
                     special_flags=pygame.BLEND_PREMULTIPLIED)
 
@@ -410,7 +421,8 @@ class CinematicBridgeRun:
             animation = by_id[stage['id']]['animation']
             record = animation['frames'][stage['frame_index']]
             image = self._image(record['path'], canvas=animation['canvas'])
-            self._whole_drawing(target, image, stage['draw_position'], stage['scale'])
+            self._whole_drawing(target, image, stage['draw_position'], stage['scale'],
+                                sampling=animation['sampling'])
         self._layers(target, state, 'foreground')
 
     @property

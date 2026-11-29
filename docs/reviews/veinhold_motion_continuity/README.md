@@ -1,3 +1,5 @@
+> Lucan and frozen-guard art is superseded by the [pixel-cast revision](../veinhold_pixel_cast/README.md). Prior source-freeze records and captures remain historical. Current production evidence is in the pixel-cast review.
+
 # Veinhold motion continuity correction
 
 This remains the approved 47-second baseline review. The

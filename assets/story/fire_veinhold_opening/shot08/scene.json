@@ -163,11 +163,11 @@
     "reduced_motion": "bridge_ascent_reduced"
   },
   "party_performances": {
-    "lucan": "characters/lucan/actorperformance.json",
+    "lucan": "characters/lucan_pixel/actorperformance.json",
     "iselin": "characters/iselin/actorperformance.json",
     "crown_soldier": "characters/crown_soldier/actorperformance.json"
   },
-  "guard_performance": "guards/guardperformance.json",
+  "guard_performance": "guards_pixel/guardperformance.json",
   "coordinate_space": "Bridge-local metres: +Y toward Veinhold; +X runners\u2019 anatomical right; +Z above walking deck. Screen right -X, mainland up, fortress down.",
   "baked_characters": true
 }
