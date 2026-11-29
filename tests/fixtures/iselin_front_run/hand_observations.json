@@ -1,0 +1,66 @@
+{
+  "identity": "Anatomical right hand (viewer left) in manually inspected native RGBA windows. These are color observations, not anatomical joint solving.",
+  "skin_selection": "alpha>0; r>120;g>75;b>45;r>1.09*g;g>1.08*b",
+  "frames": [
+    {
+      "drawing": 6,
+      "box": [
+        54,
+        69,
+        63,
+        79
+      ],
+      "neck_y": 64,
+      "png_sha256": "d62220af959eae0bf47863fcb17ebe2d10614be536bf5dd29ccb10cf97b67718",
+      "observed_skin_pixels": 15,
+      "observed_centroid": [
+        56.86666666666667,
+        73.53333333333333
+      ]
+    },
+    {
+      "drawing": 7,
+      "box": [
+        56,
+        72,
+        66,
+        81
+      ],
+      "neck_y": 65,
+      "png_sha256": "d29df83b2cb04511499a0bbbc7936bfb6f8fcafc131a2a8f3cc1a4c2018a6b71",
+      "observed_skin_pixels": 12,
+      "observed_centroid": [
+        58.75,
+        75.91666666666667
+      ]
+    },
+    {
+      "drawing": 8,
+      "box": [
+        49,
+        77,
+        61,
+        88
+      ],
+      "neck_y": 64,
+      "png_sha256": "c7bb781ffbe592364b2c4431e60befba6226cf6ecf717aab7b1791a6f45ccdfd",
+      "observed_skin_pixels": 15,
+      "observed_centroid": [
+        54.266666666666666,
+        81.66666666666667
+      ]
+    }
+  ],
+  "before": {
+    "file": "docs/reviews/veinhold_iselin_front_run/before_compression_pose.png",
+    "png_sha256": "2eada58f196d9cb68a7b4d92bf01c4bcd80346f29c7a5f1573894e53347af0ee",
+    "box": [
+      56,
+      72,
+      66,
+      81
+    ],
+    "expected_skin_pixels": 0
+  },
+  "limits": "Monotonic vertical return is scoped to this visible hand and these three drawings; it does not certify the whole gait or cloth motion."
+}

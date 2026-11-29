@@ -89,6 +89,14 @@ Its performance signature binds the baked picture to the current camera,
 formation, animation timing and declared drawing hashes. Changing those inputs
 requires rebuilding the final bank; the Gallery rejects a stale performance.
 
+`tools/export_prologue_iselin_front_run.py --check` verifies the 19 review-only
+Iselin pixel-front source products.
+`python docs/reviews/veinhold_iselin_front_run/build_preview.py --camera` renders
+the full-body loops and both five-second camera candidates from fresh raw
+scenery through the production source compositor. It writes no live assets or
+bakes. The exact terminal pose is recorded for later coordinated ascent-entry
+adoption.
+
 First export complete frontal drawings with `tools/export_prologue_faces.py`
 (`--actor` selects one, `--check` verifies). Current source profiles are
 `face_reveal/<actor>/source_art_48.json`; the old 24-pose profiles and their

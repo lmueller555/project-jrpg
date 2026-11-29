@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "status": "Frontal art candidate; no live activation",
+  "authoring": "Complete ImageGen-authored drawings; exact prompts and original PNG masters retained. Generation IDs and selection/registration are in the canonical exporter. Reference enlargements/crops are technical layout only.",
+  "generations": [
+    {
+      "master": "profile_master.png",
+      "master_sha256": "779a87de35f70165947763f2d3598d01d04fb238b41cb965b641a9cde40cb26b",
+      "prompt": "profile_prompt.txt",
+      "prompt_sha256": "de99906974461e56ea592030ad7bda4a71e74eee476b2a8d5037a9df9c6ff862",
+      "reference_sha256": {
+        "approved_model_reference.png": "c0338f9e8b80badd74c0d528b6a5c51b198118a9daad10fb962c6cfb613c2298",
+        "side_run_reference.png": "a3db1aad2937808eb2d15cfc08a78059a46abaecf317ef47b57891e1588d2eaa",
+        "lucan_front_reference.png": "ac2b5341c3d1cd6491b4f8e29a9e85f3b32407544686d8af34fe7396bf4ca99f"
+      }
+    },
+    {
+      "master": "keyposes_master.png",
+      "master_sha256": "9eaf101ebf35f27146c05376865d700ff01708b1dbf527fddb583d645cf30f7b",
+      "prompt": "keyposes_prompt.txt",
+      "prompt_sha256": "8a7d35750ab7c688074584b52151b2f90b77924f4201312920a3d4a8484f3c2a",
+      "reference_sha256": {
+        "profile_master.png": "779a87de35f70165947763f2d3598d01d04fb238b41cb965b641a9cde40cb26b",
+        "lucan_front_reference.png": "ac2b5341c3d1cd6491b4f8e29a9e85f3b32407544686d8af34fe7396bf4ca99f"
+      }
+    },
+    {
+      "master": "between_a_master.png",
+      "master_sha256": "7ecc817e6019174c37d6497c2f54ecd0bf1d798fd548b069a5d82c93840a0c60",
+      "prompt": "between_a_prompt.txt",
+      "prompt_sha256": "c4fa8651f5398073c885042fec1f9c90bfce3dc40bbab39978ad88de84263d54",
+      "reference_sha256": {
+        "keyposes_master.png": "9eaf101ebf35f27146c05376865d700ff01708b1dbf527fddb583d645cf30f7b",
+        "profile_master.png": "779a87de35f70165947763f2d3598d01d04fb238b41cb965b641a9cde40cb26b"
+      }
+    },
+    {
+      "master": "between_b_master.png",
+      "master_sha256": "ebc715c780a260ca80ff923fc7534fce308f43c7a93003005db344859b2a80ef",
+      "prompt": "between_b_prompt.txt",
+      "prompt_sha256": "c63a8926642b8a3d29f151f741930a963e56ec26a176dbf1503f368521053f8a",
+      "reference_sha256": {
+        "keyposes_master.png": "9eaf101ebf35f27146c05376865d700ff01708b1dbf527fddb583d645cf30f7b",
+        "profile_master.png": "779a87de35f70165947763f2d3598d01d04fb238b41cb965b641a9cde40cb26b"
+      }
+    },
+    {
+      "master": "left_compression_master.png",
+      "generation": "exec-e1ccb313-77df-45ca-91c7-dd4e7078f864",
+      "master_sha256": "fd8cf409e6687537033522689bafe00ef7c940315ac691d333e455a8251be9e4",
+      "prompt": "left_compression_prompt.txt",
+      "prompt_sha256": "0e76f2a030ec5343c93b1d81154ab6d0f1537f1471fcf118e9ccb81b9a2a5aee",
+      "reference_sha256": {
+        "compression_reference.png": "850a59506b323f72d33150c0225d8b6cfd4f19f59b6c1ee4555ce39a9a41bfb5",
+        "key_reference_2.png": "8a17f0064db8957144c5270b0ce8e4bfdf9feee4df3464f27b078bb769969b44"
+      }
+    },
+    {
+      "master": "left_compression_lower_master.png",
+      "generation": "exec-923df0d5-84c8-4f43-ba82-f83bdd352307",
+      "master_sha256": "d0bbacb385bdea58ca13e50266ec73570bc5c583eeb7c9b61f248614f4afabd6",
+      "prompt": "left_compression_lower_prompt.txt",
+      "prompt_sha256": "b99d0a3bb011553228e30f6d352095927aebe1cf92546ca04481c85a4ddd7b82",
+      "reference_sha256": {
+        "left_compression_master.png": "fd8cf409e6687537033522689bafe00ef7c940315ac691d333e455a8251be9e4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "global_seconds": 47,
+  "local_seconds": 5,
+  "cycle_phase": 0.1666666666666663,
+  "frame_index": 10,
+  "drawing": 2,
+  "actor_file": "terminal_actor.png",
+  "actor_sha256": "7c88ef592aaeaf4b3f51a7cd7c108ca1aa3f41319646720755a888098f200f1f",
+  "canvas": [
+    128,
+    128
+  ],
+  "anchor": [
+    64,
+    116
+  ],
+  "art_pixels_per_metre": 44.44444444444444,
+  "ground_anchor": [
+    318.070071959696,
+    635.2255569744403
+  ],
+  "world_position_metres": [
+    0.65,
+    53.76,
+    0.0
+  ],
+  "scale": 5.719126458547246,
+  "camera": {
+    "space": "local_bridge_frontal",
+    "position": [
+      0.0,
+      57.26,
+      1.55
+    ],
+    "target": [
+      0.0,
+      56.26319829369738,
+      1.4700853060308274
+    ],
+    "up": [
+      0.0,
+      -0.07991469396917265,
+      0.9968017063026194
+    ],
+    "focal_pixels": 900,
+    "principal_point": [
+      480.0,
+      320.0
+    ],
+    "fov_degrees": 39.14625166082039,
+    "fov_axis": "vertical",
+    "pitch_radians": -0.07999999999999996,
+    "party_travel_metres": 54.26,
+    "direction": "toward_mainland",
+    "tracking_direction": "toward_veinhold"
+  },
+  "status": "Frontal terminal reference only. Existing ascent still has the painted Iselin; compatible elevated entry drawings and a coordinated rebake are required before live adoption."
+}

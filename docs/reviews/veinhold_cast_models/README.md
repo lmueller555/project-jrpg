@@ -23,8 +23,9 @@ round shield. Settled standing poses expose the silhouette and equipment before
 motion authoring. Iselin’s approved right-facing run is recorded in
 [its source review](../veinhold_iselin_side_run/README.md). The soldier’s right-facing run now has a
 [reviewed source pack](../veinhold_crown_soldier_side_run/README.md), now adopted
-by the live side-running shot. Remaining directional/elevated appearances
-are subsequent work.
+by the live side-running shot. Iselin's
+[frontal run candidate](../veinhold_iselin_front_run/README.md) is available for
+review; live adoption and elevated appearances are subsequent work.
 
 The raw ImageGen master and exact prompt are in
 `assets/source/cinematics/fire_veinhold/cast_model_review/`. The generation ID,
