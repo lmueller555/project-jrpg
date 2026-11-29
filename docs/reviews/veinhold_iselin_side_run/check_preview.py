@@ -59,7 +59,7 @@ def main():
  record={'checks_passed':checks,'support_sole_centers_native_x':sole_observations,
   'visual_review':['Profile identity and costume sides; complete pose sheets; both anatomical limb exchanges; rejected extra-hand and overextended-foot drawings excluded; normal/slow frame ordering and source-batch/loop boundaries; native bridge-camera stills.',
    'Far hand passes behind the torso at poses3/8 and is intentionally occluded, not present as an extra hand. Far swings remain visible at the opposite contacts.'],
-  'limits':['Pixel observations and metadata checks do not prove artistic quality. Animation remains a user-review candidate.',
+  'limits':['Pixel observations and metadata checks do not prove artistic quality. The user approved the animation artwork; live integration is pending.',
    'Bridge clip is silent and uses the current production camera/travel calibration unchanged. Strict world-space foot locking is not claimed by this art review.',
    'No full Gallery installation, other directional runs, soldier conversion, quest walkthrough or full repository test suite claimed.']}
  (OUT/'validation.json').write_text(json.dumps(record,indent=2)+'\n')

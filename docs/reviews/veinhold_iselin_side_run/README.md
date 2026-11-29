@@ -1,15 +1,15 @@
-# Iselin cinematic side run — review candidate
+# Iselin cinematic side run — approved source pack
 
-The user approved the corrected Iselin and Crown soldier models, then authorized
-Iselin's right-facing profile and side-running performance for review before
-merging. This candidate retains the approved blue/silver costume, right-shoulder
-mantle, left-front braid and unarmed hands. Model approval is separate from
-approval of this new animation. Nothing here installs a replacement in the live
-Gallery or changes an ordinary overworld actor.
+The user approved the corrected Iselin and Crown soldier models and then
+approved Iselin’s right-facing side run for merging on 2026-11-29. This source
+pack retains the approved blue/silver costume, right-shoulder mantle, left-front
+braid and unarmed hands. It contains the accepted artwork, reproducible export
+and preview evidence. Live Gallery adoption is a separate integration step;
+ordinary overworld actors are unaffected.
 
 - [Normal-speed loop](side_run.gif) · [60 FPS MP4](side_run.mp4)
 - [Quarter-speed diagnostic](side_run_slow.gif)
-- [Bridge-shot candidate preview](bridge_preview.mp4)
+- [Bridge-shot source preview](bridge_preview.mp4)
 - [Numbered actual drawings](contact_sheet.png) · [Bridge filmstrip](bridge_filmstrip.png)
 
 The performance contains 12 individually authored complete drawings over 800 ms.
@@ -59,8 +59,8 @@ follow-through in the complete images; they are not separate animated cutouts.
 checks, distinct source drawings, normal/slow GIF timings, exact 60 FPS video
 counts, production sampler exposures and observed boot pixels through both
 stance halves. Actual pose sheets and bridge-camera images were inspected for
-identity, overlap and source/loop joins. These checks do not certify all motion
-quality; the animation is awaiting the user's review.
+identity, overlap and source/loop joins. These checks protect technical
+contracts; visual acceptance comes from the user’s approval of the previews.
 
 ```sh
 python docs/reviews/veinhold_iselin_side_run/build_preview.py --previews
@@ -68,6 +68,6 @@ python docs/reviews/veinhold_iselin_side_run/build_preview.py --check
 python docs/reviews/veinhold_iselin_side_run/check_preview.py
 ```
 
-After approval, the next step is scoped integration of this source bank, followed
+The next step is scoped integration of this approved source bank, followed
 by the soldier's side run and the remaining frontal/elevated appearances. No
 production scene or shared exporter should adopt this candidate implicitly.

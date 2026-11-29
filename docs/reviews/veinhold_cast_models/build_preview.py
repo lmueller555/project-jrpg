@@ -54,14 +54,14 @@ def main():
     pen.text((width/2,83),'4× nearest-neighbor preview • existing Lucan reference',font=subtitle,fill='#b4c5d6',anchor='mt')
     pen.line((60,470,1140,470),fill='#43566a',width=1)
     for actor,x,label,caption in (
-        ('iselin',200,'Iselin','Candidate standing model'),
+        ('iselin',200,'Iselin','Approved standing model'),
         ('lucan',600,'Lucan','Existing Ice Reaper sprite'),
-        ('crown_soldier',1000,'Crown soldier','Candidate standing model')):
+        ('crown_soldier',1000,'Crown soldier','Approved standing model')):
         image = frames[actor].resize((512,512),Image.Resampling.NEAREST)
         board.paste(image,(x-256,470-116*4),image)
         pen.text((x,505),label,font=names,fill='#f0f3f8',anchor='mt')
         pen.text((x,546),caption,font=small,fill='#b4c5d6',anchor='mt')
-    pen.text((width/2,601),'Design review only • not integrated or merged',font=small,fill='#b4c5d6',anchor='mt')
+    pen.text((width/2,601),'Approved visual direction • live integration pending',font=small,fill='#b4c5d6',anchor='mt')
     board.save(OUT/'models_beside_lucan.png')
     refs = [REFERENCE, SOURCE/'lucan_reference_nearest_4x.png',
             ROOT/'assets/portraits/eldenmere/iselin_neutral.png',
