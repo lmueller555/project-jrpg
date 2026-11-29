@@ -1,8 +1,9 @@
 # Fire Veinhold orbit, alarm and frozen bridge
 
 > Historical capture archive: redundant media from this review was pruned.
-> Linked removed captures open the preserved Git revision; capture JSON, logs
-> and claims below describe that original run. Local output paths in those
+> Linked removed captures use the historical-media recovery guide or a retained
+> mapped revision. Capture JSON, logs and claims below describe the original run.
+> Local output paths in those
 > records may therefore refer to archived files. See the
 > [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
 > The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
@@ -17,17 +18,17 @@ records the approved staging and future party-reveal shots.
 
 ## Review outputs
 
-- [Small complete preview, 2.5 MB, 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_small.mp4)
-- [Complete production film, 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete.mp4)
-- [Complete Reduced Motion film, 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_reduced_motion.mp4)
-- [Complete sequence contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_filmstrip.png)
-- [Reduced Motion contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/complete_reduced_motion_filmstrip.png)
-- [Eagle approach and vista](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot01.mp4)
-- [301-perspective island orbit](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot02.mp4)
+- [Small complete preview, 2.5 MB, 60 FPS](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete production film, 60 FPS](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete Reduced Motion film, 60 FPS](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete sequence contact sheet](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Reduced Motion contact sheet](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Eagle approach and vista](../history_media_rewrite/README.md#recovering-a-review-file)
+- [301-perspective island orbit](../history_media_rewrite/README.md#recovering-a-review-file)
 - [Orbit checkpoints, including both endpoints](shot02_camera_contact_sheet.png)
-- [Four-second alarm lead-in](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot03.mp4)
-- [One-second bridge rush](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot04.mp4)
-- [Frozen Carcovian guards](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_orbit/shot05.mp4)
+- [Four-second alarm lead-in](../history_media_rewrite/README.md#recovering-a-review-file)
+- [One-second bridge rush](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Frozen Carcovian guards](../history_media_rewrite/README.md#recovering-a-review-file)
 
 The small preview is a compressed 600×400 copy of the complete production film,
 retaining all 39 seconds, 60 FPS and audio. Download it and open it in QuickTime,

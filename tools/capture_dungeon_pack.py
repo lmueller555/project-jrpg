@@ -49,10 +49,10 @@ def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def approved_hashes():
     """Freeze the approved files, even when additions share their parent folder."""
-    result = subprocess.run(['git', 'ls-tree', '-r', BASELINE, '--', *GUARD_ROOTS],
-                            cwd=ROOT, check=True, capture_output=True, text=True)
+    from tools.historical_git import historical_tree
+    baseline_tree = historical_tree(BASELINE, GUARD_ROOTS)
     hashes = {}
-    for line in result.stdout.splitlines():
+    for line in baseline_tree.splitlines():
         metadata, name = line.split('\t', 1)
         expected = metadata.split()[2]
         data = (ROOT/name).read_bytes()

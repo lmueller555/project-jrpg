@@ -44,7 +44,8 @@ def town_layout(game):
     board.save(OUTPUT/'town_layout.png')
     before_path=OUTPUT/'before_overview.png'
     if not before_path.exists():
-        before_path.write_bytes(subprocess.check_output(['git','show',f'{BEFORE_COMMIT}:assets/maps/eldenmere/playable/overview.png'],cwd=ROOT))
+        from tools.historical_git import historical_bytes
+        before_path.write_bytes(historical_bytes(BEFORE_COMMIT,'assets/maps/eldenmere/playable/overview.png'))
     before=Image.open(before_path).convert('RGB').crop((288,672,936,1104))
     after=overview.crop((288,672,936,1104))
     comparison=Image.new('RGB',(1296,512),'#e8edf2');draw=ImageDraw.Draw(comparison);draw.fontmode='1'

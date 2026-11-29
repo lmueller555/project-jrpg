@@ -1,8 +1,9 @@
 > Lucan and frozen-guard art is superseded by the [pixel-cast revision](../veinhold_pixel_cast/README.md). Prior source-freeze records and captures remain historical. Current production evidence is in the pixel-cast review.
 
 > Historical capture archive: redundant media from this review was pruned.
-> Linked removed captures open the preserved Git revision; capture JSON, logs
-> and claims below describe that original run. Local output paths in those
+> Linked removed captures use the historical-media recovery guide or a retained
+> mapped revision. Capture JSON, logs and claims below describe the original run.
+> Local output paths in those
 > records may therefore refer to archived files. See the
 > [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
 > The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
@@ -166,10 +167,10 @@ belongs in `performance_proofs/` and the actual Gallery captures below.
 
 | Production Gallery capture | Frames at 60 Hz | Draw/update mean / p95 |
 | --- | ---: | ---: |
-| [Bridge Ascent](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_ascent/gallery/shot08.mp4) | 480 | 5.21 / 14.32 ms |
-| [Bridge Ascent, Reduced Motion](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_ascent/gallery/shot08_reduced_motion.mp4) | 480 | 5.48 / 14.72 ms |
-| [Complete film](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_ascent/gallery/complete.mp4) | 3300 | 7.03 / 12.61 ms |
-| [Complete film, Reduced Motion](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_bridge_ascent/gallery/complete_reduced_motion.mp4) | 3300 | 6.03 / 10.52 ms |
+| [Bridge Ascent](../history_media_rewrite/README.md#recovering-a-review-file) | 480 | 5.21 / 14.32 ms |
+| [Bridge Ascent, Reduced Motion](../history_media_rewrite/README.md#recovering-a-review-file) | 480 | 5.48 / 14.72 ms |
+| [Complete film](../history_media_rewrite/README.md#recovering-a-review-file) | 3300 | 7.03 / 12.61 ms |
+| [Complete film, Reduced Motion](../history_media_rewrite/README.md#recovering-a-review-file) | 3300 | 6.03 / 10.52 ms |
 
 Timing uses SDL dummy, includes the clean-picture copy and excludes encoder
 writes. These are capture diagnostics, not a hardware-independent frame-rate
