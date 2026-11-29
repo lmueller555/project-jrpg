@@ -212,8 +212,10 @@ the camera. They are held in stasis; no blood or newly established deaths are
 implied. Iselin, Lucan and the Crown soldier remain absent from picture,
 reflections, identifying shadows and dialogue until their later reveal.
 
-The four frozen guards use complete RGBA image planes at separately calibrated
-depths. They are rigid full-character drawings, not volumetric character models
+The four frozen guards use complete pixel-art RGBA image planes at separately calibrated
+depths, with native nearest-neighbor texture sampling. Their current model
+and separate elevated views follow the Ice Reaper character treatment; see
+[the cast implementation record](../../reviews/veinhold_pixel_cast/README.md). They are rigid full-character drawings, not volumetric character models
 or silhouettes stretched out of the deck's depth field. The empty bridge/deck
 background occupies separate geometry, preserving clean body contours during
 the camera's late approach. The smoke reuses the approved complete plume
@@ -256,7 +258,9 @@ Each runner uses complete authored drawings with both near and far legs resolved
 in the source pose. Contact, compression, push-off, flight and recovery must
 progress through the cycle with a coherent loop seam. Foot contact metadata
 drives the corresponding metal footfalls. Each side-view production cycle has
-24 complete poses over 800 ms, holding each drawing for two 60 Hz display ticks.
+24 sampling rows over 800 ms. Iselin and the Crown soldier retain24 complete
+poses, holding each for two60Hz ticks. Lucan now uses12 Ice Reaper-style
+128×128 drawings, each held four60Hz display ticks.
 Lucan starts at phase zero; Iselin is offset 0.166666… seconds and the Crown
 soldier 0.3 seconds. These phase differences keep their steps from becoming a
 synchronized march. Display FPS and authored drawing cadence are separate.
@@ -311,21 +315,24 @@ relative depth and apparent scale preserve that gap. This is local performance
 staging farther toward the fortress; it does not relocate the party to the
 frozen-guard camera or establish a geographic travel measurement.
 
-The complete frontal drawings use the detailed painterly treatment of the
-frozen guards, while retaining the companions' approved identities and costume
-colors. Lucan keeps dark swept hair, polished steel, oxblood cloth and gold
-trim. Iselin keeps white hair, blue eyes and blue/silver royal clothing. The
+Lucan now follows the Ice Reaper cinematic's pixel-art model: brown hair,
+silver armor, red/gold cloth, left-arm shield and right-hand sword. His128×128
+whole drawings are nearest-sampled at a calibrated80-pixel standing height.
+Iselin and the Crown soldier retain their detailed painterly drawings during
+this focused cast conversion. Iselin keeps white hair, blue eyes and blue/silver royal clothing. The
 Crown soldier's simpler equipment remains distinct from Carcovian gunmetal,
 charcoal and copper. Running effort belongs in coherent face, head, shoulder,
 arm and cloth movement rather than independently bobbing a static portrait.
 
-Each runner has 48 complete frontal poses over 800 ms. The side view's global
+Each runner retains48 frontal sampling rows over800ms. Lucan exposes12
+complete pixel drawings for four60Hz ticks each; the other two retain48 drawings. The side view's global
 clock continues through the cut: at 42s Lucan begins at phase 0.6 seconds,
 Iselin at 0.766666… and the Crown soldier at 0.1. These are the preceding
 three seconds plus each side-view offset, modulo the shared 0.8-second cycle.
 The continuous quantities are gait phase and contact timing; the side and front
 frame indices differ because their drawing counts differ. Every displayed
-60 Hz tick advances the authored frontal pose. Near/far or anatomical limb
+60Hz tick advances the camera and logical pose sample. Lucan's drawing changes
+once per four ticks; held drawings are intentional. Near/far or anatomical limb
 identities, equipment occlusion and body proportions must remain coherent
 through the full cycle.
 The source drawings and the visible frontal performance receive their own
@@ -344,8 +351,8 @@ There are 300 displayed intervals and one inclusive terminal sample. Runtime
 streams those final pictures through eight image slots, reserving at most
 18.75 MiB for decoded pictures plus pending loads, excluding temporary
 drawing/conversion buffers. It retains no separate actor image bank. The
-RGBA drawing exports (768×1024 for Lucan and the soldier; 1024×1024 for
-Iselin's wider flowing silhouette) and their metadata remain reproducible authoring
+RGBA drawing exports (128×128 for Lucan,768×1024 for the soldier and1024×1024
+for Iselin's wider flowing silhouette) and their metadata remain reproducible authoring
 inputs and timing references, rather than an eagerly decoded 144-pose runtime
 cache. The scene's sample metadata still reports actor pose, phase and placement
 for QA and contact synchronization.
@@ -407,17 +414,21 @@ Each party export describes 133 logical transition rows through local 2.2
 seconds, followed by a 48-phase elevated cycle. These are sample/timing records,
 not a promise of 133 unique transition drawings. An authored pose can be exposed
 for two 60 Hz ticks: the Crown soldier's odd transition rows hold the preceding
-pose, and Iselin's phase-32 passing drawing covers rows 118–119. Lucan's rows
-36–37, 40–41 and 44–45 expose the complete drawings authored at phases 37, 41
-and 45 respectively. His logical phase and the 48 contact remain unchanged.
+pose, and Iselin's phase-32 passing drawing covers rows118–119. Lucan's
+current pixel-art banks expose12 drawings per view, holding each four60Hz
+ticks. His six separately authored elevations retain phase across view changes.
+The projected head registration adjusts whole-drawing anchors as the camera
+rises; no anatomy is tilted, stretched or blended.
 The scene clock, camera and contact phase still advance at each tick. Judge
 these exposures and their joins in native projection rather than treating
 unique-file count as a motion requirement.
 
-All three party exports and the guard export are frozen for this revision and
-rebuild from their retained sources. Each party retains 133 logical transition
+The original three-party/guard source freeze remains historical review
+evidence. Lucan and the frozen guards are superseded by the current
+[pixel-cast record](../../reviews/veinhold_pixel_cast/README.md); Iselin, the
+Crown soldier and advancing guards retain their approved exports. Each party retains 133 logical transition
 records and 48 cycle records. The Crown soldier references 127 unique PNGs,
-Iselin 168 and Lucan 156. The
+Iselin168. Lucan now uses 72 pixel drawings across six view banks. The original
 [source freeze and export evidence](../../reviews/veinhold_bridge_ascent/source_checks/frozen_profiles.json) records
 the final manifests, raw/export hashes, authoring provenance and native approval.
 
@@ -426,7 +437,9 @@ party/guard phase and acoustic source state. The offline builder is
 `tools/build_prologue_bridge_ascent.py`. Retained drawings, guides, prompts,
 generation provenance and registration recipes belong under
 `assets/source/cinematics/fire_veinhold/bridge_ascent/`; portable exported art
-manifests belong under `shot08/characters/` and `shot08/guards/`. The final
+manifests belong under `shot08/characters/` and `shot08/guards/` (current frozen replacements in
+`shot08/guards_pixel/`). New pixel-cast masters/prompts/registrations belong
+under `assets/source/cinematics/fire_veinhold/pixel_cast/`. The final
 `shot08/scene.json` and environment bank describe complete native pictures
 with all actors already composited and depth occlusion resolved. Runtime streams
 those pictures without an additional decoded source-character bank. Camera

@@ -54,8 +54,8 @@ def scene_data():
         'duration_seconds':DURATION,'camera':CAMERA,'actors':list(ACTORS),
         'environment':'environment/manifest.json',
         'environment_segments':{'normal':'bridge_ascent','reduced_motion':'bridge_ascent_reduced'},
-        'party_performances':{actor['id']:f'characters/{actor["id"]}/actorperformance.json' for actor in ACTORS},
-        'guard_performance':'guards/guardperformance.json',
+        'party_performances':{actor['id']:f'characters/{"lucan_pixel" if actor["id"] == "lucan" else actor["id"]}/actorperformance.json' for actor in ACTORS},
+        'guard_performance':'guards_pixel/guardperformance.json',
         'coordinate_space':'Bridge-local metres: +Y toward Veinhold; +X runners\u2019 anatomical right; +Z above walking deck. Screen right -X, mainland up, fortress down.',
         'baked_characters':True}
 
@@ -523,7 +523,8 @@ class FigureCompositor:
             ppm=record['art_pixels_per_metre'];scale=state['camera']['focal_pixels']/depth/ppm
             anchor=record['anchor'];position=[root[0]-anchor[0]*scale,root[1]-anchor[1]*scale]
             layer=pg.Surface(SIZE,pg.SRCALPHA,32)
-            CinematicBridgeRun._whole_drawing(layer,image,position,scale)
+            CinematicBridgeRun._whole_drawing(layer,image,position,scale,
+                                             sampling=record.get('sampling','smooth'))
             hidden=occlusion_depth<depth-.05
             if np.any(hidden):
                 rgb=pg.surfarray.pixels3d(layer);rgb[hidden.T]=0;del rgb
@@ -543,18 +544,22 @@ def _figure_record(profile,data,record,actor_id):
     filename=record.get('file',record.get('source'));path=_confined(profile,filename)
     return {'id':actor_id,'path':path,'cell':record.get('cell'),
             'anchor':record.get('anchor',data.get('anchor')),
+            'sampling':record.get('sampling',data.get('sampling','smooth')),
             'art_pixels_per_metre':record.get('art_pixels_per_metre',data.get('art_pixels_per_metre'))}
 
 
 def party_records(index,*,frontal_reference=False):
     records=[];state=actor_states_at(index/FPS)
+    scene=scene_data()
     for actor in state['runners']:
         if frontal_reference:
-            profile=ROOT/f'assets/story/fire_veinhold_opening/shot07/characters/{actor["id"]}/animation.json'
+            frontal_scene=json.loads(frontal.FACE_SCENE.read_text())
+            frontal_actor=next(row for row in frontal_scene['actors'] if row['id']==actor['id'])
+            profile=frontal.FACE_SCENE.parent/frontal_actor['animation']
             data=json.loads(profile.read_text());row=data['frames'][actor['frame_index']]
-            records.append(_figure_record(profile,{**data,'art_pixels_per_metre':500},row,actor['id']))
+            records.append(_figure_record(profile,{**data,'art_pixels_per_metre':data.get('art_pixels_per_metre',500)},row,actor['id']))
             continue
-        profile=ASCENT_SCENE.parent/f'characters/{actor["id"]}/actorperformance.json'
+        profile=ASCENT_SCENE.parent/scene['party_performances'][actor['id']]
         data=json.loads(profile.read_text());transition=data['transition_frames']
         row=(transition[index] if index<len(transition) else data['overhead_cycle']['frames'][actor['frame_index']])
         records.append(_figure_record(profile,data,row,actor['id']))
@@ -576,7 +581,7 @@ def _legacy_frozen():
 
 
 def guard_records(index,*,include_legacy_frontal=False):
-    profile=ASCENT_SCENE.parent/'guards/guardperformance.json';data=json.loads(profile.read_text())
+    profile=ASCENT_SCENE.parent/scene_data()['guard_performance'];data=json.loads(profile.read_text())
     state=guard_states_at(index/FPS);records=[];frozen={row['id']:row for row in data['frozen']}
     for actor in state:
         if actor['kind']=='frozen':
@@ -711,6 +716,9 @@ def _sources():
         if (path.is_file() and path.suffix.lower() in ('.png','.json','.txt','.py','.blend')
                 and path.name not in ('performance_recipe.json','camera_authoring_samples.json')
                 and '__pycache__' not in path.parts):paths.add(path)
+    pixel_source=ROOT/'assets/source/cinematics/fire_veinhold/pixel_cast'
+    paths.update(path for path in pixel_source.iterdir() if path.suffix in ('.png','.json','.txt'))
+    paths.add(ROOT/'tools/export_prologue_pixel_cast.py')
     return {path.relative_to(ROOT).as_posix():_entry(path) for path in sorted(paths)}
 
 
