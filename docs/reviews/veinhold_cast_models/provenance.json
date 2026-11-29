@@ -12,10 +12,24 @@
     "assets/characters/iselin/cinematic/ground/gate_stand_left.png": "d4bda7cf98e0952df883aabb64b8a42e219a4807000c980025e44b2842d5d578",
     "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
   },
+  "revisions": [
+    {
+      "actor": "iselin",
+      "generation_id": "exec-c81f453b-7094-4de4-a6b5-e0cf20e8d5f1",
+      "source": "iselin_torso_turn_master.png",
+      "source_sha256": "449a34c27bb32da0fa123e2c084578d89ebb888d3fe89bae2e77c6ac19ce37b0",
+      "prompt": "iselin_torso_turn_prompt.txt",
+      "prompt_sha256": "e3f37df1a6bb2fa092f1dbcce6108863be0b88c23a3e9800909be74f3061a9f7",
+      "input_sha256": "cb651b8eed008023fc6edd50bd0b661aebeba00827e29f619b3045c8b621b2b6",
+      "change": "Turn shoulders, chest, coat fastenings and belt toward anatomical right / screen left to match head, pelvis and feet. Soldier is still exported from the original master."
+    }
+  ],
   "construction": "New complete ImageGen-authored figures. Technical cell extraction, alpha threshold128, single uniform standing-model sampling, canvas translation and layout only. Lucan original RGBA pixels unchanged. No anatomy generation in code, part warping or per-limb changes.",
   "registration": [
     {
       "actor": "iselin",
+      "source_master": "assets/source/cinematics/fire_veinhold/cast_model_review/iselin_torso_turn_master.png",
+      "source_sha256": "449a34c27bb32da0fa123e2c084578d89ebb888d3fe89bae2e77c6ac19ce37b0",
       "source_cell": [
         0,
         0,
@@ -23,14 +37,14 @@
         887
       ],
       "source_alpha_bounds": [
-        384,
-        162,
-        686,
-        803
+        393,
+        163,
+        666,
+        800
       ],
-      "uniform_scale": 0.11544461778471139,
+      "uniform_scale": 0.11616954474097331,
       "sampled_size": [
-        35,
+        32,
         74
       ],
       "canvas": [
@@ -42,15 +56,17 @@
         116
       ],
       "origin": [
-        46,
+        48,
         42
       ],
       "standing_height": 74,
       "output": "docs/reviews/veinhold_cast_models/exports/iselin_model.png",
-      "sha256": "85d4ccf69b98bc6691fe2354d462aa1fe28d93419026792471c8c2e78b5c3fa1"
+      "sha256": "e63a54473b39404ae98552bd51a81d2d2b395fe048072c0f38d3feccbcfa2126"
     },
     {
       "actor": "crown_soldier",
+      "source_master": "assets/source/cinematics/fire_veinhold/cast_model_review/models_master.png",
+      "source_sha256": "cb651b8eed008023fc6edd50bd0b661aebeba00827e29f619b3045c8b621b2b6",
       "source_cell": [
         887,
         0,

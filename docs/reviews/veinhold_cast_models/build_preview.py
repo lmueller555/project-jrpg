@@ -21,8 +21,10 @@ def main():
     master = Image.open(SOURCE/'models_master.png').convert('RGBA')
     frames = {};registrations = []
     for index, (actor, height) in enumerate((('iselin',74),('crown_soldier',78))):
-        cell = (round(index*master.width/2),0,round((index+1)*master.width/2),master.height)
-        source = master.crop(cell)
+        source_path = SOURCE/('iselin_torso_turn_master.png' if actor == 'iselin' else 'models_master.png')
+        actor_master = Image.open(source_path).convert('RGBA')
+        cell = (round(index*actor_master.width/2),0,round((index+1)*actor_master.width/2),actor_master.height)
+        source = actor_master.crop(cell)
         source.putalpha(source.getchannel('A').point(lambda alpha:255 if alpha>=128 else 0))
         box = source.getchannel('A').getbbox()
         assert box is not None and source.getchannel('A').getextrema() == (0,255)
@@ -37,7 +39,8 @@ def main():
         target = OUT/'exports'/f'{actor}_model.png'
         target.parent.mkdir(parents=True,exist_ok=True);frame.save(target)
         frames[actor] = frame
-        registrations.append({'actor':actor,'source_cell':list(cell),'source_alpha_bounds':list(box),
+        registrations.append({'actor':actor,'source_master':source_path.relative_to(ROOT).as_posix(),
+            'source_sha256':digest(source_path),'source_cell':list(cell),'source_alpha_bounds':list(box),
             'uniform_scale':scale,'sampled_size':list(sampled.size),'canvas':[128,128],
             'anchor':[64,116],'origin':list(origin),'standing_height':height,
             'output':target.relative_to(ROOT).as_posix(),'sha256':digest(target)})
@@ -71,6 +74,11 @@ def main():
         'prompt':(SOURCE/'models_prompt.txt').relative_to(ROOT).as_posix(),
         'prompt_sha256':digest(SOURCE/'models_prompt.txt'),
         'reference_sha256':{p.relative_to(ROOT).as_posix():digest(p) for p in refs},
+        'revisions':[{'actor':'iselin','generation_id':'exec-c81f453b-7094-4de4-a6b5-e0cf20e8d5f1',
+            'source':'iselin_torso_turn_master.png','source_sha256':digest(SOURCE/'iselin_torso_turn_master.png'),
+            'prompt':'iselin_torso_turn_prompt.txt','prompt_sha256':digest(SOURCE/'iselin_torso_turn_prompt.txt'),
+            'input_sha256':digest(SOURCE/'models_master.png'),
+            'change':'Turn shoulders, chest, coat fastenings and belt toward anatomical right / screen left to match head, pelvis and feet. Soldier is still exported from the original master.'}],
         'construction':'New complete ImageGen-authored figures. Technical cell extraction, alpha threshold128, single uniform standing-model sampling, canvas translation and layout only. Lucan original RGBA pixels unchanged. No anatomy generation in code, part warping or per-limb changes.',
         'registration':registrations,
         'preview':{'file':'models_beside_lucan.png','enlargement':4,'sampling':'nearest','ground_line':470}}
