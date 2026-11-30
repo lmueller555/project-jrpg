@@ -1,8 +1,9 @@
 # Fire Veinhold wide reveal and replacement drawn smoke
 
 > Historical capture archive: redundant media from this review was pruned.
-> Linked removed captures open the preserved Git revision; capture JSON, logs
-> and claims below describe that original run. Local output paths in those
+> Linked removed captures use the historical-media recovery guide or a retained
+> mapped revision. Capture JSON, logs and claims below describe the original run.
+> Local output paths in those
 > records may therefore refer to archived files. See the
 > [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
 > The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
@@ -17,15 +18,15 @@ containment reservoir, command keep, walls, barracks and connected gatehouses
 at both bridge approaches. The main crater remains dark and dormant; only the
 distant volcano retains eruptive glow.
 
-- [Full production preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/shot01.mp4)
-- [Magnified smoke review clip](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/plume_detail.mp4)
-- [Reduced Motion preview](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/shot01_reduced_motion.mp4)
+- [Full production preview](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Magnified smoke review clip](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Reduced Motion preview](../history_media_rewrite/README.md#recovering-a-review-file)
 - [Wide-shot filmstrip](filmstrip.png)
 - [Registered plume frame filmstrip](plume_filmstrip.png)
-- [Fortress view at 20 seconds](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/shot01_600.png)
-- [Actual Gallery replay](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/gallery_replay.png)
-- [Complete entry](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/gallery/complete_selected.png)
-- [Individual entry](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_reveal/gallery/shot_selected.png)
+- [Fortress view at 20 seconds](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Actual Gallery replay](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete entry](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Individual entry](../history_media_rewrite/README.md#recovering-a-review-file)
 
 The closer facility view remains a future shot. This change adds the fortress
 to the current wide composition while retaining the 15-second ascent and ten

@@ -1,8 +1,9 @@
 # Veinhold: Lucan and frozen-guard pixel cast
 
 > Historical capture archive: redundant media from this review was pruned.
-> Linked removed captures open the preserved Git revision; capture JSON, logs
-> and claims below describe that original run. Local output paths in those
+> Linked removed captures use the historical-media recovery guide or a retained
+> mapped revision. Capture JSON, logs and claims below describe the original run.
+> Local output paths in those
 > records may therefore refer to archived files. See the
 > [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
 > The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)

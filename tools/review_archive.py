@@ -10,6 +10,8 @@ import json
 from pathlib import Path
 import subprocess
 
+from tools.historical_git import git_context
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,9 +20,10 @@ def revision_hashes(revision, paths):
     """Read many Git blobs in one process, preserving binary file contents."""
     paths = sorted(set(paths))
     assert all('\n' not in path for path in paths)
-    requests = ''.join(f'{revision}:{path}\n' for path in paths).encode()
-    result = subprocess.run(['git', 'cat-file', '--batch'], input=requests,
-                            cwd=ROOT, check=True, capture_output=True)
+    prefix, resolved, root = git_context(revision, root=ROOT)
+    requests = ''.join(f'{resolved}:{path}\n' for path in paths).encode()
+    result = subprocess.run([*prefix, 'cat-file', '--batch'], input=requests,
+                            cwd=root, check=True, capture_output=True)
     output = result.stdout
     offset = 0
     hashes = {}

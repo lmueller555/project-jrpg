@@ -1,0 +1,97 @@
+{
+  "state": "published_history_cleanup",
+  "original_main": "a1835711130f67dbf38fc85d2fc92f37827d125f",
+  "trial_main": "398dff6cff6289f6907f3e314462f6a187ba49a7",
+  "original_audited_git_bytes": 9286841324,
+  "clean_audited_git_bytes": 6159340992,
+  "measured_trial_reduction_bytes": 3127500332,
+  "purged_blobs": 19410,
+  "unexpected_blob_removals": 0,
+  "current_main_tree_hash": "69f556c3432f95484585299d9bbb4df67acca406",
+  "current_main_tree_identical": true,
+  "pack": {
+    "filename": "history-recovery-2026-11-29.pack",
+    "bytes": 3183371354,
+    "sha256": "0d085f8d40dd62dfc3507152cc4c761573880b653715d788c95359685d4c403e",
+    "pack_sha1": "b8228675a9ccec62484f1d4e2cc3c189ab680b49",
+    "objects": 29720
+  },
+  "validation": {
+    "original_full_fsck": true,
+    "independent_clean_full_fsck": true,
+    "restored_original_full_fsck": true,
+    "candidate_blobs_absent_from_independent_clean_object_store": 19410,
+    "historical_file_inputs_byte_verified": 5,
+    "fixed_dungeon_tree_entries_byte_verified": 862,
+    "original_graph_covered_by_remote_clone_and_both_packs": true
+  },
+  "tests": {
+    "result": "OK",
+    "count": 166,
+    "seconds": 203.801,
+    "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy PYGAME_HIDE_SUPPORT_PROMPT=1 python -m unittest tests.test_historical_git tests.test_caelan_outline tests.test_dungeon_pack_expansion tests.test_limestone_cave_review tests.test_gallery_catalogue tests.test_gallery_session tests.test_gallery_ui tests.test_fire_veinhold_opening tests.test_prologue_ascent_production tests.test_prologue_pixel_cast tests.test_prologue_iselin_front_run tests.test_prologue_crown_soldier_front_run tests.test_orbit_quality_study"
+  },
+  "historical_inputs": {
+    "mapped_original_file_inputs": [
+      {
+        "revision": "6e1a61bc8bfe80caeafd8d868331c3fe43eaf056",
+        "path": "assets/characters/caelan/idle_front.png",
+        "sha256": "bd05f10ba11f5fafce37d2000b8d0c93eec33b38f0fa008e90531feeb3a78d00"
+      },
+      {
+        "revision": "6e1a61bc8bfe80caeafd8d868331c3fe43eaf056",
+        "path": "assets/characters/caelan/idle_back.png",
+        "sha256": "2db0dc8e55289b86b0dd5f969c190fa9ba02836b4109e84d76fcd4243de0f7c8"
+      },
+      {
+        "revision": "6e1a61bc8bfe80caeafd8d868331c3fe43eaf056",
+        "path": "assets/characters/caelan/idle_left.png",
+        "sha256": "93e33096ee5810dbf1beaa52c9f7095c507722cd88c9f12e1449cf5ecc3d1801"
+      },
+      {
+        "revision": "6e1a61bc8bfe80caeafd8d868331c3fe43eaf056",
+        "path": "assets/characters/caelan/idle_right.png",
+        "sha256": "627b57449556c81211da5c4ee4bd0d1f59f4576e803fa193bb3d079d78057a2f"
+      },
+      {
+        "revision": "1ae774a5c8901b7f15cc4af8163fde8c1377e869",
+        "path": "assets/maps/eldenmere/playable/overview.png",
+        "sha256": "4f10aae0ba1ec78c84b5e2b5c8fef23a33f3f4a1bada847ba5afbd9234be0755"
+      }
+    ],
+    "fixed_dungeon_baseline_tree_identical": true,
+    "dungeon_baseline_entries": 862
+  },
+  "blob_preservation": {
+    "original_main": "a1835711130f67dbf38fc85d2fc92f37827d125f",
+    "rewritten_main": "398dff6cff6289f6907f3e314462f6a187ba49a7",
+    "current_main_tree_identical": true,
+    "removed_blob_count": 19410,
+    "additional_removed_blobs": 0,
+    "retained_blobs": 34356,
+    "original_blobs": 53766
+  },
+  "whitespace_check": "git diff --check",
+  "link_migration": {
+    "mapped_retained_media_links": 5,
+    "archived_media_guide_links": 86,
+    "cleanup_inventory_recovery_rows": 1105
+  },
+  "supplement": {
+    "filename": "history-local-supplement.pack",
+    "objects": 127,
+    "bytes": 8784593,
+    "sha256": "21bc84c856e35538c591db42e59807f0d55eb84263008b92f1124645e70ed74c",
+    "purpose": "Original locally retained objects not supplied by a clone of the advertised remote branches"
+  },
+  "publication": {
+    "requested_by_user": true,
+    "original_main": "a1835711130f67dbf38fc85d2fc92f37827d125f",
+    "rewritten_base_main": "398dff6cff6289f6907f3e314462f6a187ba49a7",
+    "migration_pr": 675,
+    "archive_storage": "Verified local original repository and recovery packs retained; release-asset upload endpoint returns HTTP 401. No remote archive upload is claimed.",
+    "full_original_backup": "/workspace/history-backup-2026-11-29.git",
+    "recovery_files": "/workspace/history-rewrite-prepared",
+    "branch_updates": "Coordinated atomic publication with explicit original-tip leases; final tips recorded outside this commit to avoid self-referential commit IDs."
+  }
+}

@@ -23,6 +23,7 @@ if str(ROOT) not in sys.path:sys.path.insert(0,str(ROOT))
 import pygame
 from PIL import Image,ImageDraw
 from tools import capture_caelan_overworld as travel_review
+from tools.historical_git import historical_bytes
 
 BASELINE='6e1a61bc8bfe80caeafd8d868331c3fe43eaf056'
 OUT=ROOT/'docs/reviews/caelan_outline'
@@ -30,7 +31,7 @@ DIRECTIONS=('front','back','left','right')
 
 
 def baseline_image(path):
-    raw=subprocess.check_output(['git','show',f'{BASELINE}:{path}'],cwd=ROOT)
+    raw=historical_bytes(BASELINE,path)
     return Image.open(BytesIO(raw)).convert('RGBA')
 
 

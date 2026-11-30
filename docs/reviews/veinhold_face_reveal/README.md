@@ -1,8 +1,9 @@
 # Fire Veinhold frontal running-party reveal
 
 > Historical capture archive: redundant media from this review was pruned.
-> Linked removed captures open the preserved Git revision; capture JSON, logs
-> and claims below describe that original run. Local output paths in those
+> Linked removed captures use the historical-media recovery guide or a retained
+> mapped revision. Capture JSON, logs and claims below describe the original run.
+> Local output paths in those
 > records may therefore refer to archived files. See the
 > [cleanup inventory and recovery instructions](../cutscene_media_cleanup/README.md).
 > The [latest complete Gallery capture](../veinhold_crown_soldier_side_integration/README.md)
@@ -26,26 +27,26 @@ historical evidence of the side-on performance and faction revision.
 
 ## Review outputs
 
-- [Five-second face reveal, 0.8 MB](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07_small.mp4)
-- [Small complete preview, 2.8 MB, 600×400 at 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_small.mp4)
-- [Complete production film, 960×640 at 60 FPS](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete.mp4)
-- [Complete Reduced Motion film](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_reduced_motion.mp4)
-- [Complete sequence contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_filmstrip.png)
-- [Reduced Motion contact sheet](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/complete_reduced_motion_filmstrip.png)
-- [Frontal face reveal](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07.mp4)
-- [Frontal Reduced Motion reveal](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07_reduced_motion.mp4)
-- [Silent quarter-speed frontal inspection](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot07_slow.mp4)
+- [Five-second face reveal, 0.8 MB](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Small complete preview, 2.8 MB, 600×400 at 60 FPS](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete production film, 960×640 at 60 FPS](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete Reduced Motion film](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Complete sequence contact sheet](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Reduced Motion contact sheet](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Frontal face reveal](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Frontal Reduced Motion reveal](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Silent quarter-speed frontal inspection](../history_media_rewrite/README.md#recovering-a-review-file)
 - [Frontal production stills](shot07_filmstrip.png)
-- [Eagle approach and fortress](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot01.mp4)
-- [Island orbit](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot02.mp4)
-- [Orbit camera checkpoints](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot02_camera_contact_sheet.png)
-- [Four-second alarm lead-in](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot03.mp4)
-- [One-second bridge rush](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot04.mp4)
-- [Frozen Carcovian guards](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot05.mp4)
-- [Side-on running-party shot](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/shot06.mp4)
-- [Lucan's numbered frontal drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/lucan_drawn_contact_sheet.jpg) and [face details](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/lucan_faces_contact_sheet.png)
-- [Iselin's numbered frontal drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/iselin_drawn_contact_sheet.jpg) and [face details](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/iselin_faces_contact_sheet.png)
-- [Crown soldier's numbered frontal drawings](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/crown_soldier_drawn_contact_sheet.jpg) and [face details](https://github.com/lmueller555/project-jrpg/blob/b333b1afb7003e9b9d7c5a3c7748f75e6ab7f27b/docs/reviews/veinhold_face_reveal/crown_soldier_faces_contact_sheet.png)
+- [Eagle approach and fortress](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Island orbit](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Orbit camera checkpoints](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Four-second alarm lead-in](../history_media_rewrite/README.md#recovering-a-review-file)
+- [One-second bridge rush](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Frozen Carcovian guards](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Side-on running-party shot](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Lucan's numbered frontal drawings](../history_media_rewrite/README.md#recovering-a-review-file) and [face details](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Iselin's numbered frontal drawings](../history_media_rewrite/README.md#recovering-a-review-file) and [face details](../history_media_rewrite/README.md#recovering-a-review-file)
+- [Crown soldier's numbered frontal drawings](../history_media_rewrite/README.md#recovering-a-review-file) and [face details](../history_media_rewrite/README.md#recovering-a-review-file)
 - [Environment camera checkpoints](environment_contact.jpg)
 - [Environment reproduction validation](environment_validation.json)
 
