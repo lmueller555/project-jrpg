@@ -1,6 +1,6 @@
 # Bird-led introduction to Elden Vale
 
-[Continuous aerial introduction](aerial_intro.mp4) · [Animated preview](aerial_intro.gif)
+[Continuous aerial introduction](https://raw.githubusercontent.com/lmueller555/project-jrpg/478ab0fc27905880952aefc01bc8840cb29a4173/docs/reviews/regent_aerial/aerial_intro.mp4) · [Animated preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/478ab0fc27905880952aefc01bc8840cb29a4173/docs/reviews/regent_aerial/aerial_intro.gif)
 
 These silent production Game recordings begin with the acknowledged MQ02 report and follow the new aerial view continuously into the caravan scene. Earlier mill work is the documented fixture; cinematic phases, camera, bird and convoy are never assigned during playback.
 
@@ -16,7 +16,7 @@ The video and individual stills preserve the game's native 480×320 view; the GI
 
 Replay in-game from **Title → Gallery → Aldric’s Relief Caravan**.
 
-Reproduce with `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python tools/capture_regent_aerial.py`.
+Historical capture command (the original exporter is not in the current checkout): `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python tools/capture_regent_aerial.py`.
 
 ## Verification
 
