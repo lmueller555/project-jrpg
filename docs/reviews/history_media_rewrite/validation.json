@@ -1,5 +1,5 @@
 {
-  "state": "prepared_locally_pending_durable_archive_delivery",
+  "state": "published_history_cleanup",
   "original_main": "a1835711130f67dbf38fc85d2fc92f37827d125f",
   "trial_main": "398dff6cff6289f6907f3e314462f6a187ba49a7",
   "original_audited_git_bytes": 9286841324,
@@ -25,7 +25,6 @@
     "fixed_dungeon_tree_entries_byte_verified": 862,
     "original_graph_covered_by_remote_clone_and_both_packs": true
   },
-  "publication_blocker": "GitHub releases can be created, but release-asset uploads return HTTP 401 with the current connection. Awaiting durable archive destination/delivery; original remote refs have not been rewritten.",
   "tests": {
     "result": "OK",
     "count": 166,
@@ -84,5 +83,15 @@
     "bytes": 8784593,
     "sha256": "21bc84c856e35538c591db42e59807f0d55eb84263008b92f1124645e70ed74c",
     "purpose": "Original locally retained objects not supplied by a clone of the advertised remote branches"
+  },
+  "publication": {
+    "requested_by_user": true,
+    "original_main": "a1835711130f67dbf38fc85d2fc92f37827d125f",
+    "rewritten_base_main": "398dff6cff6289f6907f3e314462f6a187ba49a7",
+    "migration_pr": 675,
+    "archive_storage": "Verified local original repository and recovery packs retained; release-asset upload endpoint returns HTTP 401. No remote archive upload is claimed.",
+    "full_original_backup": "/workspace/history-backup-2026-11-29.git",
+    "recovery_files": "/workspace/history-rewrite-prepared",
+    "branch_updates": "Coordinated atomic publication with explicit original-tip leases; final tips recorded outside this commit to avoid self-referential commit IDs."
   }
 }

@@ -1,9 +1,10 @@
 # Historical media rewrite and recovery
 
-Publication status: **prepared locally; waiting for durable archive delivery**.
-The original GitHub history has not been replaced. Release-asset uploads through
-the current connection return HTTP 401. Publishing the rewrite and merging this
-migration depend on resolving that backup delivery.
+Publication: **19,410 audited historical media versions removed from the
+published branch history**, with the recovery migration merged through PR #675.
+The verified original repository and recovery packs are retained separately in
+the development workspace. GitHub release-asset uploads through this connection
+return HTTP 401; these archives have not been uploaded as release assets.
 
 The audited removal list contains 19,410 exact historical media blobs, all absent
 from current `main`. The trial removes exactly those versions and preserves every
@@ -59,7 +60,15 @@ would not supply. Paired with a full clean mirror, importing both packs
 reconstructs the original commit IDs, trees and media. The restoration rehearsal
 verifies the recovered graph with `git fsck`, and an object-closure audit verifies
 coverage using only advertised remote history plus the two recovery packs.
-Delivery locations and archive checksums must be recorded before publication.
+Archive locations in this workspace:
+
+- Full original bare repository: `/workspace/history-backup-2026-11-29.git`.
+- Recovery pack: `/workspace/history-rewrite-prepared/history-recovery-2026-11-29.pack`.
+- Supplement and restoration instructions: `/workspace/history-rewrite-prepared/archive-instructions.zip`.
+
+Exact pack sizes and SHA-256 hashes are recorded in `validation.json` and the
+prepared archive manifest. Copy the retained archive files to your own storage
+for long-term retention; the workspace location is not a remote hosting service.
 
 ## Existing clones and branches
 
@@ -70,6 +79,6 @@ the discarded history. Restored original repositories are archival copies; keep
 their old refs separate from the cleaned remote.
 
 All affected advertised branches must move together using their recorded leases.
-The archive tag must point into cleaned history. GitHub-managed PR refs and caches
+Any future archive tag must point into cleaned history. GitHub-managed PR refs and caches
 can retain old data and delay a decrease in GitHub's reported repository size;
 fresh-clone size is measured separately from that server-side retention.
