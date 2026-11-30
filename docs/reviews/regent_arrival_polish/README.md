@@ -5,7 +5,7 @@
 > filenames, exact hashes and their retained owners. Capture JSON records
 > retain their historical paths and separate mode-specific results.
 
-[Gate passage and bridge transition](gate_to_bridge.mp4) · [Animated preview](gate_to_bridge.gif) · [Full arrival](arrival_polish.mp4)
+[Gate passage and bridge transition](https://raw.githubusercontent.com/lmueller555/project-jrpg/478ab0fc27905880952aefc01bc8840cb29a4173/docs/reviews/regent_arrival_polish/gate_to_bridge.mp4) · [Animated preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/478ab0fc27905880952aefc01bc8840cb29a4173/docs/reviews/regent_arrival_polish/gate_to_bridge.gif) · [Full arrival](https://raw.githubusercontent.com/lmueller555/project-jrpg/478ab0fc27905880952aefc01bc8840cb29a4173/docs/reviews/regent_arrival_polish/arrival_polish.mp4)
 
 These are silent, uninterrupted production Game recordings. The fixture completes earlier quest work only; the unread MQ02 report, arrival, dialogue and final MQ03 handoff use normal input/update/draw. No cinematic clock, phase or actor station is assigned during playback.
 
@@ -21,7 +21,7 @@ The [capture report](capture_report.json) includes compact phase/actor samples, 
 
 To review in-game without repeating MQ02: **Title → Gallery → Aldric’s Relief Caravan**.
 
-Reproduce with `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python tools/capture_regent_arrival_polish.py`.
+Historical capture command (the original exporter is not in the current checkout): `SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python tools/capture_regent_arrival_polish.py`.
 
 ## Verification
 
