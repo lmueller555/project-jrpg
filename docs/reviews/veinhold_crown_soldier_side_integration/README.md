@@ -1,5 +1,12 @@
 # Crown soldier side run — live Gallery adoption
 
+> Asset-retirement update: the old painted side banks and Lucan frontal/ascent
+> banks were retired after this review. Removed inputs are recoverable at
+> `9a4769401293d33470d8242d3528d8afb7efb278`; historical captures and commands
+> remain bound to their own recorded review revision.
+> See the [current source inventory, commands and recovery receipt](../veinhold_asset_retirement/README.md).
+
+
 Shot 6 and seconds 39–42 of the complete 55-second opening now use the reviewed
 Crown soldier pixel-art bank. This completes the three runners' side-view
 conversion. The twelve production PNGs and animation manifest are byte-identical

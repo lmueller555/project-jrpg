@@ -8,7 +8,7 @@ import unittest
 from PIL import Image
 
 from tools.audit_prologue_hands import ACTORS, audit, measure, reviewed_window
-from tools.audit_prologue_motion import load_drawings, load_fixture
+from tools.audit_prologue_motion import LUCAN_OBSERVATIONS, load_drawings, load_fixture
 
 
 class PaintedHandMovementTests(unittest.TestCase):
@@ -43,13 +43,21 @@ class PaintedHandMovementTests(unittest.TestCase):
                     self.assertEqual(report['occluded'], ['anatomical_left_wrist_behind_shield'])
 
     def test_frozen_actual_paintings_cannot_pass_the_arm_motion_check(self):
-        for actor in ACTORS:
+        for actor in ('lucan', *ACTORS):
             with self.subTest(actor=actor):
-                reference = load_drawings(actor)[0]
+                reference = (load_fixture(actor, LUCAN_OBSERVATIONS)[0] if actor == 'lucan'
+                             else load_drawings(actor)[0])
                 frozen = [replace(reference, index=index) for index in range(48)]
                 faults = audit(actor, frozen)['violations']
                 expected = {'anatomical_right', 'anatomical_left'} if actor == 'iselin' else {'anatomical_right'}
                 self.assertEqual({fault['side'] for fault in faults if fault['check'] == 'hand_pump_range'}, expected)
+
+    def test_historical_corrected_lucan_pair_passes_the_unchanged_gross_step_guard(self):
+        # Exact original corrected PNGs, not a live production animation bank.
+        drawings = [drawing for drawing in load_fixture('lucan', LUCAN_OBSERVATIONS)
+                    if drawing.index in (35, 36)]
+        self.assertEqual([drawing.index for drawing in drawings], [35, 36])
+        self.assertEqual(audit('lucan', drawings, complete=False)['violations'], [])
 
     def test_missing_visible_hand_pixels_are_a_failure_not_an_occlusion_waiver(self):
         reference = load_drawings('iselin')[0]

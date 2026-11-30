@@ -10,7 +10,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from tools.audit_prologue_motion import (CONTRACT, SOURCE, audit, load_drawings,
+from tools.audit_prologue_motion import (CONTRACT, SOURCE, PAINTED_ACTORS, LUCAN_OBSERVATIONS, audit, load_drawings,
                                          load_fixture, registered_image,
                                          validate_registration_observations)
 from tools.prologue_motion_review import find_reviewed_exception
@@ -136,10 +136,10 @@ class PaintedMotionNegativeControls(unittest.TestCase):
         # Actual registration observations are inputs; authoring phase/guide
         # labels are not. Deliberately moving a measured neck must not silently
         # redefine the pixel windows.
-        drawings = load_drawings('lucan')
+        drawings = load_drawings('iselin')
         drawings[0] = replace(drawings[0], neck=(drawings[0].neck[0] + 50, drawings[0].neck[1]))
         with self.assertRaisesRegex(ValueError, 'Review actual artwork registration'):
-            validate_registration_observations('lucan', drawings)
+            validate_registration_observations('iselin', drawings)
 
     def test_accidental_whole_drawing_density_change_fails_torso_model_guard(self):
         drawing = next(d for d in self.lucan if d.index == 7)
@@ -148,7 +148,7 @@ class PaintedMotionNegativeControls(unittest.TestCase):
         self.assertTrue(any(f['check'] == 'projected_torso_model' for f in faults))
 
     def test_changed_source_crop_requires_registration_review(self):
-        original = load_drawings('lucan')[0]
+        original = load_fixture('lucan', LUCAN_OBSERVATIONS)[0]
         observation = {'sha256': original.digest, 'source': original.source,
                        'cell': list(original.cell), 'neck': list(original.neck),
                        'belt': list(original.belt), 'scale': original.scale,
@@ -221,7 +221,10 @@ class PaintedMotionNegativeControls(unittest.TestCase):
 
     def test_actual_rejected_calf_windows_cannot_support_reviewed_boot_observations(self):
         rejected = json.loads((CONTRACT.parent/'rejected_sole_windows.json').read_text())['records']
-        banks = {actor: load_drawings(actor) for actor in {row['actor'] for row in rejected}}
+        banks = {actor: {drawing.index: drawing for drawing in
+                        (load_fixture(actor, LUCAN_OBSERVATIONS) if actor == 'lucan'
+                         else load_drawings(actor))}
+                 for actor in {row['actor'] for row in rejected}}
         for old in rejected:
             with self.subTest(actor=old['actor'], frame=old['frame']):
                 drawing = banks[old['actor']][old['frame']]
@@ -246,7 +249,7 @@ class PaintedMotionNegativeControls(unittest.TestCase):
 
 class ProductionPaintedMotion(unittest.TestCase):
     def test_current_banks_meet_scoped_pixel_contract_and_cadence(self):
-        for actor in ('lucan', 'iselin', 'crown_soldier'):
+        for actor in PAINTED_ACTORS:
             with self.subTest(actor=actor):
                 profile = json.loads((SOURCE / actor / 'source_art_48.json').read_text())
                 self.assertEqual(len(profile['frames']), 48)

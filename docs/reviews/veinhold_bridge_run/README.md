@@ -1,5 +1,12 @@
 # Fire Veinhold running shot and faction identity
 
+> Asset-retirement update: the old painted side banks and Lucan frontal/ascent
+> banks were retired after this review. Removed inputs are recoverable at
+> `9a4769401293d33470d8242d3528d8afb7efb278`; historical captures and commands
+> remain bound to their own recorded review revision.
+> See the [current source inventory, commands and recovery receipt](../veinhold_asset_retirement/README.md).
+
+
 > Historical capture archive: redundant media from this review was pruned.
 > Linked removed captures use the historical-media recovery guide or a retained
 > mapped revision. Capture JSON, logs and claims below describe the original run.

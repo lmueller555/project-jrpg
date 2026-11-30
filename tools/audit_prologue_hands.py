@@ -20,10 +20,10 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
-from tools.audit_prologue_motion import Drawing, load_drawings, load_fixture
+from tools.audit_prologue_motion import Drawing, PAINTED_ACTORS, load_drawings, load_fixture
 
 
-ACTORS = ('lucan', 'iselin', 'crown_soldier')
+ACTORS = PAINTED_ACTORS
 MINIMUM_RANGE = 40.0  # Recorded artwork pixels at the existing whole-body density.
 DIAGNOSTIC_STEP = 40.0  # Component centroids are not persistent wrist joints.
 # Independently reviewed on all 48 baseline drawings: the two real fist jumps

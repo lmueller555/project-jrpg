@@ -2,7 +2,8 @@
 
 Artwork owns anatomy, poses, overlap and cloth. This exporter only crops the
 recorded source cells, samples each whole figure uniformly, and registers it.
-Run --actor while reviewing a single bank, then export/check all three banks.
+Run --actor while reviewing a single bank, then export/check the two live
+painted banks. Lucan is exported by export_prologue_pixel_cast.py.
 """
 from __future__ import annotations
 
@@ -19,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT/'assets/source/cinematics/fire_veinhold/face_reveal'
 OUTPUT = ROOT/'assets/story/fire_veinhold_opening/shot07/characters'
 REVIEW = ROOT/'docs/reviews/veinhold_motion_continuity'
-ACTORS = ('lucan', 'iselin', 'crown_soldier')
+ACTORS = ('iselin', 'crown_soldier')
 
 
 def _json(data):

@@ -1,5 +1,12 @@
 # Fire Veinhold orbit — isolated quality study
 
+> Maintenance: preservation/provenance metadata was migrated during the
+> [character-bank retirement](../veinhold_asset_retirement/README.md).
+> Retained artwork and preview media are byte-identical. Original capture
+> receipts remain evidence of their recorded revision; the migration receipt
+> identifies retired paths and the explicit metadata changes.
+
+
 Status: review candidate only. This study does not replace any shipped frame,
 activate a Gallery entry, change the 55-second film, or rebuild the full orbit.
 The existing [scene document](../../narrative/scenes/FIRE_VEINHOLD_PROLOGUE.md)

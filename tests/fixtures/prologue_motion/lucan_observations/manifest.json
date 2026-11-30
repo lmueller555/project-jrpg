@@ -1,0 +1,215 @@
+{
+  "lucan": {
+    "role": "Historical corrected painted witnesses; never a production bank. Original PNG bytes and registration are unchanged.",
+    "original_commit": "9a4769401293d33470d8242d3528d8afb7efb278",
+    "original_profile": "assets/source/cinematics/fire_veinhold/face_reveal/lucan/source_art_48.json",
+    "frames": [
+      {
+        "source": "frame_00.png",
+        "cell": [
+          0,
+          0,
+          1055,
+          1491
+        ],
+        "scale": 0.63,
+        "origin": [
+          41.3921,
+          45.2441
+        ],
+        "landmarks": {
+          "eyes": [
+            538.13,
+            146.08
+          ],
+          "neck": [
+            549.2,
+            252.88
+          ],
+          "belt": [
+            555.66,
+            562.56
+          ],
+          "right_sole": [
+            470.0,
+            1460.0
+          ],
+          "left_sole": null
+        },
+        "landmark_match_scores": {
+          "eyes": 0.96782,
+          "neck": 0.73414,
+          "belt": 0.74908
+        },
+        "generation_id": "exec-bf2a6b56-3739-43b2-b91c-ab1d562510f6",
+        "authored_weight_offset_y": 0.0,
+        "notes": "One complete image-authored painted pose. Right sword elbow pumps hip/waist/sternum; left shield smaller counterbalance. Constant whole-source density and measured multi-landmark registration. Guide diagrams never render; no isolated limb transform, warped idle or crossfade.",
+        "index": 0,
+        "original_source": "run_v2/frames/frame_00.png",
+        "sha256": "312f9009abce838f849de51f9529c12bf6323be1e9827b75b9aaa3eb6e11d8e4"
+      },
+      {
+        "source": "frame_23.png",
+        "cell": [
+          0,
+          0,
+          1086,
+          1448
+        ],
+        "scale": 0.63,
+        "origin": [
+          33.5511,
+          43.3459
+        ],
+        "landmarks": {
+          "eyes": [
+            551.55,
+            145.8
+          ],
+          "neck": [
+            571.4,
+            259.36
+          ],
+          "belt": [
+            559.98,
+            566.68
+          ],
+          "right_sole": null,
+          "left_sole": null
+        },
+        "landmark_match_scores": {
+          "eyes": 0.95688,
+          "neck": 0.56302,
+          "belt": 0.85053
+        },
+        "generation_id": "exec-5afebb88-59fc-4f85-9283-7e018e23a5d1",
+        "authored_weight_offset_y": -0.3912,
+        "notes": "One complete image-authored painted pose. Right sword elbow pumps hip/waist/sternum; left shield smaller counterbalance. Constant whole-source density and measured multi-landmark registration. Guide diagrams never render; no isolated limb transform, warped idle or crossfade.",
+        "index": 23,
+        "original_source": "run_v2/frames/frame_23.png",
+        "sha256": "53e77ca3001d3b8b9bb7452be3eb4befb03ff73c54c04260935bfcad133f9057"
+      },
+      {
+        "source": "frame_26.png",
+        "cell": [
+          0,
+          0,
+          1055,
+          1491
+        ],
+        "scale": 0.63,
+        "origin": [
+          43.3218,
+          38.4487
+        ],
+        "landmarks": {
+          "eyes": [
+            537.52,
+            154.32
+          ],
+          "neck": [
+            557.85,
+            274.54
+          ],
+          "belt": [
+            540.7,
+            577.2
+          ],
+          "right_sole": null,
+          "left_sole": null
+        },
+        "landmark_match_scores": {
+          "eyes": 0.94017,
+          "neck": 0.62162,
+          "belt": 0.7959
+        },
+        "generation_id": "exec-e0f08532-0684-45dd-b40b-6e050e634c70",
+        "authored_weight_offset_y": 1.2963,
+        "notes": "One complete image-authored painted pose. Right sword elbow pumps hip/waist/sternum; left shield smaller counterbalance. Constant whole-source density and measured multi-landmark registration. Guide diagrams never render; no isolated limb transform, warped idle or crossfade.",
+        "index": 26,
+        "original_source": "run_v2/frames/frame_26.png",
+        "sha256": "836d45cb82b9f93714919ccaa365de55d45e34eb085b7ac4d4db53b4ee053c5a"
+      },
+      {
+        "source": "frame_35.png",
+        "cell": [
+          0,
+          0,
+          1086,
+          1448
+        ],
+        "scale": 0.63,
+        "origin": [
+          35.20298999999998,
+          41.725959999999986
+        ],
+        "landmarks": {
+          "eyes": [
+            550.97,
+            146.52
+          ],
+          "neck": [
+            563.7,
+            258.68
+          ],
+          "belt": [
+            557.34,
+            559.44
+          ]
+        },
+        "landmark_match_scores": {
+          "eyes": 0.91828,
+          "neck": 0.71381,
+          "belt": 0.74886
+        },
+        "generation_id": "exec-c786f0fd-c9b7-44af-9deb-5ac6a72d8930",
+        "authored_weight_offset_y": -3.2384,
+        "notes": "Complete image-authored continuity repair or explicitly recorded whole-pose chronology selection. Actual body landmarks register the entire drawing at fixed density; no per-limb transform, source-bound fitting, pasted upper region or temporal pixel interpolation.",
+        "index": 35,
+        "original_source": "run_v3/frames/frame_35.png",
+        "sha256": "7bf1a2947064cf2175eb7fa65710df06c28931236bc952c505f7be904758231b"
+      },
+      {
+        "source": "frame_36.png",
+        "cell": [
+          0,
+          0,
+          1055,
+          1491
+        ],
+        "scale": 0.63,
+        "origin": [
+          47.5705,
+          37.0306
+        ],
+        "landmarks": {
+          "eyes": [
+            532.1,
+            152.6
+          ],
+          "neck": [
+            540.2,
+            268.88
+          ],
+          "belt": [
+            539.02,
+            563.32
+          ],
+          "right_sole": null,
+          "left_sole": null
+        },
+        "landmark_match_scores": {
+          "eyes": 0.95836,
+          "neck": 0.8052,
+          "belt": 0.8019
+        },
+        "generation_id": "exec-c881dcd3-9dfb-467a-a875-15dfebd9fafc",
+        "authored_weight_offset_y": -4.0,
+        "notes": "One complete image-authored painted pose. Right sword elbow pumps hip/waist/sternum; left shield smaller counterbalance. Constant whole-source density and measured multi-landmark registration. Guide diagrams never render; no isolated limb transform, warped idle or crossfade.",
+        "index": 36,
+        "original_source": "run_v2/frames/frame_36.png",
+        "sha256": "a973b6b54f186517ea3d89ac3c15e68afb499883f8dbd4e60920ff98bbddb4d9"
+      }
+    ]
+  }
+}

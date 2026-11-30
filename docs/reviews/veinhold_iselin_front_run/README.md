@@ -1,5 +1,12 @@
 # Iselin — frontal cinematic run candidate
 
+> Maintenance: preservation/provenance metadata was migrated during the
+> [character-bank retirement](../veinhold_asset_retirement/README.md).
+> Retained artwork and preview media are byte-identical. Original capture
+> receipts remain evidence of their recorded revision; the migration receipt
+> identifies retired paths and the explicit metadata changes.
+
+
 Status: source/artwork PR for user review. This pack does not activate the new
 performance in the live Gallery. The approved model/side run remain appearance
 references; the new frontal reference and cycle are candidates for review.

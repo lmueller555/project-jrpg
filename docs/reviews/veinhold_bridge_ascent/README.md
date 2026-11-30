@@ -1,3 +1,10 @@
+
+> Asset-retirement update: the old painted side banks and Lucan frontal/ascent
+> banks were retired after this review. Removed inputs are recoverable at
+> `9a4769401293d33470d8242d3528d8afb7efb278`; historical captures and commands
+> remain bound to their own recorded review revision.
+> See the [current source inventory, commands and recovery receipt](../veinhold_asset_retirement/README.md).
+
 > Lucan and frozen-guard art is superseded by the [pixel-cast revision](../veinhold_pixel_cast/README.md). Prior source-freeze records and captures remain historical. Current production evidence is in the pixel-cast review.
 
 > Historical capture archive: redundant media from this review was pruned.
