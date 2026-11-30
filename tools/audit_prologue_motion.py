@@ -29,6 +29,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'assets/source/cinematics/fire_veinhold/face_reveal'
 CONTRACT = ROOT / 'tests/fixtures/prologue_motion/contract.json'
 OBSERVATIONS = CONTRACT.parent / 'registration_observations.json'
+PAINTED_ACTORS = ('iselin', 'crown_soldier')
+LUCAN_OBSERVATIONS = CONTRACT.parent / 'lucan_observations'
 
 
 @dataclass
@@ -46,6 +48,8 @@ class Drawing:
 
 def load_drawings(actor: str, source: Path = SOURCE) -> list[Drawing]:
     """Follow the authored profile sequence, never PNG filename order."""
+    if actor not in PAINTED_ACTORS and source == SOURCE:
+        raise ValueError('Lucan uses the pixel bank; use load_fixture for historical painted witnesses')
     folder = source / actor
     profile = json.loads((folder / 'source_art_48.json').read_text())
     drawings = [_drawing(index, record, folder) for index, record in enumerate(profile['frames'])]
@@ -364,8 +368,11 @@ def main():
     parser.add_argument('--output', type=Path)
     parser.add_argument('--overlay', type=Path)
     args = parser.parse_args()
+    if args.actor == 'lucan' and not args.before:
+        parser.error('Lucan uses the pixel bank; --actor lucan is available with --before for rejected fixtures')
     reports = []
-    for actor in ([args.actor] if args.actor else ('lucan', 'iselin', 'crown_soldier')):
+    actors = ('lucan', *PAINTED_ACTORS) if args.before else PAINTED_ACTORS
+    for actor in ([args.actor] if args.actor else actors):
         drawings = (load_fixture(actor, CONTRACT.parent / 'before') if args.before else load_drawings(actor))
         report = audit(actor, drawings, complete=not args.before)
         if not args.before:

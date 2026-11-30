@@ -709,10 +709,16 @@ def _sources():
     paths=_art_inputs()
     paths.update(_environment_inputs())
     paths.update((ROOT/'cinematic_bridge_run.py',ASCENT_SCENE))
-    # Preserve all raw masters, complete authored frames, prompts and generation
-    # records, in addition to the exact PNGs actually sampled above. Build
-    # outputs and camera worksheets are excluded to avoid circular digests.
-    for path in SOURCE.rglob('*'):
+    # Retain raw masters/prompts for the selected painted performers and shared
+    # scenery/guards. Pixel Lucan's authoring inputs are recorded below. A
+    # retired actor directory must not become a build dependency via a glob.
+    raw_roots=[SOURCE/'environment',SOURCE/'guards']
+    for actor,profile in scene_data()['party_performances'].items():
+        if Path(profile).parent.name==actor:
+            raw_roots.append(SOURCE/'characters'/actor)
+    raw_paths=[path for folder in raw_roots for path in folder.rglob('*')]
+    raw_paths.extend(SOURCE.glob('*'))
+    for path in raw_paths:
         if (path.is_file() and path.suffix.lower() in ('.png','.json','.txt','.py','.blend')
                 and path.name not in ('performance_recipe.json','camera_authoring_samples.json')
                 and '__pycache__' not in path.parts):paths.add(path)

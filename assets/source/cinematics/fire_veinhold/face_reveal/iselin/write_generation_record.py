@@ -27,7 +27,7 @@ def main():
     records=[]
     key_refs=['assets/source/cinematics/fire_veinhold/continuation/materials/frozen_bridge_final.png',
               'assets/source/portraits/eldenmere/iselin_master.png',
-              'assets/story/fire_veinhold_opening/shot06/characters/iselin/frame_00.png']
+              'assets/source/cinematics/fire_veinhold/face_reveal/iselin/side_appearance_reference.png']
     for phase,generation in [('keys',KEY_ID),*BATCHES.items(),*[(f'repair{key}',value)for key,value in REPAIRS.items()]]:
         if phase=='keys':
             filename='keys_00_06_12_18.png';prompt='keys_prompt.txt';refs=key_refs

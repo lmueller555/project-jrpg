@@ -1,0 +1,585 @@
+{
+  "base_commit": "9a4769401293d33470d8242d3528d8afb7efb278",
+  "removed_files": 1703,
+  "removed_bytes": 759273422,
+  "retained_media_files_compared": 21849,
+  "retained_media_bytes_compared": 4992749451,
+  "modified_retained_media": [],
+  "production_frame_and_state_witnesses": [
+    {
+      "reduced_motion": false,
+      "time": 10.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "89d0d122ec2bf146931e0460ab38bee487f512a0e5f5c4cd92e3db2a37b04956",
+      "state_sha256": "8221e94c7465331ae0904ba4389156fd7f6a46fffb74321ff862af7f19cd3222"
+    },
+    {
+      "reduced_motion": false,
+      "time": 25.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "0adc8199a77ee0a36f885cdcfb17bb9358b3f5a5c1a68d3d02a2ee2f74636804",
+      "state_sha256": "794768f76533ebae76a3c2aa5f9ecdb9dcb71e63f312e48c5135faf8e28b7089"
+    },
+    {
+      "reduced_motion": false,
+      "time": 30.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "f506d48113cc47d5a7ae88c646a53be7e0f377fd40cbcce19468e3faa84cb750",
+      "state_sha256": "8322be6acd4e85d9aeb209419e5b3577e90f9dcdccc3c39ca55273fdf406a323"
+    },
+    {
+      "reduced_motion": false,
+      "time": 34.5,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "3c288febdcd6777865c037f64fb11a55ab329fbeae4ef843745a87a967606006",
+      "state_sha256": "4b625e581fd01950dd365a849d214d6163fea9fe1090dcf66caab87cbf69b4e0"
+    },
+    {
+      "reduced_motion": false,
+      "time": 35.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a609447143b902824f994d67802a5a7f75c4da07db2864726a9d92a2278ab35e",
+      "state_sha256": "4a8fd4c594e315c9b7201c368d76020feaaa72ec1344797c40af350c18392f7e"
+    },
+    {
+      "reduced_motion": false,
+      "time": 38.99,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a609447143b902824f994d67802a5a7f75c4da07db2864726a9d92a2278ab35e",
+      "state_sha256": "d941d5cb1c4fc83cc4320819977f64ded42d5d2e1b425b6625a609def6c648bb"
+    },
+    {
+      "reduced_motion": false,
+      "time": 39.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "c82c77115b8b35ed4b198d9f73a2581a3bddf61baa75f89a17e14988be5e9ed6",
+      "state_sha256": "324ff1d5b9d7950988f2fb8a2d1cc34b90a9a3bff40bdfed985283d2414e760a"
+    },
+    {
+      "reduced_motion": false,
+      "time": 39.4,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "67a04fca102f9e8213e8faeb113a769718bdde1abd7d59515452875bcf92d965",
+      "state_sha256": "44144a3108c72fa511a29da2f78b3521f2839e81a217ed56d213757eb2cfe604"
+    },
+    {
+      "reduced_motion": false,
+      "time": 41.983333333333334,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "7b9e9115958a4a326290a3463fc5a67f6235ef685a3f2756d66b37ba41ace98a",
+      "state_sha256": "b07205c45431a787233d7e6fa5bf4ebba571cd038a88fe7a0cee82b97bdf954d"
+    },
+    {
+      "reduced_motion": false,
+      "time": 42.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "837dc0f3f902e95862c3077814e82f7b0ad932247dd7f9d5c7865ea893d1c775",
+      "state_sha256": "09dfcd01176024c055afc989af250c69686c6d38e4d6c28b75e80ec89aa6f249"
+    },
+    {
+      "reduced_motion": false,
+      "time": 43.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "5e63b169107646cafe9c4ec93b17ea7be931fe1d7e1b34fc8f0f132aae61e448",
+      "state_sha256": "b435b0fe226ef18260783b510dff76981bf0c5cd67a629359a214d9a8a66be31"
+    },
+    {
+      "reduced_motion": false,
+      "time": 46.983333333333334,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "9e0d0c1c45129978be9dc1b5fada959b11280dc0522faf983e074f0e5e8cacb0",
+      "state_sha256": "0983d4c77b769aad77873404f4e7184e10b36a743825696079b5d3e4806e5a92"
+    },
+    {
+      "reduced_motion": false,
+      "time": 47.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "02703b6f56455e08fb5bc3780509385dfd7c85f79256a84e9680732db1e3c82a",
+      "state_sha256": "d651d36383be262ecbd84d1e8dc5a4da25a5dcfca300f8a7d68aaa5cc6bdbd24"
+    },
+    {
+      "reduced_motion": false,
+      "time": 47.4,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "c265b52c68a0e3efddd9c64346273424e16e141b1208ef7ed947fad2a87e2a64",
+      "state_sha256": "d4a281f07c73080da6b49fb80024722aa10a97635e7e8dec7171d08486171838"
+    },
+    {
+      "reduced_motion": false,
+      "time": 48.2,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a39f9989cc16ec2125b1bcb92baaefe71e3560b356a61a5f2ec49c1a5dbc32ed",
+      "state_sha256": "4ac9c94953e345902ac8c9cb427e04b61cdce54506f0edc5ed77fb9712e0bb84"
+    },
+    {
+      "reduced_motion": false,
+      "time": 49.2,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "9bc4142a76f84ea4236a417ecc488f69ae52ac8ce0d3326347aa9f815850bc65",
+      "state_sha256": "2d9965107fdf6e1c3c20d3d51f26aa155cb707a23e2fa8c4e9f2571bbb9988d1"
+    },
+    {
+      "reduced_motion": false,
+      "time": 51.5,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "d788473979b488b4e8cfd719e994ca7fb406056fcabe1118fc93b7f611314e37",
+      "state_sha256": "6883b0f3f0e09d68ab34700350dc331e4cb184f9b84819370c465b7465a9aa99"
+    },
+    {
+      "reduced_motion": false,
+      "time": 54.983333333333334,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "09d8157147c5c3797f5293e810fc5118b2f00799d2d0f35c8b01ea17ba72a2f1",
+      "state_sha256": "bcf09fbf6082faedd6e07dd6254b0bcf9789f50c48a12cbdf30e71b584b7e47f"
+    },
+    {
+      "reduced_motion": false,
+      "time": 55.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "c8ab27a2a539e56d2c0392c895531308d520f3fc4103463d689450bda63eb188",
+      "state_sha256": "16694b79be0ceb7c14aa1d8aaee29bd19b803113f2f013417fe3de1d4e00e2df"
+    },
+    {
+      "reduced_motion": true,
+      "time": 10.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "46ea4ada4ec5efa1534df2c0babaa0c94fe320dc53f5c394c371a55c7d6eeb84",
+      "state_sha256": "c8a9bc53b58113c85db62c326971ea405e8e9c1a0a88efc31cf17699763487a1"
+    },
+    {
+      "reduced_motion": true,
+      "time": 25.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "0adc8199a77ee0a36f885cdcfb17bb9358b3f5a5c1a68d3d02a2ee2f74636804",
+      "state_sha256": "7e2a8124da4d1c3880034cd2eff9d9f67deceb0ed2936cdad31380d376045980"
+    },
+    {
+      "reduced_motion": true,
+      "time": 30.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a8c8dd544a8652cbe7f41ddf76f3d4f3bd6e530ff789168f4c6bddca1d0ef53f",
+      "state_sha256": "714c4b520ed2915158f7c4579af6da4cda72f63a109e9ca54ecd6b8691baf5d9"
+    },
+    {
+      "reduced_motion": true,
+      "time": 34.5,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "07b063a737ceed9242e2aeaad976f7bf1014c40f43834de10ce93fb60c40589d",
+      "state_sha256": "303614dabf0585190dd1cf81ce1e595cbe3c8d8086f1fc82c6be90cdf1857fac"
+    },
+    {
+      "reduced_motion": true,
+      "time": 35.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a609447143b902824f994d67802a5a7f75c4da07db2864726a9d92a2278ab35e",
+      "state_sha256": "c21c2d3706f335414e464d34e96214d85a1dfee7dc98008c0ebc4e098695f3c2"
+    },
+    {
+      "reduced_motion": true,
+      "time": 38.99,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a609447143b902824f994d67802a5a7f75c4da07db2864726a9d92a2278ab35e",
+      "state_sha256": "b083cc766dc8f65f78c99fba70e6be306f56a57a13f62689f0e16c584098019f"
+    },
+    {
+      "reduced_motion": true,
+      "time": 39.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "c82c77115b8b35ed4b198d9f73a2581a3bddf61baa75f89a17e14988be5e9ed6",
+      "state_sha256": "42a41bc2d1b81f281758ba2256712ffa1babb02a33872083b73ab1b9ebf2beee"
+    },
+    {
+      "reduced_motion": true,
+      "time": 39.4,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "67a04fca102f9e8213e8faeb113a769718bdde1abd7d59515452875bcf92d965",
+      "state_sha256": "24e7d6b6a26ab125ca618ebee2935bad6cf39de662d51665adec211a62af366a"
+    },
+    {
+      "reduced_motion": true,
+      "time": 41.983333333333334,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "bfe9317d8715934081cb82671909d91d5f431d0e0e3f4dfdee82d276f2f01950",
+      "state_sha256": "8ed70b5f2c3852d82028949351304d8b8cd186062e75b0f0f8fded971032b84f"
+    },
+    {
+      "reduced_motion": true,
+      "time": 42.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "837dc0f3f902e95862c3077814e82f7b0ad932247dd7f9d5c7865ea893d1c775",
+      "state_sha256": "d5e5f775e61b6424e4a2b6d1da0ed7fcbde7804a9cf9a2b7930a98318bc7ba64"
+    },
+    {
+      "reduced_motion": true,
+      "time": 43.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "5e63b169107646cafe9c4ec93b17ea7be931fe1d7e1b34fc8f0f132aae61e448",
+      "state_sha256": "81d17b78b8fdbfb8afb11e66743f180abb12d9ffdc9ceacd30cf3e9276c2650c"
+    },
+    {
+      "reduced_motion": true,
+      "time": 46.983333333333334,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "9e0d0c1c45129978be9dc1b5fada959b11280dc0522faf983e074f0e5e8cacb0",
+      "state_sha256": "c86dfad5ffbb9f33f8fa2d5412de7b896cf29afb785582343e3dccbf2e0a45e3"
+    },
+    {
+      "reduced_motion": true,
+      "time": 47.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "02703b6f56455e08fb5bc3780509385dfd7c85f79256a84e9680732db1e3c82a",
+      "state_sha256": "436da3fec73dfff988a1eed3582da84c9fb3e2fa1b6e60ce6313c03fc0229672"
+    },
+    {
+      "reduced_motion": true,
+      "time": 47.4,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "c265b52c68a0e3efddd9c64346273424e16e141b1208ef7ed947fad2a87e2a64",
+      "state_sha256": "fa34cca515859e3e7c20c10d8c1c5d64bb6a78c6646445db51122d1f6373e14b"
+    },
+    {
+      "reduced_motion": true,
+      "time": 48.2,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "a39f9989cc16ec2125b1bcb92baaefe71e3560b356a61a5f2ec49c1a5dbc32ed",
+      "state_sha256": "ebeffd127f01dbd255537455c5ca9ba9adf958c9bfd457ea5fd96485131bb470"
+    },
+    {
+      "reduced_motion": true,
+      "time": 49.2,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "9bc4142a76f84ea4236a417ecc488f69ae52ac8ce0d3326347aa9f815850bc65",
+      "state_sha256": "9af2ff4b546dc9b47a5e90d7138012bf05cbd79fe5b16c71d006cf77507e733e"
+    },
+    {
+      "reduced_motion": true,
+      "time": 51.5,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "d788473979b488b4e8cfd719e994ca7fb406056fcabe1118fc93b7f611314e37",
+      "state_sha256": "c43d71776e5ae4f26f66902f9788dab88c5544c9c166a63d0b63b7c5241f71ea"
+    },
+    {
+      "reduced_motion": true,
+      "time": 54.983333333333334,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "c487a3495a74a0e412b1fb317bd90a258a6e5290197322f1fe99461700fa40a8",
+      "state_sha256": "f3df42816a3b1830222980bc2ff4bdfef41dc1e6f7bd6fc9e4be192f66b9c9d6"
+    },
+    {
+      "reduced_motion": true,
+      "time": 55.0,
+      "size": [
+        960,
+        640
+      ],
+      "rgb_sha256": "2dc895f70d549e1c42d15f85b9916eff9f71569e9b13fef2f5e80072f3e1d5cd",
+      "state_sha256": "250e3bd1470d446c8cd2172114bd417f8c77992114851e6acaf29747620481fa"
+    }
+  ],
+  "before_after_witnesses_identical": true,
+  "exporters_verified": 7,
+  "full_bakes": {
+    "frontal_samples": 301,
+    "ascent_normal_samples": 481,
+    "ascent_reduced_samples": 481,
+    "ascent_verified_native_outputs": 634
+  },
+  "focused_audit_tests": {
+    "passed": 39,
+    "subtests_passed": 36
+  },
+  "tests": {
+    "status": "completed_with_baseline_failures",
+    "collected_tests": 3166,
+    "all_collected_methods_executed": true,
+    "partitions": {
+      "gameplay": {
+        "collected_tests": 2739,
+        "file_count": 318,
+        "all_collected_methods_executed": true,
+        "passed": 2694,
+        "failures": 84,
+        "subtests_passed": 14898,
+        "warnings": 29,
+        "seconds": 1613.9
+      },
+      "cinematic": {
+        "collected_tests": 427,
+        "file_count": 38,
+        "all_collected_methods_executed": true,
+        "passed": 425,
+        "failures": 2,
+        "subtests_passed": 6403,
+        "warnings": 0,
+        "seconds": 322.71
+      }
+    },
+    "passed": 3119,
+    "failure_events": 86,
+    "subtests_passed": 21301,
+    "warnings": 29,
+    "baseline_reference": "PR #676; its baseline failures reproduce at the same method names, multiplicities and source assertion locations.",
+    "new_failure_events": 0,
+    "baseline_only_failure_events": 0,
+    "partition_selection": {
+      "cinematic_filename_substrings": [
+        "prologue",
+        "veinhold",
+        "gallery",
+        "cinematic",
+        "orbit",
+        "face_reveal",
+        "cutscene"
+      ],
+      "gameplay": "All other files from successful default collection. Partitions are disjoint and their union covers every collected method."
+    }
+  },
+  "provenance_comparison": {
+    "assets/source/cinematics/fire_veinhold/face_reveal/environment/performance_recipe.json": {
+      "changed_top_level_fields": [
+        "sources"
+      ],
+      "before_source_count": 205,
+      "after_source_count": 155,
+      "removed_source_count": 50,
+      "added_source_count": 0,
+      "changed_retained_sources": [
+        "assets/story/fire_veinhold_opening/shot07/characters/iselin/provenance.json",
+        "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/provenance.json",
+        "tools/build_prologue_face_environment.py"
+      ],
+      "outputs_and_render_contract_unchanged": true,
+      "removed_sources_are_retired_paths": true
+    },
+    "assets/source/cinematics/fire_veinhold/bridge_ascent/performance_recipe.json": {
+      "changed_top_level_fields": [
+        "sources"
+      ],
+      "before_source_count": 2380,
+      "after_source_count": 1888,
+      "removed_source_count": 492,
+      "added_source_count": 0,
+      "changed_retained_sources": [
+        "tools/build_prologue_bridge_ascent.py",
+        "tools/build_prologue_face_environment.py"
+      ],
+      "outputs_and_render_contract_unchanged": true,
+      "removed_sources_are_retired_paths": true
+    },
+    "assets/story/fire_veinhold_opening/shot07/characters/iselin/provenance.json": {
+      "changed_top_level_fields": [
+        "exporter_sha256"
+      ],
+      "sources_and_registration_unchanged": true
+    },
+    "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/provenance.json": {
+      "changed_top_level_fields": [
+        "exporter_sha256"
+      ],
+      "sources_and_registration_unchanged": true
+    }
+  },
+  "retained_media_extensions": [
+    ".gif",
+    ".jpg",
+    ".m4a",
+    ".mp4",
+    ".ogg",
+    ".png",
+    ".wav"
+  ],
+  "audit_cli_checks": [
+    {
+      "args": [
+        "tools/audit_prologue_motion.py"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0
+    },
+    {
+      "args": [
+        "tools/audit_prologue_motion.py",
+        "--before"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1
+    },
+    {
+      "args": [
+        "tools/audit_prologue_hands.py"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0
+    },
+    {
+      "args": [
+        "tools/audit_prologue_hands.py",
+        "--before"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1
+    },
+    {
+      "args": [
+        "tools/audit_prologue_braid.py"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0
+    },
+    {
+      "args": [
+        "tools/audit_prologue_braid.py",
+        "--before"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1
+    },
+    {
+      "args": [
+        "tools/audit_prologue_motion.py",
+        "--actor",
+        "lucan"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2
+    },
+    {
+      "args": [
+        "tools/export_prologue_faces.py",
+        "--actor",
+        "lucan",
+        "--check"
+      ],
+      "expected_exit": 2,
+      "actual_exit": 2
+    }
+  ],
+  "temporary_duplicate_review_stills_excluded": {
+    "files": 29,
+    "bytes": 22782166,
+    "reason": "New untracked diagnostic copies created by full reproduction; existing runtime pictures and tracked review evidence are unchanged."
+  },
+  "local_markdown_links_verified": 165,
+  "compilation_and_whitespace_checks_passed": true,
+  "storage": {
+    "before_tracked_files": 27719,
+    "after_tracked_files": 26030,
+    "before_tracked_bytes": 5998920690,
+    "after_tracked_bytes": 5246340471,
+    "removed_paths": 1703,
+    "new_paths": 14,
+    "gross_removed_bytes": 759273422,
+    "net_removed_bytes": 752580219
+  }
+}

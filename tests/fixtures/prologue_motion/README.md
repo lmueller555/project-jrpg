@@ -143,3 +143,11 @@ These continuous bends illustrate the limit of a centroid of a changing painted
 plait/curl population. Each diagnostic binds the source, rendered RGBA pixels,
 registration, boxes, color rule and measured magnitude, with at most one pixel
 of sampling tolerance. The retained old reach replacements still fail.
+
+## Asset retirement update
+
+The production painted-motion audit now covers the retained Iselin and Crown
+soldier banks. Lucan's current performance is tested by `test_prologue_pixel_cast`.
+The small [Lucan observation witnesses](lucan_observations/README.md) preserve
+specific historical controls without retaining his former production bank.
+Rejected fixtures and their independently reviewed thresholds remain unchanged.

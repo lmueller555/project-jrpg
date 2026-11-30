@@ -1,5 +1,12 @@
 # Crown soldier — frontal cinematic run candidate
 
+> Maintenance: preservation/provenance metadata was migrated during the
+> [character-bank retirement](../veinhold_asset_retirement/README.md).
+> Retained artwork and preview media are byte-identical. Original capture
+> receipts remain evidence of their recorded revision; the migration receipt
+> identifies retired paths and the explicit metadata changes.
+
+
 Status: source/artwork PR for review. This pack supplies the soldier's frontal
 run and a combined preview with Iselin's frontal candidate and production Lucan.
 Live Shot 7, Shot 8, Gallery entries and shipped bakes retain their current art.

@@ -47,3 +47,11 @@ Source inspection covers whole-body anatomy, costume sides, facial identity,
 phase chronology and loop seam. Final acceptance also requires the actual native
 frontal camera with the other cast; source count or uniqueness does not establish
 motion quality or exact foot locking.
+
+## Retained appearance input
+
+`side_appearance_reference.png` preserves the exact original Shot 6 `frame_00.png`
+used by the historical frontal generation records. Those immutable records
+retain the original path; the image has moved here as an authoring reference.
+It is not a running animation bank. The retirement receipt records both paths,
+original revision and unchanged SHA-256.

@@ -59,3 +59,11 @@ instead of consecutive steps. They are explicitly unselected. The active six
 masters instead use a single phase appearance reference per request and describe
 only a short consecutive portion of the cycle. Contact sheets and coordinate
 proofs in this folder are authoring diagnostics rather than runtime assets.
+
+## Retained appearance input
+
+`side_appearance_reference.png` preserves the exact original Shot 6 `frame_00.png`
+used by the historical frontal generation records. Those immutable records
+retain the original path; the image has moved here as an authoring reference.
+It is not a running animation bank. The retirement receipt records both paths,
+original revision and unchanged SHA-256.

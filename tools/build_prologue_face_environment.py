@@ -210,8 +210,15 @@ def _sources():
              ROOT/'cinematic_face_reveal.py', ROOT/'cinematic_bridge_run.py',
              ROOT/'cinematic_perspective.py']
     paths += sorted(SOURCE.glob('*_generated.png'))+sorted(SOURCE.glob('*_prompt.txt'))
-    paths += sorted((OUTPUT.parent/'characters').glob('*/*.json'))
-    paths += sorted((OUTPUT.parent/'characters').glob('*/*.png'))
+    # Only selected performances belong to this bake. Historical sibling
+    # directories must not enter provenance merely because they still exist.
+    scene = json.loads(FACE_SCENE.read_text())
+    folders = {(FACE_SCENE.parent/actor['animation']).resolve().parent
+               for actor in scene['actors']}
+    for folder in sorted(folders):
+        if not folder.is_relative_to(ROOT):
+            raise ValueError('Selected character bank leaves the repository')
+        paths += sorted(folder.glob('*.json'))+sorted(folder.glob('*.png'))
     pixel_source = ROOT/'assets/source/cinematics/fire_veinhold/pixel_cast'
     paths += sorted(path for path in pixel_source.iterdir() if path.suffix in ('.png','.json','.txt'))
     paths.append(ROOT/'tools/export_prologue_pixel_cast.py')

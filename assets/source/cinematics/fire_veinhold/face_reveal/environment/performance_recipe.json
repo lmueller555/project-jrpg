@@ -44,8 +44,8 @@
   },
   "sources": {
     "tools/build_prologue_face_environment.py": {
-      "sha256": "ad9ed16b99889636d2f929cedb7582244555294c43ced6e552fc3d7d4a24ea74",
-      "bytes": 17135
+      "sha256": "b80bf4c848a44f8e53ea8ae948e28dbe2f10daaf68a2131e0aa50ea64ae38605",
+      "bytes": 17548
     },
     "assets/source/cinematics/fire_veinhold/face_reveal/environment/generation.json": {
       "sha256": "36b203e1d81b156456dee9f02fbf12155917516d888e6a338df649aa3a8de679",
@@ -100,28 +100,8 @@
       "bytes": 27499
     },
     "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/provenance.json": {
-      "sha256": "0587df62cbb6e67004d19e4631be7a4fb183e255d2251bd1d491279509236133",
+      "sha256": "23dd8037563829f22efbd80590ee231cab01702b3296b93bce2578fbd98af0b3",
       "bytes": 77755
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/iselin/animation.json": {
-      "sha256": "d072b8ad88e189f5e1d3b07ef987ce6f690b9c5b60407dbdf9ab78cb8742125e",
-      "bytes": 28694
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/iselin/provenance.json": {
-      "sha256": "0595267baed7a550112d8c7ec975fb575fd9c8ef48d7a2c919778b918531885b",
-      "bytes": 70403
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/animation.json": {
-      "sha256": "6bbeed98bb38be2ffb5e4008d998877598553e6e78470e04b544635c5c892e8a",
-      "bytes": 31323
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/provenance.json": {
-      "sha256": "b9f8606ca19eef7583ebca4709ce61874eba024bbb4b167342cad31b43ff5c9e",
-      "bytes": 69099
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/animation.json": {
-      "sha256": "09fba7a65a8ff441903e35a626d82064407d53dc285a0c12e0b5242259539f9f",
-      "bytes": 4383
     },
     "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png": {
       "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89",
@@ -315,6 +295,14 @@
       "sha256": "2be36d4f8f62f7880ff66e9019c5d68957aa346ce707a509fd4cdcfe38a2586d",
       "bytes": 490047
     },
+    "assets/story/fire_veinhold_opening/shot07/characters/iselin/animation.json": {
+      "sha256": "d072b8ad88e189f5e1d3b07ef987ce6f690b9c5b60407dbdf9ab78cb8742125e",
+      "bytes": 28694
+    },
+    "assets/story/fire_veinhold_opening/shot07/characters/iselin/provenance.json": {
+      "sha256": "2fdd7a841f1a87e74678b7789153e06a2ffb5cff3252ccdbc6cb399df38bbad1",
+      "bytes": 70403
+    },
     "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png": {
       "sha256": "b6093bad03f91b4333ee5c0c5dbf1f5b149d1a3fcab42cbc336fdf12407790cb",
       "bytes": 741666
@@ -507,197 +495,9 @@
       "sha256": "f6d369db73a020a61ace27522e73a83843f5532a2be0de66e6670b3d99112900",
       "bytes": 720276
     },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_00.png": {
-      "sha256": "06f641fca4d085af6888112ddff033aaf2c121ec07d04d65f67849cfc49c06d7",
-      "bytes": 446639
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_01.png": {
-      "sha256": "5b88112358482ec79bf5c7cec909c4868dc82a70c46ee23acc718e8f7d5ede70",
-      "bytes": 485734
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_02.png": {
-      "sha256": "71ab9d648ce3280c83a64a535eb41cd29dd7d7ff78f10c1c3960ae8a8e0c9fd2",
-      "bytes": 492015
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_03.png": {
-      "sha256": "bda9311a2a96d27b58e08596a9c7efb8425ccdf17b98e031c75d24c3aa3e89db",
-      "bytes": 516586
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_04.png": {
-      "sha256": "10a481518219f9953ecca4506e0b80fdc93bfd7a14f63c523255eec6699849ed",
-      "bytes": 528501
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_05.png": {
-      "sha256": "379c5eaf87616bf4bdbf56122c88ab986cb9ba742cbd18bc07fdba5e2c5e0b9e",
-      "bytes": 502893
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_06.png": {
-      "sha256": "f493d5a139027b1979e68c3eca184fa73ed49ccbfb6e23859384596e3657b093",
-      "bytes": 484968
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_07.png": {
-      "sha256": "5c24c53aa2f55f81011956d3370a8c8f1a7ad79ff9d9c1f7b7071b510f6a7b91",
-      "bytes": 489946
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_08.png": {
-      "sha256": "46353c765e1b523e37b340f4d3ef20ab0d6f741c9e6db4f267cbc26edbbd9f41",
-      "bytes": 503074
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_09.png": {
-      "sha256": "693cb4cb627fd540ecd46628f4ba90d393abf4cdb3bd790ad6b209fbf08f9c47",
-      "bytes": 536852
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_10.png": {
-      "sha256": "d061d2b8e7ab5edd2efe2b9808cefe11b3322957aa6d50eaee1431d469c9fddd",
-      "bytes": 479721
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_11.png": {
-      "sha256": "28fa4814cc12e0f11fbabd43142e782f81d3a2242fe24f65b14acf6f1dc0c8a9",
-      "bytes": 484734
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_12.png": {
-      "sha256": "7a769cb108ca404b3c6b85759cf11124430cddabb0ee724806c17bfbf854d62d",
-      "bytes": 473150
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_13.png": {
-      "sha256": "b50eedeb69c5e79253b794e013f34b7736d67c2a775f8b7581393c007a911b12",
-      "bytes": 488314
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_14.png": {
-      "sha256": "8f3e35510aa173174b17f9ef4be94e773ce391759653062377c1f62f9019e2e3",
-      "bytes": 502639
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_15.png": {
-      "sha256": "c2d8b37ca6f97db6479cd9874a68eda1aded4bac272214ac6c1617795986d66b",
-      "bytes": 511400
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_16.png": {
-      "sha256": "40639406ae15cc751bfe15edb4571831d023f632c2ea4787e14e18e8ac9a60a8",
-      "bytes": 497511
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_17.png": {
-      "sha256": "797e84867ca6e50fa3e76dd7863279b7ba8031c68b6ee30b4831dd4fcb771d65",
-      "bytes": 497529
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_18.png": {
-      "sha256": "841bae0941ca0cb142c0383c9d9260ae37706804c9c47768bfb6bd61539965fe",
-      "bytes": 463761
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_19.png": {
-      "sha256": "1d80e38998c92e5cc16f78a390e0d81dbc9795b7b80a1e8c84ea779155064932",
-      "bytes": 485335
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_20.png": {
-      "sha256": "2c92a9a26afb50ee4e0f0d7bf42e7b30ca597327dcfd7e7bd20363bbaf08c4ff",
-      "bytes": 482132
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_21.png": {
-      "sha256": "29aa715ceaecc75f0d8ca7837cff85e80777d2112b7eaf96dd71da39ca277c0d",
-      "bytes": 461304
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_22.png": {
-      "sha256": "4a1a96eadee93705dacb9aba1abb460915278c722ac9f9ab080e7cd8bc4fab6d",
-      "bytes": 478760
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_23.png": {
-      "sha256": "aef05fb88d5a5971a672da9dca18bea6110cebc2501068f79fb6b0fae214e98e",
-      "bytes": 474846
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_24.png": {
-      "sha256": "9263711bf9525ec7687ebe240425016fadfb1fa8fa4eb1a882d12dcc0db49723",
-      "bytes": 457951
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_25.png": {
-      "sha256": "15c52984ec941386dfe19a8e8f166a7717fd7d4583ee5a10b45db41c7883eff0",
-      "bytes": 465259
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_26.png": {
-      "sha256": "23f2c82e44b005f26a8fbe7b565f328df06adbae43ffdbb8ad7ee266364197fd",
-      "bytes": 508041
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_27.png": {
-      "sha256": "35e4171bacfac016e909f203897d87064b2e893c04a2dc250796c9a7fc6a3b35",
-      "bytes": 482608
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_28.png": {
-      "sha256": "91bd04591e2f0a4d23751d44c52cbd8596e69bf911a3591c05dd195a56c2c955",
-      "bytes": 470898
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_29.png": {
-      "sha256": "6e8d68fbfd48d94f9fdccc09122c3f31ed7ed9b9f1d617306e55ad8b9f2261a8",
-      "bytes": 482138
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_30.png": {
-      "sha256": "26e0a295feba2464f17a272fa758206e206e9a1076f8d8eae5954ba4f90181ee",
-      "bytes": 470081
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_31.png": {
-      "sha256": "913f99b8e0889687f4c8cde927c24bf73eb0c9721cad474c14f6dcdc7278ba16",
-      "bytes": 496427
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_32.png": {
-      "sha256": "99f8b277047550f9a32f812d112e2e8dad16aa6dee1808f7a8b854d61f81b143",
-      "bytes": 497498
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_33.png": {
-      "sha256": "8da1346c9610dbec0e988039b215747803fb289318f439a4584e1652fb0e2101",
-      "bytes": 487077
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_34.png": {
-      "sha256": "14fe8298275f02280e5fe65f7a6030982a3980efc068ca33500401ac22ab2ec6",
-      "bytes": 497994
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_35.png": {
-      "sha256": "5a14cb6481aa183bc9a35c7d5f251693b5fe2bf193320b36ccb686126dabccf4",
-      "bytes": 496943
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_36.png": {
-      "sha256": "07d9ac23aee2e615a17b000e7e60b9281c5ca56ca226dca556a9a92481177a8e",
-      "bytes": 486246
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_37.png": {
-      "sha256": "4f607107e728ab391d1bc269d01be70b14639b5e96fa20030a616306d6c6c0d0",
-      "bytes": 477814
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_38.png": {
-      "sha256": "73b9bbf263527d3e99222f7538c9804e1c31d1693260f1766413dd818f9015c3",
-      "bytes": 488709
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_39.png": {
-      "sha256": "2b661c02aa7a05c554c7c983abb08b9740969e75499aa2254df5fd5a4ff3f345",
-      "bytes": 480688
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_40.png": {
-      "sha256": "83fa93fef827e3e3a7282afe3c06d3bb2fcba023168ed427d3fcb6a22c51e93a",
-      "bytes": 477048
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_41.png": {
-      "sha256": "aa37715538c8dedcaa57e882ca22a295953c676904f40ad7f3d8543d5f75fb6f",
-      "bytes": 480254
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_42.png": {
-      "sha256": "89ab816d196691100eb94dbf3c0a040e54957fe36e44aff74ccd6a0ab473e77c",
-      "bytes": 466483
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_43.png": {
-      "sha256": "5e43112e9fe15f7fd37d7af82738d02fdf145a76f5e5d1403125064f3505fc71",
-      "bytes": 460872
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_44.png": {
-      "sha256": "16559326168184e9085bc68f4b6edb156d93f72b28d745d07abffe1f52b2fe72",
-      "bytes": 473485
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_45.png": {
-      "sha256": "ab4c30155e9545f5623fb04bd9df4ff798b65dd1934b27fd62880e097be44ce7",
-      "bytes": 462395
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_46.png": {
-      "sha256": "639838e7c13e11a141c8f01a3c418de4d5fd714234cbc762487ed2d0c60cd973",
-      "bytes": 476658
-    },
-    "assets/story/fire_veinhold_opening/shot07/characters/lucan/frame_47.png": {
-      "sha256": "6332a595b8932dcca8991992dcb4fb8b044e2cf3993dd8d54c105526bf8c3007",
-      "bytes": 464099
+    "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/animation.json": {
+      "sha256": "09fba7a65a8ff441903e35a626d82064407d53dc285a0c12e0b5242259539f9f",
+      "bytes": 4383
     },
     "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png": {
       "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479",
