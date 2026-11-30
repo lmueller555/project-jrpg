@@ -1,0 +1,3 @@
+-r requirements.txt
+-r tools/requirements-assets.txt
+pytest>=8,<10

@@ -21,18 +21,19 @@ does not replace New Game's opening or create a main-story encounter.
 See the [scene document](narrative/scenes/ICE_REAPER_PRE_BOSS.md) and
 [review clip](reviews/ice_reaper_opening/preview.mp4).
 
-**Fire Veinhold Prologue** contains seven individual shots and **Fire Veinhold —
-Complete Cutscene (47s)**. The production list combines the 25-second eagle
+**Fire Veinhold Prologue** contains eight individual shots and **Fire Veinhold —
+Complete Cutscene (55s)**. The production list combines the 25-second eagle
 approach/vista, five-second 180° island orbit, four-second alarm lead-in,
 one-second bridge rush, four-second frozen-guard reveal, three-second
-side-on running-party shot and five-second frontal face reveal.
+side-on running-party shot, five-second frontal face reveal and eight-second
+bridge ascent.
 The orbit has 301
 inclusive perspective samples at 60 FPS. Individual clips initialize their
 correct full-reel state, including an already sounding alarm for the bridge rush.
 All use native 960×640 cinematic detail, continuous wind and owned scene effects.
 New Game keeps the bedroom opening until the full prologue and playable handoff
 are ready. See the [scene guide](narrative/scenes/FIRE_VEINHOLD_PROLOGUE.md) and
-[60 FPS review evidence and small downloadable preview](reviews/veinhold_face_reveal/README.md).
+[current complete 60 FPS Gallery evidence](reviews/veinhold_crown_soldier_side_integration/README.md).
 
 ## Controls
 
@@ -84,7 +85,7 @@ it does not duplicate dialogue, animation or camera scripts.
 | `checkpoint_borrowed_seat` | Keeping Your Seat | CheckpointCharm's bench ownership, supplies check, borrowed seat and familiar exchange through both original guards returning to duty posts |
 | `ice_reaper_opening` | Ice Reaper: Frozen Clearing (32s) | Independent late-game cinematic study; ends before playable combat |
 | `mira_arm_rig` | Mira: Aether Arm Rig | Independent art/technique preview; no journey changes |
-| `fire_veinhold_opening` | Fire Veinhold — Complete Cutscene | Seven ordered production clips totaling 47 seconds |
+| `fire_veinhold_opening` | Fire Veinhold — Complete Cutscene | Eight ordered production clips totaling 55 seconds |
 | `fire_veinhold_shot_01` | Shot 1 — Eagle Ascent and Cinder Isles (25s) | 15-second ascent followed by ten seconds overlooking the Cinder Isles |
 | `fire_veinhold_shot_02` | Shot 2 — Fire Veinhold — Island Orbit (5s) | 301 rendered camera samples turn 180° around the main isle toward Merovar |
 | `fire_veinhold_shot_03` | Shot 3 — Fire Veinhold — Emergency Alarms (4s) | Red beacons and siren activate; four seconds precede the rush |
@@ -92,8 +93,9 @@ it does not duplicate dialogue, animation or camera scripts.
 | `fire_veinhold_shot_05` | Shot 5 — Fire Veinhold — Frozen Guards (4s) | Settle 20 feet onto the bridge, facing frozen guards and mainland |
 | `fire_veinhold_shot_06` | Shot 6 — Fire Veinhold — Running the Bridge (3s) | Track the trio's legs across the steel bridge toward the Veinhold; faces stay outside the frame |
 | `fire_veinhold_shot_07` | Shot 7 — Fire Veinhold — The Infiltrators (5s) | Track backward and tilt down to the running trio's faces, preserving Lucan's lead and the Crown soldier's ten-foot trail |
+| `fire_veinhold_shot_08` | Shot 8 — Fire Veinhold — Bridge Ascent (8s) | Continue the frontal running phase, rise above Lucan and widen to the frozen approach and guards advancing from the fortress |
 
-There are 28 current entries. The old flashforward, relief-caravan arrival
+There are 29 current entries. The old flashforward, relief-caravan arrival
 and MQ04 lantern-assembly fixtures are removed. Elira's private household
 lantern retrieval/placement remains ordinary remembrance, without a festival.
 Mill intake scenes use the retained encounter-complete facts. Regional scenes

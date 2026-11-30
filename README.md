@@ -13,10 +13,12 @@ household work and private remembrance rather than festival preparations or
 an expected royal visit. Finishing MQ02 returns to exploration.
 
 The [approved Fire Veinhold opening](docs/narrative/game_01/CHAPTER_01.md)
-remains **future work**. This retirement does not add its prologue, soldiers,
-royal arrival, fireball or invasion. The regional bridge is still physically
-ruined and checkpoints remain closed; the planned initially intact bridge and
-its later destruction require a separate implementation.
+is available as an eight-shot, 55-second Gallery preview. Its playable mission,
+handoff to the village, revised royal arrival, fireball and invasion remain
+future work. New journeys begin with the regional bridge physically intact;
+saved explicit damage and repair states retain their condition. Checkpoint
+permissions remain separate from bridge condition. The later scripted attack
+and bridge destruction still require implementation.
 
 ## Run the game
 
@@ -38,9 +40,10 @@ menu; **M** opens the regional map where available. Settings control display,
 music/effects levels, text size, reduced motion and objective visibility.
 
 The title's **New Game** starts the bedroom sequence. **Continue** loads a saved
-journey. **Gallery** offers 20 retained independent studies, including the
-morning, household visits, mill work, regional social scenes and the Ice Reaper
-study. Replays use fresh sessions without changing Continue. See
+journey. **Gallery** offers 29 entries: 20 retained independent studies, including
+the morning, household visits, mill work, regional social scenes and the Ice Reaper
+study, plus the complete Fire Veinhold film and its eight shots. Replays use fresh
+sessions without changing Continue. See
 [Gallery](docs/GALLERY.md) for entries and controls.
 
 **Quests (Playtest)** offers only **MQ01** and **MQ02**, with separate manual-save
@@ -73,6 +76,29 @@ in combat; ordinary exploration music resumes at its interrupted position.
 The cave retains its exploration track. The retired New Game cinematic's
 leitmotif is no longer registered or exported; original music uploads remain
 source material. See [music files](assets/music/README.md).
+
+## Tests
+
+Install the development dependencies and run the active gameplay and asset-tool
+suites from the repository root:
+
+```sh
+python -m pip install -r requirements-dev.txt
+python -m pytest --collect-only -q
+python -m pytest
+```
+
+`pytest.ini` collects `tests/` and the active tests under `tools/`. Historical
+authoring code in `tools/archive/` is excluded. Current asset-tool tests remain
+part of the default run. For a focused check, pass its path, for example
+`python -m pytest tests/test_veinhold_continuation.py`. Headless runs can set
+`SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy` before the command. Tests needing
+FFmpeg or Blender use the separately documented asset-authoring tools.
+
+`python -m unittest discover -s tests` remains available for the gameplay/test
+directory alone; it does not include the additional `tools/test_*.py` suite.
+Current music checks use `assets/music/tracks.json`; historical title-score
+checks remain explicitly labeled until the corresponding asset-retirement pass.
 
 ## World and authoring references
 

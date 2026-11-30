@@ -1,5 +1,6 @@
 """Production reel timing, shared effects and isolated later-shot playback."""
 from copy import deepcopy
+from fractions import Fraction
 import json
 import os
 from pathlib import Path
@@ -30,23 +31,41 @@ class VeinholdContinuationTests(unittest.TestCase):
         self.scene.reset()
         pygame.quit()
 
-    def test_reel_is_47_seconds_with_four_seconds_of_warning_before_the_rush(self):
-        self.assertEqual(sequence_duration(), 47.)
+    def assert_authored_run_phase(self, state, global_time):
+        # Independent authored contract: running begins at39s, with an800ms
+        # cycle and these actor offsets. Source sample rows and held drawings
+        # are different: the side samples at30Hz, face/ascent at60Hz.
+        offsets = {'lucan':Fraction(0), 'iselin':Fraction(1, 6),
+                   'crown_soldier':Fraction(3, 10)}
+        sample_rate = 30 if state['shot_id'] == 'bridge_running' else 60
+        self.assertEqual({actor['id'] for actor in state['runners']}, set(offsets))
+        for actor in state['runners']:
+            phase = (Fraction(str(global_time))-39+offsets[actor['id']]) % Fraction(4, 5)
+            self.assertAlmostEqual(actor['cycle_phase'], float(phase))
+            self.assertEqual(actor['frame_index'], int(phase*sample_rate))
+
+    def test_reel_is_55_seconds_with_four_seconds_of_warning_before_the_rush(self):
+        self.assertEqual(sequence_duration(), 55.)
         expected = ((25., 'island_orbit', 'orbit', False),
                     (30., 'alarm_hold', 'alarm_hold', True),
                     (34., 'bridge_rush', 'rush', True),
                     (35., 'frozen_bridge', 'reveal', True),
                     (39., 'bridge_running', 'bridge_running', True),
-                    (42., 'face_reveal', 'face_reveal', True))
-        for time, identifier, phase, alarm in expected:
-            with self.subTest(time=time):
-                state = self.scene.state_at(time)
-                self.assertEqual(state['shot_id'], identifier)
-                self.assertEqual(state['phase'], phase)
-                self.assertEqual(state['local_time'], 0.)
-                self.assertEqual(state['global_time'], time)
-                self.assertEqual(state['alarm']['active'], alarm)
-                self.assertNotIn('eagle', state)
+                    (42., 'face_reveal', 'face_reveal', True),
+                    (47., 'bridge_ascent', 'bridge_ascent', True))
+        for reduced in (False, True):
+            self.game.audio.reduced_motion = reduced
+            for time, identifier, phase, alarm in expected:
+                with self.subTest(reduced_motion=reduced, time=time):
+                    state = self.scene.state_at(time)
+                    self.assertEqual(state['shot_id'], identifier)
+                    self.assertEqual(state['phase'], phase)
+                    self.assertEqual(state['local_time'], 0.)
+                    self.assertEqual(state['global_time'], time)
+                    self.assertEqual(state['alarm']['active'], alarm)
+                    self.assertNotIn('eagle', state)
+                    if 'runners' in state:
+                        self.assert_authored_run_phase(state, time)
         self.assertEqual(self.scene.state_at(34.)['alarm']['elapsed'], 4.)
         self.assertFalse(self.scene.state_at(30.-1e-6)['alarm']['active'])
 
@@ -166,50 +185,67 @@ class VeinholdContinuationTests(unittest.TestCase):
         self.assertEqual(self.scene.elapsed, 0.)
 
     def test_shot_boundaries_do_not_rearm_eagle_cues_and_completion_fires_once(self):
-        calls = []
-        self.scene.start(lambda:calls.append('complete'))
-        with patch.object(self.scene.flight_audio, 'begin_shot',
-                          side_effect=AssertionError('Rearmed eagle cues during the continuation')):
-            for time in (24.9, 25., 29.9, 30., 33.9, 34., 34.9, 35., 38.99):
-                self.scene.update(time-self.scene.elapsed)
-                self.assertTrue(self.scene.active)
-            self.scene.update(.01)
-            self.assertEqual(self.scene.elapsed, 39.)
-            self.assertTrue(self.scene.active)
-            self.scene.update(3.)
-            self.assertEqual(self.scene.elapsed, 42.)
-            self.assertTrue(self.scene.active)
-            self.scene.update(5.)
-        self.assertEqual(self.scene.elapsed, 47.)
-        self.assertFalse(self.scene.active)
-        self.scene.skip()
-        self.scene.update(10.)
-        self.assertEqual(calls, ['complete'])
-        self.assertFalse(self.scene.alert_audio.voices)
+        for reduced in (False, True):
+            with self.subTest(reduced_motion=reduced):
+                self.game.audio.reduced_motion = reduced
+                self.scene.reset()
+                calls = []
+                self.scene.start(lambda:calls.append('complete'))
+                with patch.object(self.scene.flight_audio, 'begin_shot',
+                                  side_effect=AssertionError('Rearmed eagle cues during the continuation')):
+                    for time in (24.9, 25., 29.9, 30., 33.9, 34., 34.9, 35., 38.99):
+                        self.scene.update(time-self.scene.elapsed)
+                        self.assertTrue(self.scene.active)
+                    self.scene.update(.01)
+                    self.assertEqual(self.scene.elapsed, 39.)
+                    self.assertTrue(self.scene.active)
+                    self.scene.update(3.)
+                    self.assertEqual(self.scene.elapsed, 42.)
+                    self.assertTrue(self.scene.active)
+                    self.scene.update(5.)
+                    self.assertEqual(self.scene.elapsed, 47.)
+                    self.assertTrue(self.scene.active)
+                    self.assertEqual(self.scene.state_at(self.scene.elapsed)['shot_id'], 'bridge_ascent')
+                    self.scene.update(7.99)
+                    self.assertTrue(self.scene.active)
+                    self.assertEqual(calls, [])
+                    self.scene.update(.01)
+                self.assertEqual(self.scene.elapsed, 55.)
+                self.assertFalse(self.scene.active)
+                self.scene.skip()
+                self.scene.update(10.)
+                self.assertEqual(calls, ['complete'])
+                self.assertFalse(self.scene.alert_audio.voices)
 
     def test_regular_sixty_hz_updates_show_each_exact_first_frame_without_clock_drift(self):
-        self.scene.start()
         boundaries = {1500:('island_orbit', 25.), 1800:('alarm_hold', 30.),
                       2040:('bridge_rush', 34.), 2100:('frozen_bridge', 35.),
-                      2340:('bridge_running', 39.), 2520:('face_reveal', 42.)}
+                      2340:('bridge_running', 39.), 2520:('face_reveal', 42.),
+                      2820:('bridge_ascent', 47.)}
         # Frame selection and effects use production metadata. Skip image
         # warming here so this clock test does not benchmark the filesystem.
-        with patch.object(self.scene, '_preload_at'):
-            for frame in range(1, 2821):
-                self.scene.update(1/60)
-                if frame in boundaries:
-                    identifier, time = boundaries[frame]
-                    state = self.scene.state_at(self.scene.elapsed)
-                    self.assertEqual(self.scene.elapsed, time)
-                    self.assertEqual(state['shot_id'], identifier)
-                    self.assertEqual(state['local_time'], 0.)
-                    if 'perspective' in state:
-                        self.assertEqual(state['perspective']['frame_index'], 0)
-                    else:
-                        self.assertEqual(state['runners'][0]['frame_index'],
-                                         12 if identifier == 'face_reveal' else 0)
-        self.assertFalse(self.scene.active)
-        self.assertEqual(self.scene.elapsed, 47.)
+        for reduced in (False, True):
+            with self.subTest(reduced_motion=reduced):
+                self.game.audio.reduced_motion = reduced
+                self.scene.reset()
+                self.scene.start()
+                with patch.object(self.scene, '_preload_at'):
+                    for frame in range(1, 3301):
+                        self.scene.update(1/60)
+                        if frame < 3300:
+                            self.assertTrue(self.scene.active)
+                        if frame in boundaries:
+                            identifier, time = boundaries[frame]
+                            state = self.scene.state_at(self.scene.elapsed)
+                            self.assertEqual(self.scene.elapsed, time)
+                            self.assertEqual(state['shot_id'], identifier)
+                            self.assertEqual(state['local_time'], 0.)
+                            if 'perspective' in state:
+                                self.assertEqual(state['perspective']['frame_index'], 0)
+                            else:
+                                self.assert_authored_run_phase(state, time)
+                self.assertFalse(self.scene.active)
+                self.assertEqual(self.scene.elapsed, 55.)
 
     def test_standalone_end_does_not_sound_the_following_shots_first_cue(self):
         self.game.audio.effects_volume = .5
