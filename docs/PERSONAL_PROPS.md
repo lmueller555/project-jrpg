@@ -8,9 +8,8 @@ object ownership, camera depth, and restoration.
 Personal objects appear for their authored use and disappear when that use
 finishes. Ordinary player travel must not render a separate sword, toolkit,
 or tool floating beside the character merely because it is owned or equipped.
-Current stationary personal overlays use
-`personal_prop_visible(actor, interacting)`: the action must be active and the
-actor stationary. Integrated battle and cutscene poses may show equipment for
+For a stationary personal overlay, its owning interaction must be active and
+the actor stationary. Integrated battle and cutscene poses may show equipment for
 their authored action. Authored continuous manipulation and transport use their
 registered action/carry artwork under the global standard.
 

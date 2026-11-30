@@ -1,4 +1,4 @@
-"""Water registration/coverage and the shipped title theme's audio contract."""
+"""Current title water/music integration and retained historical-score evidence."""
 import os
 os.environ['SDL_VIDEODRIVER']='dummy'
 os.environ['SDL_AUDIODRIVER']='dummy'
@@ -8,6 +8,8 @@ import hashlib
 import json
 from pathlib import Path
 import unittest
+import tempfile
+from unittest.mock import patch
 import wave
 
 import pygame
@@ -62,7 +64,8 @@ class TitleWaterArt(unittest.TestCase):
         self.assertGreater(regions['main_stream']['flow'][0],0)
 
 
-class TitleMusic(unittest.TestCase):
+class HistoricalTitleScore(unittest.TestCase):
+    """The sampled A Place to Return To score is retained historical material."""
     def test_theme_is_full_length_stereo_unclipped_and_continuous(self):
         score=json.loads((ROOT/'assets/ui/title/music_score.json').read_text())
         self.assertEqual(score['meter'],'4/4')
@@ -82,18 +85,11 @@ class TitleMusic(unittest.TestCase):
         self.assertLess(abs(pcm[-1]-pcm[1]),1000)
         self.assertTrue(any(pcm[i]!=pcm[i+1] for i in range(0,len(pcm),2000)))
 
-    def test_runtime_ogg_decodes_and_music_toggle_uses_it(self):
-        pygame.display.init();pygame.display.set_mode((1,1));pygame.mixer.init()
+    def test_historical_ogg_decodes(self):
+        pygame.mixer.init()
         try:
             sound=pygame.mixer.Sound(str(ROOT/'assets/ui/title/eldenmere_theme.ogg'))
             self.assertTrue(90<sound.get_length()<110)
-            game=main.Game(fullscreen=False)
-            game.title.start_music()
-            self.assertTrue(game.title.music_started)
-            self.assertTrue(pygame.mixer.music.get_busy())
-            game.title.settings=True;game.title.selected=1
-            game.title.activate()
-            self.assertFalse(pygame.mixer.music.get_busy())
         finally:pygame.quit()
 
     def test_every_written_entrance_and_release_is_on_the_same_beat_grid(self):
@@ -118,6 +114,28 @@ class TitleMusic(unittest.TestCase):
             self.assertEqual(probe['expected_sample']%report['beat_samples'],0)
         for name in ('sketch.ogg','sketch_with_click.ogg'):
             self.assertTrue((ROOT/'docs/reviews/title_piano_cello'/name).is_file())
+
+
+class CurrentTitleMusic(unittest.TestCase):
+    def test_title_plays_catalogue_theme_and_music_toggle_stops_it(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            directory=Path(temporary)
+            pygame.init()
+            try:
+                with patch('pygame.mixer.music.load', wraps=pygame.mixer.music.load) as load:
+                    game=main.Game(fullscreen=False, save_path=directory/'journey.json',
+                                   settings_path=directory/'settings.json')
+                    game.title.start_music()
+                    self.assertEqual(Path(load.call_args.args[0]),
+                                     ROOT/'assets/music/runtime/eldenmere_theme.ogg')
+                    self.assertEqual(game.music.current_track,'title')
+                    self.assertTrue(game.title.music_started)
+                    self.assertTrue(pygame.mixer.music.get_busy())
+                    game.title.settings=True;game.title.selected=1
+                    game.title.activate()
+                    self.assertFalse(pygame.mixer.music.get_busy())
+                    self.assertFalse((directory/'journey.json').exists())
+            finally:pygame.quit()
 
 
 if __name__=='__main__':unittest.main()
