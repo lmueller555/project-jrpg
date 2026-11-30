@@ -1,11 +1,16 @@
 # Gardener — centered near-side well routine
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 Status: superseded by the [short-guide, body-occluded handoff](../gardener_short_guide/README.md). Retained as a historical review record.
 
 - [6× looping well close-up](well_drawing.gif): approach from the near side, lift and hook her pail, release it behind the rim, operate the crank, then catch, unhook and carry it away.
 - [Full watering trip](full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
 - [6× watering montage](watering.gif): the unchanged four flower patches and two raised window troughs.
-- PNG fallbacks: [well handoff](well_drawing.png), [full route](full_routine.png), and [watering](watering.png).
+- PNG fallbacks: [well handoff](well_drawing.png), [full route](full_routine.png), and [watering](../gardener_well/watering.png).
 
 The loading guide, rope and pail share local x=40, world x=526: the true horizontal center of the well shaft. The gardener stands at `[526,892]`, immediately south of the existing solid footprint, and faces away from the camera. Her roof never needs a cutaway.
 

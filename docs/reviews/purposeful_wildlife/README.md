@@ -1,5 +1,10 @@
 # Purposeful wildlife review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch the complete actual-game review](purposeful_wildlife.mp4) — **2:58**, 9.5 MB.
 The five chapters retain normal playback speed. [Capture summary](capture_summary.json)
 and the individual reports below contain the measured timing and accepted
@@ -49,7 +54,7 @@ Each has an ordinary 2× window companion with `_native` removed from its name.
 The sheep clip saves during the basket investigation, shows the title, and uses
 the production Continue path. Assertions compare the complete wildlife state,
 the gardener's exact feet, and the exact basket position before and after.
-The [before](sheep_basket_before_continue_native.png) and
+The [before](sheep_basket_after_continue_native.png) and
 [after](sheep_basket_after_continue_native.png) stills show the preserved scene.
 The later pat and basket retrieval then occur naturally. No animal or gardener
 is relocated while the clip runs.

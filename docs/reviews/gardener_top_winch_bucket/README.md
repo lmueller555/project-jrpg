@@ -1,12 +1,17 @@
 # Gardener — visible top-winch bucket handoff
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 Status: awaiting user review. Implemented in the playable town launched by `main.py`.
 
 - [6× looping well close-up](well_drawing.gif): attachment, visible parking, lowering, filling, raising, retrieval and departure.
 - [Parked bucket still](parked_bucket.png): the full pail visible directly beneath the windlass before retrieval.
 - [Full watering trip](full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
-- [6× watering montage](watering.gif): the unchanged four flower patches and two raised window troughs.
-- Additional PNG fallbacks: [concealed retrieval pose](well_drawing.png), [full route](full_routine.png), and [watering](watering.png).
+- [6× watering montage](../gardener_near_side/watering.gif): the unchanged four flower patches and two raised window troughs.
+- Additional PNG fallbacks: [concealed retrieval pose](../gardener_retracted_rope/well_drawing.png), [full route](../gardener_retracted_rope/full_routine.png), and [watering](../gardener_well/watering.png).
 
 The empty well shows only a three-native-pixel hook beneath the windlass. The gardener turns away and raises her pail behind her torso. At the final fastening pose, the concealed pail deliberately snaps to local grip `[40,51]`, directly beneath the spindle, where its complete silhouette is visible in the dark opening. It settles down one pixel and returns before she walks to the crank.
 

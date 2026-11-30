@@ -6,6 +6,11 @@ is explicitly a review overlay and never enters the game renderer.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -36,12 +41,12 @@ STRIPS = {
 
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(path).read_bytes()).hexdigest()
 
 
 def font(size=18):
     path = Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-    return ImageFont.truetype(str(path), size) if path.exists() else ImageFont.load_default()
+    return ImageFont.truetype(str(path), size) if review_media_path(path).exists() else ImageFont.load_default()
 
 
 def video_frames(video, times, fps):
@@ -57,7 +62,7 @@ def video_frames(video, times, fps):
         files = sorted(Path(folder).glob('*.png'))
         if len(files) != len(indices):
             raise AssertionError('FFmpeg did not decode every requested review frame')
-        return {index: Image.open(path).convert('RGB').copy()
+        return {index: Image.open(review_media_path(path)).convert('RGB').copy()
                 for index, path in zip(indices, files)}
 
 
@@ -90,9 +95,9 @@ def verify_opening(output):
     results = []
     for name in ('0000_brush.png', '0060_wide.png', '0252_alarm.png'):
         old, new = PREVIOUS/name, output/name
-        if not old.exists() or not new.exists():
+        if not review_media_path(old).exists() or not review_media_path(new).exists():
             continue
-        with Image.open(old) as a, Image.open(new) as b:
+        with Image.open(review_media_path(old)) as a, Image.open(review_media_path(new)) as b:
             same = a.size == b.size and a.convert('RGBA').tobytes() == b.convert('RGBA').tobytes()
         results.append(dict(file=name, unchanged=same))
         if not same:
@@ -158,11 +163,11 @@ def path_diagnostic(output):
 def review(output=OUTPUT, *, fps=60, reuse=False):
     if not reuse:
         production.capture(output, fps=fps)
-    report = json.loads((output/'verification.json').read_text())
+    report = json.loads((review_media_path(output/'verification.json')).read_text())
     if report['fps'] != fps or report['frames'] != round(report['duration_seconds']*fps):
         raise AssertionError('Review frame rate/count differ from the production capture')
     video = output/'preview.mp4'
-    if video.stat().st_size > 11*1024*1024:
+    if review_media_path(video).stat().st_size > 11*1024*1024:
         raise AssertionError('Review MP4 exceeds the GitHub connector upload budget')
     times = sorted({8.6, 8.99, 19.3, *(time for times in STRIPS.values() for time in times)})
     frames = video_frames(video, times, fps)
@@ -171,8 +176,8 @@ def review(output=OUTPUT, *, fps=60, reuse=False):
     frames[round(8.6*fps)].save(output/'rescue_poster.png', optimize=True)
     frames[round(8.99*fps)].save(output/'impact_poster.png', optimize=True)
     frames[round(19.3*fps)].save(output/'rune_poster.png', optimize=True)
-    if (PREVIOUS/'rescue_poster.png').exists():
-        with Image.open(PREVIOUS/'rescue_poster.png') as previous:
+    if (review_media_path(PREVIOUS/'rescue_poster.png')).exists():
+        with Image.open(review_media_path(PREVIOUS/'rescue_poster.png')) as previous:
             before_after(previous.convert('RGB'), frames[round(8.6*fps)], output/'rescue_comparison.png')
     evidence = dict(
         version=1, source_video_sha256=digest(video), source_fps=fps,

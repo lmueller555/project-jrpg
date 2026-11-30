@@ -7,6 +7,11 @@ persisted. --shot-id accepts an authored ID or its Gallery entry ID.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 from contextlib import contextmanager
 from hashlib import sha256
@@ -354,11 +359,11 @@ def capture(out=OUT, reduced_motion=False, shot_id=None, fps=FPS):
                         'frames_above_60fps_budget':int(np.count_nonzero(timings > 1000/60)),
                         'capture_wall_seconds':perf_counter()-started},
                     'audio':audio, 'states':states,
-                    'source_sha256':{path.relative_to(ROOT).as_posix():sha256(path.read_bytes()).hexdigest()
-                        for path in sorted(scene.scene_path.parent.rglob('*')) if path.is_file()},
-                    'runtime_sha256':{name:sha256((ROOT/name).read_bytes()).hexdigest()
-                        for name in runtime_files if (ROOT/name).is_file()},
-                    'video_sha256':sha256(target.read_bytes()).hexdigest()}
+                    'source_sha256':{path.relative_to(ROOT).as_posix():sha256(review_media_path(path).read_bytes()).hexdigest()
+                        for path in sorted(scene.scene_path.parent.rglob('*')) if review_media_path(path).is_file()},
+                    'runtime_sha256':{name:sha256((review_media_path(ROOT/name)).read_bytes()).hexdigest()
+                        for name in runtime_files if (review_media_path(ROOT/name)).is_file()},
+                    'video_sha256':sha256(review_media_path(target).read_bytes()).hexdigest()}
         (out/f'{stem}_capture.json').write_text(json.dumps(metadata, indent=2)+'\n')
         # Diagnostic seeks may reopen a renderer after Gallery completion.
         # Release every scene owner before leaving this disposable runtime.

@@ -6,6 +6,11 @@ Use temporary save/settings files, and reconstruct audio from production cues.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -34,7 +39,7 @@ SNAPSHOTS = (21.1, 22.5, 23.6, 24.12, 24.22, 24.35, 24.6, 24.85, 25.05)
 
 
 def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(Path(path)).read_bytes()).hexdigest()
 
 
 def committed_duel(ref):
@@ -149,12 +154,12 @@ def capture(output=OUTPUT, *, baseline_ref='HEAD', full=False):
             parent.audio.set_music(1.)
             parent.audio.set_effects(1.)
             parent.audio._save()
-            settings = (folder/'settings.json').read_bytes()
+            settings = (review_media_path(folder/'settings.json')).read_bytes()
             if not parent.open_gallery() or not parent.launch_gallery_scene('ice_reaper_opening'):
                 raise RuntimeError('Ice Reaper Gallery preview failed to open')
             excerpt = render(parent, output, START, END, 'preview.mp4', snapshots=SNAPSHOTS)
             full_movie = render(parent, output, 0., 32., 'full_preview.mp4') if full else None
-            if (folder/'journey.json').exists() or (folder/'settings.json').read_bytes() != settings:
+            if (review_media_path(folder/'journey.json')).exists() or (review_media_path(folder/'settings.json')).read_bytes() != settings:
                 raise AssertionError('Capture changed save/settings files')
         finally:
             if parent.gallery_session is not None:

@@ -7,6 +7,11 @@ uses ordinary player movement and automatic town contacts in both directions.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -228,24 +233,24 @@ def capture(skip_overview=False, only_overview=False) -> None:
                 capture_walk(game)
             if not skip_overview:
                 report["overview"] = capture_overview(game)
-            report["region_sha256"] = hashlib.sha256(game.overworld_world.path.read_bytes()).hexdigest()
+            report["region_sha256"] = hashlib.sha256(review_media_path(game.overworld_world.path).read_bytes()).hexdigest()
             report["art_manifest_sha256"] = hashlib.sha256(
-                (ROOT / "assets/terrain/overworld/elden_vale/art.json").read_bytes()).hexdigest()
+                (review_media_path(ROOT / "assets/terrain/overworld/elden_vale/art.json")).read_bytes()).hexdigest()
             world = game.overworld_world
             if world._bridge_art is not None:
                 paths = {ROOT/world.region['bridge']['layers_manifest'], ROOT/'bridge_condition.py'}
                 paths.update(ROOT/layer['image'] for phase in world._bridge_art['phases'].values()
                              for layer in phase.values())
                 report['bridge_input_sha256'] = {path.relative_to(ROOT).as_posix():
-                    hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(paths)}
+                    hashlib.sha256(review_media_path(path).read_bytes()).hexdigest() for path in sorted(paths)}
             report["captures"] = {}
             for path in sorted(OUT.glob("*")):
                 if path.suffix not in (".png", ".gif") or path.name == "atlas_reference.png":
                     continue
-                with Image.open(path) as image:
+                with Image.open(review_media_path(path)) as image:
                     report["captures"][path.name] = {
                         "size": list(image.size), "frames": getattr(image, "n_frames", 1),
-                        "bytes": path.stat().st_size,
+                        "bytes": review_media_path(path).stat().st_size,
                     }
             payload = json.dumps(report, indent=2) + "\n"
             Path("/tmp/elden_vale_capture_report.json").write_text(payload)

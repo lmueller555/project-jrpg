@@ -1,0 +1,2791 @@
+{
+  "version": 1,
+  "baseline_commit": "6d2e1b2883d7cd0241c5eac5d6d56f60a1b99cf8",
+  "scope": "Review media only. Source/runtime/fixture files and bound review inputs are preserved.",
+  "aliases": {
+    "docs/reviews/bridge_condition_foundation/destroyed_fixture.png": {
+      "canonical": "docs/reviews/bridge_condition_foundation/current_start.png",
+      "sha256": "afbd4bc83fa6a3d397575277d0ba39c2c65a4a0f306ea3c8e3fe21ed0104905d",
+      "bytes": 117015
+    },
+    "docs/reviews/caelan_duel_correction/22.50_sprite.png": {
+      "canonical": "docs/reviews/caelan_duel_correction/21.10_sprite.png",
+      "sha256": "7f1b2a6704b0b6006cce101130821eac2e16983eb4b485b0a89ef7db967c3fde",
+      "bytes": 5304
+    },
+    "docs/reviews/caelan_duel_correction/23.60_sprite.png": {
+      "canonical": "docs/reviews/caelan_duel_correction/21.10_sprite.png",
+      "sha256": "7f1b2a6704b0b6006cce101130821eac2e16983eb4b485b0a89ef7db967c3fde",
+      "bytes": 5304
+    },
+    "docs/reviews/caelan_duel_correction/24.12_sprite.png": {
+      "canonical": "docs/reviews/caelan_duel_correction/21.10_sprite.png",
+      "sha256": "7f1b2a6704b0b6006cce101130821eac2e16983eb4b485b0a89ef7db967c3fde",
+      "bytes": 5304
+    },
+    "docs/reviews/checkpoint_charm/guard_returned_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/guard_initial_native.png",
+      "sha256": "69987971c096af03efa985bc24da714f4783b5bb9cf5552e314a375e895caa6d",
+      "bytes": 126844
+    },
+    "docs/reviews/checkpoint_charm/guard_seat_action_after_continue.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_seat_after_continue.png",
+      "sha256": "6da7b16ec87c55dbaa9b159d28e0ec64ca6e70886dea0faa481cdf8e36a9e42f",
+      "bytes": 3212
+    },
+    "docs/reviews/checkpoint_charm/guard_seat_action_after_continue_visible_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/guard_resumed_line_native.png",
+      "sha256": "360317d32c783332fc6318876b37bc184001b88e34a56a9e614fe1613d54ee37",
+      "bytes": 126129
+    },
+    "docs/reviews/checkpoint_charm/guard_seat_action_before_continue_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/guard_seat_action_after_continue_native.png",
+      "sha256": "9bb2037841b8a78b33b3a25dc2840524b98ca1750194d451a8d87c3ec63f26d6",
+      "bytes": 126315
+    },
+    "docs/reviews/checkpoint_charm/masonry_worker_progress_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/masonry_inspection_native.png",
+      "sha256": "16acc015921b5be321a58689cf5d4a5fdb5ced6efe661b752c523912d39796fd",
+      "bytes": 91052
+    },
+    "docs/reviews/checkpoint_charm/overlook_cancelled.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_stood_e.png",
+      "sha256": "4567e694df60b5039ff427f7cc8d9fa3a7405459560e67b7f5a8fe207f1ee19a",
+      "bytes": 158354
+    },
+    "docs/reviews/checkpoint_charm/overlook_cancelled_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_stood_e_native.png",
+      "sha256": "8f07c1b7ad39c7f6182c7688584bcd857bc6cd0f626c6e8e9f7fe0e3012ae56e",
+      "bytes": 73383
+    },
+    "docs/reviews/checkpoint_charm/overlook_seat_after_continue_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused_native.png",
+      "sha256": "22fbfa8c774d3c457c05b61020a14a2750e5fd20a6d2be2a95a1191245556677",
+      "bytes": 73188
+    },
+    "docs/reviews/checkpoint_charm/overlook_seat_after_continue_visible_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused_native.png",
+      "sha256": "22fbfa8c774d3c457c05b61020a14a2750e5fd20a6d2be2a95a1191245556677",
+      "bytes": 73188
+    },
+    "docs/reviews/checkpoint_charm/overlook_seat_before_continue.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused.png",
+      "sha256": "f874bfe3c243499f4dda73c218fc4fe05e40468a9d1f73e0be2eaf5391be1eb6",
+      "bytes": 75877
+    },
+    "docs/reviews/checkpoint_charm/overlook_seat_before_continue_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused_native.png",
+      "sha256": "22fbfa8c774d3c457c05b61020a14a2750e5fd20a6d2be2a95a1191245556677",
+      "bytes": 73188
+    },
+    "docs/reviews/checkpoint_charm/overlook_seated_native.png": {
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused_native.png",
+      "sha256": "22fbfa8c774d3c457c05b61020a14a2750e5fd20a6d2be2a95a1191245556677",
+      "bytes": 73188
+    },
+    "docs/reviews/dungeon_pack/review_entrance.png": {
+      "canonical": "docs/reviews/dungeon_pack/entrance_roots.png",
+      "sha256": "3e05c270b96d78b9a0c5ea88c67c8c4331adfb10e1f94abcf2d7451219ec7b7a",
+      "bytes": 112474
+    },
+    "docs/reviews/elden_vale_composition/atlas_reference.png": {
+      "canonical": "docs/reviews/elden_vale_polish/atlas_reference.png",
+      "sha256": "933babf66e846ecef4c8fca1de2c8c752eb4c1718220d2595ba1ec83896f0b24",
+      "bytes": 3807487
+    },
+    "docs/reviews/elden_vale_overworld/atlas_reference.png": {
+      "canonical": "docs/reviews/elden_vale_polish/atlas_reference.png",
+      "sha256": "933babf66e846ecef4c8fca1de2c8c752eb4c1718220d2595ba1ec83896f0b24",
+      "bytes": 3807487
+    },
+    "docs/reviews/garden_orchard/carry_before_continue.png": {
+      "canonical": "docs/reviews/garden_orchard/carry_after_continue.png",
+      "sha256": "d2214bd6daca82230d594c19b78b7a4140fa578987d13651d5b0d1bd45cc6b53",
+      "bytes": 235380
+    },
+    "docs/reviews/garden_orchard/carry_before_continue_native.png": {
+      "canonical": "docs/reviews/garden_orchard/carry_after_continue_native.png",
+      "sha256": "cd216478657250a49c578b10b57f313049e55974dfa6c807b5d4eafc5770016a",
+      "bytes": 122265
+    },
+    "docs/reviews/gardener_near_side/watering.png": {
+      "canonical": "docs/reviews/gardener_well/watering.png",
+      "sha256": "2f512d9ace5e7fb4992dbfa169d4941d91d3914ee695c2ac49539eaa105ff31a",
+      "bytes": 14844
+    },
+    "docs/reviews/gardener_retracted_rope/watering.gif": {
+      "canonical": "docs/reviews/gardener_near_side/watering.gif",
+      "sha256": "767085e6b96372233799fc6cbb41c8acd5bc446518d8de4dd4523d8ed675baa0",
+      "bytes": 402112
+    },
+    "docs/reviews/gardener_retracted_rope/watering.png": {
+      "canonical": "docs/reviews/gardener_well/watering.png",
+      "sha256": "2f512d9ace5e7fb4992dbfa169d4941d91d3914ee695c2ac49539eaa105ff31a",
+      "bytes": 14844
+    },
+    "docs/reviews/gardener_short_guide/watering.gif": {
+      "canonical": "docs/reviews/gardener_near_side/watering.gif",
+      "sha256": "767085e6b96372233799fc6cbb41c8acd5bc446518d8de4dd4523d8ed675baa0",
+      "bytes": 402112
+    },
+    "docs/reviews/gardener_short_guide/watering.png": {
+      "canonical": "docs/reviews/gardener_well/watering.png",
+      "sha256": "2f512d9ace5e7fb4992dbfa169d4941d91d3914ee695c2ac49539eaa105ff31a",
+      "bytes": 14844
+    },
+    "docs/reviews/gardener_top_winch_bucket/full_routine.png": {
+      "canonical": "docs/reviews/gardener_retracted_rope/full_routine.png",
+      "sha256": "00fbd8f7591d9a9d2385d54203c84662498b72c1a66f8ae279fcb7193497cfc0",
+      "bytes": 64200
+    },
+    "docs/reviews/gardener_top_winch_bucket/watering.gif": {
+      "canonical": "docs/reviews/gardener_near_side/watering.gif",
+      "sha256": "767085e6b96372233799fc6cbb41c8acd5bc446518d8de4dd4523d8ed675baa0",
+      "bytes": 402112
+    },
+    "docs/reviews/gardener_top_winch_bucket/watering.png": {
+      "canonical": "docs/reviews/gardener_well/watering.png",
+      "sha256": "2f512d9ace5e7fb4992dbfa169d4941d91d3914ee695c2ac49539eaa105ff31a",
+      "bytes": 14844
+    },
+    "docs/reviews/gardener_top_winch_bucket/well_drawing.png": {
+      "canonical": "docs/reviews/gardener_retracted_rope/well_drawing.png",
+      "sha256": "12b74cf66772e5e7d5b1740aa4fc16d4b4c157771e499b9c2d66d05050aac991",
+      "bytes": 19277
+    },
+    "docs/reviews/ice_reaper_continuity/0000_brush.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes": 458500
+    },
+    "docs/reviews/ice_reaper_continuity/0060_wide.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes": 442734
+    },
+    "docs/reviews/ice_reaper_continuity/0252_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes": 161581
+    },
+    "docs/reviews/ice_reaper_continuity/0360_aim.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0360_aim.png",
+      "sha256": "3408e1b4295cd8239c567affe1fed2c35d9ada35f9dd3ec232fb16684a828c78",
+      "bytes": 337698
+    },
+    "docs/reviews/ice_reaper_continuity/0438_dash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0438_dash.png",
+      "sha256": "4b31969d8ce995b15dee4b62fdeb56d35df9b0227d914284e3c42351a237960c",
+      "bytes": 253669
+    },
+    "docs/reviews/ice_reaper_continuity/0624_orbit.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0624_orbit.png",
+      "sha256": "fd7f2120f9f5da6d3d1c2f25b7069e724f6e730b8c94a7529d853a351a6ebb77",
+      "bytes": 342172
+    },
+    "docs/reviews/ice_reaper_continuity/0720_mira_loading.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png",
+      "sha256": "b3be814f89424dce63693e7f26c72190ffbfe294726e99560e0de24d78781a03",
+      "bytes": 128011
+    },
+    "docs/reviews/ice_reaper_continuity/0828_scope.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0828_scope.png",
+      "sha256": "edef49e9a068fbc9a029a9dc907c73f2cea2294725da921e065e15cba8b5c31c",
+      "bytes": 360687
+    },
+    "docs/reviews/ice_reaper_continuity/0882_shard_destruction.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png",
+      "sha256": "dcd0563f332abe1096dc15ee6d5488eaa61f55fcd9879c9753d5c3df510f9291",
+      "bytes": 331166
+    },
+    "docs/reviews/ice_reaper_continuity/0948_rhea_eyes.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0948_rhea_eyes.png",
+      "sha256": "71ef51e4f6651618365c3ac7c654b2e99a0ecc8b73281101eaca88425a932ea1",
+      "bytes": 249172
+    },
+    "docs/reviews/ice_reaper_continuity/1002_release.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/1002_release.png",
+      "sha256": "0a3662e6580720a96892887329fd613d2ceadb55abe2daa5ed06a53a3594bdb9",
+      "bytes": 294099
+    },
+    "docs/reviews/ice_reaper_duel/0000_brush.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes": 458500
+    },
+    "docs/reviews/ice_reaper_duel/0060_wide.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes": 442734
+    },
+    "docs/reviews/ice_reaper_duel/0252_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes": 161581
+    },
+    "docs/reviews/ice_reaper_duel/0510_rescue.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png",
+      "sha256": "4541bf0fd1df71b828ad4c965d0ad67841d0cc1287652bc8efaa430f79c544d2",
+      "bytes": 259086
+    },
+    "docs/reviews/ice_reaper_duel/0828_launcher.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0828_scope.png",
+      "sha256": "edef49e9a068fbc9a029a9dc907c73f2cea2294725da921e065e15cba8b5c31c",
+      "bytes": 360687
+    },
+    "docs/reviews/ice_reaper_full_combat_cast/082_camera_move.png": {
+      "canonical": "docs/reviews/ice_reaper_combat_cast/082_camera_move.png",
+      "sha256": "717668ca9a639e939e55afc4fe9c2dbb67493173c2c71c9726c2ee4b4e97661f",
+      "bytes": 221080
+    },
+    "docs/reviews/ice_reaper_full_combat_cast/108_rhea.png": {
+      "canonical": "docs/reviews/ice_reaper_combat_cast/108_rhea.png",
+      "sha256": "5b9377eceab1aabcc69af4a4a13c74dcb0fd8cd272a24090aa6e9de09e911f9b",
+      "bytes": 167458
+    },
+    "docs/reviews/ice_reaper_full_combat_cast/132_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_combat_cast/132_alarm.png",
+      "sha256": "a9e5e8ac8df9619c256525031ae0eabc54eaa03ddb9781b15a3648855cde701c",
+      "bytes": 161583
+    },
+    "docs/reviews/ice_reaper_rescue/0000_brush.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes": 458500
+    },
+    "docs/reviews/ice_reaper_rescue/0060_wide.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes": 442734
+    },
+    "docs/reviews/ice_reaper_rescue/0252_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes": 161581
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0000_brush.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes": 458500
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0060_wide.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes": 442734
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0252_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes": 161581
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0360_aim.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0360_aim.png",
+      "sha256": "3408e1b4295cd8239c567affe1fed2c35d9ada35f9dd3ec232fb16684a828c78",
+      "bytes": 337698
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0438_dash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0438_dash.png",
+      "sha256": "4b31969d8ce995b15dee4b62fdeb56d35df9b0227d914284e3c42351a237960c",
+      "bytes": 253669
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0510_slow_slash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png",
+      "sha256": "4541bf0fd1df71b828ad4c965d0ad67841d0cc1287652bc8efaa430f79c544d2",
+      "bytes": 259086
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0552_shield_impact.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0552_shield_impact.png",
+      "sha256": "72e71e079ad0ef80fc64b8a08af2a8a4ac354d1ff9a026767eff8a4590906b4f",
+      "bytes": 256300
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0624_orbit.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0624_orbit.png",
+      "sha256": "fd7f2120f9f5da6d3d1c2f25b7069e724f6e730b8c94a7529d853a351a6ebb77",
+      "bytes": 342172
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0720_mira_loading.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png",
+      "sha256": "b3be814f89424dce63693e7f26c72190ffbfe294726e99560e0de24d78781a03",
+      "bytes": 128011
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0828_scope.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0828_scope.png",
+      "sha256": "edef49e9a068fbc9a029a9dc907c73f2cea2294725da921e065e15cba8b5c31c",
+      "bytes": 360687
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/0882_shard_destruction.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png",
+      "sha256": "dcd0563f332abe1096dc15ee6d5488eaa61f55fcd9879c9753d5c3df510f9291",
+      "bytes": 331166
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/1248_right_shoulder.png": {
+      "canonical": "docs/reviews/ice_reaper_rune_shoulder/1188_panorama.png",
+      "sha256": "1af7d7769ecefeaed752e42f78fac81e346e83a49189d2e039e42b5f49168a12",
+      "bytes": 367877
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/impact_poster.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/impact_poster.png",
+      "sha256": "4ba80c24ac6ab8a125ca25278e3fe2afcec304bcbab740aa0becfdc79e5f283b",
+      "bytes": 497593
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/left_shoulder.png": {
+      "canonical": "docs/reviews/ice_reaper_rhea_awakening/rune_poster.png",
+      "sha256": "2bf2249258abb2ff1677caa50ca9ced86ac45e776884d31a570f82d888c06a6b",
+      "bytes": 705320
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/path_diagnostic.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/path_diagnostic.png",
+      "sha256": "23163ded4f35a94efb91a133e0d6ebade92ecb3268fa8a54fa73396d728b244b",
+      "bytes": 267376
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/rescue_comparison.png": {
+      "canonical": "docs/reviews/ice_reaper_rune_shoulder/rescue_comparison.png",
+      "sha256": "3678b4131a34836eb07c5d23baee79ac303d2846db0f0a8dc50b9649833e6b4a",
+      "bytes": 231838
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/rescue_filmstrip.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/rescue_filmstrip.png",
+      "sha256": "1b408610d1104ae6756803b7ebe981e9b0acd92a0f9001359eae791593b5c37e",
+      "bytes": 632673
+    },
+    "docs/reviews/ice_reaper_rhea_awakening/rescue_poster.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/rescue_poster.png",
+      "sha256": "ca1a3ce9d87bfe0109bc0d7bfa81bcc3ccfe5bab952109d05b9a9afde886cda5",
+      "bytes": 494949
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0000_brush.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes": 458500
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0060_wide.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes": 442734
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0252_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes": 161581
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0360_aim.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0360_aim.png",
+      "sha256": "3408e1b4295cd8239c567affe1fed2c35d9ada35f9dd3ec232fb16684a828c78",
+      "bytes": 337698
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0438_dash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0438_dash.png",
+      "sha256": "4b31969d8ce995b15dee4b62fdeb56d35df9b0227d914284e3c42351a237960c",
+      "bytes": 253669
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0510_slow_slash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png",
+      "sha256": "4541bf0fd1df71b828ad4c965d0ad67841d0cc1287652bc8efaa430f79c544d2",
+      "bytes": 259086
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0552_shield_impact.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0552_shield_impact.png",
+      "sha256": "72e71e079ad0ef80fc64b8a08af2a8a4ac354d1ff9a026767eff8a4590906b4f",
+      "bytes": 256300
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0624_orbit.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0624_orbit.png",
+      "sha256": "fd7f2120f9f5da6d3d1c2f25b7069e724f6e730b8c94a7529d853a351a6ebb77",
+      "bytes": 342172
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0720_mira_loading.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png",
+      "sha256": "b3be814f89424dce63693e7f26c72190ffbfe294726e99560e0de24d78781a03",
+      "bytes": 128011
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0828_scope.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0828_scope.png",
+      "sha256": "edef49e9a068fbc9a029a9dc907c73f2cea2294725da921e065e15cba8b5c31c",
+      "bytes": 360687
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0882_shard_destruction.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png",
+      "sha256": "dcd0563f332abe1096dc15ee6d5488eaa61f55fcd9879c9753d5c3df510f9291",
+      "bytes": 331166
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/0948_rhea_eyes.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0948_rhea_eyes.png",
+      "sha256": "71ef51e4f6651618365c3ac7c654b2e99a0ecc8b73281101eaca88425a932ea1",
+      "bytes": 249172
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/impact_poster.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/impact_poster.png",
+      "sha256": "4ba80c24ac6ab8a125ca25278e3fe2afcec304bcbab740aa0becfdc79e5f283b",
+      "bytes": 497593
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/path_diagnostic.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/path_diagnostic.png",
+      "sha256": "23163ded4f35a94efb91a133e0d6ebade92ecb3268fa8a54fa73396d728b244b",
+      "bytes": 267376
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/rescue_filmstrip.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/rescue_filmstrip.png",
+      "sha256": "1b408610d1104ae6756803b7ebe981e9b0acd92a0f9001359eae791593b5c37e",
+      "bytes": 632673
+    },
+    "docs/reviews/ice_reaper_rune_shoulder/rescue_poster.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/rescue_poster.png",
+      "sha256": "ca1a3ce9d87bfe0109bc0d7bfa81bcc3ccfe5bab952109d05b9a9afde886cda5",
+      "bytes": 494949
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0000_brush.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes": 458500
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0060_wide.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes": 442734
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0252_alarm.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes": 161581
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0360_aim.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0360_aim.png",
+      "sha256": "3408e1b4295cd8239c567affe1fed2c35d9ada35f9dd3ec232fb16684a828c78",
+      "bytes": 337698
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0438_dash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0438_dash.png",
+      "sha256": "4b31969d8ce995b15dee4b62fdeb56d35df9b0227d914284e3c42351a237960c",
+      "bytes": 253669
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0510_slow_slash.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png",
+      "sha256": "4541bf0fd1df71b828ad4c965d0ad67841d0cc1287652bc8efaa430f79c544d2",
+      "bytes": 259086
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0552_shield_impact.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0552_shield_impact.png",
+      "sha256": "72e71e079ad0ef80fc64b8a08af2a8a4ac354d1ff9a026767eff8a4590906b4f",
+      "bytes": 256300
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0624_orbit.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0624_orbit.png",
+      "sha256": "fd7f2120f9f5da6d3d1c2f25b7069e724f6e730b8c94a7529d853a351a6ebb77",
+      "bytes": 342172
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0720_mira_loading.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png",
+      "sha256": "b3be814f89424dce63693e7f26c72190ffbfe294726e99560e0de24d78781a03",
+      "bytes": 128011
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0828_scope.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0828_scope.png",
+      "sha256": "edef49e9a068fbc9a029a9dc907c73f2cea2294725da921e065e15cba8b5c31c",
+      "bytes": 360687
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0882_shard_destruction.png": {
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png",
+      "sha256": "dcd0563f332abe1096dc15ee6d5488eaa61f55fcd9879c9753d5c3df510f9291",
+      "bytes": 331166
+    },
+    "docs/reviews/ice_reaper_scene_awakening/0997_eye_gleam.png": {
+      "canonical": "docs/reviews/ice_reaper_duel/0997_awakening.png",
+      "sha256": "5d044bdc058d7a1fe3771a628b2bdda8c0d0926daf534ef1c873d490bf867d44",
+      "bytes": 202383
+    },
+    "docs/reviews/iselin_detailed_gate_live/greeting_start.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/root_stopped.png",
+      "sha256": "afadce3306ce88ede264763aa42a958ba385a0a19a4d316455783c1b103aa01c",
+      "bytes": 467784
+    },
+    "docs/reviews/iselin_detailed_gate_live/handoff_normal_endpoint.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_normal_ground.png",
+      "sha256": "d55b104593555a3a6f85174a48445e0ee22674cc811f54c6bc10ff640784d6ad",
+      "bytes": 360705
+    },
+    "docs/reviews/iselin_detailed_gate_live/handoff_reduced_004.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_reduced_000.png",
+      "sha256": "c26e365d376f380df3c48b0c13c6b3682a6b75fcb398693f43a18c913d1c0725",
+      "bytes": 467566
+    },
+    "docs/reviews/iselin_detailed_gate_live/handoff_reduced_016.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_reduced_000.png",
+      "sha256": "c26e365d376f380df3c48b0c13c6b3682a6b75fcb398693f43a18c913d1c0725",
+      "bytes": 467566
+    },
+    "docs/reviews/iselin_detailed_gate_live/handoff_reduced_094.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_reduced_000.png",
+      "sha256": "c26e365d376f380df3c48b0c13c6b3682a6b75fcb398693f43a18c913d1c0725",
+      "bytes": 467566
+    },
+    "docs/reviews/iselin_detailed_gate_live/handoff_reduced_endpoint.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_reduced_ground.png",
+      "sha256": "78bba9ba2f2594078b2697001dcdfb7bef3242ae3e82b175d21f6199f78cc067",
+      "bytes": 359278
+    },
+    "docs/reviews/iselin_detailed_gate_live/idle_recovery.png": {
+      "canonical": "docs/reviews/iselin_detailed_gate_live/root_stopped.png",
+      "sha256": "afadce3306ce88ede264763aa42a958ba385a0a19a4d316455783c1b103aa01c",
+      "bytes": 467784
+    },
+    "docs/reviews/iselin_walk_stop/greeting_start.png": {
+      "canonical": "docs/reviews/iselin_walk_stop/idle_recovery.png",
+      "sha256": "35e64d1ffb9faf7c4fc7c3bbc4957fd4b6f527555449e41f910445ab26f6239e",
+      "bytes": 464554
+    },
+    "docs/reviews/iselin_walk_stop/long_hold.png": {
+      "canonical": "docs/reviews/iselin_native_integration/arrival_gate_greeting.png",
+      "sha256": "d40b35661ce17974938857dd805f61f171e689b99cc1e8046a723b6bdc662288",
+      "bytes": 418889
+    },
+    "docs/reviews/lantern_finish/mother_detail.png": {
+      "canonical": "docs/reviews/lantern_finish/show_mother.png",
+      "sha256": "2c85d60de4df678b1b8fbae4540d7b117494fd002902580aa8faf87fa3460f65",
+      "bytes": 43593
+    },
+    "docs/reviews/lantern_rest/brothers_background.png": {
+      "canonical": "docs/reviews/lantern_rest/brothers.png",
+      "sha256": "5dd9f1b60cf330b237800c7e00dc2e0c5700ac38ca5ab45ded63b59d58f6891d",
+      "bytes": 48563
+    },
+    "docs/reviews/purposeful_wildlife/sheep_basket_before_continue.png": {
+      "canonical": "docs/reviews/purposeful_wildlife/sheep_basket_after_continue.png",
+      "sha256": "4baf6781da56cb5c9fb3b2934707393ecd1ef7141373a5affff5d697a61155e7",
+      "bytes": 177604
+    },
+    "docs/reviews/purposeful_wildlife/sheep_basket_before_continue_native.png": {
+      "canonical": "docs/reviews/purposeful_wildlife/sheep_basket_after_continue_native.png",
+      "sha256": "6f5264edeb9ba9800a13dbabe4d01b451ecdfd5b9eae5da1e10fa13c018541f9",
+      "bytes": 94526
+    },
+    "docs/reviews/regent_arrival_polish/locals_1_0.png": {
+      "canonical": "docs/reviews/regent_arrival/locals.png",
+      "sha256": "cf475d49c08bdd88ef7676f08b24d33e1d33fa1b0a3f8105d2b4a0bcc48eabb0",
+      "bytes": 442339
+    },
+    "docs/reviews/region_npcs/bridge_sorted_stones.png": {
+      "canonical": "docs/reviews/region_npcs/bridge_work_ready.png",
+      "sha256": "e076d780ba667b8405ec9304b374212fd49ff40e8de34b06f6f892267e3633be",
+      "bytes": 170874
+    },
+    "docs/reviews/rhea_scene_awakening_sweep_study/angry.png": {
+      "canonical": "docs/reviews/rhea_scene_awakening_study/angry.png",
+      "sha256": "d219c671532dbb8577068c712eab8c3ecea6844b1654db5151c8837505ac96aa",
+      "bytes": 544089
+    },
+    "docs/reviews/rhea_scene_awakening_sweep_study/closed_eyes.png": {
+      "canonical": "docs/reviews/rhea_scene_awakening_study/closed_eyes.png",
+      "sha256": "a13c168582bc2df846659ea0f374a5943310b7c089cf6c123c9d4fb5a7f47f2f",
+      "bytes": 616385
+    },
+    "docs/reviews/rhea_scene_awakening_sweep_study/eye_gleam.png": {
+      "canonical": "docs/reviews/rhea_scene_awakening_study/eye_gleam.png",
+      "sha256": "66f3bc8e6a2235b93e8fa7d53df779737e5575b1df8f9f2fbe668012fa37f2f2",
+      "bytes": 543919
+    },
+    "docs/reviews/rhea_scene_awakening_sweep_study/final_hold.png": {
+      "canonical": "docs/reviews/rhea_scene_awakening_sweep_study/final.png",
+      "sha256": "16b9e43a9f71931df1757de88deff9c7a5902d657532564dab9b6e1f28809c65",
+      "bytes": 715543
+    },
+    "docs/reviews/rhea_scene_awakening_sweep_study/shatter.png": {
+      "canonical": "docs/reviews/rhea_scene_awakening_study/shatter.png",
+      "sha256": "7f366aac09f29512aa5736bb698097e08ed1d7e61ad724e4dd5e4b0fc7bd13af",
+      "bytes": 550650
+    },
+    "docs/reviews/rhea_scene_awakening_sweep_study/strained.png": {
+      "canonical": "docs/reviews/rhea_scene_awakening_study/strained.png",
+      "sha256": "0865664c53134a8b6a7da43bb6f160e76a0d18c80532794b7d7645d2cc1fe5f2",
+      "bytes": 542194
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0375_native_x4.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_native_x4.png",
+      "sha256": "d84fd99be5eca403ae1262dab0c1b79bf8ec72e6808a24edd7400066598fca45",
+      "bytes": 12024
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0375_post_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_pre_mask.png",
+      "sha256": "17a48a66cd6b15e2093dedb34bf0f64f9aa8e48522bf583a6be6f7f3fa2ce986",
+      "bytes": 697
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0375_pre_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_pre_mask.png",
+      "sha256": "17a48a66cd6b15e2093dedb34bf0f64f9aa8e48522bf583a6be6f7f3fa2ce986",
+      "bytes": 697
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0405_post_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_pre_mask.png",
+      "sha256": "2ca088e324c5bbc68002bb294bf50da2f002dd8e406a9359f614fe9c90cd8716",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0405_pre_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_pre_mask.png",
+      "sha256": "2ca088e324c5bbc68002bb294bf50da2f002dd8e406a9359f614fe9c90cd8716",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0480_native_x4.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_native_x4.png",
+      "sha256": "7e49d620b7033080c2897c17b2f8732328e4be50f7f5fc9972c32e8ac6b390cf",
+      "bytes": 12877
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0480_post_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_pre_mask.png",
+      "sha256": "b8cada6d844eca11a4703d44e5b160d641b38f3e37f7842d2b21caa8950fac07",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0480_pre_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_pre_mask.png",
+      "sha256": "b8cada6d844eca11a4703d44e5b160d641b38f3e37f7842d2b21caa8950fac07",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0375_native_x4.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_native_x4.png",
+      "sha256": "9e38b14f40dd0865a235cf4d0ace1d724676a60476b9115baa220b28a28740a4",
+      "bytes": 12024
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0375_post_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_pre_mask.png",
+      "sha256": "3b510bb10d44b0807528fecc01d0ee4f3f034e584cf0a7dc8feb33bc318e7e22",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0375_pre_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_pre_mask.png",
+      "sha256": "3b510bb10d44b0807528fecc01d0ee4f3f034e584cf0a7dc8feb33bc318e7e22",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0405_post_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_pre_mask.png",
+      "sha256": "0b7b356c1a51ad6969eefee60bbb8d5aa647b136e782e35f4d2a536cd8b9a7d7",
+      "bytes": 698
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0405_pre_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_pre_mask.png",
+      "sha256": "0b7b356c1a51ad6969eefee60bbb8d5aa647b136e782e35f4d2a536cd8b9a7d7",
+      "bytes": 698
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0480_native_x4.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_native_x4.png",
+      "sha256": "9c19b974bd2b1db1017d1e623d2219ef73485e77a504fc34ae47011eda7ddb37",
+      "bytes": 12881
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0480_post_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_pre_mask.png",
+      "sha256": "c83a94db4d150983ce080e9b58862a40c50949dd203be0a91ed20eb272d41d1f",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0480_pre_bodymask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_pre_mask.png",
+      "sha256": "c83a94db4d150983ce080e9b58862a40c50949dd203be0a91ed20eb272d41d1f",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0315_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0315_pre_mask.png",
+      "sha256": "8d6bf7c1ba2bc2f799c21787b5a8435510be06be7c93f4110302f8271e945843",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0345_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0345_pre_mask.png",
+      "sha256": "14730c74d1c52d95c2743c9508953453996b950d185104dfbe6bdce0e516ef27",
+      "bytes": 699
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0375_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0375_pre_mask.png",
+      "sha256": "8b3f8d8805484aa47b0cb27b4b63c7ec61846d06b2e76632e993b9781aa73254",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0405_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0405_pre_mask.png",
+      "sha256": "ea99d2fa1af99a440b6eaff2fd74e4c55347224df4231cb926f11c3162102fa1",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0435_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0435_pre_mask.png",
+      "sha256": "538ac578e17c1faf099bcf6198cc00f2cc1d4539b6914c959e03490547e6abba",
+      "bytes": 697
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0480_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0480_pre_mask.png",
+      "sha256": "8212ce6760f16de3f337994f4801783b431d3234be1c85021a038f0669c47e90",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0315_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/ice_reentry_probe/frost_difference_0252.png",
+      "sha256": "5dffc2e84f9168bd87cc7e9f5733eb16b0392b51d8eafc5289330e9f2f0171b6",
+      "bytes": 675
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0315_pre_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/ice_reentry_probe/frost_difference_0252.png",
+      "sha256": "5dffc2e84f9168bd87cc7e9f5733eb16b0392b51d8eafc5289330e9f2f0171b6",
+      "bytes": 675
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0345_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/ice_reentry_probe/frost_difference_0252.png",
+      "sha256": "5dffc2e84f9168bd87cc7e9f5733eb16b0392b51d8eafc5289330e9f2f0171b6",
+      "bytes": 675
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0375_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0375_pre_mask.png",
+      "sha256": "6d933194c3a077df7930ab4bfb1301c5e7d28ea5c35b05323c781730f2f790d3",
+      "bytes": 693
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0405_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0405_pre_mask.png",
+      "sha256": "b54b7c4321588c9e186e744ede796181073a835da373bba2c0cd465cbee8776e",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0435_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0435_pre_mask.png",
+      "sha256": "cf9bbb1edb0dfed8531f6423b72d4189275217de954dce86bdf42cfe61e3be50",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0480_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0480_pre_mask.png",
+      "sha256": "abc7db099b01eb6b90a6a2074f7640d3e4cc3c9bdfb0c516599a37943e292864",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0315_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0315_pre_mask.png",
+      "sha256": "379a5fb871394122a36709dabef248080d87d5e2032abaed4576f7aa729170aa",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0345_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0345_pre_mask.png",
+      "sha256": "76c8a1152b0408cc92e6fcbe3ae3875d8cfb8f27b84f44a4557a43353b08eaf1",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_pre_mask.png",
+      "sha256": "17a48a66cd6b15e2093dedb34bf0f64f9aa8e48522bf583a6be6f7f3fa2ce986",
+      "bytes": 697
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_pre_mask.png",
+      "sha256": "2ca088e324c5bbc68002bb294bf50da2f002dd8e406a9359f614fe9c90cd8716",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0435_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0435_pre_mask.png",
+      "sha256": "7c94ff46ca5bb48feaf22e215f552d05441d005de8fc93a9b6bdd9cda59d6992",
+      "bytes": 695
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_pre_mask.png",
+      "sha256": "b8cada6d844eca11a4703d44e5b160d641b38f3e37f7842d2b21caa8950fac07",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0315_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0315_pre_mask.png",
+      "sha256": "b8162404d753a5d2b029253e02a2c0dd78b9ea8e0aeb9b77c876a898ca885098",
+      "bytes": 696
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0345_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0345_pre_mask.png",
+      "sha256": "5246a7a539e082536afddd5bc1fa10d89a130ecbfebb49f0b9e902e578bbbb2d",
+      "bytes": 698
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_pre_mask.png",
+      "sha256": "3b510bb10d44b0807528fecc01d0ee4f3f034e584cf0a7dc8feb33bc318e7e22",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_pre_mask.png",
+      "sha256": "0b7b356c1a51ad6969eefee60bbb8d5aa647b136e782e35f4d2a536cd8b9a7d7",
+      "bytes": 698
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0435_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0435_pre_mask.png",
+      "sha256": "ac7949b7b6ce2ee45bff47cd8ac166d773a2c4ac4cfd5671e5d1c394493ff876",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_post_mask.png": {
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_pre_mask.png",
+      "sha256": "c83a94db4d150983ce080e9b58862a40c50949dd203be0a91ed20eb272d41d1f",
+      "bytes": 694
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_000.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_000.png",
+      "sha256": "237e2efcea84207b44e5e2550accd0f013d974fc7d269f2c527281bd378b9d84",
+      "bytes": 751705
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_preview_reduced_motion.mp4": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_preview.mp4",
+      "sha256": "e73859a9a282ef4040828ee931349ba207abed8f398208f16bab798610029804",
+      "bytes": 3717130
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_000.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_000.png",
+      "sha256": "237e2efcea84207b44e5e2550accd0f013d974fc7d269f2c527281bd378b9d84",
+      "bytes": 751705
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_030.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_030.png",
+      "sha256": "038b6fe9f4d7f8508ac8dc644724c8e38ea9c8ea7fd6f92b4b7c02f31f63c780",
+      "bytes": 904665
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_060.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_060.png",
+      "sha256": "f8e3dba886a39ed13c69491da9166415b6c3b56125d543eafaafcdefc8659604",
+      "bytes": 849996
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_090.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_090.png",
+      "sha256": "e9a27833920455c89a293ee504bdbca6c50c4c3f4cfe2d7141e334c8979bebc0",
+      "bytes": 762359
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_120.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_120.png",
+      "sha256": "33bcba77cfb5ca074dee850c353046d03440f896af4d051dd288db2924411190",
+      "bytes": 761594
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_180.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_180.png",
+      "sha256": "61c9272e06873f34ff19e09c0d03abaa86932e53f9d70408cc6f1a779aaf96aa",
+      "bytes": 760835
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_240.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_240.png",
+      "sha256": "3a5c5b201c5029c490b35277d6ffb42521e6e9e8e349366c4305020d0d5e2331",
+      "bytes": 759888
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_270.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_270.png",
+      "sha256": "5aef13d8a26237da2baba9377e4affd9cbd5cd7d2546dbcb41b303c9f994faaf",
+      "bytes": 761569
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_299.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_299.png",
+      "sha256": "78bce6624205c01816c9629e38b6eafa7a04cfbe64c5dc374b603fe108e51f78",
+      "bytes": 758999
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_300.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_300.png",
+      "sha256": "3568c4a19d827f23702a5be5fe1bee54fac37084f4baa479334ba360a4ca684f",
+      "bytes": 761134
+    },
+    "docs/reviews/veinhold_crown_soldier_front_run/terminal_actor.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/actor/pose_04.png",
+      "sha256": "cce22b71e3ba4a5fe0f412b72ac887b49906f472896236fec35dab9c946a1ae8",
+      "bytes": 6288
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_2040.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_1800.png",
+      "sha256": "2b81d1dd3dd515675c8d689f65fe380bae4f8b93e849295dc2b274158d4badbb",
+      "bytes": 1095835
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_2220.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2100.png",
+      "sha256": "8258c5c11870f2648385d1bac7aeb3dde180aaacbb14c15e207d689b671e87c3",
+      "bytes": 1084836
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_2340.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0000.png",
+      "sha256": "37a71c3f6bf9b749b11b5a8275f37c6d295cb9e5f27a46814a21638bfe7672c9",
+      "bytes": 552276
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_gallery_return.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_gallery_return.png",
+      "sha256": "20c0e7497fe639a142a84963f67519d2debd7ddd107b25488c5946652008cee2",
+      "bytes": 252724
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_0000.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_0000.png",
+      "sha256": "97cc2ad81cdb77a8eef48572bd69654f0b05e725580cee424026cc4f247c9c91",
+      "bytes": 1337989
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1500.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_1500.png",
+      "sha256": "8d1c7a6b24d7887de6571c11f95bdb364943b4f8868bf4fbaaed4408a0c2969d",
+      "bytes": 1029366
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1650.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_1650.png",
+      "sha256": "4f335a5cbf149a3d25191dffb5520db3fd824f07b85e7998127666c6e0f70a06",
+      "bytes": 1074262
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1920.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1800.png",
+      "sha256": "0891320b276de059751e8d74876f78143fb586fbdc9fe441564b8a1e049a530d",
+      "bytes": 1095809
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2040.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1800.png",
+      "sha256": "0891320b276de059751e8d74876f78143fb586fbdc9fe441564b8a1e049a530d",
+      "bytes": 1095809
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2100.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2100.png",
+      "sha256": "8258c5c11870f2648385d1bac7aeb3dde180aaacbb14c15e207d689b671e87c3",
+      "bytes": 1084836
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2220.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2100.png",
+      "sha256": "8258c5c11870f2648385d1bac7aeb3dde180aaacbb14c15e207d689b671e87c3",
+      "bytes": 1084836
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2340.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0000.png",
+      "sha256": "37a71c3f6bf9b749b11b5a8275f37c6d295cb9e5f27a46814a21638bfe7672c9",
+      "bytes": 552276
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2370.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2370.png",
+      "sha256": "e4e541203877667201feff3763c88f1aa7120cd7929d7bc45090f68599b232b5",
+      "bytes": 611412
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2520.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2520.png",
+      "sha256": "dbbdc95e96f67d3534961959f76daef82a04a45454a99909a9e433db9b2f92e4",
+      "bytes": 752085
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2550.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2550.png",
+      "sha256": "bb0f4bb2a5cbd47cdec43f2ed720ad50062945b26b55283e47af84541d5c4533",
+      "bytes": 906581
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2610.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2610.png",
+      "sha256": "ad0fb9e074bb7bed737b598a4890dd1cab606c3300c987cb1eb1a5d1945f7a37",
+      "bytes": 868677
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2700.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2700.png",
+      "sha256": "16611ed961e875ad6504036bf62a85c7da5256815e88aeaef2850a63bf02e7ad",
+      "bytes": 864242
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2790.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2790.png",
+      "sha256": "7bcaca794097b4b06f5ef51b42ca8bddbafcb95239eb8439b91523a2818cd48a",
+      "bytes": 861408
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2819.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2819.png",
+      "sha256": "db7fd7a4bd9ba7561f6951bb66bf6038d4d5ec4caf152f7303f28455cac8faa0",
+      "bytes": 861576
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2820.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2820.png",
+      "sha256": "729a9c06b69f980cfee56e640d4db8d80072c63b26d2ddf4deca89d71b75993b",
+      "bytes": 865847
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2850.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2850.png",
+      "sha256": "c1e7be322982b22c00427158862c82fc697156fa6314b5f44dd6b104e4704047",
+      "bytes": 856812
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2910.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2910.png",
+      "sha256": "dfb2d5e1953d0ab783b885e453ef4eefb2e664d4f980247d341c79ab810843c8",
+      "bytes": 1015299
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_3000.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_3000.png",
+      "sha256": "9f4668767a75d61ca2fbd5ff726dcef72109108b046f1a03b5da9bbc67c056f4",
+      "bytes": 437636
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_3120.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_3120.png",
+      "sha256": "eeecb9b96600c93112897c5b1265f489be47213989af29edcd78639c2e8771c3",
+      "bytes": 484367
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_gallery_replay.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_gallery_replay.png",
+      "sha256": "f2c6771fb2495950035396c73816cdacb9e5425107be75883b74ada0aee14200",
+      "bytes": 1029067
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_gallery_return.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_gallery_return.png",
+      "sha256": "20c0e7497fe639a142a84963f67519d2debd7ddd107b25488c5946652008cee2",
+      "bytes": 252724
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/shot06_reduced_motion_0000.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0000.png",
+      "sha256": "37a71c3f6bf9b749b11b5a8275f37c6d295cb9e5f27a46814a21638bfe7672c9",
+      "bytes": 552276
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/shot06_reduced_motion_0036.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0036.png",
+      "sha256": "e42c28f09cf8ecc547fbc3fcee3ee7a457435f86443cb9f6f56648a06ec8d473",
+      "bytes": 651162
+    },
+    "docs/reviews/veinhold_crown_soldier_side_integration/shot06_reduced_motion_gallery_return.png": {
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_gallery_return.png",
+      "sha256": "20c0e7497fe639a142a84963f67519d2debd7ddd107b25488c5946652008cee2",
+      "bytes": 252724
+    },
+    "docs/reviews/veinhold_crown_soldier_side_run/bridge_000.png": {
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_000.png",
+      "sha256": "6f86c9306080b9430041c3ab834ae769adb7285adba7a5a52c2a9898616e399c",
+      "bytes": 551318
+    },
+    "docs/reviews/veinhold_crown_soldier_side_run/bridge_036.png": {
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_036.png",
+      "sha256": "c84c227d7006ba2ca7895d8e77456be9dac4f695143a791c263085f2edb7fba8",
+      "bytes": 649798
+    },
+    "docs/reviews/veinhold_crown_soldier_side_run/bridge_072.png": {
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_072.png",
+      "sha256": "6f4885a5af3fcb0d1e2c2a47600250810e052c9d85f34ad2ee9c5c062e2c8361",
+      "bytes": 552497
+    },
+    "docs/reviews/veinhold_crown_soldier_side_run/bridge_108.png": {
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_108.png",
+      "sha256": "54d090509ed83408e5f7985e007444ae1194ac3ff95ff515d5016f29ba33b232",
+      "bytes": 826422
+    },
+    "docs/reviews/veinhold_crown_soldier_side_run/bridge_reduced_motion_000.png": {
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_000.png",
+      "sha256": "6f86c9306080b9430041c3ab834ae769adb7285adba7a5a52c2a9898616e399c",
+      "bytes": 551318
+    },
+    "docs/reviews/veinhold_crown_soldier_side_run/bridge_reduced_motion_036.png": {
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_036.png",
+      "sha256": "c84c227d7006ba2ca7895d8e77456be9dac4f695143a791c263085f2edb7fba8",
+      "bytes": 649798
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_preview_reduced_motion.mp4": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_preview.mp4",
+      "sha256": "96d458892fd89d09ba1da0f02346e83d819f70108f43470bf6dac23e63cd9d33",
+      "bytes": 3750496
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_000.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_000.png",
+      "sha256": "237e2efcea84207b44e5e2550accd0f013d974fc7d269f2c527281bd378b9d84",
+      "bytes": 751705
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_030.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_030.png",
+      "sha256": "a1a56d46b17a71c091662f751334fd59d0e462d523aef9a4c091d9f93d0d58ae",
+      "bytes": 904892
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_060.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_060.png",
+      "sha256": "08012b6fb9d61736ce2c2f5f0e6a9941adc213a156d96a86bf1c23f7dc206e67",
+      "bytes": 868208
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_090.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_090.png",
+      "sha256": "fc12a4094fc13799e241fc4e8825d3e1e96afa41dc4953313926d96ce3778230",
+      "bytes": 775755
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_120.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_120.png",
+      "sha256": "147fe330b15822a869075a0f871191f5919c3c72911b2b8fe3704f5f9653acd8",
+      "bytes": 772530
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_180.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_180.png",
+      "sha256": "638067cd2c2da01b268975c542b3a96c1f94b4eceac57bbb961b4918573c0ed0",
+      "bytes": 775901
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_240.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_240.png",
+      "sha256": "55414fe6a5f5b5dc1ee398a921cee698e1395fdc8354a6f2a2d5ad3854c0db2b",
+      "bytes": 771284
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_270.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_270.png",
+      "sha256": "28fd6cb762c84bda54ae350f576b0736885d9795be532062e13f6dd3522e60ea",
+      "bytes": 772131
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_299.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_299.png",
+      "sha256": "28037d8c1870645a5fecf417de551da93e4529bf63e6aaa0021164653a85d0c0",
+      "bytes": 774022
+    },
+    "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_300.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_300.png",
+      "sha256": "25cd963ac1d43d0ae88b0c6981bc64967d07c7f8bdf67f6936191565a3fd43ee",
+      "bytes": 775948
+    },
+    "docs/reviews/veinhold_iselin_front_run/terminal_actor.png": {
+      "canonical": "docs/reviews/veinhold_iselin_front_run/actor/pose_02.png",
+      "sha256": "7c88ef592aaeaf4b3f51a7cd7c108ca1aa3f41319646720755a888098f200f1f",
+      "bytes": 6217
+    },
+    "docs/reviews/victory_spoils/spoils_after_fanfare_silence.png": {
+      "canonical": "docs/reviews/victory_spoils/spoils_of_battle.png",
+      "sha256": "b6ae64641cb5559aa8aa99164d5060d8beec54d751c479bfbdd4b3c0ee72a6e9",
+      "bytes": 19811
+    }
+  },
+  "groups": [
+    {
+      "sha256": "933babf66e846ecef4c8fca1de2c8c752eb4c1718220d2595ba1ec83896f0b24",
+      "bytes_each": 3807487,
+      "canonical": "docs/reviews/elden_vale_polish/atlas_reference.png",
+      "removed": [
+        "docs/reviews/elden_vale_composition/atlas_reference.png",
+        "docs/reviews/elden_vale_overworld/atlas_reference.png"
+      ],
+      "retained": [
+        "docs/reviews/elden_vale_polish/atlas_reference.png"
+      ]
+    },
+    {
+      "sha256": "96d458892fd89d09ba1da0f02346e83d819f70108f43470bf6dac23e63cd9d33",
+      "bytes_each": 3750496,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_preview.mp4",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_preview_reduced_motion.mp4"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_preview.mp4"
+      ]
+    },
+    {
+      "sha256": "e73859a9a282ef4040828ee931349ba207abed8f398208f16bab798610029804",
+      "bytes_each": 3717130,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_preview.mp4",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_preview_reduced_motion.mp4"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_preview.mp4"
+      ]
+    },
+    {
+      "sha256": "8258c5c11870f2648385d1bac7aeb3dde180aaacbb14c15e207d689b671e87c3",
+      "bytes_each": 1084836,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2100.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2220.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2100.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2220.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2100.png"
+      ]
+    },
+    {
+      "sha256": "237e2efcea84207b44e5e2550accd0f013d974fc7d269f2c527281bd378b9d84",
+      "bytes_each": 751705,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_000.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_000.png",
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_000.png",
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_000.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_000.png"
+      ]
+    },
+    {
+      "sha256": "911055ecf987f5c61b2f9a4ea8c5449efec59a1978388b2d99ae8e913a0b4d41",
+      "bytes_each": 458500,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0000_brush.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0000_brush.png",
+        "docs/reviews/ice_reaper_duel/0000_brush.png",
+        "docs/reviews/ice_reaper_rescue/0000_brush.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0000_brush.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0000_brush.png",
+        "docs/reviews/ice_reaper_scene_awakening/0000_brush.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0000_brush.png"
+      ]
+    },
+    {
+      "sha256": "100e946a258b19a72e0d0d621a3e7b0d496b2c71f636212bbbb6e255f502c97c",
+      "bytes_each": 442734,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0060_wide.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0060_wide.png",
+        "docs/reviews/ice_reaper_duel/0060_wide.png",
+        "docs/reviews/ice_reaper_rescue/0060_wide.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0060_wide.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0060_wide.png",
+        "docs/reviews/ice_reaper_scene_awakening/0060_wide.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0060_wide.png"
+      ]
+    },
+    {
+      "sha256": "0891320b276de059751e8d74876f78143fb586fbdc9fe441564b8a1e049a530d",
+      "bytes_each": 1095809,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1800.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1920.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2040.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1800.png"
+      ]
+    },
+    {
+      "sha256": "edef49e9a068fbc9a029a9dc907c73f2cea2294725da921e065e15cba8b5c31c",
+      "bytes_each": 360687,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0828_scope.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0828_scope.png",
+        "docs/reviews/ice_reaper_duel/0828_launcher.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0828_scope.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0828_scope.png",
+        "docs/reviews/ice_reaper_scene_awakening/0828_scope.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0828_scope.png"
+      ]
+    },
+    {
+      "sha256": "37a71c3f6bf9b749b11b5a8275f37c6d295cb9e5f27a46814a21638bfe7672c9",
+      "bytes_each": 552276,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0000.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2340.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2340.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/shot06_reduced_motion_0000.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0000.png"
+      ]
+    },
+    {
+      "sha256": "c26e365d376f380df3c48b0c13c6b3682a6b75fcb398693f43a18c913d1c0725",
+      "bytes_each": 467566,
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_reduced_000.png",
+      "removed": [
+        "docs/reviews/iselin_detailed_gate_live/handoff_reduced_004.png",
+        "docs/reviews/iselin_detailed_gate_live/handoff_reduced_016.png",
+        "docs/reviews/iselin_detailed_gate_live/handoff_reduced_094.png"
+      ],
+      "retained": [
+        "docs/reviews/iselin_detailed_gate_live/handoff_reduced_000.png"
+      ]
+    },
+    {
+      "sha256": "fd7f2120f9f5da6d3d1c2f25b7069e724f6e730b8c94a7529d853a351a6ebb77",
+      "bytes_each": 342172,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0624_orbit.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0624_orbit.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0624_orbit.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0624_orbit.png",
+        "docs/reviews/ice_reaper_scene_awakening/0624_orbit.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0624_orbit.png"
+      ]
+    },
+    {
+      "sha256": "3408e1b4295cd8239c567affe1fed2c35d9ada35f9dd3ec232fb16684a828c78",
+      "bytes_each": 337698,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0360_aim.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0360_aim.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0360_aim.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0360_aim.png",
+        "docs/reviews/ice_reaper_scene_awakening/0360_aim.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0360_aim.png"
+      ]
+    },
+    {
+      "sha256": "97cc2ad81cdb77a8eef48572bd69654f0b05e725580cee424026cc4f247c9c91",
+      "bytes_each": 1337989,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_0000.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_0000.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_0000.png"
+      ]
+    },
+    {
+      "sha256": "dcd0563f332abe1096dc15ee6d5488eaa61f55fcd9879c9753d5c3df510f9291",
+      "bytes_each": 331166,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0882_shard_destruction.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0882_shard_destruction.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0882_shard_destruction.png",
+        "docs/reviews/ice_reaper_scene_awakening/0882_shard_destruction.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png"
+      ]
+    },
+    {
+      "sha256": "c84c227d7006ba2ca7895d8e77456be9dac4f695143a791c263085f2edb7fba8",
+      "bytes_each": 649798,
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_036.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_run/bridge_036.png",
+        "docs/reviews/veinhold_crown_soldier_side_run/bridge_reduced_motion_036.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_side_run/bridge_036.png"
+      ]
+    },
+    {
+      "sha256": "1b408610d1104ae6756803b7ebe981e9b0acd92a0f9001359eae791593b5c37e",
+      "bytes_each": 632673,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/rescue_filmstrip.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/rescue_filmstrip.png",
+        "docs/reviews/ice_reaper_rune_shoulder/rescue_filmstrip.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/rescue_filmstrip.png"
+      ]
+    },
+    {
+      "sha256": "767085e6b96372233799fc6cbb41c8acd5bc446518d8de4dd4523d8ed675baa0",
+      "bytes_each": 402112,
+      "canonical": "docs/reviews/gardener_near_side/watering.gif",
+      "removed": [
+        "docs/reviews/gardener_retracted_rope/watering.gif",
+        "docs/reviews/gardener_short_guide/watering.gif",
+        "docs/reviews/gardener_top_winch_bucket/watering.gif"
+      ],
+      "retained": [
+        "docs/reviews/gardener_near_side/watering.gif"
+      ]
+    },
+    {
+      "sha256": "6f86c9306080b9430041c3ab834ae769adb7285adba7a5a52c2a9898616e399c",
+      "bytes_each": 551318,
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_000.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_run/bridge_000.png",
+        "docs/reviews/veinhold_crown_soldier_side_run/bridge_reduced_motion_000.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_side_run/bridge_000.png"
+      ]
+    },
+    {
+      "sha256": "2b81d1dd3dd515675c8d689f65fe380bae4f8b93e849295dc2b274158d4badbb",
+      "bytes_each": 1095835,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_1800.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2040.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_1800.png"
+      ]
+    },
+    {
+      "sha256": "4f335a5cbf149a3d25191dffb5520db3fd824f07b85e7998127666c6e0f70a06",
+      "bytes_each": 1074262,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_1650.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1650.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_1650.png"
+      ]
+    },
+    {
+      "sha256": "4541bf0fd1df71b828ad4c965d0ad67841d0cc1287652bc8efaa430f79c544d2",
+      "bytes_each": 259086,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png",
+      "removed": [
+        "docs/reviews/ice_reaper_duel/0510_rescue.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0510_slow_slash.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0510_slow_slash.png",
+        "docs/reviews/ice_reaper_scene_awakening/0510_slow_slash.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png"
+      ]
+    },
+    {
+      "sha256": "8d1c7a6b24d7887de6571c11f95bdb364943b4f8868bf4fbaaed4408a0c2969d",
+      "bytes_each": 1029366,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_1500.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_1500.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_1500.png"
+      ]
+    },
+    {
+      "sha256": "f2c6771fb2495950035396c73816cdacb9e5425107be75883b74ada0aee14200",
+      "bytes_each": 1029067,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_gallery_replay.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_gallery_replay.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_gallery_replay.png"
+      ]
+    },
+    {
+      "sha256": "dfb2d5e1953d0ab783b885e453ef4eefb2e664d4f980247d341c79ab810843c8",
+      "bytes_each": 1015299,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2910.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2910.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2910.png"
+      ]
+    },
+    {
+      "sha256": "4b31969d8ce995b15dee4b62fdeb56d35df9b0227d914284e3c42351a237960c",
+      "bytes_each": 253669,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0438_dash.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0438_dash.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0438_dash.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0438_dash.png",
+        "docs/reviews/ice_reaper_scene_awakening/0438_dash.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0438_dash.png"
+      ]
+    },
+    {
+      "sha256": "4ba80c24ac6ab8a125ca25278e3fe2afcec304bcbab740aa0becfdc79e5f283b",
+      "bytes_each": 497593,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/impact_poster.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/impact_poster.png",
+        "docs/reviews/ice_reaper_rune_shoulder/impact_poster.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/impact_poster.png"
+      ]
+    },
+    {
+      "sha256": "ca1a3ce9d87bfe0109bc0d7bfa81bcc3ccfe5bab952109d05b9a9afde886cda5",
+      "bytes_each": 494949,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/rescue_poster.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/rescue_poster.png",
+        "docs/reviews/ice_reaper_rune_shoulder/rescue_poster.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/rescue_poster.png"
+      ]
+    },
+    {
+      "sha256": "9726e281b53a9b2e3956e4515d001d3f364b2a819cd8e9a2bde189453332eb66",
+      "bytes_each": 161581,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0252_alarm.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0252_alarm.png",
+        "docs/reviews/ice_reaper_duel/0252_alarm.png",
+        "docs/reviews/ice_reaper_rescue/0252_alarm.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0252_alarm.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0252_alarm.png",
+        "docs/reviews/ice_reaper_scene_awakening/0252_alarm.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0252_alarm.png"
+      ]
+    },
+    {
+      "sha256": "afadce3306ce88ede264763aa42a958ba385a0a19a4d316455783c1b103aa01c",
+      "bytes_each": 467784,
+      "canonical": "docs/reviews/iselin_detailed_gate_live/root_stopped.png",
+      "removed": [
+        "docs/reviews/iselin_detailed_gate_live/greeting_start.png",
+        "docs/reviews/iselin_detailed_gate_live/idle_recovery.png"
+      ],
+      "retained": [
+        "docs/reviews/iselin_detailed_gate_live/root_stopped.png"
+      ]
+    },
+    {
+      "sha256": "bb0f4bb2a5cbd47cdec43f2ed720ad50062945b26b55283e47af84541d5c4533",
+      "bytes_each": 906581,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2550.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2550.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2550.png"
+      ]
+    },
+    {
+      "sha256": "a1a56d46b17a71c091662f751334fd59d0e462d523aef9a4c091d9f93d0d58ae",
+      "bytes_each": 904892,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_030.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_030.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_030.png"
+      ]
+    },
+    {
+      "sha256": "038b6fe9f4d7f8508ac8dc644724c8e38ea9c8ea7fd6f92b4b7c02f31f63c780",
+      "bytes_each": 904665,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_030.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_030.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_030.png"
+      ]
+    },
+    {
+      "sha256": "ad0fb9e074bb7bed737b598a4890dd1cab606c3300c987cb1eb1a5d1945f7a37",
+      "bytes_each": 868677,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2610.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2610.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2610.png"
+      ]
+    },
+    {
+      "sha256": "08012b6fb9d61736ce2c2f5f0e6a9941adc213a156d96a86bf1c23f7dc206e67",
+      "bytes_each": 868208,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_060.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_060.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_060.png"
+      ]
+    },
+    {
+      "sha256": "729a9c06b69f980cfee56e640d4db8d80072c63b26d2ddf4deca89d71b75993b",
+      "bytes_each": 865847,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2820.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2820.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2820.png"
+      ]
+    },
+    {
+      "sha256": "16611ed961e875ad6504036bf62a85c7da5256815e88aeaef2850a63bf02e7ad",
+      "bytes_each": 864242,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2700.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2700.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2700.png"
+      ]
+    },
+    {
+      "sha256": "db7fd7a4bd9ba7561f6951bb66bf6038d4d5ec4caf152f7303f28455cac8faa0",
+      "bytes_each": 861576,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2819.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2819.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2819.png"
+      ]
+    },
+    {
+      "sha256": "7bcaca794097b4b06f5ef51b42ca8bddbafcb95239eb8439b91523a2818cd48a",
+      "bytes_each": 861408,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2790.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2790.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2790.png"
+      ]
+    },
+    {
+      "sha256": "c1e7be322982b22c00427158862c82fc697156fa6314b5f44dd6b104e4704047",
+      "bytes_each": 856812,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2850.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2850.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2850.png"
+      ]
+    },
+    {
+      "sha256": "f8e3dba886a39ed13c69491da9166415b6c3b56125d543eafaafcdefc8659604",
+      "bytes_each": 849996,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_060.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_060.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_060.png"
+      ]
+    },
+    {
+      "sha256": "54d090509ed83408e5f7985e007444ae1194ac3ff95ff515d5016f29ba33b232",
+      "bytes_each": 826422,
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_108.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_run/bridge_108.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_side_run/bridge_108.png"
+      ]
+    },
+    {
+      "sha256": "25cd963ac1d43d0ae88b0c6981bc64967d07c7f8bdf67f6936191565a3fd43ee",
+      "bytes_each": 775948,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_300.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_300.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_300.png"
+      ]
+    },
+    {
+      "sha256": "638067cd2c2da01b268975c542b3a96c1f94b4eceac57bbb961b4918573c0ed0",
+      "bytes_each": 775901,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_180.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_180.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_180.png"
+      ]
+    },
+    {
+      "sha256": "fc12a4094fc13799e241fc4e8825d3e1e96afa41dc4953313926d96ce3778230",
+      "bytes_each": 775755,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_090.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_090.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_090.png"
+      ]
+    },
+    {
+      "sha256": "28037d8c1870645a5fecf417de551da93e4529bf63e6aaa0021164653a85d0c0",
+      "bytes_each": 774022,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_299.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_299.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_299.png"
+      ]
+    },
+    {
+      "sha256": "147fe330b15822a869075a0f871191f5919c3c72911b2b8fe3704f5f9653acd8",
+      "bytes_each": 772530,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_120.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_120.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_120.png"
+      ]
+    },
+    {
+      "sha256": "28fd6cb762c84bda54ae350f576b0736885d9795be532062e13f6dd3522e60ea",
+      "bytes_each": 772131,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_270.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_270.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_270.png"
+      ]
+    },
+    {
+      "sha256": "55414fe6a5f5b5dc1ee398a921cee698e1395fdc8354a6f2a2d5ad3854c0db2b",
+      "bytes_each": 771284,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/face_240.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/face_reduced_motion_240.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/face_240.png"
+      ]
+    },
+    {
+      "sha256": "72e71e079ad0ef80fc64b8a08af2a8a4ac354d1ff9a026767eff8a4590906b4f",
+      "bytes_each": 256300,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0552_shield_impact.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/0552_shield_impact.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0552_shield_impact.png",
+        "docs/reviews/ice_reaper_scene_awakening/0552_shield_impact.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0552_shield_impact.png"
+      ]
+    },
+    {
+      "sha256": "e9a27833920455c89a293ee504bdbca6c50c4c3f4cfe2d7141e334c8979bebc0",
+      "bytes_each": 762359,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_090.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_090.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_090.png"
+      ]
+    },
+    {
+      "sha256": "33bcba77cfb5ca074dee850c353046d03440f896af4d051dd288db2924411190",
+      "bytes_each": 761594,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_120.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_120.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_120.png"
+      ]
+    },
+    {
+      "sha256": "5aef13d8a26237da2baba9377e4affd9cbd5cd7d2546dbcb41b303c9f994faaf",
+      "bytes_each": 761569,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_270.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_270.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_270.png"
+      ]
+    },
+    {
+      "sha256": "3568c4a19d827f23702a5be5fe1bee54fac37084f4baa479334ba360a4ca684f",
+      "bytes_each": 761134,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_300.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_300.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_300.png"
+      ]
+    },
+    {
+      "sha256": "61c9272e06873f34ff19e09c0d03abaa86932e53f9d70408cc6f1a779aaf96aa",
+      "bytes_each": 760835,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_180.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_180.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_180.png"
+      ]
+    },
+    {
+      "sha256": "3a5c5b201c5029c490b35277d6ffb42521e6e9e8e349366c4305020d0d5e2331",
+      "bytes_each": 759888,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_240.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_240.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_240.png"
+      ]
+    },
+    {
+      "sha256": "78bce6624205c01816c9629e38b6eafa7a04cfbe64c5dc374b603fe108e51f78",
+      "bytes_each": 758999,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/face_299.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_reduced_motion_299.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/face_299.png"
+      ]
+    },
+    {
+      "sha256": "20c0e7497fe639a142a84963f67519d2debd7ddd107b25488c5946652008cee2",
+      "bytes_each": 252724,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_gallery_return.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_gallery_return.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_gallery_return.png",
+        "docs/reviews/veinhold_crown_soldier_side_integration/shot06_reduced_motion_gallery_return.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/shot06_gallery_return.png"
+      ]
+    },
+    {
+      "sha256": "dbbdc95e96f67d3534961959f76daef82a04a45454a99909a9e433db9b2f92e4",
+      "bytes_each": 752085,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2520.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2520.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2520.png"
+      ]
+    },
+    {
+      "sha256": "16b9e43a9f71931df1757de88deff9c7a5902d657532564dab9b6e1f28809c65",
+      "bytes_each": 715543,
+      "canonical": "docs/reviews/rhea_scene_awakening_sweep_study/final.png",
+      "removed": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/final_hold.png"
+      ],
+      "retained": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/final.png"
+      ]
+    },
+    {
+      "sha256": "2bf2249258abb2ff1677caa50ca9ced86ac45e776884d31a570f82d888c06a6b",
+      "bytes_each": 705320,
+      "canonical": "docs/reviews/ice_reaper_rhea_awakening/rune_poster.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/left_shoulder.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_rhea_awakening/rune_poster.png"
+      ]
+    },
+    {
+      "sha256": "e42c28f09cf8ecc547fbc3fcee3ee7a457435f86443cb9f6f56648a06ec8d473",
+      "bytes_each": 651162,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0036.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/shot06_reduced_motion_0036.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/shot06_0036.png"
+      ]
+    },
+    {
+      "sha256": "a13c168582bc2df846659ea0f374a5943310b7c089cf6c123c9d4fb5a7f47f2f",
+      "bytes_each": 616385,
+      "canonical": "docs/reviews/rhea_scene_awakening_study/closed_eyes.png",
+      "removed": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/closed_eyes.png"
+      ],
+      "retained": [
+        "docs/reviews/rhea_scene_awakening_study/closed_eyes.png"
+      ]
+    },
+    {
+      "sha256": "e4e541203877667201feff3763c88f1aa7120cd7929d7bc45090f68599b232b5",
+      "bytes_each": 611412,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_2370.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_2370.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_2370.png"
+      ]
+    },
+    {
+      "sha256": "6f4885a5af3fcb0d1e2c2a47600250810e052c9d85f34ad2ee9c5c062e2c8361",
+      "bytes_each": 552497,
+      "canonical": "docs/reviews/veinhold_iselin_side_run/bridge_072.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_run/bridge_072.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_side_run/bridge_072.png"
+      ]
+    },
+    {
+      "sha256": "7f366aac09f29512aa5736bb698097e08ed1d7e61ad724e4dd5e4b0fc7bd13af",
+      "bytes_each": 550650,
+      "canonical": "docs/reviews/rhea_scene_awakening_study/shatter.png",
+      "removed": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/shatter.png"
+      ],
+      "retained": [
+        "docs/reviews/rhea_scene_awakening_study/shatter.png"
+      ]
+    },
+    {
+      "sha256": "d219c671532dbb8577068c712eab8c3ecea6844b1654db5151c8837505ac96aa",
+      "bytes_each": 544089,
+      "canonical": "docs/reviews/rhea_scene_awakening_study/angry.png",
+      "removed": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/angry.png"
+      ],
+      "retained": [
+        "docs/reviews/rhea_scene_awakening_study/angry.png"
+      ]
+    },
+    {
+      "sha256": "66f3bc8e6a2235b93e8fa7d53df779737e5575b1df8f9f2fbe668012fa37f2f2",
+      "bytes_each": 543919,
+      "canonical": "docs/reviews/rhea_scene_awakening_study/eye_gleam.png",
+      "removed": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/eye_gleam.png"
+      ],
+      "retained": [
+        "docs/reviews/rhea_scene_awakening_study/eye_gleam.png"
+      ]
+    },
+    {
+      "sha256": "0865664c53134a8b6a7da43bb6f160e76a0d18c80532794b7d7645d2cc1fe5f2",
+      "bytes_each": 542194,
+      "canonical": "docs/reviews/rhea_scene_awakening_study/strained.png",
+      "removed": [
+        "docs/reviews/rhea_scene_awakening_sweep_study/strained.png"
+      ],
+      "retained": [
+        "docs/reviews/rhea_scene_awakening_study/strained.png"
+      ]
+    },
+    {
+      "sha256": "23163ded4f35a94efb91a133e0d6ebade92ecb3268fa8a54fa73396d728b244b",
+      "bytes_each": 267376,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/path_diagnostic.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/path_diagnostic.png",
+        "docs/reviews/ice_reaper_rune_shoulder/path_diagnostic.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/path_diagnostic.png"
+      ]
+    },
+    {
+      "sha256": "b3be814f89424dce63693e7f26c72190ffbfe294726e99560e0de24d78781a03",
+      "bytes_each": 128011,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0720_mira_loading.png",
+        "docs/reviews/ice_reaper_rhea_awakening/0720_mira_loading.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0720_mira_loading.png",
+        "docs/reviews/ice_reaper_scene_awakening/0720_mira_loading.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png"
+      ]
+    },
+    {
+      "sha256": "71ef51e4f6651618365c3ac7c654b2e99a0ecc8b73281101eaca88425a932ea1",
+      "bytes_each": 249172,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/0948_rhea_eyes.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/0948_rhea_eyes.png",
+        "docs/reviews/ice_reaper_rune_shoulder/0948_rhea_eyes.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/0948_rhea_eyes.png"
+      ]
+    },
+    {
+      "sha256": "eeecb9b96600c93112897c5b1265f489be47213989af29edcd78639c2e8771c3",
+      "bytes_each": 484367,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_3120.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_3120.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_3120.png"
+      ]
+    },
+    {
+      "sha256": "35e64d1ffb9faf7c4fc7c3bbc4957fd4b6f527555449e41f910445ab26f6239e",
+      "bytes_each": 464554,
+      "canonical": "docs/reviews/iselin_walk_stop/idle_recovery.png",
+      "removed": [
+        "docs/reviews/iselin_walk_stop/greeting_start.png"
+      ],
+      "retained": [
+        "docs/reviews/iselin_walk_stop/idle_recovery.png"
+      ]
+    },
+    {
+      "sha256": "cf475d49c08bdd88ef7676f08b24d33e1d33fa1b0a3f8105d2b4a0bcc48eabb0",
+      "bytes_each": 442339,
+      "canonical": "docs/reviews/regent_arrival/locals.png",
+      "removed": [
+        "docs/reviews/regent_arrival_polish/locals_1_0.png"
+      ],
+      "retained": [
+        "docs/reviews/regent_arrival/locals.png"
+      ]
+    },
+    {
+      "sha256": "9f4668767a75d61ca2fbd5ff726dcef72109108b046f1a03b5da9bbc67c056f4",
+      "bytes_each": 437636,
+      "canonical": "docs/reviews/veinhold_crown_soldier_side_integration/complete_3000.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion_3000.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_side_integration/complete_3000.png"
+      ]
+    },
+    {
+      "sha256": "d40b35661ce17974938857dd805f61f171e689b99cc1e8046a723b6bdc662288",
+      "bytes_each": 418889,
+      "canonical": "docs/reviews/iselin_native_integration/arrival_gate_greeting.png",
+      "removed": [
+        "docs/reviews/iselin_walk_stop/long_hold.png"
+      ],
+      "retained": [
+        "docs/reviews/iselin_native_integration/arrival_gate_greeting.png"
+      ]
+    },
+    {
+      "sha256": "1af7d7769ecefeaed752e42f78fac81e346e83a49189d2e039e42b5f49168a12",
+      "bytes_each": 367877,
+      "canonical": "docs/reviews/ice_reaper_rune_shoulder/1188_panorama.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/1248_right_shoulder.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_rune_shoulder/1188_panorama.png"
+      ]
+    },
+    {
+      "sha256": "d55b104593555a3a6f85174a48445e0ee22674cc811f54c6bc10ff640784d6ad",
+      "bytes_each": 360705,
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_normal_ground.png",
+      "removed": [
+        "docs/reviews/iselin_detailed_gate_live/handoff_normal_endpoint.png"
+      ],
+      "retained": [
+        "docs/reviews/iselin_detailed_gate_live/handoff_normal_ground.png"
+      ]
+    },
+    {
+      "sha256": "78bba9ba2f2594078b2697001dcdfb7bef3242ae3e82b175d21f6199f78cc067",
+      "bytes_each": 359278,
+      "canonical": "docs/reviews/iselin_detailed_gate_live/handoff_reduced_ground.png",
+      "removed": [
+        "docs/reviews/iselin_detailed_gate_live/handoff_reduced_endpoint.png"
+      ],
+      "retained": [
+        "docs/reviews/iselin_detailed_gate_live/handoff_reduced_ground.png"
+      ]
+    },
+    {
+      "sha256": "0a3662e6580720a96892887329fd613d2ceadb55abe2daa5ed06a53a3594bdb9",
+      "bytes_each": 294099,
+      "canonical": "docs/reviews/ice_reaper_guard_correction/1002_release.png",
+      "removed": [
+        "docs/reviews/ice_reaper_continuity/1002_release.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_guard_correction/1002_release.png"
+      ]
+    },
+    {
+      "sha256": "22fbfa8c774d3c457c05b61020a14a2750e5fd20a6d2be2a95a1191245556677",
+      "bytes_each": 73188,
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused_native.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/overlook_seat_after_continue_native.png",
+        "docs/reviews/checkpoint_charm/overlook_seat_after_continue_visible_native.png",
+        "docs/reviews/checkpoint_charm/overlook_seat_before_continue_native.png",
+        "docs/reviews/checkpoint_charm/overlook_seated_native.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/overlook_paused_native.png"
+      ]
+    },
+    {
+      "sha256": "d2214bd6daca82230d594c19b78b7a4140fa578987d13651d5b0d1bd45cc6b53",
+      "bytes_each": 235380,
+      "canonical": "docs/reviews/garden_orchard/carry_after_continue.png",
+      "removed": [
+        "docs/reviews/garden_orchard/carry_before_continue.png"
+      ],
+      "retained": [
+        "docs/reviews/garden_orchard/carry_after_continue.png"
+      ]
+    },
+    {
+      "sha256": "3678b4131a34836eb07c5d23baee79ac303d2846db0f0a8dc50b9649833e6b4a",
+      "bytes_each": 231838,
+      "canonical": "docs/reviews/ice_reaper_rune_shoulder/rescue_comparison.png",
+      "removed": [
+        "docs/reviews/ice_reaper_rhea_awakening/rescue_comparison.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_rune_shoulder/rescue_comparison.png"
+      ]
+    },
+    {
+      "sha256": "717668ca9a639e939e55afc4fe9c2dbb67493173c2c71c9726c2ee4b4e97661f",
+      "bytes_each": 221080,
+      "canonical": "docs/reviews/ice_reaper_combat_cast/082_camera_move.png",
+      "removed": [
+        "docs/reviews/ice_reaper_full_combat_cast/082_camera_move.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_combat_cast/082_camera_move.png"
+      ]
+    },
+    {
+      "sha256": "5d044bdc058d7a1fe3771a628b2bdda8c0d0926daf534ef1c873d490bf867d44",
+      "bytes_each": 202383,
+      "canonical": "docs/reviews/ice_reaper_duel/0997_awakening.png",
+      "removed": [
+        "docs/reviews/ice_reaper_scene_awakening/0997_eye_gleam.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_duel/0997_awakening.png"
+      ]
+    },
+    {
+      "sha256": "4baf6781da56cb5c9fb3b2934707393ecd1ef7141373a5affff5d697a61155e7",
+      "bytes_each": 177604,
+      "canonical": "docs/reviews/purposeful_wildlife/sheep_basket_after_continue.png",
+      "removed": [
+        "docs/reviews/purposeful_wildlife/sheep_basket_before_continue.png"
+      ],
+      "retained": [
+        "docs/reviews/purposeful_wildlife/sheep_basket_after_continue.png"
+      ]
+    },
+    {
+      "sha256": "e076d780ba667b8405ec9304b374212fd49ff40e8de34b06f6f892267e3633be",
+      "bytes_each": 170874,
+      "canonical": "docs/reviews/region_npcs/bridge_work_ready.png",
+      "removed": [
+        "docs/reviews/region_npcs/bridge_sorted_stones.png"
+      ],
+      "retained": [
+        "docs/reviews/region_npcs/bridge_work_ready.png"
+      ]
+    },
+    {
+      "sha256": "5b9377eceab1aabcc69af4a4a13c74dcb0fd8cd272a24090aa6e9de09e911f9b",
+      "bytes_each": 167458,
+      "canonical": "docs/reviews/ice_reaper_combat_cast/108_rhea.png",
+      "removed": [
+        "docs/reviews/ice_reaper_full_combat_cast/108_rhea.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_combat_cast/108_rhea.png"
+      ]
+    },
+    {
+      "sha256": "a9e5e8ac8df9619c256525031ae0eabc54eaa03ddb9781b15a3648855cde701c",
+      "bytes_each": 161583,
+      "canonical": "docs/reviews/ice_reaper_combat_cast/132_alarm.png",
+      "removed": [
+        "docs/reviews/ice_reaper_full_combat_cast/132_alarm.png"
+      ],
+      "retained": [
+        "docs/reviews/ice_reaper_combat_cast/132_alarm.png"
+      ]
+    },
+    {
+      "sha256": "4567e694df60b5039ff427f7cc8d9fa3a7405459560e67b7f5a8fe207f1ee19a",
+      "bytes_each": 158354,
+      "canonical": "docs/reviews/checkpoint_charm/overlook_stood_e.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/overlook_cancelled.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/overlook_stood_e.png"
+      ]
+    },
+    {
+      "sha256": "69987971c096af03efa985bc24da714f4783b5bb9cf5552e314a375e895caa6d",
+      "bytes_each": 126844,
+      "canonical": "docs/reviews/checkpoint_charm/guard_initial_native.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/guard_returned_native.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/guard_initial_native.png"
+      ]
+    },
+    {
+      "sha256": "9bb2037841b8a78b33b3a25dc2840524b98ca1750194d451a8d87c3ec63f26d6",
+      "bytes_each": 126315,
+      "canonical": "docs/reviews/checkpoint_charm/guard_seat_action_after_continue_native.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/guard_seat_action_before_continue_native.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/guard_seat_action_after_continue_native.png"
+      ]
+    },
+    {
+      "sha256": "360317d32c783332fc6318876b37bc184001b88e34a56a9e614fe1613d54ee37",
+      "bytes_each": 126129,
+      "canonical": "docs/reviews/checkpoint_charm/guard_resumed_line_native.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/guard_seat_action_after_continue_visible_native.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/guard_resumed_line_native.png"
+      ]
+    },
+    {
+      "sha256": "cd216478657250a49c578b10b57f313049e55974dfa6c807b5d4eafc5770016a",
+      "bytes_each": 122265,
+      "canonical": "docs/reviews/garden_orchard/carry_after_continue_native.png",
+      "removed": [
+        "docs/reviews/garden_orchard/carry_before_continue_native.png"
+      ],
+      "retained": [
+        "docs/reviews/garden_orchard/carry_after_continue_native.png"
+      ]
+    },
+    {
+      "sha256": "afbd4bc83fa6a3d397575277d0ba39c2c65a4a0f306ea3c8e3fe21ed0104905d",
+      "bytes_each": 117015,
+      "canonical": "docs/reviews/bridge_condition_foundation/current_start.png",
+      "removed": [
+        "docs/reviews/bridge_condition_foundation/destroyed_fixture.png"
+      ],
+      "retained": [
+        "docs/reviews/bridge_condition_foundation/current_start.png"
+      ]
+    },
+    {
+      "sha256": "3e05c270b96d78b9a0c5ea88c67c8c4331adfb10e1f94abcf2d7451219ec7b7a",
+      "bytes_each": 112474,
+      "canonical": "docs/reviews/dungeon_pack/entrance_roots.png",
+      "removed": [
+        "docs/reviews/dungeon_pack/review_entrance.png"
+      ],
+      "retained": [
+        "docs/reviews/dungeon_pack/entrance_roots.png"
+      ]
+    },
+    {
+      "sha256": "6f5264edeb9ba9800a13dbabe4d01b451ecdfd5b9eae5da1e10fa13c018541f9",
+      "bytes_each": 94526,
+      "canonical": "docs/reviews/purposeful_wildlife/sheep_basket_after_continue_native.png",
+      "removed": [
+        "docs/reviews/purposeful_wildlife/sheep_basket_before_continue_native.png"
+      ],
+      "retained": [
+        "docs/reviews/purposeful_wildlife/sheep_basket_after_continue_native.png"
+      ]
+    },
+    {
+      "sha256": "16acc015921b5be321a58689cf5d4a5fdb5ced6efe661b752c523912d39796fd",
+      "bytes_each": 91052,
+      "canonical": "docs/reviews/checkpoint_charm/masonry_inspection_native.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/masonry_worker_progress_native.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/masonry_inspection_native.png"
+      ]
+    },
+    {
+      "sha256": "f874bfe3c243499f4dda73c218fc4fe05e40468a9d1f73e0be2eaf5391be1eb6",
+      "bytes_each": 75877,
+      "canonical": "docs/reviews/checkpoint_charm/overlook_paused.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/overlook_seat_before_continue.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/overlook_paused.png"
+      ]
+    },
+    {
+      "sha256": "8f07c1b7ad39c7f6182c7688584bcd857bc6cd0f626c6e8e9f7fe0e3012ae56e",
+      "bytes_each": 73383,
+      "canonical": "docs/reviews/checkpoint_charm/overlook_stood_e_native.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/overlook_cancelled_native.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/overlook_stood_e_native.png"
+      ]
+    },
+    {
+      "sha256": "00fbd8f7591d9a9d2385d54203c84662498b72c1a66f8ae279fcb7193497cfc0",
+      "bytes_each": 64200,
+      "canonical": "docs/reviews/gardener_retracted_rope/full_routine.png",
+      "removed": [
+        "docs/reviews/gardener_top_winch_bucket/full_routine.png"
+      ],
+      "retained": [
+        "docs/reviews/gardener_retracted_rope/full_routine.png"
+      ]
+    },
+    {
+      "sha256": "2f512d9ace5e7fb4992dbfa169d4941d91d3914ee695c2ac49539eaa105ff31a",
+      "bytes_each": 14844,
+      "canonical": "docs/reviews/gardener_well/watering.png",
+      "removed": [
+        "docs/reviews/gardener_near_side/watering.png",
+        "docs/reviews/gardener_retracted_rope/watering.png",
+        "docs/reviews/gardener_short_guide/watering.png",
+        "docs/reviews/gardener_top_winch_bucket/watering.png"
+      ],
+      "retained": [
+        "docs/reviews/gardener_well/watering.png"
+      ]
+    },
+    {
+      "sha256": "5dd9f1b60cf330b237800c7e00dc2e0c5700ac38ca5ab45ded63b59d58f6891d",
+      "bytes_each": 48563,
+      "canonical": "docs/reviews/lantern_rest/brothers.png",
+      "removed": [
+        "docs/reviews/lantern_rest/brothers_background.png"
+      ],
+      "retained": [
+        "docs/reviews/lantern_rest/brothers.png"
+      ]
+    },
+    {
+      "sha256": "2c85d60de4df678b1b8fbae4540d7b117494fd002902580aa8faf87fa3460f65",
+      "bytes_each": 43593,
+      "canonical": "docs/reviews/lantern_finish/show_mother.png",
+      "removed": [
+        "docs/reviews/lantern_finish/mother_detail.png"
+      ],
+      "retained": [
+        "docs/reviews/lantern_finish/show_mother.png"
+      ]
+    },
+    {
+      "sha256": "b6ae64641cb5559aa8aa99164d5060d8beec54d751c479bfbdd4b3c0ee72a6e9",
+      "bytes_each": 19811,
+      "canonical": "docs/reviews/victory_spoils/spoils_of_battle.png",
+      "removed": [
+        "docs/reviews/victory_spoils/spoils_after_fanfare_silence.png"
+      ],
+      "retained": [
+        "docs/reviews/victory_spoils/spoils_of_battle.png"
+      ]
+    },
+    {
+      "sha256": "12b74cf66772e5e7d5b1740aa4fc16d4b4c157771e499b9c2d66d05050aac991",
+      "bytes_each": 19277,
+      "canonical": "docs/reviews/gardener_retracted_rope/well_drawing.png",
+      "removed": [
+        "docs/reviews/gardener_top_winch_bucket/well_drawing.png"
+      ],
+      "retained": [
+        "docs/reviews/gardener_retracted_rope/well_drawing.png"
+      ]
+    },
+    {
+      "sha256": "7f1b2a6704b0b6006cce101130821eac2e16983eb4b485b0a89ef7db967c3fde",
+      "bytes_each": 5304,
+      "canonical": "docs/reviews/caelan_duel_correction/21.10_sprite.png",
+      "removed": [
+        "docs/reviews/caelan_duel_correction/22.50_sprite.png",
+        "docs/reviews/caelan_duel_correction/23.60_sprite.png",
+        "docs/reviews/caelan_duel_correction/24.12_sprite.png"
+      ],
+      "retained": [
+        "docs/reviews/caelan_duel_correction/21.10_sprite.png"
+      ]
+    },
+    {
+      "sha256": "9c19b974bd2b1db1017d1e623d2219ef73485e77a504fc34ae47011eda7ddb37",
+      "bytes_each": 12881,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_native_x4.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0480_native_x4.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_native_x4.png"
+      ]
+    },
+    {
+      "sha256": "7e49d620b7033080c2897c17b2f8732328e4be50f7f5fc9972c32e8ac6b390cf",
+      "bytes_each": 12877,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_native_x4.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0480_native_x4.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_native_x4.png"
+      ]
+    },
+    {
+      "sha256": "9e38b14f40dd0865a235cf4d0ace1d724676a60476b9115baa220b28a28740a4",
+      "bytes_each": 12024,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_native_x4.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0375_native_x4.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_native_x4.png"
+      ]
+    },
+    {
+      "sha256": "d84fd99be5eca403ae1262dab0c1b79bf8ec72e6808a24edd7400066598fca45",
+      "bytes_each": 12024,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_native_x4.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0375_native_x4.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_native_x4.png"
+      ]
+    },
+    {
+      "sha256": "cce22b71e3ba4a5fe0f412b72ac887b49906f472896236fec35dab9c946a1ae8",
+      "bytes_each": 6288,
+      "canonical": "docs/reviews/veinhold_crown_soldier_front_run/actor/pose_04.png",
+      "removed": [
+        "docs/reviews/veinhold_crown_soldier_front_run/terminal_actor.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_crown_soldier_front_run/actor/pose_04.png"
+      ]
+    },
+    {
+      "sha256": "7c88ef592aaeaf4b3f51a7cd7c108ca1aa3f41319646720755a888098f200f1f",
+      "bytes_each": 6217,
+      "canonical": "docs/reviews/veinhold_iselin_front_run/actor/pose_02.png",
+      "removed": [
+        "docs/reviews/veinhold_iselin_front_run/terminal_actor.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_iselin_front_run/actor/pose_02.png"
+      ]
+    },
+    {
+      "sha256": "6da7b16ec87c55dbaa9b159d28e0ec64ca6e70886dea0faa481cdf8e36a9e42f",
+      "bytes_each": 3212,
+      "canonical": "docs/reviews/checkpoint_charm/overlook_seat_after_continue.png",
+      "removed": [
+        "docs/reviews/checkpoint_charm/guard_seat_action_after_continue.png"
+      ],
+      "retained": [
+        "docs/reviews/checkpoint_charm/overlook_seat_after_continue.png"
+      ]
+    },
+    {
+      "sha256": "0b7b356c1a51ad6969eefee60bbb8d5aa647b136e782e35f4d2a536cd8b9a7d7",
+      "bytes_each": 698,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0405_post_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0405_pre_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0405_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "17a48a66cd6b15e2093dedb34bf0f64f9aa8e48522bf583a6be6f7f3fa2ce986",
+      "bytes_each": 697,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0375_post_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0375_pre_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0375_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "b8cada6d844eca11a4703d44e5b160d641b38f3e37f7842d2b21caa8950fac07",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0480_post_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0480_pre_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0480_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "2ca088e324c5bbc68002bb294bf50da2f002dd8e406a9359f614fe9c90cd8716",
+      "bytes_each": 695,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0405_post_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_7_0405_pre_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0405_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "c83a94db4d150983ce080e9b58862a40c50949dd203be0a91ed20eb272d41d1f",
+      "bytes_each": 694,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0480_post_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0480_pre_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0480_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "3b510bb10d44b0807528fecc01d0ee4f3f034e584cf0a7dc8feb33bc318e7e22",
+      "bytes_each": 694,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0375_post_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/approved316_320_8_0375_pre_bodymask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0375_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "5dffc2e84f9168bd87cc7e9f5733eb16b0392b51d8eafc5289330e9f2f0171b6",
+      "bytes_each": 675,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/ice_reentry_probe/frost_difference_0252.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0315_post_mask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0315_pre_mask.png",
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0345_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/ice_reentry_probe/frost_difference_0252.png"
+      ]
+    },
+    {
+      "sha256": "14730c74d1c52d95c2743c9508953453996b950d185104dfbe6bdce0e516ef27",
+      "bytes_each": 699,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0345_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0345_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0345_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "5246a7a539e082536afddd5bc1fa10d89a130ecbfebb49f0b9e902e578bbbb2d",
+      "bytes_each": 698,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0345_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0345_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0345_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "538ac578e17c1faf099bcf6198cc00f2cc1d4539b6914c959e03490547e6abba",
+      "bytes_each": 697,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0435_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0435_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0435_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "abc7db099b01eb6b90a6a2074f7640d3e4cc3c9bdfb0c516599a37943e292864",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0480_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0480_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0480_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "8b3f8d8805484aa47b0cb27b4b63c7ec61846d06b2e76632e993b9781aa73254",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0375_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0375_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0375_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "76c8a1152b0408cc92e6fcbe3ae3875d8cfb8f27b84f44a4557a43353b08eaf1",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0345_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0345_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0345_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "b54b7c4321588c9e186e744ede796181073a835da373bba2c0cd465cbee8776e",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0405_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0405_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0405_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "ea99d2fa1af99a440b6eaff2fd74e4c55347224df4231cb926f11c3162102fa1",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0405_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0405_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0405_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "b8162404d753a5d2b029253e02a2c0dd78b9ea8e0aeb9b77c876a898ca885098",
+      "bytes_each": 696,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0315_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0315_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0315_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "8212ce6760f16de3f337994f4801783b431d3234be1c85021a038f0669c47e90",
+      "bytes_each": 695,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0480_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0480_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0480_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "7c94ff46ca5bb48feaf22e215f552d05441d005de8fc93a9b6bdd9cda59d6992",
+      "bytes_each": 695,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0435_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0435_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0435_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "cf9bbb1edb0dfed8531f6423b72d4189275217de954dce86bdf42cfe61e3be50",
+      "bytes_each": 695,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0435_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0435_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0435_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "379a5fb871394122a36709dabef248080d87d5e2032abaed4576f7aa729170aa",
+      "bytes_each": 695,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0315_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0315_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_7_0315_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "ac7949b7b6ce2ee45bff47cd8ac166d773a2c4ac4cfd5671e5d1c394493ff876",
+      "bytes_each": 694,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0435_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0435_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/trial_316_320_8_0435_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "8d6bf7c1ba2bc2f799c21787b5a8435510be06be7c93f4110302f8271e945843",
+      "bytes_each": 694,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0315_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0315_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_7_0315_pre_mask.png"
+      ]
+    },
+    {
+      "sha256": "6d933194c3a077df7930ab4bfb1301c5e7d28ea5c35b05323c781730f2f790d3",
+      "bytes_each": 693,
+      "canonical": "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0375_pre_mask.png",
+      "removed": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0375_post_mask.png"
+      ],
+      "retained": [
+        "docs/reviews/veinhold_bridge_ascent/guard_exit_probe/current_324_328_8_0375_pre_mask.png"
+      ]
+    }
+  ],
+  "protected_review_inputs": {
+    "docs/reviews/veinhold_iselin_front_run/actor/pose_02.png": [
+      "current exporter output: tools.export_prologue_iselin_front_run",
+      "declared input: assets/source/cinematics/fire_veinhold/crown_soldier_pixel_front_run/protected_references.json"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0624_orbit.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0720_mira_loading.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0252_alarm.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0360_aim.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0882_shard_destruction.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0060_wide.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/impact_poster.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0828_scope.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0510_slow_slash.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/path_diagnostic.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0438_dash.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/1002_release.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0552_shield_impact.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0948_rhea_eyes.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/0000_brush.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/rescue_poster.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/ice_reaper_guard_correction/rescue_filmstrip.png": [
+      "test uses review directory: tests/test_ice_reaper_shoulder_staging.py"
+    ],
+    "docs/reviews/iselin_native_integration/arrival_gate_greeting.png": [
+      "test uses review directory: tests/test_iselin_native_integration.py"
+    ],
+    "docs/reviews/veinhold_iselin_side_run/bridge_108.png": [
+      "test uses review directory: tests/test_prologue_iselin_side_run.py"
+    ],
+    "docs/reviews/veinhold_iselin_side_run/bridge_036.png": [
+      "test uses review directory: tests/test_prologue_iselin_side_run.py"
+    ],
+    "docs/reviews/veinhold_iselin_side_run/bridge_072.png": [
+      "test uses review directory: tests/test_prologue_iselin_side_run.py"
+    ],
+    "docs/reviews/veinhold_iselin_side_run/bridge_000.png": [
+      "test uses review directory: tests/test_prologue_iselin_side_run.py"
+    ],
+    "docs/reviews/veinhold_crown_soldier_front_run/actor/pose_04.png": [
+      "current exporter output: tools.export_prologue_crown_soldier_front_run"
+    ]
+  },
+  "gross_removed_bytes": 92612846
+}

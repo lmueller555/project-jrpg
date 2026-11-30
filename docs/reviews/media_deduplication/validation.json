@@ -1,0 +1,108 @@
+{
+  "baseline_commit": "6d2e1b2883d7cd0241c5eac5d6d56f60a1b99cf8",
+  "scope": "Byte-identical review-media only; runtime, authoring, exporter products, source inputs, frozen fixtures and historical JSON/logs retained.",
+  "removed_paths": 221,
+  "media_extensions": {
+    ".png": 216,
+    ".gif": 3,
+    ".mp4": 2
+  },
+  "gross_removed_bytes": 92612846,
+  "baseline_removed_bytes_verified_against_retained_owners": true,
+  "all_asset_and_fixture_blobs_unchanged": true,
+  "historical_capture_json_and_logs_unchanged": true,
+  "all_18_capture_tools_import_successfully": true,
+  "capture_tool_ast_changes_limited_to_read_resolution": true,
+  "archive_verifier_retains_original_report_and_artifact_digest_assertions": true,
+  "archive_consumer_regressions": {
+    "methods_passed": 26,
+    "passing_subtests": 254,
+    "failures": 0,
+    "command": "python -m pytest -q tests/test_review_media.py tests/test_dungeon_pack_expansion.py tests/test_limestone_cave_review.py"
+  },
+  "all_remaining_tracked_markdown_links_avoid_deleted_aliases": true,
+  "updated_local_links_checked": 384,
+  "focused_tests": {
+    "methods_passed": 43,
+    "passing_subtests": 1145,
+    "failures": 0,
+    "command": "python -m pytest -q tests/test_review_media.py tests/test_prologue_iselin_front_run.py tests/test_prologue_crown_soldier_front_run.py tests/test_prologue_capture.py"
+  },
+  "tests": {
+    "collected_methods": 3176,
+    "all_collected_methods_executed": true,
+    "each_final_outcome_accounted_once": true,
+    "partitions": {
+      "gameplay-prefix": {
+        "methods_executed": 351,
+        "passed": 349,
+        "failure_events": 20,
+        "passing_subtests": 718,
+        "warnings": 0,
+        "seconds": 125.14
+      },
+      "gameplay-1": {
+        "methods_executed": 808,
+        "passed": 790,
+        "failure_events": 25,
+        "passing_subtests": 4384,
+        "warnings": 21,
+        "seconds": 484.57
+      },
+      "gameplay-2": {
+        "methods_executed": 757,
+        "passed": 744,
+        "failure_events": 13,
+        "passing_subtests": 3798,
+        "warnings": 8,
+        "seconds": 486.96
+      },
+      "gameplay-3": {
+        "methods_executed": 833,
+        "passed": 821,
+        "failure_events": 26,
+        "passing_subtests": 5998,
+        "warnings": 0,
+        "seconds": 479.5
+      },
+      "cinematic": {
+        "methods_executed": 427,
+        "passed": 425,
+        "failure_events": 2,
+        "passing_subtests": 6403,
+        "warnings": 0,
+        "seconds": 327.94
+      }
+    },
+    "passed": 3129,
+    "failure_events": 86,
+    "passing_subtests": 21301,
+    "new_failure_events": 0,
+    "missing_baseline_failure_events": 0,
+    "baseline": "PR #677 full active suite; all 86 failure events match method, multiplicity and source assertion locations.",
+    "scheduling": "Completed sequential gameplay methods were retained; the remaining methods ran in three disjoint balanced batches alongside the cinematic batch.",
+    "correction": {
+      "method": "tests/test_dungeon_pack_expansion.py::DungeonPackExpansionTests::test_retained_review_preserves_original_sources_and_artifacts",
+      "initial_issue": "Archive verifier read the deleted review_entrance.png directly.",
+      "change": "Resolve the retained exact-media owner before the unchanged archived artifact digest assertion.",
+      "rerun": "passed; final partition counts replace this one initial failure with its passing rerun."
+    }
+  },
+  "compilation_and_whitespace_checks_passed": true,
+  "original_decluttering_baseline": {
+    "tracked_files": 28650,
+    "tracked_bytes": 7255244923,
+    "git_storage_bytes": 9286841324,
+    "combined_bytes": 16542086247
+  },
+  "storage": {
+    "before_tracked_files": 26030,
+    "after_tracked_files": 25814,
+    "before_tracked_bytes": 5246340471,
+    "after_tracked_bytes": 5153887239,
+    "gross_removed_bytes": 92612846,
+    "net_removed_bytes": 92453232,
+    "tracked_bytes_saved_since_decluttering_began": 2101357684
+  },
+  "reader_and_existing_test_ast_changes_limited_to_resolution": true
+}

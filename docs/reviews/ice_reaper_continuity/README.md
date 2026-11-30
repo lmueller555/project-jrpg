@@ -1,5 +1,10 @@
 # Ice Reaper continuity polish
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch the updated twenty-second preview](preview.mp4) at 60 FPS, with Wintermute2 and the action sound effects.
 
 The first shard follows a line toward Rhea's upper body inside the prison. Lucan dashes farther away from the camera to the enemy side of Rhea, placing his raised shield on that same line before it reaches her. The approach is a shallower diagonal, and the shard's tip meets the shield at impact.

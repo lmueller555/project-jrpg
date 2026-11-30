@@ -1,5 +1,10 @@
 # Elden Vale place composition and wider ruined bridge
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 This pass concentrates each location around its approach, working space and
 surrounding land. It also replaces the narrow ruined bridge with a crossing
 whose roadway measures three 24-pixel tiles across, north–south.

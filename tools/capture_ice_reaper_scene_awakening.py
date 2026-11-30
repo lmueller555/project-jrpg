@@ -6,6 +6,11 @@ approved isolated awakening study. Existing review folders are not rewritten.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -50,7 +55,7 @@ STRIPS = {
 
 
 def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(Path(path)).read_bytes()).hexdigest()
 
 
 def frame_hash(canvas):
@@ -72,7 +77,7 @@ def assert_trace(stage, local):
 
 
 def verify_early(stage):
-    baseline = json.loads(EARLY_BASELINE.read_text())
+    baseline = json.loads(review_media_path(EARLY_BASELINE).read_text())
     result = {}
     canvas = pygame.Surface((480,320))
     for label,expected in baseline['native_rgb_hashes'].items():
@@ -95,7 +100,7 @@ def decode_frames(video, times, fps):
         files = sorted(Path(folder).glob('*.png'))
         if len(files) != len(indices):
             raise AssertionError('Delivered movie does not contain every review frame')
-        return {index:Image.open(path).convert('RGB').copy()
+        return {index:Image.open(review_media_path(path)).convert('RGB').copy()
                 for index,path in zip(indices,files)}
 
 
@@ -104,7 +109,7 @@ def filmstrip(frames, times, fps, path, title):
     board = Image.new('RGB',(width*3,38+math.ceil(len(times)/3)*(height+28)),'#142331')
     draw = ImageDraw.Draw(board)
     fontpath = Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')
-    font = ImageFont.truetype(str(fontpath),18) if fontpath.exists() else ImageFont.load_default()
+    font = ImageFont.truetype(str(fontpath),18) if review_media_path(fontpath).exists() else ImageFont.load_default()
     draw.text((12,8),title,font=font,fill='#f5e7c2')
     for index,time in enumerate(times):
         x,y = index%3*width,38+index//3*(height+28)
@@ -117,7 +122,7 @@ def filmstrip(frames, times, fps, path, title):
 def capture(output=OUTPUT, *, fps=60):
     from ice_reaper_action import IceReaperActionStage as Stage
     output.mkdir(parents=True,exist_ok=True)
-    baseline = json.loads(STUDY_BASELINE.read_text())
+    baseline = json.loads(review_media_path(STUDY_BASELINE).read_text())
     samples = baseline['samples']
     if fps != 60 or len(samples) != 354:
         raise ValueError('Final integrated review requires 60 FPS and all 354 approved study frames')
@@ -132,7 +137,7 @@ def capture(output=OUTPUT, *, fps=60):
                    'tools/capture_ice_reaper_scene_awakening.py')
     sources = {name:digest(ROOT/name) for name in sourcefiles}
     art = {str(path.relative_to(ROOT)):digest(path)
-           for path in sorted((ROOT/'assets/story/rhea_scene_awakening_study').rglob('*')) if path.is_file()}
+           for path in sorted((ROOT/'assets/story/rhea_scene_awakening_study').rglob('*')) if review_media_path(path).is_file()}
     actual = {}
     original_draw = Stage.draw
     original_keyframes = production.KEYFRAME_TIMES
@@ -175,7 +180,7 @@ def capture(output=OUTPUT, *, fps=60):
     if art != {name:digest(ROOT/name) for name in art}:
         raise AssertionError('Approved sprite artwork changed during capture')
     reportpath = output/'verification.json'
-    report = json.loads(reportpath.read_text())
+    report = json.loads(review_media_path(reportpath).read_text())
     if report['duration_seconds'] != 21 or report['frames'] != 1260:
         raise AssertionError('Complete scene review must contain 1,260 frames and last 21 seconds')
     if len(report['effects']['cues']) != 13:
@@ -222,7 +227,7 @@ def capture(output=OUTPUT, *, fps=60):
         'The integrated change is awaiting whole-scene review and has not been merged.\n')
     print(json.dumps(dict(duration=21,fps=fps,frames=1260,approved_awakening_frames=len(actual),
                           early_native_frames=len(early['unchanged_native_frames']),
-                          video_bytes=(output/'preview.mp4').stat().st_size)))
+                          video_bytes=(review_media_path(output/'preview.mp4')).stat().st_size)))
     return report
 
 

@@ -1,5 +1,10 @@
 # Iselin detailed gate performance — live integration
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 The user-approved detailed approach, eight stopping drawings and offset standing
 pose now load through the arrival's production actor manifest. The performance
 uses the same 80×96 canvas and `[40,92]` anchor as the page and Lucan. The ordinary

@@ -7,6 +7,11 @@ uses ordinary player movement and automatic town contacts in both directions.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -211,7 +216,7 @@ def capture_comparisons():
     for index, (filename, title) in enumerate(pairs):
         top = 44+index*352
         for x, directory in ((0, BEFORE), (480, OUT)):
-            with Image.open(directory/filename) as image:
+            with Image.open(review_media_path(directory/filename)) as image:
                 panel.paste(image.convert('RGB').resize((480,320), Image.Resampling.NEAREST), (x, top+24))
         draw.text((16, top+2), title, fill='#f2e1b5', font=font)
     panel.save(OUT/'before_after.png')
@@ -308,7 +313,7 @@ def capture(skip_overview=False, only_overview=False, early=False, stills_only=F
             game.opening_fade = game.transfer_cooldown = 0
             world = game.overworld_world
             assert world.region.get('detail_art_manifest'), 'Polish layout is not ready'
-            assert (ROOT/world.region['detail_art_manifest']).exists(), 'Polish art is not ready'
+            assert (review_media_path(ROOT/world.region['detail_art_manifest'])).exists(), 'Polish art is not ready'
             assert 'farm_house' in world._art.get('props', {}), 'Polish art is not loaded by the renderer'
             input_paths = {world.path, ROOT/'overworld_world.py', ROOT/'overworld_environment.py',
                            ROOT/'bridge_condition.py', ROOT/'overworld_travel.py',
@@ -319,7 +324,7 @@ def capture(skip_overview=False, only_overview=False, early=False, stills_only=F
                                    for layer in phase.values())
             input_paths.update(ROOT/record['image'] for group in ('tiles', 'props')
                                for record in world._art.get(group, {}).values())
-            input_hashes = {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+            input_hashes = {path.relative_to(ROOT).as_posix(): hashlib.sha256(review_media_path(path).read_bytes()).hexdigest()
                             for path in sorted(input_paths)}
             report = {"actual_renderer": True, "quest_progress_seeded": False,
                       'bridge_condition': world.bridge_condition.to_dict(),
@@ -364,26 +369,26 @@ def capture(skip_overview=False, only_overview=False, early=False, stills_only=F
                 report["overview"] = capture_overview(game)
             if not stills_only:
                 (OUT/'early_capture_report.json').unlink(missing_ok=True)
-            report["region_sha256"] = hashlib.sha256(game.overworld_world.path.read_bytes()).hexdigest()
+            report["region_sha256"] = hashlib.sha256(review_media_path(game.overworld_world.path).read_bytes()).hexdigest()
             report["art_manifest_sha256"] = hashlib.sha256(
-                (ROOT / "assets/terrain/overworld/elden_vale/art.json").read_bytes()).hexdigest()
+                (review_media_path(ROOT / "assets/terrain/overworld/elden_vale/art.json")).read_bytes()).hexdigest()
             report['detail_art_manifest_sha256'] = hashlib.sha256(
-                (ROOT / game.overworld_world.region['detail_art_manifest']).read_bytes()).hexdigest()
-            report['engine_sha256'] = hashlib.sha256((ROOT/'overworld_world.py').read_bytes()).hexdigest()
+                (review_media_path(ROOT / game.overworld_world.region['detail_art_manifest'])).read_bytes()).hexdigest()
+            report['engine_sha256'] = hashlib.sha256((review_media_path(ROOT/'overworld_world.py')).read_bytes()).hexdigest()
             helper = ROOT/'overworld_environment.py'
-            if helper.exists():
-                report['environment_helper_sha256'] = hashlib.sha256(helper.read_bytes()).hexdigest()
+            if review_media_path(helper).exists():
+                report['environment_helper_sha256'] = hashlib.sha256(review_media_path(helper).read_bytes()).hexdigest()
             for path, digest in input_hashes.items():
-                assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == digest, ('Render input changed; rerun capture', path)
+                assert hashlib.sha256((review_media_path(ROOT/path)).read_bytes()).hexdigest() == digest, ('Render input changed; rerun capture', path)
             report['render_input_sha256'] = input_hashes
             report["captures"] = {}
             for path in sorted(OUT.glob("*")):
                 if path.suffix not in (".png", ".gif") or path.name == "atlas_reference.png":
                     continue
-                with Image.open(path) as image:
+                with Image.open(review_media_path(path)) as image:
                     report["captures"][path.name] = {
                         "size": list(image.size), "frames": getattr(image, "n_frames", 1),
-                        "bytes": path.stat().st_size,
+                        "bytes": review_media_path(path).stat().st_size,
                     }
             payload = json.dumps(report, indent=2) + "\n"
             Path("/tmp/elden_vale_polish_capture_report.json").write_text(payload)

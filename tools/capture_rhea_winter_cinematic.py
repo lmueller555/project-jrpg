@@ -6,6 +6,11 @@ claiming that the previous character artwork remains pixel-identical.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -50,7 +55,7 @@ STRIPS = {
 
 
 def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(Path(path)).read_bytes()).hexdigest()
 
 
 def assert_close(actual, expected, path='value', tolerance=1e-8):
@@ -110,7 +115,7 @@ def capture(output=OUTPUT, *, protected_hashes=None):
     from ice_reaper_opening import IceReaperOpening
 
     output.mkdir(parents=True, exist_ok=True)
-    reference = json.loads(REFERENCE.read_text())
+    reference = json.loads(review_media_path(REFERENCE).read_text())
     if reference['frames'] != 1920 or reference['duration_seconds'] != 32:
         raise AssertionError('The previous complete cinematic baseline is missing')
     baseline = {record['frame']: record for record in reference['timeline']}
@@ -118,16 +123,16 @@ def capture(output=OUTPUT, *, protected_hashes=None):
                     'ice_reaper_action.py', 'rhea_scene_awakening.py',
                     'ice_reaper_duel.py', 'ice_reaper_audio.py',
                     'tools/capture_rhea_winter_cinematic.py')
-    if (ROOT/'rhea_winter.py').exists():
+    if (review_media_path(ROOT/'rhea_winter.py')).exists():
         source_names += ('rhea_winter.py',)
     hashes = {name: digest(ROOT/name) for name in source_names}
     assets = {str(path.relative_to(ROOT)): digest(path)
               for folder in ('assets/story/rhea_winter',
                              'assets/source/cinematics/rhea_winter')
-              for path in sorted((ROOT/folder).rglob('*')) if path.is_file()}
+              for path in sorted((ROOT/folder).rglob('*')) if review_media_path(path).is_file()}
     if not assets:
         raise AssertionError('Winter art assets are not ready to capture')
-    protected = json.loads(Path(protected_hashes).read_text()) if protected_hashes else {}
+    protected = json.loads(review_media_path(Path(protected_hashes)).read_text()) if protected_hashes else {}
     if protected != {name: digest(ROOT/name) for name in protected}:
         raise AssertionError('A protected character, music or sound asset changed')
 
@@ -176,7 +181,7 @@ def capture(output=OUTPUT, *, protected_hashes=None):
         raise AssertionError('A protected character, music or sound asset changed during capture')
 
     path = output/'verification.json'
-    report = json.loads(path.read_text())
+    report = json.loads(review_media_path(path).read_text())
     if report['frames'] != 1920 or report['duration_seconds'] != 32:
         raise AssertionError('Review movie must contain the full 32-second cinematic')
     lines = {frame['dialogue'] for frame in report['timeline'] if frame['dialogue']}
@@ -204,7 +209,7 @@ def capture(output=OUTPUT, *, protected_hashes=None):
         filmstrip(decoded, values, 60, output/f'{name}.png', name.replace('_', ' ').title())
     print(json.dumps(dict(duration=32, fps=60, frames=1920,
                          camera_and_blocking_frames_checked=len(checked),
-                         video_bytes=(output/'preview.mp4').stat().st_size,
+                         video_bytes=(review_media_path(output/'preview.mp4')).stat().st_size,
                          encoded_audio=report['encoded_audio'])))
     return report
 

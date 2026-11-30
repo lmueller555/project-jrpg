@@ -11,6 +11,7 @@ from pathlib import Path
 import subprocess
 
 from tools.historical_git import git_context
+from tools.review_media import review_media_path
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,7 +49,7 @@ def check_review_archive(output, report_sha256, *snapshot_keys, source_revision=
     ordinary tests need no network or historical blobs.
     """
     output = Path(output)
-    report_bytes = (output/'verification.json').read_bytes()
+    report_bytes = review_media_path(output/'verification.json').read_bytes()
     assert sha256(report_bytes).hexdigest() == report_sha256, 'Archived provenance changed'
     report = json.loads(report_bytes)
     keys = ('source_sha256', *snapshot_keys)
@@ -65,5 +66,5 @@ def check_review_archive(output, report_sha256, *snapshot_keys, source_revision=
             assert expected == {path: recorded[path] for path in expected}, (source_revision, key)
     assert report['artifact_sha256'], 'Archived review contains no artifacts'
     for name, expected in report['artifact_sha256'].items():
-        assert sha256((output/name).read_bytes()).hexdigest() == expected, name
+        assert sha256(review_media_path(output/name).read_bytes()).hexdigest() == expected, name
     return report

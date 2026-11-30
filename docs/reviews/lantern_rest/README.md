@@ -1,5 +1,10 @@
 # Questions After the Noise — review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 **Historical capture:** This media and transcript predate the 2026-11-04
 planetary-aether revision. They remain staging evidence, not current doctrine.
 Use the [current implementation script](../../narrative/game_01/CH01_MQ04.md#part-3)

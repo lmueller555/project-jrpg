@@ -5,6 +5,11 @@ are decoded from the delivered MP4, with uninterrupted score and runtime SFX.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -45,14 +50,14 @@ STRIPS={
 }
 
 
-def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+def digest(path):return hashlib.sha256(review_media_path(Path(path)).read_bytes()).hexdigest()
 
 
 def capture(output=OUTPUT,*,fps=60):
     from ice_reaper_opening import IceReaperOpening
     if fps!=60:raise ValueError('The final review uses 60 FPS')
     output.mkdir(parents=True,exist_ok=True)
-    baseline=json.loads(BASELINE.read_text())
+    baseline=json.loads(review_media_path(BASELINE).read_text())
     if len(baseline['samples'])!=1260:raise ValueError('Missing complete approved opening baseline')
     expected={item['frame']:item for item in baseline['samples']}
     sources=('cinematic_player.py','ice_reaper_opening.py','ice_reaper_action.py',
@@ -62,7 +67,7 @@ def capture(output=OUTPUT,*,fps=60):
     source_hashes={name:digest(ROOT/name) for name in sources}
     asset_roots=('assets/story/ice_reaper_duel','assets/audio/sfx/ice_reaper_duel')
     asset_hashes={str(path.relative_to(ROOT)):digest(path) for folder in asset_roots
-                  for path in sorted((ROOT/folder).rglob('*')) if path.is_file()}
+                  for path in sorted((ROOT/folder).rglob('*')) if review_media_path(path).is_file()}
     portrait=ROOT/'assets/story/ice_reaper_opening/portraits/rhea_awakening_shawl.png'
     asset_hashes[str(portrait.relative_to(ROOT))]=digest(portrait)
     preserved={};continuation={}
@@ -116,10 +121,10 @@ def capture(output=OUTPUT,*,fps=60):
         raise AssertionError('Runtime changed during capture; recapture frozen sources')
     if asset_hashes!={name:digest(ROOT/name) for name in asset_hashes}:
         raise AssertionError('Cinematic assets changed during capture')
-    reportpath=output/'verification.json';report=json.loads(reportpath.read_text())
+    reportpath=output/'verification.json';report=json.loads(review_media_path(reportpath).read_text())
     if report['duration_seconds']!=32 or report['frames']!=1920:
         raise AssertionError('The complete cinematic must contain 1,920 frames and last 32 seconds')
-    if (output/'preview.mp4').stat().st_size>11*1024*1024:
+    if (review_media_path(output/'preview.mp4')).stat().st_size>11*1024*1024:
         raise AssertionError('Full review movie exceeds the GitHub upload budget')
     dialogue={record['dialogue'] for record in continuation.values() if record['dialogue']}
     if not {'Thanks guys, now leave her to me...','Rhea...are you su-'}<=dialogue:
@@ -152,7 +157,7 @@ def capture(output=OUTPUT,*,fps=60):
         'to the Gallery; playable boss encounter integration is outside this preview.\n\n'
         'This continuation is awaiting review and remains unmerged.\n')
     print(json.dumps(dict(duration=32,fps=fps,frames=1920,preserved_opening=1260,
-                         video_bytes=(output/'preview.mp4').stat().st_size)))
+                         video_bytes=(review_media_path(output/'preview.mp4')).stat().st_size)))
     return report
 
 

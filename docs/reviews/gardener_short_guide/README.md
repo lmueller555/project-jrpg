@@ -1,11 +1,16 @@
 # Gardener — short-guide near-side handoff
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 Status: superseded by the [retracted-rope handoff](../gardener_retracted_rope/README.md). Retained as a historical review record.
 
 - [6× looping well close-up](well_drawing.gif): the complete approach, attachment, draw, retrieval and departure sequence.
 - [Full watering trip](full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
-- [6× watering montage](watering.gif): the unchanged four flower patches and two raised window troughs.
-- PNG fallbacks: [covered retrieval pose](well_drawing.png), [full route](full_routine.png), and [watering](watering.png).
+- [6× watering montage](../gardener_near_side/watering.gif): the unchanged four flower patches and two raised window troughs.
+- PNG fallbacks: [covered retrieval pose](well_drawing.png), [full route](full_routine.png), and [watering](../gardener_well/watering.png).
 
 The iron loading guide remains centered on the near capstone. Its hook now ends exactly three native pixels below the guide, and the former exposed rope tail down the front of the well has been removed. The pail makes one three-pixel vertical depth snap between the gardener's hands and the shaft centerline, with no horizontal movement.
 

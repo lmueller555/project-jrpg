@@ -6,6 +6,11 @@ asset study; gameplay photographs use the ordinary world renderer.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -44,7 +49,7 @@ GUARD_ROOTS = (
 )
 
 
-def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+def digest(path):return hashlib.sha256(review_media_path(path).read_bytes()).hexdigest()
 
 
 def approved_hashes():
@@ -55,7 +60,7 @@ def approved_hashes():
     for line in baseline_tree.splitlines():
         metadata, name = line.split('\t', 1)
         expected = metadata.split()[2]
-        data = (ROOT/name).read_bytes()
+        data = (review_media_path(ROOT/name)).read_bytes()
         actual = hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
         assert actual == expected, 'The approved production file changed: '+name
         hashes[name] = hashlib.sha256(data).hexdigest()
@@ -75,11 +80,11 @@ def source_hashes():
                    'assets/maps/dungeon_pack_review', 'assets/source/maps/dungeon_pack_review',
                    'assets/characters/caelan'):
         names.update(path.relative_to(ROOT).as_posix()
-                     for path in (ROOT/folder).rglob('*') if path.is_file())
+                     for path in (ROOT/folder).rglob('*') if review_media_path(path).is_file())
     pending = [ROOT/name for name in names];seen = set()
     while pending:
         path = pending.pop()
-        if path in seen or not path.is_file():continue
+        if path in seen or not review_media_path(path).is_file():continue
         seen.add(path)
         if path.suffix != '.json':continue
         def collect(value):
@@ -89,8 +94,8 @@ def source_hashes():
                 for item in value:collect(item)
             elif isinstance(value, str) and value.startswith('assets/'):
                 referenced = ROOT/value
-                if referenced.is_file() and referenced not in seen:pending.append(referenced)
-        collect(json.loads(path.read_text()))
+                if review_media_path(referenced).is_file() and referenced not in seen:pending.append(referenced)
+        collect(json.loads(review_media_path(path).read_text()))
     return {path.relative_to(ROOT).as_posix():digest(path) for path in sorted(seen)}
 
 
@@ -135,7 +140,7 @@ class Movie:
 
 
 def check(output=OUT):
-    report = json.loads((output/'verification.json').read_text())
+    report = json.loads((review_media_path(output/'verification.json')).read_text())
     assert report['source_sha256'] == source_hashes(), 'Source changed; recapture the pack.'
     assert report['approved_sha256'] == approved_hashes()
     for name, expected in report['artifact_sha256'].items():
@@ -267,7 +272,7 @@ def capture(output=OUT, movie_enabled=True):
         whole_image.resize((size[0]*2,size[1]*2),Image.Resampling.NEAREST).save(output/'whole_scene.png')
         artifacts.append('whole_scene.png')
 
-        sizes=[];colors=set();count=0;module_manifests=[json.loads((ROOT/p).read_text()) for p in SOURCES.values()]
+        sizes=[];colors=set();count=0;module_manifests=[json.loads((review_media_path(ROOT/p)).read_text()) for p in SOURCES.values()]
         for record in demo.world.data['entities']:
             name=record.get('source_module')
             if record.get('light_index') is None or not name:continue
@@ -278,7 +283,7 @@ def capture(output=OUT, movie_enabled=True):
         report['microcrystals']={'colors':sorted(colors),'count':count,
                                 'max_width':max(size[0] for size in sizes),
                                 'max_height':max(size[1] for size in sizes)}
-        catalog=json.loads(CATALOG.read_text());report['catalog_entries']=len(catalog['entries'])
+        catalog=json.loads(review_media_path(CATALOG).read_text());report['catalog_entries']=len(catalog['entries'])
         report['catalog_pages']=len(catalog['pages'])
         selected=['hero_lit','hero_materials']
         selected += [name for name in points if name in views and name not in selected][:6]

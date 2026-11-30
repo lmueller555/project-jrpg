@@ -6,6 +6,11 @@ Temporary journey/settings paths never touch ordinary user saves.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -42,7 +47,7 @@ KEYFRAME_TIMES = {
 
 
 def file_hash(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(path).read_bytes()).hexdigest()
 
 
 def mix_review_audio(video, movie, duration, music_gain, effects_gain):
@@ -54,7 +59,7 @@ def mix_review_audio(video, movie, duration, music_gain, effects_gain):
     labels = ['[music]']
     for index, cue in enumerate(cues, 2):
         file = ROOT/cue['file']
-        if not file.is_file():
+        if not review_media_path(file).is_file():
             raise FileNotFoundError(file)
         command += ['-i', str(file)]
         gain = cue['gain']*effects_gain
@@ -89,7 +94,7 @@ def capture(output, fps=FPS):
             parent.audio.set_effects(1)
             # Defaults are already 100%; setters need not write a fresh file.
             parent.audio._save()
-            settings_before = settings.read_bytes()
+            settings_before = review_media_path(settings).read_bytes()
             if not parent.open_gallery() or not parent.launch_gallery_scene('ice_reaper_opening'):
                 raise RuntimeError(parent.gallery.error if parent.gallery else 'Gallery did not open')
             session = parent.gallery_session
@@ -156,7 +161,7 @@ def capture(output, fps=FPS):
                 raise AssertionError(f'Incorrect cinematic completion: {completion}')
             if not session.closed or parent.gallery_session is not None or not parent.on_gallery:
                 raise AssertionError('The preview did not return to Gallery at its authored duration')
-            if journey.exists() or settings.read_bytes() != settings_before:
+            if review_media_path(journey).exists() or review_media_path(settings).read_bytes() != settings_before:
                 raise AssertionError('Preview changed journey or settings files')
             if max(gains)-min(gains) > 1/128:
                 raise AssertionError('Unexpected soundtrack volume change during capture')
@@ -181,7 +186,7 @@ def capture(output, fps=FPS):
     draw = ImageDraw.Draw(sheet)
     for index, name in enumerate(snapshots):
         x, y = (index%2)*480, (index//2)*342
-        with Image.open(output/name) as image:
+        with Image.open(review_media_path(output/name)) as image:
             sheet.paste(image.resize((480, 320), Image.Resampling.NEAREST), (x, y+22))
         draw.text((x+8,y+5), name, fill='#eee7d6')
     sheet.save(output/'keyframes.png', optimize=True)

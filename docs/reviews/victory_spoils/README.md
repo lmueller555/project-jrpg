@@ -1,5 +1,10 @@
 # Victory and Spoils of Battle review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch victory, the fanfare and Spoils of Battle](victory_spoils.mp4).
 
 The production Bat fight is played with Caelan's normal starting attributes and

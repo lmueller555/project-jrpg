@@ -1,5 +1,10 @@
 # Elden Vale NPC sprite and routine review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 These previews use production `Game.handle_events`, `Game.update` and
 `Game.draw`. The region has two grain workers, two bridge workers and four
 checkpoint guards.

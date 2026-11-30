@@ -8,6 +8,11 @@ animation clocks or farm milestones are assigned during the recordings.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 from datetime import datetime, timezone
 import hashlib
@@ -39,7 +44,7 @@ DEFAULT_OUTPUT = ROOT/'docs/reviews/region_npcs'
 
 
 def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(Path(path)).read_bytes()).hexdigest()
 
 
 def surface_digest(image):
@@ -73,7 +78,7 @@ def save_gif(path, frames, fps=10):
     # decoded pixel/timing sequence against its intended quantized captures.
     source_index = 0
     total_ms = 0
-    with Image.open(path) as encoded:
+    with Image.open(review_media_path(path)) as encoded:
         encoded_frames = encoded.n_frames
         for frame in ImageSequence.Iterator(encoded):
             hold = frame.info.get('duration',duration)
@@ -631,9 +636,9 @@ def inputs():
                    'assets/characters/bridge_workers','assets/characters/npcs/male_01',
                    'assets/characters/npcs/male_02', 'assets/characters/npcs/male_03',
                    'assets/terrain/overworld/elden_vale/bridge'):
-        paths.update(path for path in (ROOT/folder).rglob('*') if path.is_file())
-    portrait_data = json.loads((ROOT/'assets/portraits/eldenmere/portraits.json').read_text())
-    profiles = json.loads((ROOT/'assets/dialogue/eldenmere.json').read_text())['speakers']
+        paths.update(path for path in (ROOT/folder).rglob('*') if review_media_path(path).is_file())
+    portrait_data = json.loads((review_media_path(ROOT/'assets/portraits/eldenmere/portraits.json')).read_text())
+    profiles = json.loads((review_media_path(ROOT/'assets/dialogue/eldenmere.json')).read_text())['speakers']
     for name in ('road_guard','grain_loader','grain_coworker','bridge_mason','bridge_tender'):
         key = profiles[name]['portrait']
         if key in portrait_data['portraits']:
@@ -649,10 +654,10 @@ def main():
     args = parser.parse_args()
     output = args.output.resolve();output.mkdir(parents=True, exist_ok=True)
     old_report = output/'capture_report.json'
-    if old_report.exists():
-        for name in json.loads(old_report.read_text()).get('captures',{}):
+    if review_media_path(old_report).exists():
+        for name in json.loads(review_media_path(old_report).read_text()).get('captures',{}):
             if (Path(name).name == name and Path(name).suffix in ('.png','.gif','.mp4')
-                    and (output/name).exists()):
+                    and (review_media_path(output/name)).exists()):
                 (output/name).unlink()
     started = datetime.now(timezone.utc).isoformat()
     with tempfile.TemporaryDirectory(prefix='region-npc-review-') as tmp:

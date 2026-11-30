@@ -1,5 +1,10 @@
 # Crown soldier — right-facing cinematic run candidate
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 Status: the reviewed actor bank is now adopted by the live side-running Gallery
 shot and seconds39–42 of the complete opening.
 [Live integration evidence](../veinhold_crown_soldier_side_integration/README.md)

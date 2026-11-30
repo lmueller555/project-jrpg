@@ -1,5 +1,10 @@
 # Ice Reaper: rune construction and closer shoulder view
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch the full updated twenty-second scene](preview.mp4) at 60 FPS, with the existing score and action sounds.
 
 The Ice Reaper rises and drifts closer to the existing final camera path. Her head, hair, wings and shoulders form the foreground while the lower body is cropped; Rhea remains visible over either shoulder, apart from the brief central pass directly behind the Reaper.

@@ -6,6 +6,11 @@ change. Review stills decode the delivered production MP4.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import ast
 import hashlib
@@ -38,13 +43,13 @@ STRIPS = {
 
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(review_media_path(path).read_bytes()).hexdigest()
 
 
 def seed_actor_baseline(output):
     path = output/'actor_position_baseline.json'
-    if path.exists():
-        return json.loads(path.read_text())
+    if review_media_path(path).exists():
+        return json.loads(review_media_path(path).read_text())
     commit = subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     source = subprocess.check_output(['git','show',f'{commit}:ice_reaper_action.py'],cwd=ROOT,text=True)
     module = types.ModuleType('_ice_reaper_previous_review')
@@ -65,7 +70,7 @@ def verify_scope(output):
     import pygame
     import numpy as np
     from ice_reaper_action import IceReaperActionStage as Stage
-    baseline = json.loads(BASELINE.read_text())
+    baseline = json.loads(review_media_path(BASELINE).read_text())
     actor_baseline = seed_actor_baseline(output)
     pygame.init();pygame.display.set_mode((480,320))
     try:
@@ -105,7 +110,7 @@ def verify_scope(output):
                     raise AssertionError(f'Unrelated actor position changed: {actor} at {time}')
                 actor_positions += actor!='ice_reaper'
                 early_boss += actor=='ice_reaper'
-        tree=ast.parse((ROOT/'ice_reaper_action.py').read_text())
+        tree=ast.parse((review_media_path(ROOT/'ice_reaper_action.py')).read_text())
         methods={}; intentional_methods={}
         for name,expected in baseline['method_hashes'].items():
             # Fixed original staging anchors preserve camera OUTPUT while the
@@ -120,7 +125,7 @@ def verify_scope(output):
             methods[name]=actual
         approved=set();folder=ROOT/'assets/story/ice_reaper_rescue/actors/ice_reaper'
         for file in ('recharge_06.png',*(f'ready_rear_{i:02}.png' for i in range(1,4)),*(f'ready_side_{i:02}.png' for i in range(1,4))):
-            approved.add(pixels_hash(pygame.image.load(str(folder/file)).convert_alpha()))
+            approved.add(pixels_hash(pygame.image.load(review_media_path(str(folder/file))).convert_alpha()))
         boss_positions={};boss_art={}
         for time in (16.3,16.7,17.2,17.8,18.3,18.6,19.,19.4,19.8):
             camera=stage.camera(time);position=stage.actor_positions(time)['ice_reaper']
@@ -172,7 +177,7 @@ def capture(output=OUTPUT,*,fps=60,reuse=False):
     compare(previous[round(19.3*fps)],current[round(19.3*fps)],output/'shoulder_comparison.png',19.3,
             'Previous: distant full Reaper','Updated: closer over the shoulder')
     verification_path=output/'verification.json'
-    verification=json.loads(verification_path.read_text())
+    verification=json.loads(review_media_path(verification_path).read_text())
     verification['runtime_sources']['ice_reaper_rune.py']=digest(ROOT/'ice_reaper_rune.py')
     verification['authored_rune']=dict(
         file='assets/story/ice_reaper_rune/rune.png',

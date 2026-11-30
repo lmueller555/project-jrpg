@@ -1,5 +1,10 @@
 # Ice Reaper — complete duel cinematic
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch the full 32-second cinematic](preview.mp4), captured through production Game/Gallery playback at 60 FPS.
 
 The approved rescue and Rhea awakening lead into her dialogue, a staff-driven gust carrying Caelan and Lucan toward Mira, the Reaper’s ice sword and fireballs rising from the rune’s pointed patterns. A complete orbit returns behind Rhea; a rapid push frames the Reaper’s windup and charge into the lens before the closing fade.

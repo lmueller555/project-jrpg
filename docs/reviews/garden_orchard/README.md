@@ -1,5 +1,10 @@
 # Garden and orchard gameplay review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 The new work poses and props are **implementation review**, with no user art
 approval claimed. Approved source appearances and walks remain unchanged.
 The [art manifest](../../../assets/characters/garden_workers/art.json) records
