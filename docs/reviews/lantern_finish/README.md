@@ -1,5 +1,10 @@
 # A Lantern of His Own — review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 The capture uses the production Game, normal walking, real sanctuary, home and school doors, all twelve final dialogue callbacks, and all material actions. Only the shipped PR3 endpoint and earlier quests are seeded.
 
 `quest.gif` includes every main dialogue page in a time-compressed overview under 1 MB. `motion.gif` shows real material work and covered-lantern carrying. Native PNG stills and `dialogue.md` provide readable dialogue; `pose_board.png` shows the sprite poses at pixel scale.

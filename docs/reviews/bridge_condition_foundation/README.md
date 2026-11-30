@@ -1,5 +1,10 @@
 # Bridge condition foundation — PR 1 of 2
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 This PR adds the bridge's shared physical condition and save contract. It keeps
 the production crossing ruined while PR 2 supplies layered art, safe traversal
 and an authored far-bank boundary. Narrative chronology remains owned by
@@ -30,7 +35,7 @@ passability, crew presence and unchanged quest/dialogue facts.
 ![Current production start](current_start.png)
 
 The current start remains ruined with the crew present. Its pixels match the
-[explicit destroyed fixture](destroyed_fixture.png) exactly.
+[explicit destroyed fixture](current_start.png) exactly.
 
 ![Interim intact fixture](intact_fixture.png)
 

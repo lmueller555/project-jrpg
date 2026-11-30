@@ -8,6 +8,11 @@ clips. Regional effects use capture_regional_audio.Recorder's accepted-source
 PCM/gain stream; this is offline rendering, not a recording of a live device.
 Music is muted. No normalization, playback acceleration or replacement art.
 """
+
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
 import os
 os.environ.setdefault('SDL_VIDEODRIVER', 'dummy')
 os.environ.setdefault('SDL_AUDIODRIVER', 'dummy')
@@ -59,8 +64,8 @@ def source_hashes():
         'assets/maps/overworld/elden_vale/region.json')]
     paths += list((ROOT/'assets/characters/checkpoint_charm').rglob('*'))
     paths += list((ROOT/'assets/terrain/overworld/elden_vale/bridge').rglob('*'))
-    return {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in paths if p.is_file()}
+    return {str(p.relative_to(ROOT)): hashlib.sha256(review_media_path(p).read_bytes()).hexdigest()
+            for p in paths if review_media_path(p).is_file()}
 
 
 def position(game, point):
@@ -229,7 +234,7 @@ class Recorder(audio_capture.Recorder):
         with np.errstate(divide='ignore'):super().close()
         (OUT/'regional_audio.mp4').replace(OUT/(self.name+'.mp4'))
         shutil.move(str(OUT/'review.wav'), str(ARCHIVE/(self.name+'.wav')))
-        report = json.loads((OUT/'capture_report.json').read_text())
+        report = json.loads((review_media_path(OUT/'capture_report.json')).read_text())
         report.update(method=__doc__, name=self.name, native_size=[480, 320],
             window_size=[960, 640], simulation_hz=30, video_fps=15,
             trace=self.trace, inputs=self.inputs, checks=self.checks, stills=self.stills,
@@ -462,7 +467,7 @@ def finish_preview(reports):
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0',
         '-i', str(concat), '-c', 'copy', '-movflags', '+faststart',
         str(OUT/'checkpoint_charm_preview.mp4')], check=True)
-    size = (OUT/'checkpoint_charm_preview.mp4').stat().st_size
+    size = (review_media_path(OUT/'checkpoint_charm_preview.mp4')).stat().st_size
     assert size <= 50*1024*1024, ('Library preview exceeds 50 MiB', size)
     summary = {'method': __doc__, 'clips': names, 'seconds': sum(r['seconds'] for r in reports),
         'preview_bytes': size, 'native_size': [480, 320], 'display_size': [960, 640],
@@ -474,8 +479,8 @@ def finish_preview(reports):
             'Cat acknowledgment is intentionally silent; no synthetic animal sound was added'],
         'checks': {r['name']: r['checks'] for r in reports}}
     write_json(OUT/'capture_summary.json', summary)
-    files = sorted(p for p in OUT.iterdir() if p.is_file() and p.name != 'SHA256SUMS')
-    (OUT/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n' for p in files))
+    files = sorted(p for p in OUT.iterdir() if review_media_path(p).is_file() and p.name != 'SHA256SUMS')
+    (OUT/'SHA256SUMS').write_text(''.join(hashlib.sha256(review_media_path(p).read_bytes()).hexdigest()+'  '+p.name+'\n' for p in files))
     return summary
 
 

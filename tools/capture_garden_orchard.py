@@ -6,6 +6,11 @@ code. A second fixture places Caelan in a worker lane to demonstrate yielding.
 Audio is the production accepted start/gain/stop stream rendered with identical
 synthesis PCM (see capture_regional_audio); no editorial effects or music.
 """
+
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
 import os
 os.environ.setdefault('SDL_VIDEODRIVER','dummy')
 os.environ.setdefault('SDL_AUDIODRIVER','dummy')
@@ -59,8 +64,8 @@ class Recorder(audio_capture.Recorder):
     def close(self):
         super().close()
         (OUT/'regional_audio.mp4').rename(OUT/(self.name+'.mp4'))
-        report=json.loads((OUT/'capture_report.json').read_text())
-        report['source_sha256']={str(path):hashlib.sha256((ROOT/path).read_bytes()).hexdigest() for path in (Path('garden_orchard.py'),Path('regional_audio.py'),Path('assets/characters/garden_workers/art.json'))}
+        report=json.loads((review_media_path(OUT/'capture_report.json')).read_text())
+        report['source_sha256']={str(path):hashlib.sha256((review_media_path(ROOT/path)).read_bytes()).hexdigest() for path in (Path('garden_orchard.py'),Path('regional_audio.py'),Path('assets/characters/garden_workers/art.json'))}
         report['state']=self.g.world.garden_orchard.to_dict()
         report['cache_stats']=self.g.world.cache_stats
         (OUT/(self.name+'_report.json')).write_text(json.dumps(report,indent=2)+'\n')

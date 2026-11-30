@@ -1,5 +1,10 @@
 # Full dungeon pack review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 The new additions are **unmerged and pending visual review**. This review brings
 the previously merged limestone/microcrystal pack and the new terrain families
 together in a complete catalogue and one playable sample scene.

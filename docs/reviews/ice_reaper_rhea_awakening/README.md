@@ -1,5 +1,10 @@
 # Ice Reaper: Rhea's awakening
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch the full updated twenty-one-second scene](preview.mp4) at 60 FPS, with the uninterrupted Wintermute 2 score and synchronized action sounds.
 
 The close-up holds on Rhea for an additional second. Her closed-eye expression shifts from exhausted stillness to visible strain. Her eyes then open with an angry expression and a bright green gleam before the light settles into a sustained glow. Thick translucent ice, frosted edges and Caelan's existing slash cracks keep her captivity visible throughout the close-up. The framing includes her shoulders and upper body, with ice and mist softening its lower edge.

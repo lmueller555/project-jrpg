@@ -6,6 +6,11 @@ player movement, contact sounds and Continue use production code. Site changes
 between clips are labelled cuts. Music is muted; accepted regional effects are
 rendered from the production PCM and gain stream without normalization.
 """
+
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
 import os
 os.environ.setdefault('SDL_VIDEODRIVER','dummy')
 os.environ.setdefault('SDL_AUDIODRIVER','dummy')
@@ -50,8 +55,8 @@ def input_hashes():
            'tools/build_regional_wildlife.py','assets/characters/garden_workers/art.json',
            'assets/maps/overworld/elden_vale/region.json')]
     paths+=list((ROOT/'assets/characters/regional_wildlife').rglob('*'))
-    return {str(path.relative_to(ROOT)):hashlib.sha256(path.read_bytes()).hexdigest()
-            for path in paths if path.is_file()}
+    return {str(path.relative_to(ROOT)):hashlib.sha256(review_media_path(path).read_bytes()).hexdigest()
+            for path in paths if review_media_path(path).is_file()}
 
 
 def still(game,name):
@@ -161,7 +166,7 @@ class Recorder(audio_capture.Recorder):
         with np.errstate(divide='ignore'):
             super().close()
         (OUT/'regional_audio.mp4').replace(OUT/(self.name+'.mp4'))
-        report=json.loads((OUT/'capture_report.json').read_text())
+        report=json.loads((review_media_path(OUT/'capture_report.json')).read_text())
         report.update(method=__doc__,trace=self.trace,checks=self.checks,
                       native_size=[480,320],window_size=[960,640],simulation_hz=30,video_fps=15,
                       final_state=wildlife(self.g).to_dict(),
@@ -305,7 +310,7 @@ CLIPS={'sheep':sheep_clip,'birds':bird_clip,'butterflies':butterfly_clip,'cat':c
 
 def compile_review(reports):
     names=('sheep_visit','bird_grain_scatter_return','butterfly_flowers','cat_sun_and_rest','audible_distance')
-    if not all((OUT/(name+'.mp4')).exists() for name in names):return None
+    if not all((review_media_path(OUT/(name+'.mp4'))).exists() for name in names):return None
     listing=OUT/'compilation_inputs.txt'
     listing.write_text(''.join("file '"+name+".mp4'\n" for name in names))
     try:
@@ -315,7 +320,7 @@ def compile_review(reports):
     finally:listing.unlink()
     chapters=[];elapsed=0
     for name in names:
-        report=json.loads((OUT/(name+'_report.json')).read_text())
+        report=json.loads((review_media_path(OUT/(name+'_report.json'))).read_text())
         chapters.append({'clip':name,'starts_at':elapsed,'seconds':report['seconds']})
         elapsed+=report['seconds']
     return {'file':'purposeful_wildlife.mp4','seconds':elapsed,'chapters':chapters,

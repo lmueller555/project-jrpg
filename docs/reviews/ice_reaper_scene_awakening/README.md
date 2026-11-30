@@ -1,5 +1,10 @@
 # Ice Reaper — integrated scene-sprite awakening
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 [Watch the full updated 21-second cinematic](preview.mp4), captured through the production Game/Gallery path at 60 FPS.
 
 Rhea awakens using the existing full-body scene sprite and original prison. The camera pushes closer as she strains, then opens her angry green eyes. When the prison shatters, the camera retreats rapidly behind the Ice Reaper while Rhea turns toward her. It then travels from one shoulder to the other, keeping Rhea and the forming rune central. The separate illustrated portrait and its second ice enclosure are absent.

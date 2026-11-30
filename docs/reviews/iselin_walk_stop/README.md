@@ -1,5 +1,10 @@
 # Iselin walking stop and standing settle
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 This review covers the left-facing stop at the southern arrival gate. It uses
 the approved native Iselin design, eight new complete stop drawings, the existing
 last walking pose, and the exact approved standing idle. General construction
@@ -39,9 +44,9 @@ The camera uses its original 1.5-second pan and then holds.
 | 1.65 s | Narrow stance, diminishing secondary motion | [Settle](settle.png) |
 | 1.75 s | Root reaches its unchanged destination | [Root stopped](root_stopped.png) |
 | 1.83 s | Exact approved standing idle in recovery | [Idle recovery](idle_recovery.png) |
-| 1.95 s | Real transition into the greeting shot | [Greeting starts](greeting_start.png) |
+| 1.95 s | Real transition into the greeting shot | [Greeting starts](idle_recovery.png) |
 | 2.35 s | Greeting holds the settled idle | [Greeting](greeting.png) |
-| 2.75 s | Continued reading leaves the stop complete | [Long hold](long_hold.png) |
+| 2.75 s | Continued reading leaves the stop complete | [Long hold](../iselin_native_integration/arrival_gate_greeting.png) |
 
 The phase-local action clock is transient. Greeting clears the stop player and
 continues with the ordinary standing pose; waiting on dialogue does not replay it.

@@ -1,5 +1,10 @@
 # Checkpoint familiarity and optional participation capture
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 `checkpoint_charm_preview.mp4` concatenates the **complete** normal-speed guard,
 overlook bench, farm cat and unfinished masonry clips. Individual MP4 files
 contain the same footage and accepted regional effects. Acknowledged dialogue

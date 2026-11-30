@@ -6,6 +6,11 @@ commands and the exact runtime OGGs, including the fanfare's natural one-shot en
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import hashlib
 import json
@@ -295,7 +300,7 @@ class Capture:
                 rewards_awarded_before_continue=True, continue_did_not_award_again=True,
                 no_in_battle_reward_text=True,
                 banner_text=self.banner_text, spoils_text=self.spoils_text,
-                source_audio={str(Path(p).relative_to(ROOT)):hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                source_audio={str(Path(p).relative_to(ROOT)):hashlib.sha256(review_media_path(Path(p)).read_bytes()).hexdigest()
                               for p in self.trace.samples},
                 soundtrack='Offline reconstruction from exact runtime OGGs and observed production mixer commands; not hardware loopback. One-shot source stops at its natural end. Effects muted.',
                 game_integration=True)
@@ -337,10 +342,10 @@ python tools/capture_victory_spoils.py --output work/victory-spoils
 ```
 ''')
             paths = ['tools/capture_victory_spoils.py']
-            paths += [str(path.relative_to(ROOT)) for path in sorted(self.output.iterdir()) if path.is_file()]
+            paths += [str(path.relative_to(ROOT)) for path in sorted(self.output.iterdir()) if review_media_path(path).is_file()]
             (ROOT/'work/victory-spoils-preview-paths.json').write_text(json.dumps(paths, indent=2)+'\n')
             print(json.dumps(dict(output=str(self.output), seconds=self.seconds,
-                frames=self.frame_count, video_bytes=video.stat().st_size,
+                frames=self.frame_count, video_bytes=review_media_path(video).stat().st_size,
                 silence_seconds=self.silence_seconds, one_shot_plays=len(victory_plays))))
         finally:
             if self.encoder is not None and self.encoder.poll() is None:

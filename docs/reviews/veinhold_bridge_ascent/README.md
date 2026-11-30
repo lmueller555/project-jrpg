@@ -1,4 +1,9 @@
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 > Asset-retirement update: the old painted side banks and Lucan frontal/ascent
 > banks were retired after this review. Removed inputs are recoverable at
 > `9a4769401293d33470d8242d3528d8afb7efb278`; historical captures and commands

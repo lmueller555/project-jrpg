@@ -1,5 +1,10 @@
 # Elden Vale region review
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 This feature branch adds the first regional overworld south of Eldenmere.
 These captures come from the production `Game` and `OverworldWorld` renderers,
 using the new native pixel assets. The PR is prepared for review before merge.
@@ -14,7 +19,7 @@ is confined between the two rivers and the northern/southern walls. Its labels
 are review annotations. The runtime never constructs this overview or a
 full-size terrain image.
 
-The [atlas survey](atlas_reference.png) shows the approved map, reference
+The [atlas survey](../elden_vale_polish/atlas_reference.png) shows the approved map, reference
 anchors, winding waterways and enlarged context. The classroom atlas is
 unchanged. The boundary rivers and next town south remain unnamed.
 

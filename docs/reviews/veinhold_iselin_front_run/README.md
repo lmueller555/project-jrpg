@@ -1,5 +1,10 @@
 # Iselin — frontal cinematic run candidate
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 > Maintenance: preservation/provenance metadata was migrated during the
 > [character-bank retirement](../veinhold_asset_retirement/README.md).
 > Retained artwork and preview media are byte-identical. Original capture
@@ -14,10 +19,10 @@ references; the new frontal reference and cycle are candidates for review.
 - [Normal-speed GIF](front_run.gif) · [60 FPS MP4](front_run.mp4)
 - [Quarter-speed diagnostic](front_run_slow.gif)
 - [Numbered drawings](contact_sheet.png) · [Model/cast comparison](cast_comparison.png)
-- [Five-second camera preview](face_preview.mp4) · [Reduced Motion](face_preview_reduced_motion.mp4)
+- [Five-second camera preview](face_preview.mp4) · [Reduced Motion](face_preview.mp4)
 - [Camera checkpoints](camera_filmstrip.png)
 - [Right-hand correction](hand_progression.png)
-- [Terminal/ascent comparison](handoff_comparison.png) · [Terminal drawing](terminal_actor.png)
+- [Terminal/ascent comparison](handoff_comparison.png) · [Terminal drawing](actor/pose_02.png)
 
 ## Character and performance
 

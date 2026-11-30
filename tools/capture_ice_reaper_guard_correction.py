@@ -6,6 +6,11 @@ baseline. No diagnostic guides are part of the game's cinematic renderer.
 """
 from __future__ import annotations
 
+try:
+    from tools.review_media import review_media_path
+except ModuleNotFoundError:
+    from review_media import review_media_path
+
 import argparse
 import ast
 import hashlib
@@ -43,11 +48,11 @@ def verify_scope(output, baseline_path=None):
     import pygame
     from ice_reaper_action import IceReaperActionStage as Stage
     baseline_path = Path(baseline_path) if baseline_path else output/'scope_baseline.json'
-    if not baseline_path.is_file():
-        if not TEMP_BASELINE.is_file():
+    if not review_media_path(baseline_path).is_file():
+        if not review_media_path(TEMP_BASELINE).is_file():
             raise FileNotFoundError('The pre-edit PR108 scope baseline is required')
         shutil.copyfile(TEMP_BASELINE, baseline_path)
-    baseline = json.loads(baseline_path.read_text())
+    baseline = json.loads(review_media_path(baseline_path).read_text())
     pygame.init()
     pygame.display.set_mode((480, 320))
     try:
@@ -81,7 +86,7 @@ def verify_scope(output, baseline_path=None):
             if current != expected:
                 raise AssertionError(f'Already-correct Lucan ending changed at {time}: {current}')
             lucan[value] = current
-        tree = ast.parse((ROOT/'ice_reaper_action.py').read_text())
+        tree = ast.parse((review_media_path(ROOT/'ice_reaper_action.py')).read_text())
         methods = {}
         for name, expected in baseline['method_hashes'].items():
             node = next(node for node in ast.walk(tree)
@@ -94,7 +99,7 @@ def verify_scope(output, baseline_path=None):
         folder = ROOT/'assets/story/ice_reaper_rescue/actors/ice_reaper'
         for file in ('recharge_06.png', *(f'ready_rear_{i:02}.png' for i in range(1, 4)),
                      *(f'ready_side_{i:02}.png' for i in range(1, 4))):
-            approved.add(pixels_hash(pygame.image.load(str(folder/file)).convert_alpha()))
+            approved.add(pixels_hash(pygame.image.load(review_media_path(str(folder/file))).convert_alpha()))
         restored = {}
         for time in (16.3, 17.2, 17.8, 18.3, 19., 19.8):
             camera = stage.camera(time)
@@ -138,7 +143,7 @@ def approved_art_card(output):
     draw.text((12, 8), 'Retained approved Ice Reaper artwork — source sprites only',
               font=continuity.font(18), fill='#f5e7c2')
     for index, file in enumerate(files):
-        image = Image.open(file).convert('RGBA')
+        image = Image.open(review_media_path(file)).convert('RGBA')
         sheet.paste(image, (index*256+32, 46), image)
         draw.text((index*256+24, 260), file.name, font=continuity.font(15), fill='#e4edf2')
     sheet.save(output/'approved_reaper_art.png', optimize=True)

@@ -1,11 +1,16 @@
 # Gardener — retracted-rope well handoff
 
+> Review-media maintenance: byte-identical captures were consolidated.
+> [The alias registry](../media_deduplication/README.md) preserves original
+> filenames, exact hashes and their retained owners. Capture JSON records
+> retain their historical paths and separate mode-specific results.
+
 Status: superseded by the [visible top-winch bucket handoff](../gardener_top_winch_bucket/README.md). Retained as a historical review record.
 
 - [6× looping well close-up](well_drawing.gif): the complete approach, attachment, draw, retrieval and departure sequence.
 - [Full watering trip](full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
-- [6× watering montage](watering.gif): the unchanged four flower patches and two raised window troughs.
-- PNG fallbacks: [rope-retracted retrieval pose](well_drawing.png), [full route](full_routine.png), and [watering](watering.png).
+- [6× watering montage](../gardener_near_side/watering.gif): the unchanged four flower patches and two raised window troughs.
+- PNG fallbacks: [rope-retracted retrieval pose](well_drawing.png), [full route](full_routine.png), and [watering](../gardener_well/watering.png).
 
 The near-rim guide has been removed. When no pail is attached, the rope is fully wound onto the windlass and only a three-native-pixel iron hook hangs beneath its center. The long working rope does not exist during the gardener's approach, attachment, unhooking or carrying poses.
 

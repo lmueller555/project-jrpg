@@ -10,6 +10,7 @@ os.environ.setdefault('SDL_AUDIODRIVER','dummy')
 os.environ.setdefault('PYGAME_HIDE_SUPPORT_PROMPT','1')
 import pygame
 from PIL import Image
+from tools.review_media import review_media_path
 from cinematic_face_reveal import CinematicFaceReveal, camera_at
 from cinematic_bridge_ascent import CinematicBridgeAscent
 from tools import export_prologue_crown_soldier_front_run as exporter
@@ -125,8 +126,8 @@ class CrownSoldierFrontRunTests(unittest.TestCase):
         record=json.loads((OUT/'handoff.json').read_text())
         self.assertAlmostEqual(actor['cycle_phase'],.3);self.assertEqual(actor['frame_index'],18)
         self.assertEqual(record['drawing'],4);self.assertAlmostEqual(record['cycle_phase'],actor['cycle_phase'])
-        self.assertEqual((OUT/'terminal_actor.png').read_bytes(),(OUT/'actor/pose_04.png').read_bytes())
-        self.assertEqual(record['actor_sha256'],sha256((OUT/'terminal_actor.png').read_bytes()).hexdigest())
+        self.assertEqual(review_media_path(OUT/'terminal_actor.png').read_bytes(),(OUT/'actor/pose_04.png').read_bytes())
+        self.assertEqual(record['actor_sha256'],sha256(review_media_path(OUT/'terminal_actor.png').read_bytes()).hexdigest())
         ascent=CinematicBridgeAscent();self.addCleanup(ascent.close);camera=ascent.samples(0.)['camera']
         for key in ('position','target','up'):
             for a,b in zip(end['camera'][key],camera[key]):self.assertAlmostEqual(a,b)
@@ -139,7 +140,7 @@ class CrownSoldierFrontRunTests(unittest.TestCase):
                 for i in range(gif.n_frames):gif.seek(i);times.append(gif.info['duration'])
                 self.assertEqual(gif.n_frames,12);self.assertEqual(sum(times),total)
         for name,count in [('front_run.mp4',240),('face_preview.mp4',300),('face_preview_reduced_motion.mp4',300)]:
-            stream=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=r_frame_rate,nb_frames','-of','json',str(OUT/name)]))['streams'][0]
+            stream=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=r_frame_rate,nb_frames','-of','json',str(review_media_path(OUT/name))]))['streams'][0]
             self.assertEqual(stream['r_frame_rate'],'60/1');self.assertEqual(int(stream['nb_frames']),count)
         data=json.loads((OUT/'playback_samples.json').read_text());self.assertEqual(len(data['samples']),301)
         self.assertEqual(data['cache_after_close_bytes'],0);self.assertTrue(data['normal_reduced_pixels_equal'])
