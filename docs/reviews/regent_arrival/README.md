@@ -2,10 +2,10 @@
 
 Historical capture of the arrival cinematic and an earlier MQ03 route. The
 current [emergency review](../mq03_emergency/README.md) covers the revised
-post-meal story. Current arrival tooling verifies the cinematic and the first
-three MQ03 conversations, then leaves the emergency to its separate driver.
+post-meal story. At the time of this review, the arrival tooling verified the cinematic and the
+first three MQ03 conversations, then left the emergency to its separate driver.
 
-[Watch the arrival cinematic with music](regent_arrival.mp4) · [Animated preview](regent_arrival.gif)
+[Watch the arrival cinematic with music](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_arrival/regent_arrival.mp4) · [Animated preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_arrival/regent_arrival.gif)
 
 These are production Game renders and ordinary event-driven quest/cinematic input.
 A temporary fixture completes MQ01 and MQ02's earlier mill repair/verification,
@@ -28,7 +28,7 @@ No cinematic clock or progression checkpoint is assigned during capture.
 
 [150% local dialogue](locals_large_text.png) · [150% Serene dialogue](serene_window_large_text.png) · [Letterboxed view](letterboxed.png) · [Paused](paused.png)
 
-[Gate admission motion](gate_admission.gif) · [All six revised MQ03 conversations](mq03.gif) · [Actual cart release](cart_release.gif)
+[Gate admission motion](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_arrival/gate_admission.gif) · [All six revised MQ03 conversations](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_arrival/mq03.gif) · [Actual cart release](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_arrival/cart_release.gif)
 
 The arrival freezes exploration and preserves Caelan's mill station. MQ03 stays
 available until Serene's dining preparations are acknowledged. Separate saved
@@ -45,3 +45,9 @@ focused suite passed **79 tests**. Both art exporters passed byte checks. All
 **82 capture input hashes**, **35 artifact hashes**, **10,582 original PNGs**
 and the source region JSON match their verified inputs. Independent visual
 review found no unresolved blocker. See [validation results](validation.json).
+
+## Archived review media
+
+The video links above download the exact originals from a pinned commit. Local
+stills and the capture report remain in this checkout. No gameplay assets were moved.
+The capture report records the original SHA-256s.
