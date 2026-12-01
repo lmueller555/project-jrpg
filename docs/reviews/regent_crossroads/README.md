@@ -1,6 +1,6 @@
 # Aldric's clerk, crossroads and western bridge reveal
 
-[Full arrival with music](full_arrival.mp4) · [Crossroads sequence](crossroads_sequence.mp4)
+[Full arrival with music](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_crossroads/full_arrival.mp4) · [Crossroads sequence](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_crossroads/crossroads_sequence.mp4)
 
 The [clerk aerial comparison board](clerk_aerial.png) was refreshed during the
 native Iselin integration to show her current aerial sprites. The recordings
@@ -30,7 +30,7 @@ phase, actor position or cinematic-clock assignment is used.
   The review does not claim that every rear frame is visible through the wagon.
   There is one clerk, not a new actor created after the stop.
 
-[Pose loop](clerk_walk.gif) · [Native phases](clerk_frames.png) ·
+[Pose loop](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/regent_crossroads/clerk_walk.gif) · [Native phases](clerk_frames.png) ·
 [Static turn/back](clerk_turns.png) · [Aerial art](clerk_aerial.png)
 
 ![Actual clerk draws through approach and gate turns](gate_clerk.png)
@@ -102,6 +102,8 @@ All pre-existing tracked PNGs, including Aldric's corrected artwork, original
 clerk idle/read/portrait, existing scenery and regional bridge art remain
 unchanged. Music, canonical region data and narrative text are unchanged.
 
+Historical build and capture commands (some original tools no longer exist at these paths):
+
 ```sh
 python tools/build_aldric_side_walk.py --check
 python tools/build_regent_clerk_walk.py --check
@@ -113,4 +115,10 @@ python tools/capture_regent_crossroads.py
 python tools/capture_regent_crossroads.py --check
 ```
 
-Replay from **Title → Gallery → Aldric's Relief Caravan**.
+The historical build replayed this from **Title → Gallery → Aldric's Relief Caravan**. The current Gallery no longer lists that entry.
+
+## Archived review media
+
+The video links above download the exact originals from a pinned commit. Local
+stills and the capture report remain in this checkout. No gameplay assets were moved.
+The capture report records the original SHA-256s.
