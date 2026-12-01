@@ -1,6 +1,6 @@
 # Opening cinematic review
 
-[Watch the full cinematic with music](opening_cinematic.mp4).
+[Watch the full cinematic with music](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/opening_cinematic/opening_cinematic.mp4).
 
 This capture follows the production title's **New Game** path through the
 complete opening, an Esc pause/resume demonstration and the ordinary bedroom
@@ -31,11 +31,11 @@ frozen-world checks, longest-caption layout and the new sequence barriers. The
 two-second Esc demonstration occurs during the flare flight, freezing its
 motion, the camera and the same music playback position.
 
-- [Handholding close-up](handholding_closeup.mp4)
-- [Flare flight, firework, sky light and completed repair](beacon_sequence.mp4)
-- [Departure and helmet ending](helmet_ending.mp4)
+- [Handholding close-up](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/opening_cinematic/handholding_closeup.mp4)
+- [Flare flight, firework, sky light and completed repair](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/opening_cinematic/beacon_sequence.mp4)
+- [Departure and helmet ending](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/opening_cinematic/helmet_ending.mp4)
 - [Four visible lamp repair stages](lamp_stages.png)
-- [Automatic paging at 480×320 with 150% text](large_text_paging.mp4)
+- [Automatic paging at 480×320 with 150% text](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/opening_cinematic/large_text_paging.mp4)
 - [Both large-text pages and their display times](large_text_pages.png)
 
 These short clips are consecutive production-rendered frames with no audio;
@@ -46,7 +46,7 @@ lamp request through production `Game.draw` at 480×320 with 150% text. It shows
 both balanced pages using the original timed hold, with no soundtrack or input
 required. It does not change the default-size full playthrough above.
 
-[Watch the corrected drinking motion close-up](drinking_closeup.mp4) or inspect its
+[Watch the corrected drinking motion close-up](https://raw.githubusercontent.com/lmueller555/project-jrpg/2132cbc394157d7bdf8936b05cd628b07e89585a/docs/reviews/opening_cinematic/drinking_closeup.mp4) or inspect its
 [rest → lift → sip → lower → rest frames](drinking_keyframes.png). These are
 consecutive production world frames, cropped and enlarged at an integer scale;
 the short close-up has no audio.
@@ -74,8 +74,22 @@ the short close-up has no audio.
 - [480×320 with 150% text](minimum_large_text.png)
 - [Bedroom handoff](bedroom.png)
 
-Rebuild from the repository root with:
+Historical capture command (the original exporter is not in the current checkout):
 
 ```sh
 python tools/capture_opening_cinematic.py
 ```
+
+## Archived review media
+
+The video links above download the exact originals from a pinned commit. Local
+stills and the verification receipt remain in this checkout. No gameplay assets were moved.
+
+SHA-256 checksums for the downloaded clips:
+
+- `df1e7c2015c72b7385dba984b4119f506459a7858e586ec45a0e034096e07336`  `beacon_sequence.mp4`
+- `6f8495cd18da4619b73c07cb46479c2dbc0b570a1b1f45efb4245d547dd0b0ac`  `drinking_closeup.mp4`
+- `09a7b9ef9af272f7972c1ed199d444e8479ea607209c461158c7e20a45a4554e`  `handholding_closeup.mp4`
+- `1c4bf587360e086e96f3430388f8be762d227c036cae7e26d677915641024386`  `helmet_ending.mp4`
+- `079e0f9856de5f91c0441ae1082745668314ca9a265d0ec4f04fb3c067aa2409`  `large_text_paging.mp4`
+- `1155e4e049d8684ea8856f716a03415e36425359bd1d1074065aeec1146411d6`  `opening_cinematic.mp4`
