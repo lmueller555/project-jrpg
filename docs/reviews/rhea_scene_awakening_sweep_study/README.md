@@ -5,7 +5,7 @@
 > filenames, exact hashes and their retained owners. Capture JSON records
 > retain their historical paths and separate mode-specific results.
 
-[Watch only the updated awakening section](preview.mp4): 5.9 seconds, 60 FPS.
+[Watch only the updated awakening section](https://raw.githubusercontent.com/lmueller555/project-jrpg/1e244f18c19db7fc0ce13c97caf1102d50df9012/docs/reviews/rhea_scene_awakening_sweep_study/preview.mp4): 5.9 seconds, 60 FPS.
 
 The camera moves closer to the existing full-body scene sprite inside the original prison. Her closed eyes strain and open angrily with a green gleam. When the prison shatters, the camera rapidly retreats behind the Ice Reaper while Rhea turns to face her. After reaching the first shoulder at 2.85 seconds, the camera travels through world space to the opposite shoulder. Rhea and the forming rune remain central, with brief natural occlusion while the camera passes directly behind the Ice Reaper. It settles into a final hold.
 

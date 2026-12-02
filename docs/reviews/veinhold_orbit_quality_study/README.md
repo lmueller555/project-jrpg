@@ -17,8 +17,8 @@ remains the owner of cinematography and staging.
 - [Three primary before/after views](comparison_board.png)
 - [Six candidate checkpoints](candidate_checkpoints.png)
 - [Four-way resolution control at 90 degrees](resolution_control.png)
-- [Opening handoff motion, 0–0.5 seconds, 60 FPS](opening_motion.mp4)
-- [Side-view motion, 2–3 seconds, 60 FPS](side_motion.mp4)
+- [Opening handoff motion, 0–0.5 seconds, 60 FPS](https://raw.githubusercontent.com/lmueller555/project-jrpg/1e244f18c19db7fc0ce13c97caf1102d50df9012/docs/reviews/veinhold_orbit_quality_study/opening_motion.mp4)
+- [Side-view motion, 2–3 seconds, 60 FPS](https://raw.githubusercontent.com/lmueller555/project-jrpg/1e244f18c19db7fc0ce13c97caf1102d50df9012/docs/reviews/veinhold_orbit_quality_study/side_motion.mp4)
 - [Compact 20 FPS motion excerpt](motion_preview.gif) · [Motion filmstrip](motion_filmstrip.png)
 - [Early crops](crops_0043.png), [side crops](crops_0150.png), [reverse crops](crops_0300.png)
 

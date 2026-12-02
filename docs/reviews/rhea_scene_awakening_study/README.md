@@ -1,6 +1,6 @@
 # Rhea awakening — isolated scene-sprite study
 
-[Watch only the updated awakening section](preview.mp4): 5.2 seconds, 60 FPS.
+[Watch only the updated awakening section](https://raw.githubusercontent.com/lmueller555/project-jrpg/1e244f18c19db7fc0ce13c97caf1102d50df9012/docs/reviews/rhea_scene_awakening_study/preview.mp4): 5.2 seconds, 60 FPS.
 
 The camera moves closer to the existing full-body scene sprite inside the original prison. Her closed eyes strain and open angrily with a green gleam. When the prison shatters, the camera rapidly retreats behind the Ice Reaper while Rhea turns to face her. The camera then holds while the authored rune constructs across the ground; there is no shoulder sweep.
 
