@@ -5,7 +5,8 @@
 > filenames, exact hashes and their retained owners. Capture JSON records
 > retain their historical paths and separate mode-specific results.
 
-[Watch the complete actual-game review](purposeful_wildlife.mp4) — **2:58**, 9.5 MB.
+[Watch the complete actual-game review](https://raw.githubusercontent.com/lmueller555/project-jrpg/a3981376b0c97914ae24a8f83571dbfc97c07f47/docs/reviews/purposeful_wildlife/purposeful_wildlife.mp4) — **2:58**, 9.5 MB.
+The compilation is pinned to the exact review checkout. The five individual chapter videos remain here.
 The five chapters retain normal playback speed. [Capture summary](capture_summary.json)
 and the individual reports below contain the measured timing and accepted
 audio events. [Media and source verification](verification.json) confirms all
