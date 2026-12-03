@@ -5,8 +5,8 @@
 > filenames, exact hashes and their retained owners. Capture JSON records
 > retain their historical paths and separate mode-specific results.
 
-`checkpoint_charm_preview.mp4` concatenates the **complete** normal-speed guard,
-overlook bench, farm cat and unfinished masonry clips. Individual MP4 files
+[Archived compilation](https://raw.githubusercontent.com/lmueller555/project-jrpg/a3981376b0c97914ae24a8f83571dbfc97c07f47/docs/reviews/checkpoint_charm/checkpoint_charm_preview.mp4) concatenates the **complete** normal-speed guard,
+overlook bench, farm cat and unfinished masonry clips. The compilation link is pinned to the exact review checkout. Individual MP4 files
 contain the same footage and accepted regional effects. Acknowledged dialogue
 pages remain visible for at least 2.2 seconds; cancelled lines are labelled.
 Site cuts are identified in report markers.
