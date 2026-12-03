@@ -50,7 +50,9 @@ JSON containing frame counts, state, source hashes, timing and cache measurement
 | Entry | Normal | Reduced Motion | Frames at 60 FPS |
 | --- | --- | --- | --- |
 | Individual side shot | [MP4](shot06.mp4) | [MP4](shot06_reduced_motion.mp4) | 180 each / 3 seconds |
-| Complete opening | [MP4](complete.mp4) | [MP4](complete_reduced_motion.mp4) | 3300 each / 55 seconds |
+| Complete opening | [MP4](https://raw.githubusercontent.com/lmueller555/project-jrpg/a3981376b0c97914ae24a8f83571dbfc97c07f47/docs/reviews/veinhold_crown_soldier_side_integration/complete.mp4) | [MP4](https://raw.githubusercontent.com/lmueller555/project-jrpg/a3981376b0c97914ae24a8f83571dbfc97c07f47/docs/reviews/veinhold_crown_soldier_side_integration/complete_reduced_motion.mp4) | 3300 each / 55 seconds |
+
+The two full-opening MP4 links above are pinned to the exact review checkout. The individual side-shot clips and all validation records remain here.
 
 All four sessions complete naturally, return to the Gallery, release runner
 surfaces and write no journey/settings files. Peak runner-image cache
