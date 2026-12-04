@@ -4,7 +4,7 @@ Implemented and merged at the user's request for review in the running game.
 Launch `python main.py`; the existing bottom-center menu and opaque fullscreen
 presentation remain in place.
 
-- [Full title preview with the complete soundtrack](title_with_music.mp4)
+- [Full title preview with the complete soundtrack](https://raw.githubusercontent.com/lmueller555/project-jrpg/a2d60562d0a9e8b6c2cc27fa41b63e42d8608370/docs/reviews/title_water_music/title_with_music.mp4)
 - [Foreground water animation, enlarged 3×](water_closeup.gif)
 - [Still title capture](title_screen.png)
 - [Music only, Ogg Vorbis](../../../assets/ui/title/eldenmere_theme.ogg)

@@ -12,7 +12,7 @@ boundaries and intentional exclusions.
 
 ## In-game evidence
 
-- [Replay video](gallery_review.mp4): title → keyboard Gallery navigation →
+- [Replay video](https://raw.githubusercontent.com/lmueller555/project-jrpg/a2d60562d0a9e8b6c2cc27fa41b63e42d8608370/docs/reviews/gallery/gallery_review.mp4): title → keyboard Gallery navigation →
   mouse wheel scrolling → prologue/Skip → Aldric arrival/Escape → mill repair
   completion → lantern finishing completion → retained selection → title →
   Continue of the original saved journey.

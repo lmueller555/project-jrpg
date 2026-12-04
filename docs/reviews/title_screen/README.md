@@ -6,7 +6,7 @@ vertically stacked at the **bottom center**, as requested.
 
 ![Title screen from the running game at 1280×720](title_screen.png)
 
-- [Animated menu, Settings and New Game transition](title_menu.gif)
+- [Animated menu, Settings and New Game transition](https://raw.githubusercontent.com/lmueller555/project-jrpg/a2d60562d0a9e8b6c2cc27fa41b63e42d8608370/docs/reviews/title_screen/title_menu.gif)
 - [Settings screenshot](settings.png)
 - [New Game destination](new_game.png)
 - [Original title music](../../../assets/ui/title/eldenmere_theme.wav)
