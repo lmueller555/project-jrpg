@@ -5,7 +5,7 @@
 > filenames, exact hashes and their retained owners. Capture JSON records
 > retain their historical paths and separate mode-specific results.
 
-[Watch the full twenty-second preview](preview.mp4) — 60 FPS, with Wintermute2 and the action sound effects.
+[Watch the full twenty-second preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/a2d60562d0a9e8b6c2cc27fa41b63e42d8608370/docs/reviews/ice_reaper_rescue/preview.mp4) — 60 FPS, with Wintermute2 and the action sound effects.
 
 The extension begins at 5 seconds, after Caelan's alarm. Lucan covers the rescue; Caelan cracks Rhea's prison with a flaming sword; Mira loads and fires her launcher to destroy a second shard. Rhea opens green-lit eyes, breaks free, and manifests the red rune. The camera finishes above and behind the Ice Reaper, keeping Rhea central. The planned full cinematic remains 45 seconds; this review stops at 20 seconds.
 
