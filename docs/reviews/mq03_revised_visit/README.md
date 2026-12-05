@@ -5,7 +5,7 @@ See the [current emergency review](../mq03_emergency/README.md) for the survivor
 Lucan's surprise, Mira's rejoining and Sanctuary journey. The media below retain
 their original story and source record.
 
-[Watch the complete visit](revised_visit.mp4)
+[Watch the complete visit](https://raw.githubusercontent.com/lmueller555/project-jrpg/1ea66eac1b4a752d4d7a44679213536dec12342b/docs/reviews/mq03_revised_visit/revised_visit.mp4)
 
 ![Actual gameplay contact sheet](scene_contact.png)
 

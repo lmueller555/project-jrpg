@@ -4,9 +4,9 @@ Status: awaiting user review. Implemented in `main.py`; supersedes the two-bucke
 
 Superseded by the [centered near-side revision](../gardener_near_side/README.md). The user rejected this version because the side pose stretched her arms and placed the rope too far toward the well’s edge. These files remain the historical comparison; the live game and capture command now use the near-side routine.
 
-- [6× looping well close-up](well_drawing.gif): arrive with her pail, raise it in both hands, fasten its handle to the hook, lower/fill/raise it, return to grasp the handle, unhook it and lower it into her carrying pose. Includes arrival and departure so the empty hook is visible between visits.
-- [Full routine](full_routine.gif): native-scale route overview, at real game speed. Most of the initial random rest is omitted.
-- [6× watering montage](watering.gif): all four flower patches and both raised window troughs, with cuts between stops.
+- [6× looping well close-up](https://raw.githubusercontent.com/lmueller555/project-jrpg/1ea66eac1b4a752d4d7a44679213536dec12342b/docs/reviews/gardener_single_bucket/well_drawing.gif): arrive with her pail, raise it in both hands, fasten its handle to the hook, lower/fill/raise it, return to grasp the handle, unhook it and lower it into her carrying pose. Includes arrival and departure so the empty hook is visible between visits.
+- [Full routine](https://raw.githubusercontent.com/lmueller555/project-jrpg/1ea66eac1b4a752d4d7a44679213536dec12342b/docs/reviews/gardener_single_bucket/full_routine.gif): native-scale route overview, at real game speed. Most of the initial random rest is omitted.
+- [6× watering montage](https://raw.githubusercontent.com/lmueller555/project-jrpg/1ea66eac1b4a752d4d7a44679213536dec12342b/docs/reviews/gardener_single_bucket/watering.gif): all four flower patches and both raised window troughs, with cuts between stops.
 - Still images: [unhooking](well_drawing.png), [full route](full_routine.png), [watering](watering.png).
 
 There is exactly one pail, belonging to the gardener. The idle well has a short rope and metal hook near the right end of its windlass, within her reach from the east side. She never sets a second pail on the ground and there is no transfer stream or sideways movement of a suspended bucket.
