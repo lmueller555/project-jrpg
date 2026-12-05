@@ -12,7 +12,7 @@ and [Foundational Lore](../../narrative/saga/FOUNDATIONAL_LORE.md) for the revis
 
 The capture uses the production Game, normal walking, real home and sanctuary doors, material handoffs and all eleven new dialogue callbacks. Only the shipped PR2 endpoint and earlier quests are seeded.
 
-`quest.gif` contains every main dialogue page in a time-compressed overview. `motion.gif` shows actual carrying and material actions. Use the native PNG stills and `dialogue.md` for readable review.
+[`quest.gif`](https://raw.githubusercontent.com/lmueller555/project-jrpg/1ea66eac1b4a752d4d7a44679213536dec12342b/docs/reviews/lantern_rest/quest.gif) contains every main dialogue page in a time-compressed overview. [`motion.gif`](https://raw.githubusercontent.com/lmueller555/project-jrpg/1ea66eac1b4a752d4d7a44679213536dec12342b/docs/reviews/lantern_rest/motion.gif) shows actual carrying and material actions. Use the native PNG stills and `dialogue.md` for readable review.
 
 The endpoint is `serene_heard`: MQ04 remains active with its first six objectives complete. The single frame, drawing and practice paper stay at home; the final covering and purpose remain for PR4.
 
