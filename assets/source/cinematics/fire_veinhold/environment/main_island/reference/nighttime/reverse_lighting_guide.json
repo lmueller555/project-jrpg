@@ -1,0 +1,23 @@
+{
+  "status": "Recorded construction-camera and fixed-moon settings for the user-approved reverse-side nighttime painting.",
+  "approved_island_reference_commit": "1d165f3648ab65d4f41171618fa1f2acedbae23b",
+  "camera": {
+    "location_metres": [
+      4619.3974609375,
+      -1913.4171142578125,
+      36.70000076293945
+    ],
+    "from": "ESE / offshore reverse side",
+    "looking": "WNW",
+    "eye_elevation_m": 36.7,
+    "staging": "Offshore comparison camera; no physical observer platform is established.",
+    "lens_mm": 35,
+    "upward_tilt_degrees": 3
+  },
+  "moon": {
+    "world_azimuth_degrees_from_north": 120,
+    "elevation_degrees": 15,
+    "apparent_diameter_degrees": 0.8
+  },
+  "note": "Observer placement is a reference-staging aid, not a new mainland/bridge distance. Fixed moon settings match the approved Merovar study. The moon disk is behind the camera. Numeric settings describe the disposable guide, not a numerically certified projection of the approved painting."
+}

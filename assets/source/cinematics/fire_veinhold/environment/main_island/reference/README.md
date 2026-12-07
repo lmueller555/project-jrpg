@@ -2,7 +2,7 @@
 
 **Status: user-approved reference art and measured construction controls.**
 The user approved the base sheets, all eight elevated perspectives and the
-Merovar-side nighttime establishing painting. This package contains their
+paired Merovar-side and reverse-side nighttime paintings. This package contains their
 approved artwork and construction metadata. A finished Blender asset and
 cinematic runtime replacement remain later work.
 
@@ -18,7 +18,7 @@ three-reviewer acceptance of a completed 3D conversion.
 - [Measured master site plan R3](main_island_master_site_plan_R3.svg).
 - [Measured elevations and sections R2](main_island_elevations_sections_R2.svg).
 - [Eight approved elevated perspectives](perspectives/README.md).
-- [Approved Merovar-side nighttime establishing study](nighttime/README.md).
+- [Approved Merovar-side and reverse-side nighttime studies](nighttime/README.md).
 
 The measured companions and [geometry.json](geometry.json) govern exact geometry.
 The paintings establish the visual treatment. The numeric validation of the
@@ -74,8 +74,8 @@ share a common drawing scale. Do not invent a tall mountain by exaggerating one
 axis or stretch the shorter north–south views to fill the page.
 
 The eight approved elevated perspectives record camera directions around the
-same layout. Their landmarks must remain fixed. The approved nighttime study
-adds the moonlit sky, water and terrain treatment; additional night angles and
+same layout. Their landmarks must remain fixed. The paired approved nighttime
+studies add the moonlit sky, water and terrain treatment from opposite sides;
 detail/material sheets remain future work. The existing cinematic remains
 unchanged while the environment reference is built.
 

@@ -1,0 +1,23 @@
+{
+  "status": "user_approved_reference_art",
+  "file": "ese_reverse_night_establishing_R1.png",
+  "pixel_size": [
+    1536,
+    1024
+  ],
+  "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2",
+  "approved_base_commit": "b9c414b3e1710691d53548ebab3d7b19afc0ff08",
+  "view": {
+    "from": "ESE",
+    "looking": "WNW",
+    "type": "eye-level offshore comparison"
+  },
+  "geometry_and_light_guide": "reverse_lighting_guide.json",
+  "approved_style_reference": "merovar_night_establishing_R1.png",
+  "approved_form_reference": "../perspectives/view_05_ese.png",
+  "scope": "One user-approved reverse-side nighttime painted reference and construction metadata. No finished 3D conversion or runtime integration.",
+  "measurement_note": "Camera and moon parameters describe the rough construction guide. Generated painting is an art target, not a numerically certified Blender projection or independent likeness pass.",
+  "lighting_check": "Moon guide parameters exactly match the approved Merovar study; reverse camera XY is opposite at the same height. Moon azimuth is 172.5 degrees from viewing heading, behind camera. Artwork has no moon disk or broad specular path toward the viewer.",
+  "approval_basis": "User explicitly approved the ESE-side nighttime reference looking WNW in conversation and requested merging it into main.",
+  "bytes": 1921467
+}
