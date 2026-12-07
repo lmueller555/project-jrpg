@@ -7,6 +7,12 @@ authoritative sources in the [narrative index](docs/narrative/README.md).
 Apply them to the assignment in scope;
 existing story documents and character sheets retain ownership of canon.
 
+Before creating, converting or reviewing reference-based 3D assets or Blender
+cinematic scenery, read the
+[reference-to-3D standard](docs/REFERENCE_TO_3D_STANDARD.md). Follow its pinned
+reference, independent review, evidence and technical acceptance requirements.
+Asset-specific notes link to that standard rather than restating its rubric.
+
 Before creating or changing character/NPC sprites, animation, or corresponding
 asset builders and tests, read the
 [global sprite and animation standard](docs/SPRITE_ANIMATION_STANDARD.md).
