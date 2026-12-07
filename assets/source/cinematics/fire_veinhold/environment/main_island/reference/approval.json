@@ -1,0 +1,63 @@
+{
+  "reference_package": "fire_veinhold_main_island_base_r1",
+  "status": "user_approved_base_sheets",
+  "approval_basis": "User approved the painted sheets in conversation and explicitly requested merging them before creation of the eight perspective views.",
+  "approved_artwork": [
+    "painted_master_site_plan_R5.png",
+    "painted_elevations_sections_R4.png"
+  ],
+  "geometry_authorities": [
+    "main_island_master_site_plan_R3.svg",
+    "main_island_elevations_sections_R2.svg",
+    "geometry.json"
+  ],
+  "standard": "docs/REFERENCE_TO_3D_STANDARD.md",
+  "scope": "Reference art and measured construction controls only. No finished 3D asset or gameplay integration.",
+  "pending": [
+    "Eight perspective reference views: require separate user review before merge.",
+    "Subsequent reference sheets and completed 3D asset acceptance."
+  ],
+  "measurement_note": "Measured companions govern exact geometry; the painted images have not received pixel-level dimensional certification.",
+  "files": [
+    {
+      "path": "painted_master_site_plan_R5.png",
+      "bytes": 3050286,
+      "sha256": "b3d2baa605863edc7c89e3835bb016245a0279f37c2d1b280d4de7ed969b7d6d"
+    },
+    {
+      "path": "painted_elevations_sections_R4.png",
+      "bytes": 2977645,
+      "sha256": "3804f65d8786ae8e6b8b32a009ed1adb4d203c6f7abb74e370c6d1e2db8c8dc0"
+    },
+    {
+      "path": "main_island_master_site_plan_R3.svg",
+      "bytes": 714953,
+      "sha256": "7cb3db60894e178eb3c2e0830f3a5ddb273be8d47fbf19aa63e85dcfea14a710"
+    },
+    {
+      "path": "main_island_elevations_sections_R2.svg",
+      "bytes": 1066895,
+      "sha256": "34455230f1ba2adb6f7e1637dbabdf5b128a0d0d4086fb83c8764fea97da2dfa"
+    },
+    {
+      "path": "build_sheets.py",
+      "bytes": 25970,
+      "sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073"
+    },
+    {
+      "path": "geometry.json",
+      "bytes": 167357,
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 5120,
+      "sha256": "2cc89f611a9eebaae43ce7c18c4938248e20d1e4a8789885e526b648b92992c4"
+    }
+  ],
+  "authoring_environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -118,6 +118,10 @@ approval and presentation evidence. Terrain and room work use
 [the terrain guide](docs/GRASS_TERRAIN.md) and the applicable
 existing asset guides.
 
+The approved [main-island reference sheets](assets/source/cinematics/fire_veinhold/environment/main_island/reference/README.md)
+provide the painted art and measured construction controls for the Fire Veinhold
+environment. Its additional perspective views await separate review.
+
 The [tool catalogue](tools/README.md) documents retained builders and captures.
 Historical material under `docs/reviews/` preserves its original context;
 old screenshots and commands do not imply that removed quests still run.

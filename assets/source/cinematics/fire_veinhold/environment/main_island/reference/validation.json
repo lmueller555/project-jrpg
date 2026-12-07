@@ -1,0 +1,156 @@
+{
+  "coastline_bounds_m": [
+    3600.0,
+    2800.0
+  ],
+  "crater_plan_axes_m": [
+    480.0,
+    360.0
+  ],
+  "rim_floor_heights_m": [
+    620.0,
+    560.0,
+    500.0
+  ],
+  "section_a_endpoint_diameter_m": 2000.0,
+  "section_a_opening_chord_m": 424.26406871192853,
+  "complete_cone_base_supported_by_island": true,
+  "section_b_reservations_m": {
+    "fortress": 750.0,
+    "reservoir": 220.0,
+    "reservoir_inside": true
+  },
+  "landings": [
+    {
+      "name": "Merovar",
+      "sides_m": [
+        60.00000000000016,
+        49.99999999999999,
+        60.00000000000016,
+        49.99999999999999
+      ],
+      "all_corners_supported_at_35m": true
+    },
+    {
+      "name": "Damar / Othara",
+      "sides_m": [
+        60.00000000000012,
+        49.99999999999998,
+        60.00000000000012,
+        49.99999999999998
+      ],
+      "all_corners_supported_at_35m": true
+    }
+  ],
+  "contours": {
+    "sampled_vertices": 2574,
+    "maximum_analytic_height_error_m": 0.5247524582971437,
+    "tolerance_m": 1.5
+  },
+  "grid_sample_spacing_m": 2.0,
+  "grid_highest_rim_m": 619.992122574489,
+  "opposite_elevations_share_exact_envelopes": true,
+  "drawing_metric_transforms": [
+    {
+      "sheet": "main_island_master_site_plan_R3",
+      "axis": 0,
+      "pixels_per_metre_x": 0.3722646310432572,
+      "pixels_per_metre_y": 0.3722646310432572
+    },
+    {
+      "sheet": "main_island_master_site_plan_R3",
+      "axis": 1,
+      "pixels_per_metre_x": 2.0194174757281553,
+      "pixels_per_metre_y": 2.0194174757281558
+    },
+    {
+      "sheet": "main_island_elevations_sections_R2",
+      "axis": 0,
+      "pixels_per_metre_x": 0.2291666666666663,
+      "pixels_per_metre_y": 0.22916666666666743
+    },
+    {
+      "sheet": "main_island_elevations_sections_R2",
+      "axis": 1,
+      "pixels_per_metre_x": 0.22916666666666743,
+      "pixels_per_metre_y": 0.22916666666666743
+    },
+    {
+      "sheet": "main_island_elevations_sections_R2",
+      "axis": 2,
+      "pixels_per_metre_x": 0.2291666666666663,
+      "pixels_per_metre_y": 0.2291666666666663
+    },
+    {
+      "sheet": "main_island_elevations_sections_R2",
+      "axis": 3,
+      "pixels_per_metre_x": 0.22916666666666743,
+      "pixels_per_metre_y": 0.2291666666666663
+    },
+    {
+      "sheet": "main_island_elevations_sections_R2",
+      "axis": 4,
+      "pixels_per_metre_x": 0.4,
+      "pixels_per_metre_y": 0.4
+    },
+    {
+      "sheet": "main_island_elevations_sections_R2",
+      "axis": 5,
+      "pixels_per_metre_x": 0.28454370174116095,
+      "pixels_per_metre_y": 0.28454370174116206
+    }
+  ],
+  "all_drawing_axes_have_equal_metric_aspect": true,
+  "approach_arrow_degrees_clockwise_from_east": 22.5,
+  "crater_floor_hidden_in_horizontal_elevations": true,
+  "scope": "Metric reference drafts only; no Blender asset, gameplay integration or 96/100 asset review claimed.",
+  "source": "build_sheets.py",
+  "source_sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073",
+  "corrections_from_painted_drafts": [
+    "Replaced inconsistent image proportions with one metric coordinate system.",
+    "Derived every contour from the same elevation surface used by the sections.",
+    "A-A now crosses the high and low rim landmarks; its diagonal crater opening is 424.264 m, not either 480/360 m plan axis.",
+    "B-B is explicitly a bent section and is sampled along exactly its drawn plan route.",
+    "The reservoir remains inside the 750 x 650 m fortress reservation in both plan and section.",
+    "Opposite elevations use consistent viewing directions and one shared visible envelope.",
+    "Crater-floor depth appears in section rather than as an impossible visible valley in horizontal elevations.",
+    "Both landing footprints are 50 x 60 m with all corners on level +35 m ground.",
+    "The full 2 km cone footprint and construction terrace fit within the dimensioned coastline."
+  ],
+  "export_readback": {
+    "svg_documents_parse": true,
+    "pdf_dimension_text_present": true,
+    "files": [
+      {
+        "path": "main_island_master_site_plan_R3.png",
+        "bytes": 1804908,
+        "sha256": "7757f7bfbc1f3d4f336c4a406ccf616553ee8a5fea3583090815da029850ad3d"
+      },
+      {
+        "path": "main_island_master_site_plan_R3.svg",
+        "bytes": 714953,
+        "sha256": "7cb3db60894e178eb3c2e0830f3a5ddb273be8d47fbf19aa63e85dcfea14a710"
+      },
+      {
+        "path": "main_island_master_site_plan_R3.pdf",
+        "bytes": 447446,
+        "sha256": "c89e4fe680ea67c63f266e20c3e426c1f1df6f8a577e9816f7c3bddf0101ee06"
+      },
+      {
+        "path": "main_island_elevations_sections_R2.png",
+        "bytes": 531050,
+        "sha256": "07e515505163b05a7dd9aaacb22d349aadd14c10a0388b5236ca6b3cb5ed1d09"
+      },
+      {
+        "path": "main_island_elevations_sections_R2.svg",
+        "bytes": 1066895,
+        "sha256": "34455230f1ba2adb6f7e1637dbabdf5b128a0d0d4086fb83c8764fea97da2dfa"
+      },
+      {
+        "path": "main_island_elevations_sections_R2.pdf",
+        "bytes": 256837,
+        "sha256": "29c266cd40e644ab0c23e2b8519d1938b20f7f37491f57923fc66aba81367cdd"
+      }
+    ]
+  }
+}
