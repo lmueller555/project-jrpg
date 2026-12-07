@@ -2,7 +2,7 @@
 
 **Status: user-approved reference art and measured construction controls.**
 The user approved the base sheets, all eight elevated perspectives and the
-paired nighttime paintings, and crater/summit detail sheet. This package contains their
+paired nighttime paintings, crater/summit detail and shoreline/foreland detail. This package contains their
 approved artwork and construction metadata. A finished Blender asset and
 cinematic runtime replacement remain later work.
 
@@ -20,6 +20,7 @@ three-reviewer acceptance of a completed 3D conversion.
 - [Eight approved elevated perspectives](perspectives/README.md).
 - [Approved Merovar-side and reverse-side nighttime studies](nighttime/README.md).
 - [Approved crater and summit detail](crater_summit/README.md).
+- [Approved shoreline and foreland detail](shoreline_foreland/README.md).
 
 The measured companions and [geometry.json](geometry.json) govern exact geometry.
 The paintings establish the visual treatment. The numeric validation of the
@@ -77,7 +78,7 @@ axis or stretch the shorter north–south views to fill the page.
 The eight approved elevated perspectives record camera directions around the
 same layout. Their landmarks must remain fixed. The paired approved nighttime
 studies add the moonlit sky, water and terrain treatment from opposite sides;
-shoreline/foreland and material sheets remain future work. The existing cinematic remains
+the materials and lighting detail sheet remains future work. The existing cinematic remains
 unchanged while the environment reference is built.
 
 ## Measured verification and reproduction

@@ -1,0 +1,101 @@
+{
+  "status": "User-approved shoreline/foreland construction inputs and surface-detail reference.",
+  "units": "metres",
+  "source_geometry_sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d",
+  "source_builder_sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073",
+  "island_bounds": [
+    -1800,
+    -1400,
+    1800,
+    1400
+  ],
+  "sea_datum": 0,
+  "flat_terrace": 35,
+  "fortress_xywh": [
+    -1200.0,
+    -1050.0,
+    750.0,
+    650.0
+  ],
+  "reservoir_center": [
+    -600.0,
+    -700.0
+  ],
+  "reservoir_radius": 110,
+  "landings": {
+    "Merovar": {
+      "shore_world_xy": [
+        -1672.306715943968,
+        675.6557708816275
+      ],
+      "corners_world_xy": [
+        [
+          -1670.5456745245642,
+          647.9808953964668
+        ],
+        [
+          -1614.9146432505568,
+          625.5044997915122
+        ],
+        [
+          -1596.1843135797612,
+          671.8636925198516
+        ],
+        [
+          -1651.8153448537687,
+          694.3400881248062
+        ]
+      ],
+      "width": 50,
+      "inland_depth": 60,
+      "deck_elevation": 35,
+      "clear_width": 18,
+      "shore_buffer": 12
+    },
+    "Damar": {
+      "shore_world_xy": [
+        1326.9331452776553,
+        829.1598545166539
+      ],
+      "corners_world_xy": [
+        [
+          1303.508586517948,
+          844.0020257497662
+        ],
+        [
+          1252.6257007485624,
+          812.2068698957738
+        ],
+        [
+          1279.1216639602226,
+          769.8044650879525
+        ],
+        [
+          1330.0045497296082,
+          801.5996209419449
+        ]
+      ],
+      "width": 50,
+      "inland_depth": 60,
+      "deck_elevation": 35,
+      "clear_width": 18,
+      "shore_buffer": 12
+    }
+  },
+  "southeast_outcrop": {
+    "crest_world_xyz": [
+      1330,
+      -920,
+      113
+    ],
+    "prominence_above_terrace": 78,
+    "form": "Existing broad inland terrain knoll; not a freestanding sea stack."
+  },
+  "note": "Builder geometry governs exact metric construction. Painted reference is appearance guidance, not a pixel-certified geometric projection. No structures or bridge lengths are established.",
+  "approved_appearance": [
+    "Fractured charcoal basalt with natural column joints and occasional rockfall",
+    "Narrow dark salt-wet band and thin interrupted surf at sea datum",
+    "Rust-red ash, stone fragments and low wind-shaped sparse scrub",
+    "Terrain detail must not move the coastline, fill clear reservations or alter major heights"
+  ]
+}

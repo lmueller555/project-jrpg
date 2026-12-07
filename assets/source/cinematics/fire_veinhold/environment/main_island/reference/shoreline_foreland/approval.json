@@ -1,0 +1,64 @@
+{
+  "status": "user_approved_reference_art",
+  "file": "painted_shoreline_foreland_R1.png",
+  "pixel_size": [
+    1536,
+    1024
+  ],
+  "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+  "approved_base_commit": "449ec6d73040dc49f5534cfb14d11ebe8516eba7",
+  "measured_companion": "shoreline_foreland_construction_guide.png",
+  "construction_controls": "construction_controls.json",
+  "panels": [
+    "Basalt shore and sea cliff",
+    "Southwest foreland and reserved construction sites",
+    "Southeast inland outcrop",
+    "Typical unbuilt bridge landing interface"
+  ],
+  "approved_references": [
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7"
+    },
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/painted_master_site_plan_R5.png",
+      "sha256": "b3d2baa605863edc7c89e3835bb016245a0279f37c2d1b280d4de7ed969b7d6d"
+    },
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d"
+    },
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/build_sheets.py",
+      "sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073"
+    }
+  ],
+  "measurement_note": "Existing analytic geometry and construction companion govern exact dimensions, shoreline and elevations. Generated painted strokes/projection/dimension leaders are appearance guidance, not pixel-level certified measurements.",
+  "lighting": "Neutral inspection treatment; existing opposite-side nighttime references continue to own intended moonlit presentation.",
+  "scope": "Approved shoreline/foreland painted reference, measured companion and portable construction source only. No finished Blender asset, terrain geometry change or runtime integration.",
+  "approval_basis": "User explicitly approved the shoreline and foreland sheet and requested merging it into main before preparing the materials and lighting reference.",
+  "approved_surface_detail": "Natural fractured basalt, narrow salt-wet band, thin interrupted surf, ash/rubble transitions and sparse low scrub without obstructing reserved ground.",
+  "review_time_labels": "Original awaiting-approval/proposal labels in the pinned sheets are retained byte-for-byte; this manifest records the later user approval.",
+  "files": [
+    {
+      "path": "painted_shoreline_foreland_R1.png",
+      "bytes": 3462825,
+      "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+    },
+    {
+      "path": "shoreline_foreland_construction_guide.png",
+      "bytes": 325224,
+      "sha256": "f256117e2fe6bd20d3577cc935f1c469ebd8737e72c7dd856e056e1d4194438b"
+    },
+    {
+      "path": "construction_controls.json",
+      "bytes": 2537,
+      "sha256": "89086ff3583d1ec21e13b0976d89566475c030adc319ae39cf03dbdb0ce0779b"
+    },
+    {
+      "path": "build_shoreline_guide.py",
+      "bytes": 6498,
+      "sha256": "645287c7c14320847871a67a3b53679bbea9bd610b93c1681100423b78b6674f"
+    }
+  ]
+}
