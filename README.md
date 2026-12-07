@@ -111,7 +111,10 @@ Iselin's later arc remain approved direction rather than implemented quests.
 Read [AGENTS.md](AGENTS.md) before contributing. Character work follows the
 [sprite and animation standard](docs/SPRITE_ANIMATION_STANDARD.md). Prop work
 also follows the [interaction standard](docs/OBJECT_INTERACTION_STANDARD.md)
-and [personal-prop policy](docs/PERSONAL_PROPS.md). Terrain and room work use
+and [personal-prop policy](docs/PERSONAL_PROPS.md). Reference-based 3D scenery
+and Blender cinematic production follow the
+[reference-to-3D standard](docs/REFERENCE_TO_3D_STANDARD.md), which owns likeness
+approval and presentation evidence. Terrain and room work use
 [the terrain guide](docs/GRASS_TERRAIN.md) and the applicable
 existing asset guides.
 
