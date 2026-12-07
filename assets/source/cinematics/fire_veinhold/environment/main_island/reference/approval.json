@@ -31,13 +31,13 @@
     },
     {
       "path": "main_island_master_site_plan_R3.svg",
-      "bytes": 714953,
-      "sha256": "7cb3db60894e178eb3c2e0830f3a5ddb273be8d47fbf19aa63e85dcfea14a710"
+      "bytes": 709484,
+      "sha256": "e320ade54c88174037758e85c45f08bfe3f482e8f4277afca663b5d21d60afc8"
     },
     {
       "path": "main_island_elevations_sections_R2.svg",
-      "bytes": 1066895,
-      "sha256": "34455230f1ba2adb6f7e1637dbabdf5b128a0d0d4086fb83c8764fea97da2dfa"
+      "bytes": 1020235,
+      "sha256": "8b94a3d9eec581edfad5eb7f34b23e36865ad865b848082fa6aefb08ecd380e4"
     },
     {
       "path": "build_sheets.py",
@@ -59,5 +59,19 @@
     "numpy": "2.3.5",
     "scipy": "1.17.0",
     "matplotlib": "3.10.8"
-  }
+  },
+  "lossless_storage_normalization": [
+    {
+      "path": "main_island_master_site_plan_R3.svg",
+      "source_sha256": "7cb3db60894e178eb3c2e0830f3a5ddb273be8d47fbf19aa63e85dcfea14a710",
+      "stored_sha256": "e320ade54c88174037758e85c45f08bfe3f482e8f4277afca663b5d21d60afc8",
+      "operation": "Removed trailing line whitespace only; parsed SVG tags, attribute tokens, text and child order unchanged."
+    },
+    {
+      "path": "main_island_elevations_sections_R2.svg",
+      "source_sha256": "34455230f1ba2adb6f7e1637dbabdf5b128a0d0d4086fb83c8764fea97da2dfa",
+      "stored_sha256": "8b94a3d9eec581edfad5eb7f34b23e36865ad865b848082fa6aefb08ecd380e4",
+      "operation": "Removed trailing line whitespace only; parsed SVG tags, attribute tokens, text and child order unchanged."
+    }
+  ]
 }
