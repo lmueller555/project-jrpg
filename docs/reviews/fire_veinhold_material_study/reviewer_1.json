@@ -1,0 +1,137 @@
+{
+  "reviewer_id": "/root/material_review_1",
+  "independent_of_creator": true,
+  "candidate_id": "material-study-r3",
+  "asset_id": "fire_veinhold_material_study_r1",
+  "scope": "100 x 60 m diagnostic coastal material bay, six materials, fixed lighting, cast calibration and bounded Gallery study; no complete-island or final-sequence judgment.",
+  "frozen_manifest_sha256": "5c6321f60f103bda4bfbbb62ab60ba12c9162cedae7b32d094dddc354751e9e1",
+  "manifest_validation": {
+    "indexed_files": 817,
+    "hash_mismatches": []
+  },
+  "reference_revision": "a36d8a3c485d059ef8f8421c909b8dd46d8c86a9",
+  "reference_hashes": {
+    "materials_lighting/painted_materials_lighting_pixel_study_R1.png": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3",
+    "shoreline_foreland/painted_shoreline_foreland_R1.png": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+  },
+  "candidate_blend_sha256": "72ac170fd154479d5a93fe39bb8a577f5bf02d2bb79d914aed7736327965cf4e",
+  "scores": {
+    "silhouette": 29,
+    "forms": 23,
+    "materials": 16,
+    "lighting": 13,
+    "detail": 8
+  },
+  "total": 89,
+  "score_status": "Visual assessment of inspected final candidate; evidence omissions below independently prevent acceptance. Scores are not a pass inferred from tests.",
+  "deductions": [
+    {
+      "criterion": "silhouette",
+      "points": 1,
+      "reference": "Materials sheet dry/wet basalt rows; shoreline panel A",
+      "evidence": "game/coast_neutral.png and neutral camera sweep",
+      "discrepancy": "The coast remains an unusually straight rim over a dense bank of similarly upright, narrow prisms. The approved geology has more irregular inclined contour breaks and broad stepped masses. The metric diagnostic footprint itself is respected; this deduction concerns the geological outline inside that scope."
+    },
+    {
+      "criterion": "forms",
+      "points": 1,
+      "reference": "BASALT real fractured prism/shelf/rockfall feature; shoreline panel A",
+      "evidence": "game/coast_neutral.png; neutral/0120.png",
+      "discrepancy": "Most cliff depth reads as vertically stacked individual posts with small projecting caps, rather than substantial joined fractured shelves and sloping rock masses. Actual volume is present, but the large-scale geological layering remains simplified."
+    },
+    {
+      "criterion": "forms",
+      "points": 1,
+      "reference": "BASALT controlled recesses and coherent geometry across inspection views",
+      "evidence": "game/cast_middle_neutral.png, game/ground_neutral.png, game/cast_far_neutral.png",
+      "discrepancy": "Several prominent flat pure-black polygonal patches on upper cliff caps read as cutouts rather than modeled recesses or naturally shaded fractures. Read-only scene rays at cast-middle logical pixels (100,230), (101,235), (290,280), (420,300) hit upward-facing cap geometry, so this is not a claim that those caps are absent. Their rendered depth/readability is visibly defective."
+    },
+    {
+      "criterion": "materials",
+      "points": 2,
+      "reference": "Materials sheet dry/wet basalt rows and CLUSTERED SHADING / CRISP EDGES detail",
+      "evidence": "game/dry_basalt_neutral.png, game/wet_basalt_neutral.png, game/coast_neutral.png",
+      "discrepancy": "Rock albedo is a dense cloudy mottling across faces, with weak deliberately grouped light planes and dark fracture accents. The reference groups broad charcoal planes, small controlled edge highlights and readable cracks. Closest sampling and a fixed 128-color palette do not themselves establish that treatment."
+    },
+    {
+      "criterion": "materials",
+      "points": 1,
+      "reference": "Materials sheet rust-red ash and crater-ash rows",
+      "evidence": "red_ash_neutral.png, crater_ash_neutral.png, game/ground_neutral.png",
+      "discrepancy": "The ash surfaces still resolve as evenly repeating diagonal patchwork and repeated painted stone-like flecks. This is more uniform and visually busy than the reference granular ground with selectively placed small stones and darker gullies; the same pattern occupies broad ground areas without enough controlled material variation."
+    },
+    {
+      "criterion": "materials",
+      "points": 1,
+      "reference": "Materials sheet hardy scrub row; CAST apparent detail-size requirement",
+      "evidence": "game/hardy_scrub_neutral.png and game/hardy_scrub_moonlit.png",
+      "discrepancy": "Foliage reads as layered flat confetti-like surfaces with mottled pale leaves and prominent thin upright blades. The target is compact olive/yellow-green clustered foliage and sparse dry tufts with controlled pixel marks. The candidate is identifiable as low vegetation, but its clustered finish is not yet closely matched."
+    },
+    {
+      "criterion": "lighting",
+      "points": 1,
+      "reference": "Materials sheet moonlit basalt rows; LIGHT readable blue night shadows",
+      "evidence": "game/coast_moonlit.png; moonlit/0120.png; game/hardy_scrub_moonlit.png",
+      "discrepancy": "The lower cliff, wet shore and underside foliage collapse into broad very dark regions, losing separation and selective blue edge illumination visible in the approved moonlit examples. The numeric world-light orientation is correct."
+    },
+    {
+      "criterion": "lighting",
+      "points": 1,
+      "reference": "Materials sheet moonlit seawater and WNW-to-ESE view",
+      "evidence": "game/water_loop_motion.png; water_loop/0000.png, 0001.png, 0239.png; decoded Gallery water-loop samples",
+      "discrepancy": "The distant reflection becomes a dense field of tiny bright specks, and the near water has elongated smooth streaks. The target uses organized discrete broken wave-highlight clusters. Reflection direction and reverse-view suppression now work, but highlight scale/grouping remains less controlled than the approved finish."
+    },
+    {
+      "criterion": "detail",
+      "points": 1,
+      "reference": "BASALT characteristic fractures; materials sheet basalt close-up",
+      "evidence": "game/dry_basalt_neutral.png; game/coast_neutral.png",
+      "discrepancy": "Fine geological detail comes predominantly from uniform mottled texture. The reference characteristic horizontal joints, angular chipped boundaries and selected deep fracture lines are underdeveloped on the broad exposed faces."
+    },
+    {
+      "criterion": "detail",
+      "points": 1,
+      "reference": "WATER interrupted shoreline foam; shoreline panel A thin surf and salt-wet basalt",
+      "evidence": "game/coast_neutral.png; game/coast_moonlit.png",
+      "discrepancy": "Foam is mostly a sparse thin row of short marks along the foot of the wall. It does not convincingly articulate the irregular shore/rockfall contacts and small broken wraps shown around reference rocks."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "MISSING_REDUCED_MOTION_CAPTURES",
+      "requirement": "reference_contract required_views: normal and Reduced Motion Gallery captures; standard sections 3-4",
+      "finding": "The frozen package saves only normal game PNGs and normal gallery_motion.mp4. game_validation.json records Reduced Motion hash counts, but capture_fire_veinhold_material_study.py does not save any Reduced Motion images or playback. A test statistic is not the requested visual capture."
+    },
+    {
+      "id": "MISSING_SILHOUETTE_OVERLAYS",
+      "requirement": "standard section 4 required evidence; no contract non-applicability declared",
+      "finding": "No silhouette overlays are supplied in the 817-file frozen package. The generic diagnostic scope permits adaptation of framing but does not declare this required evidence inapplicable."
+    },
+    {
+      "id": "MISSING_PINNED_ICE_REAPER_FRAME",
+      "requirement": "standard section 2.1: pin actual Ice Reaper frame and current cast used for comparison",
+      "finding": "The contract pins current cast PNGs but identifies no actual Ice Reaper frame, revision/hash or comparison image in the frozen package."
+    }
+  ],
+  "decision": "INCOMPLETE",
+  "visual_gate_result": "FAIL: total 89 < 96; forms, materials, lighting and detail are below their floors, independently of evidence blockers.",
+  "inspected_evidence": [
+    "AGENTS.md; docs/REFERENCE_TO_3D_STANDARD.md; source reference_contract.json",
+    "Actual approved materials/lighting PNG and shoreline/foreland PNG; pinned night lighting guide JSONs",
+    "All final cases through gallery_contact_sheet.png, supplemented by native 960x640 game captures for coast, cast-middle, cast-near night, wet/dry basalt, scrub, crater ash, and seawater",
+    "Lossless logical material stills, offshore opposite-direction moon studies, representative neutral/night camera frames, and adjacent water endpoint/start frames",
+    "gallery_motion.mp4 decoded at 4 samples/second over all 16 seconds, including both repetitions of the water loop; neighboring lossless frames 0120/0121 for neutral/night and 0239/0000/0001 for water",
+    "Frozen saved material_study.blend opened read-only in Blender 4.3.2; ran inspect_scene.py, inspected geometry/material authoring code, and performed read-only cap ray checks; no source/candidate saved",
+    "scene_inspection.json; asset_validation.json; render_validation.json; game_validation.json; local_checks.json; capture/export source and final manifest"
+  ],
+  "inspection_limitations": [
+    "Tools expose still-image inspection, not a continuous video playback surface. Decoded temporal sampling and adjacent-frame inspection were performed; I cannot claim a full real-time perceptual motion/flicker pass.",
+    "No peer report or peer score was consulted. Previous prototype images were excluded from final scoring.",
+    "Final movie-player fidelity is explicitly outside contract scope; the supplied MP4 was treated as review evidence, not a delivered movie player."
+  ],
+  "technical_findings": {
+    "measured_scene_inspection": "PASS: Blender 4.3.2; 100 x 60 m terrace at Z35, sea Z0; moon azimuth119.99999/elevation14.99999/diameter0.8; packed image dependencies; Closest image sampling; non-emissive environment; 16 maximum Cycles samples",
+    "provided_local_checks": "80 focused tests/125 subtests and final 8-test smoke reported passing; no Actions invoked. Technical results do not waive likeness or evidence requirements.",
+    "positive_visual_findings": "Real cliff/shelf/talus volume, darker wet band, olive low vegetation, world-fixed view-dependent moon reflection, correct absence of broad reverse reflection, original cast cards and real foreground occlusion are present."
+  }
+}

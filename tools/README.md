@@ -8,6 +8,17 @@ for reproducing approved assets, not as the construction method for new walks.
 Do not rebuild approved references or migrate unrelated art as part of adopting
 the standard.
 
+Build the isolated Blender coastal material study locally with
+`python tools/build_fire_veinhold_material_study.py --mode proof`, then
+`--mode render`. Raw output defaults to a temporary directory. Export a complete
+bank with `python tools/export_fire_veinhold_material_study.py --raw-dir PATH`;
+validate it with `python tools/check_fire_veinhold_material_study.py` and capture
+its real Gallery playback with `python tools/capture_fire_veinhold_material_study.py`.
+The [source recipe](../assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md)
+and [local review record](../docs/reviews/fire_veinhold_material_study/README.md)
+record dependencies, pixel delivery, evidence and independent acceptance. This
+workflow uses local commands, not GitHub Actions.
+
 Capture the Fire Veinhold prologue through its actual save-disabled Gallery
 runtime with `python tools/capture_fire_veinhold_opening.py`. It defaults to the
 complete 55-second film at 60 FPS and writes to

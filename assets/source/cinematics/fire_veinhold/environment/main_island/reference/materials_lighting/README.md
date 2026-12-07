@@ -48,3 +48,6 @@ certified pixel grid, color-calibrated shader result or production render.
 No `.blend`, material nodes, animated effects, movie player or Gallery integration
 is delivered by this reference package. The three independent likeness reviews
 and applicable technical checks apply to the later completed 3D candidate.
+
+The production [Blender material study](../../material_study/README.md) applies
+these targets in a separate source package with its own local acceptance record.

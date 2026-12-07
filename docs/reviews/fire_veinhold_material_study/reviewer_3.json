@@ -1,0 +1,186 @@
+{
+  "reviewer_id": "/root/material_review_3",
+  "independent_of_creator": true,
+  "candidate_id": "material-study-r3",
+  "asset_id": "fire_veinhold_material_study_r1",
+  "scope": "Representative metric coastal material bay, six materials, fixed neutral/night lighting, current cast calibration and Gallery fixture; complete-island likeness and final cinematic are excluded.",
+  "frozen_manifest_sha256": "5c6321f60f103bda4bfbbb62ab60ba12c9162cedae7b32d094dddc354751e9e1",
+  "frozen_manifest_verification": {
+    "listed_files": 817,
+    "hash_mismatches": 0
+  },
+  "reference_revision": "a36d8a3c485d059ef8f8421c909b8dd46d8c86a9",
+  "reference_hashes": {
+    "materials_lighting": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3",
+    "shoreline_foreland": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+  },
+  "candidate_blend_sha256": "72ac170fd154479d5a93fe39bb8a577f5bf02d2bb79d914aed7736327965cf4e",
+  "scores": {
+    "silhouette": 29,
+    "forms": 22,
+    "materials": 16,
+    "lighting": 12,
+    "detail": 8
+  },
+  "total": 87,
+  "decision": "INCOMPLETE",
+  "likeness_assessment": "The inspectable final picture also fails the score and forms/materials/lighting/detail category floors independently of the missing evidence. Prototype findings were not used as substitute evidence.",
+  "deductions": [
+    {
+      "criterion": "silhouette",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png, dry/wet basalt rows",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/dry_basalt_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/wet_basalt_neutral.png"
+      ],
+      "discrepancy": "Sample silhouettes remain four long mostly uninterrupted upright prisms. Approved rock groups have more fractured stepped shoulders and broken inclined masses. The dimensional diagnostic bay is accepted as the scope; no deduction is made for the absent whole island.",
+      "required_correction": "Retain metric controls while making the visible representative rock profiles reproduce the approved fractured and stepped character."
+    },
+    {
+      "criterion": "forms",
+      "points": 2,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png panel A and approved material-sheet basalt rows",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/coast_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/gallery_motion.mp4 0-8s"
+      ],
+      "discrepancy": "The bay reads as a regularly repeated vertical prism wall with narrow ledges and relatively little broad recession. The approved geology has larger broken benches, setbacks and slanted fracture groups; genuine volume is present but the characteristic distribution of that volume is weaker.",
+      "required_correction": "Resolve the visible geological groupings and shelf depth against the approved basalt/shoreline detail while retaining the diagnostic dimensions."
+    },
+    {
+      "criterion": "forms",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png clustered-shading close-up and dry basalt row",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/cast_middle_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/cast_middle_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/ground_neutral.png"
+      ],
+      "discrepancy": "Several foreground cliff tops contain conspicuous featureless jet-black polygon shapes, including the large hexagonal-looking patch left of center and triangular patches to its right. They read as abrupt holes or seams rather than the reference's articulated rock fissures and readable top planes. A sampled saved-mesh top cap exists; I am not claiming all these patches are missing faces.",
+      "required_correction": "Make the visible cap/recess geometry and shading coherent and readable from these required high views."
+    },
+    {
+      "criterion": "materials",
+      "points": 2,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png dry basalt, ash and clustered-shading panels; standard sections 2.1-2.2",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/dry_basalt_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/red_ash_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/crater_ash_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/cast_near_neutral.png"
+      ],
+      "discrepancy": "Dense all-over mottled detail dominates rock and ground, with fine noise crossing most faces. The target organizes visible clusters into controlled facet/highlight/shadow ramps. At cast framing the background reads as a fine rendered texture field while actor features retain larger deliberate marks; choosing a 480x320 grid and fixed palette alone does not establish the approved shared finish.",
+      "required_correction": "Calibrate authored mark grouping and apparent density against the approved basalt/ground panels and actual cast, then verify its rendered result."
+    },
+    {
+      "criterion": "materials",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png seawater row and night panels",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/seawater_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/seawater_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/water_loop_motion.png"
+      ],
+      "discrepancy": "The white highlights are now broken and directional, but the underlying water remains smoothly shaded with long soft diagonal ridges and a dense fine-frequency field, rather than the target's discrete stepped wavelet clusters.",
+      "required_correction": "Match the visible non-highlight water marks and controlled clusters as well as the directional reflection."
+    },
+    {
+      "criterion": "materials",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png hardy-scrub row",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/hardy_scrub_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/hardy_scrub_moonlit.png"
+      ],
+      "discrepancy": "Low individual leaf surfaces exist and olive color is recognizable, but their many flat facets and fine stippling read as overlapping plate-like leaves with strong dark undersides. The target uses compact, rounder olive/yellow-green clusters and controlled bright leaf tips.",
+      "required_correction": "Bring the rendered leaf grouping, yellow-green accents and shadow grouping closer to the approved scrub identity."
+    },
+    {
+      "criterion": "lighting",
+      "points": 2,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png moonlit basalt/wet/crater rows; standard 2.4",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/coast_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/crater_ash_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/gallery_motion.mp4 4-8s"
+      ],
+      "discrepancy": "Moonlit coast faces and much of the lowest wet/rockfall region compress into dark blue-black values with sparse readable top-edge separation. The approved night rows retain distinct grouped blue facets and clear selective upper edges. Moon guide direction is correct, but current presentation weakens geological and wet-band readability.",
+      "required_correction": "Recover the approved controlled night value groups and selected edge highlights without flattening the shadow hierarchy."
+    },
+    {
+      "criterion": "lighting",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png wet-basalt row",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/wet_basalt_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/wet_basalt_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/coast_moonlit.png"
+      ],
+      "discrepancy": "The explicit dark band now distinguishes wet rock, but it reads primarily as a broad uniform horizontal tint. Restrained local glints and shore-contact response are weak compared with the approved wet sample, particularly at night.",
+      "required_correction": "Demonstrate the approved selective local response of wet rock in the actual neutral/night renders."
+    },
+    {
+      "criterion": "detail",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png rust-red ash and crater-ash/talus rows",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/red_ash_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/crater_ash_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/ground_neutral.png"
+      ],
+      "discrepancy": "Ash has granular color and real angular fragments, but the red-ash close-up is almost entirely a uniformly busy flat texture. The target includes readable varied small stone groups and localized darker gullies; these characteristic geological details are weak at the comparable diagnostic framing.",
+      "required_correction": "Restore the approved organization and variety of stone and gully details at the intended display scale."
+    },
+    {
+      "criterion": "detail",
+      "points": 1,
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png wet-basalt/seawater rows and assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png panel A",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/coast_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/coast_moonlit.png"
+      ],
+      "discrepancy": "Contact foam is largely a very thin thread along the feet of the cliff, with occasional tiny white flecks. The approved surf has irregular broken small clusters wrapping stones and selected contact edges.",
+      "required_correction": "Match the characteristic interrupted shore foam detail and its readable contact with rockfall."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "EVIDENCE_REDUCED_MOTION",
+      "reason": "The contract explicitly requires normal and Reduced Motion Gallery captures. The frozen game/ images and gallery_motion.mp4 contain normal captures only. capture_fire_veinhold_material_study.py computes Reduced Motion uniqueness assertions but never writes a Reduced Motion image or movie. game_validation.json is behavioral evidence, not the missing visual capture."
+    },
+    {
+      "id": "EVIDENCE_SILHOUETTE_OVERLAYS",
+      "reason": "Central-standard section 4 requires silhouette overlays. None are present among the 817 frozen paths, and the pre-model contract does not declare overlays non-applicable. Existing photographs/renders/contact sheet do not provide that comparison."
+    },
+    {
+      "id": "EVIDENCE_ICE_REAPER_PIN",
+      "reason": "Central-standard section 2.1 explicitly requires pinning the actual Ice Reaper frame used for style comparison. No such frame is identified in reference_contract.json or included in the frozen file set; the painted material sheet's Ice Reaper subtitle is not a pinned actual cinematic frame."
+    },
+    {
+      "id": "STYLE_FINISH",
+      "reason": "The combined all-over fine mottling, smooth underlying water and weak grouped rock highlights materially depart from the approved clustered pixel finish. This is visible in native game captures, not inferred from polygon counts or the atlas."
+    }
+  ],
+  "inspected_evidence": [
+    "Read AGENTS.md, the full central reference-to-3D standard, pinned reference contract, source README/config, builder and capture code.",
+    "Reopened actual approved materials_lighting PNG and shoreline_foreland PNG; inspected all 24 final logical stills at native logical size and the complete actual Gallery overview. Examined native 960x640 captures closely for basalt, wet basalt, scrub, seawater, coast, cast middle and crater night.",
+    "Decoded gallery_motion.mp4 to 64 quarter-second samples spanning both matched camera paths and both water loops; inspected all these samples in time order. Inspected consecutive logical water frames 0000-0005 and computed adjacent-frame differences for every retained source sequence. Confirmed the manifest repeats the 240-frame water period and explicit first-frame endpoint.",
+    "Loaded the frozen .blend directly in Blender 4.3.2 without rendering, building or saving. Inspected a representative cliff mesh including actual top cap and normals, actual cast objects, image interpolation and current render settings. Read saved-scene inspection for dimensions, world moon, packed images and environmental emission checks.",
+    "Read frozen scene_inspection, asset_validation, render_validation, game_validation and local_checks. Independently recomputed all 817 frozen file hashes and verified the specified freeze hash."
+  ],
+  "limitations": [
+    "No native continuous video-playback tool is available in this reviewer context. Temporal inspection used decoded ordered samples, selected consecutive frames and numerical adjacency/seam checks, not uninterrupted real-time viewing. This does not independently certify the full continuous-motion criterion.",
+    "Reduced Motion visual output, reference silhouette overlays and actual Ice Reaper frame were unavailable in the frozen evidence.",
+    "No claim of missing cliff volume or invented whole-island requirement: real mesh volumes and leaves are present; complete island, structures, smoke, final actions and movie-player delivery are outside declared scope.",
+    "I did not read peer reports, create or change candidate content, invoke the builder/render process, run GitHub Actions, publish or merge."
+  ],
+  "technical_findings": {
+    "recorded_local_checks": "80 tests/125 subtests plus final 8-test smoke reported passing; not rerun by this reviewer.",
+    "reported_budget_bytes": 53479619,
+    "budget_bytes": 67108864,
+    "reported_cache_frames": 16,
+    "direct_scene_render_settings": "Cycles 16 samples, 480x320, 60 FPS, Closest image interpolation; saved scene setup is consistent with final recorded values.",
+    "separation": "These checks do not waive visual deductions or missing evidence."
+  }
+}

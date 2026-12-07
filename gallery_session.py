@@ -104,6 +104,8 @@ class GallerySession:
                 cinematic = self._cinematic_active()
                 if event.key == pygame.K_p and cinematic:
                     forwarded.append(pygame.event.Event(pygame.KEYDOWN, key=pygame.K_ESCAPE, repeat=False))
+                elif cinematic and event.key in getattr(self.game.cinematic, 'gallery_navigation_keys', ()):
+                    forwarded.append(event)
                 elif event.key in (pygame.K_SPACE, pygame.K_e, pygame.K_RETURN, pygame.K_KP_ENTER):
                     if cinematic or self.game.social.active:
                         # All preview confirms are dialogue-only. A second E in

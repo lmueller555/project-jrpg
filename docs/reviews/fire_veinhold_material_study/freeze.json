@@ -1,0 +1,4094 @@
+{
+  "candidate_id": "material-study-r3",
+  "creator_id": "/root",
+  "base_commit": "a36d8a3c485d059ef8f8421c909b8dd46d8c86a9",
+  "scope": "First diagnostic coastal Blender material/light bay and actual Gallery fixture; not full-island acceptance or replacement opening.",
+  "review_protocol": "Three independent non-creator reviewers; each >=96, all category floors, zero blockers. See pinned central standard. Reports are withheld from peers until all are complete. No GitHub Actions.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "1b0528b11d58e631a33961d7a70cb4b887855e32c4e0fcd570f3683a5c3d1e95",
+      "bytes": 2457
+    },
+    {
+      "path": "README.md",
+      "sha256": "7f5af93f5417cf6d04ed04b255bb5630695c5443f76271eba74c150184b13d05",
+      "bytes": 7081
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/.gitignore",
+      "sha256": "3bb521c0465e956b098b4c68a48be6dee74a7c0a697b8bdf534a658168e0db6e",
+      "bytes": 22
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md",
+      "sha256": "df2dc525012b4e5f8b5e702e6cf853667dc3612ae646fe158fcb837d8473f85e",
+      "bytes": 4731
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/build_scene.py",
+      "sha256": "2daa3a6acfefcc6d9f2a9eaa0c9bdeb486c2bf1119863b92ab3ad635430aac27",
+      "bytes": 25148
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/inspect_scene.py",
+      "sha256": "955849d3fd312c787dcd284e81cee65c21264b527edae492ac1773763ccd08b8",
+      "bytes": 3634
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/material_study.blend",
+      "sha256": "72ac170fd154479d5a93fe39bb8a577f5bf02d2bb79d914aed7736327965cf4e",
+      "bytes": 5063940
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/palette.json",
+      "sha256": "d4a3a5516fa3f2e34a0e6e508298cfb335c4f9f7fff8404ec1a6386928476f8e",
+      "bytes": 1562
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/reference_contract.json",
+      "sha256": "8ced4dbbe0066a02318c5807dd7c596d39ed09b85d6931123864fa9f5cd3066f",
+      "bytes": 4909
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/scene_config.json",
+      "sha256": "5a61cf0f4b17bd63354594b09560bbd4d2765e86d080c7c3d6584ca62b5d2460",
+      "bytes": 3695
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/textures/pixel_atlas.png",
+      "sha256": "8a138de75d2328e0be9338c7e2c4758dfafaf140e10a6f97a5906e36c6ab83bb",
+      "bytes": 2489064
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/README.md",
+      "sha256": "a1d62f2d57f7f4fd4519dee2cd6859e342fe7e8e0de3bf9db9628c6d2a3e5381",
+      "bytes": 6750
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/approval.json",
+      "sha256": "55fe5259d45edb2b2c7b0a8d840e71752e8142c4421325ffa5c21c74f5c798d8",
+      "bytes": 4137
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d",
+      "bytes": 167357
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/README.md",
+      "sha256": "4d14219651f0bd99e6dc81ce5c20f0450149a11391f2acac045cd3a8852e7555",
+      "bytes": 3193
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3",
+      "bytes": 2836841
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/lighting_guide.json",
+      "sha256": "309241988faadc6ee4d3efac664177bd3b543e3ef4ef7dca94ca0ced6c2252f1",
+      "bytes": 914
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_lighting_guide.json",
+      "sha256": "980842e7a23ce579d2b1f2f6b0d1541af00c8bb096ed2254bfe54f2dc3f3e025",
+      "bytes": 994
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "bytes": 3462825
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/cast_far_moonlit.png",
+      "sha256": "7d925dae0206dfa1600cbfc00aa203b0edce2acd08bf0750db7a854eed1210cd",
+      "bytes": 64213
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/cast_far_neutral.png",
+      "sha256": "4d2e44e55d5bc0e47ac55749ea6e8754332648df2329883b0b833cb619f31d14",
+      "bytes": 72298
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/cast_middle_moonlit.png",
+      "sha256": "a21f17c56f33e94d78b02dcc6718d12e4b6a7b2af60f6a8320df26a6820586c5",
+      "bytes": 65148
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/cast_middle_neutral.png",
+      "sha256": "cb638003499e2304981a4296e1673f76763c3874072a543f8366b4bb57c23609",
+      "bytes": 72567
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/cast_near_moonlit.png",
+      "sha256": "51d3e09efa489a2e75d32938df0a34976ccb179da02e8d713c1ba3fe58876094",
+      "bytes": 65663
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/cast_near_neutral.png",
+      "sha256": "c46acf20576b5ca5afedf20a065a0fa8ffffcdb715b64185b51b639d244dbbe3",
+      "bytes": 72557
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/coast_moonlit.png",
+      "sha256": "2b493cc2b17799a8cc5c6fead0288f5f398c51e2972ec1dc4e401a0f202230fa",
+      "bytes": 59809
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/coast_neutral.png",
+      "sha256": "43de8f3ee8c61ce3750b5c64d39a2172ccfbc53b23d95bedafd7f19409a614c2",
+      "bytes": 75419
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/crater_ash_moonlit.png",
+      "sha256": "cd893bcff2c3b0c5663953b2b7b482a36520946e8baac20e665310a1bbf0d8de",
+      "bytes": 57688
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/crater_ash_neutral.png",
+      "sha256": "fc28f81c282e93301913c8637be29958f815cfeea978672a9126bebe7bc539b6",
+      "bytes": 56950
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/dry_basalt_moonlit.png",
+      "sha256": "67031f5ec152adc82f12db5a0be205761f04e8ea7f5c3b13ee0776bb8f2b7f64",
+      "bytes": 61840
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/dry_basalt_neutral.png",
+      "sha256": "28d548742990f695bdda360546701666d7405273f1054cefce7e5f8093b8783b",
+      "bytes": 68992
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/ground_moonlit.png",
+      "sha256": "8a9d848bcd7e85ac5465224be08ea073836de5b0cc1e129bef794791889c9f05",
+      "bytes": 73051
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/ground_neutral.png",
+      "sha256": "1d1a45b43ecf990fc340065c1704ad2b824d46df87de833c57de5e703f34c8e3",
+      "bytes": 81706
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/hardy_scrub_moonlit.png",
+      "sha256": "8a86cacdb72a6d05284758bf271912440796383b71a75d557543a830077a5cd3",
+      "bytes": 69316
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/hardy_scrub_neutral.png",
+      "sha256": "d6815ff0b23272fa8cd49e9ccacccc59dedb517dc30bfbd951002b3c47f71eb7",
+      "bytes": 75028
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/manifest.json",
+      "sha256": "06c41fd5a416efaa8ac58254aca8d45ca7d26cbc8a370eb570be3928404ed597",
+      "bytes": 139998
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/merovar_moonlit.png",
+      "sha256": "236033e5894baf9ab2ac57550b13b29c0c080d31aa3a44ee092a80dd6a6c96f6",
+      "bytes": 25292
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0000.png",
+      "sha256": "b8c0783c901d11fba2ff764a54672a0f0d6b1d401dfc34e8163f5c7cfa2cf1ad",
+      "bytes": 60263
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0001.png",
+      "sha256": "bb6cfeffe96cdcf9c3e4f3ec52865176383981eaf804557b691d6af6fd289fa3",
+      "bytes": 60216
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0002.png",
+      "sha256": "b200f15a39ea67f532cc8736cab901d6399ec7f4d61a092bcb8fa5458582ff57",
+      "bytes": 60381
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0003.png",
+      "sha256": "7db2b273e8da5aeb11f9d7e795c03957e0415a809b05bbf1debbe24194973366",
+      "bytes": 60321
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0004.png",
+      "sha256": "256b86e1397c4868fc33b206713438f05fd05e43d592ffd280c5e419af604342",
+      "bytes": 60399
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0005.png",
+      "sha256": "d247a2c99cff81ec1d8a326cec2d1bb570c6443b9c030bda62f982efff4054c5",
+      "bytes": 60465
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0006.png",
+      "sha256": "ffb23604205c9be8e3fa762fc469705f623c4081ef8d48474e34b4df8a32eeb4",
+      "bytes": 60498
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0007.png",
+      "sha256": "87b585a2135c8e89202fd610774e5d86b918887389c9a7aec9158b571c9c093d",
+      "bytes": 60675
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0008.png",
+      "sha256": "c74f39fa2857bdd9333bb74fd8ad1abd70cd7b74bd2becf5e9b1e56e2d6565b7",
+      "bytes": 60688
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0009.png",
+      "sha256": "37a9a4f576781bf9e15ed0724f21f57ce1e6903429b5aa737ba2b477fcf3820a",
+      "bytes": 60671
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0010.png",
+      "sha256": "fe107229de8be75c0b174ca01b4d06e82fd849532dd2a8dd6eff173248545ef1",
+      "bytes": 60766
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0011.png",
+      "sha256": "0d139f82c435b3b041c5d165280f928abf5f1de5f0c384da14a181cd6b546299",
+      "bytes": 60798
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0012.png",
+      "sha256": "1769d112d61494414ee0eb3222f4151d2b6e3c34b0d1d46b60f77b8a345010e7",
+      "bytes": 60941
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0013.png",
+      "sha256": "49201ca6cb994f737288dcea92cf4d163b1087a60ea32c671559eb7d644ebdb2",
+      "bytes": 60987
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0014.png",
+      "sha256": "e439748af91670368e068c4a2d9cbd149d9bfdb6089b1a7ff9895a3f7addb674",
+      "bytes": 61051
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0015.png",
+      "sha256": "13fa3ac4cc6227b27a0572bdd7097e481518c88ffe46726d3b3bee70f78773c0",
+      "bytes": 61052
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0016.png",
+      "sha256": "d08bd3708818618a233c668651edbbe848b5e5cafa5d2ccf0fc859d0a8236bec",
+      "bytes": 61166
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0017.png",
+      "sha256": "c11e499be1d870fa22e704eba9f5bacfb84751d4b620d5db65bf3e808e211ba9",
+      "bytes": 61154
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0018.png",
+      "sha256": "862be66eb3f830f8afb0bc7dc3cd8f007251611203a7f2e9b874a14640b94def",
+      "bytes": 61191
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0019.png",
+      "sha256": "6ebaa9e0891eff95619cb25219de99b9f74ec46cf57d3e01a5928c53d84bbb0c",
+      "bytes": 61188
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0020.png",
+      "sha256": "81763e57b1438e4f9173a2ae5917b9c68ea1a5aab73392e27020f2360d70925c",
+      "bytes": 61185
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0021.png",
+      "sha256": "a5b3024798f56f86a0b247d5b285beeeef364164f9e31c4b528ab10a3c6147e1",
+      "bytes": 61414
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0022.png",
+      "sha256": "47738390311ce6488a39f6f7fbd1080c61583e1b529ddf81c5994522f1d61143",
+      "bytes": 61483
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0023.png",
+      "sha256": "f9e7e8941dfda49b952d555e80ae733ed75a067526e017adbcbcb95ac3ed6b53",
+      "bytes": 61478
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0024.png",
+      "sha256": "5af7bc33ddc1d3bfc8750d174b9ee6f1c70243f7f89a1eb0596ec0bec8598092",
+      "bytes": 61541
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0025.png",
+      "sha256": "ffa8f3e0a59cae5261b3ff89254aea9ec39d4e8aa20c5e2788254e00c1b56e2d",
+      "bytes": 61545
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0026.png",
+      "sha256": "17634b7839293156f68b60c05cf2f16fe9060a37ac70ec47df0c4c67dcb81ff8",
+      "bytes": 61531
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0027.png",
+      "sha256": "8400e3b6f920fee84a91f4a128c989109c382d57696311b5abc2f3d40f1bda08",
+      "bytes": 61688
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0028.png",
+      "sha256": "2a3119805467e62b29d5b4107813a1cb530b75913b84c305b426efa35bc57bc8",
+      "bytes": 61709
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0029.png",
+      "sha256": "a0c2cf11caff22fa265fb40342e857866bf31ae6f9fed48d4e7997a330d1fef8",
+      "bytes": 61757
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0030.png",
+      "sha256": "ab5a5172e327b90bf1047b17943b0ed2ce4873a912d574675c9eea24984e09fb",
+      "bytes": 61745
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0031.png",
+      "sha256": "ea00d708248c1f1a43b2408824845f95f231c5b8b0d99c3ad865a91c73057d31",
+      "bytes": 61692
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0032.png",
+      "sha256": "0280c1c91e4589cfe440174c97eac4eaa6f6cc5c62f9073d4a0dfc845ffb6862",
+      "bytes": 61598
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0033.png",
+      "sha256": "9edf8203c5a611c57e606e27500f9fbb249d210720735223715094492e1ad1b5",
+      "bytes": 61829
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0034.png",
+      "sha256": "52457a78514d56dd12a22ff6965551b012bd93bde06f080b7ce321c33a0a5415",
+      "bytes": 61710
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0035.png",
+      "sha256": "1c5efd2ec1e63bb1c12443d6239cd5b37ecbe2895b17c0c968088297af87c34d",
+      "bytes": 61767
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0036.png",
+      "sha256": "536fd5e9f82da4183fb5b92bb3f2db7290581158d13522c20d1356fc344d7304",
+      "bytes": 61669
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0037.png",
+      "sha256": "9678cfe2099eff182393bfd5d5ebc964ee8071616d569e40a111006a5a863970",
+      "bytes": 61714
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0038.png",
+      "sha256": "83e2de240ff272497f176975729e9d2821059b2452b4267555670e31408653df",
+      "bytes": 61856
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0039.png",
+      "sha256": "391e7b498005f665a1c13df5490fa1b8e8784dc925d1e2027b13be6554fccca7",
+      "bytes": 61751
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0040.png",
+      "sha256": "29596a1819413472693be09808f88944e309d525a8e6280358a8050653a299c9",
+      "bytes": 61983
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0041.png",
+      "sha256": "a1ac640e03d6ce53e9fc48fa035ef234f572b1d6af02a0520d53ddca6dc15339",
+      "bytes": 61960
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0042.png",
+      "sha256": "4c60c48eb5722c0a2c541fe5637a9d89ade83d4eccdca3a4ebeccc13efef1261",
+      "bytes": 61965
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0043.png",
+      "sha256": "33546ab31c13dbdd0b6ea86660750419c0bdcc8d28e23b778cc3e3b928c0bd14",
+      "bytes": 61970
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0044.png",
+      "sha256": "bee29a624555713aee381d1628f6f3ac1d848a2a3f42fd36eb80d3db2b78fd57",
+      "bytes": 62203
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0045.png",
+      "sha256": "27fc69b38fa5d30afb09f7c034f83ebc7ecc28ed598f92e05c0026390c794110",
+      "bytes": 62119
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0046.png",
+      "sha256": "a11b9ad79d6478482d9c4335cf03b44aa5517b1b31256b47ed2d04378768c78d",
+      "bytes": 62250
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0047.png",
+      "sha256": "58bf0d8d05fa58586faf209a8aa933ffbdaeb3ff697a2e8e39131f1f921ec2b3",
+      "bytes": 62145
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0048.png",
+      "sha256": "09dd8da3b9a97d11a18011d3c82c49a9469826bd4b93d21426395e31911a0702",
+      "bytes": 62093
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0049.png",
+      "sha256": "575000106cd8086dc3d103ea125ddb2d587e064fd7d741558ea6cb219bad4717",
+      "bytes": 62147
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0050.png",
+      "sha256": "66166028402d4073f2ed720c643fcb3dbf7296ace7bd1fcd0d81b063d0e2c11a",
+      "bytes": 61995
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0051.png",
+      "sha256": "14d82ce238b3e6a9b0729ea87151030b9a96f1fd83df9c402a014ce8441b3741",
+      "bytes": 62050
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0052.png",
+      "sha256": "b1609049b2b025ecd089aa5ffb71641ce2f10cab34bc07b8f676b32b48b6d12e",
+      "bytes": 61987
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0053.png",
+      "sha256": "f592f1511147b90812f991079bb22455104f520a16d0e557d1e243e088adbe9d",
+      "bytes": 62051
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0054.png",
+      "sha256": "fa39374090507135d3e32691d13a13393ba5e7f5fc90f225e3ce1c460938f7bb",
+      "bytes": 62133
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0055.png",
+      "sha256": "3994d5b4225576d27650923a65ba65fffe2fe8ab15c7e370f6fbdd08d02b106a",
+      "bytes": 62121
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0056.png",
+      "sha256": "42d1a0b69c7637533584c57e317377343a1496540b8dcdbe643276d156c63040",
+      "bytes": 62174
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0057.png",
+      "sha256": "701225141a3492ba35b3ac215fd7fcb7f687d83fce6682af3ede4556b7d42ded",
+      "bytes": 62108
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0058.png",
+      "sha256": "8bd136d029cf35ba536cc8983812c08737fbc19dd830879b71385e419063426d",
+      "bytes": 62082
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0059.png",
+      "sha256": "5a06a062aec1ca6d6b2682817744ddf8dc4d1fa1a717a22260ebc43772c57b2f",
+      "bytes": 61938
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0060.png",
+      "sha256": "84bb414a30d5fbd16e9defd46341e53c44a5a48f3a7662d9c961b5ecb7470a9b",
+      "bytes": 62062
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0061.png",
+      "sha256": "eac4cd96a623644f7277e549c709d901660247a505d65b4448b974d6487be851",
+      "bytes": 62092
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0062.png",
+      "sha256": "4b2ba8f818ffd5f03a1e8c982373bb005d9b5e37f622ebd95db3c0e0223d56c7",
+      "bytes": 62211
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0063.png",
+      "sha256": "6e2cc800490b846951ed4de2f21f66d9638dafeaf94fa976af7167ee59a7576a",
+      "bytes": 62101
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0064.png",
+      "sha256": "8fc0b855a676d425348ea0d025821639dd0a3907408be22dae02e4cf9c6644ff",
+      "bytes": 62194
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0065.png",
+      "sha256": "97c09aacbbf650fffd378c588926ce3512834e967c07c7c2796cac2bc3c501cd",
+      "bytes": 62265
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0066.png",
+      "sha256": "6489ae4c3e1c2ff09cce3333020f69386c9279be88e93280396bdc10737a82f9",
+      "bytes": 62377
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0067.png",
+      "sha256": "767a2a4cd3c63a1b755cf1a2db85af396b72d205fdac48979f5e7c3f8d32d42d",
+      "bytes": 62418
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0068.png",
+      "sha256": "42618b801053696025e9e6a3aef93e0891c97c1ba6ba5039ad38a9eb28bf0c89",
+      "bytes": 62458
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0069.png",
+      "sha256": "4537851e988e285fb68d5a719d0098b140da0a86189540ad48ea23c65575f052",
+      "bytes": 62544
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0070.png",
+      "sha256": "1dab7eccc949cdd0fd9ad65f52618719a36cb0c8f070df98b98405113104f655",
+      "bytes": 62470
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0071.png",
+      "sha256": "78e4ab8f30e3ccff1effc4c77ba33433130e8ff91436960a5214f4c8b88e36b3",
+      "bytes": 62549
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0072.png",
+      "sha256": "fe581f472251104378f1703e00e7f83de97995b698bc679421abe9d5b8a4baa9",
+      "bytes": 62591
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0073.png",
+      "sha256": "8e6b2a0c798b462b395b287840fcbbe963fc0bf24ca2e5a7d4a1721cdfe10025",
+      "bytes": 62823
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0074.png",
+      "sha256": "357e7eee4a5f6dbba63e4c5bfe16a6e74de6ee8c3de4f57fbb706e5440d76cd5",
+      "bytes": 62747
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0075.png",
+      "sha256": "1c5b43216464d7846100d7c9ecc925c48f60bbf28118ebe899d591870a0b59ed",
+      "bytes": 62772
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0076.png",
+      "sha256": "5831429b077dcf40b136b1b8f3fc6bd67af1515c7d5c7a1325b5d5dac1002c46",
+      "bytes": 62729
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0077.png",
+      "sha256": "752f663bf7c4c6624b59472f851f9674b54f55a7eee4639a0192edb231d166ad",
+      "bytes": 62768
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0078.png",
+      "sha256": "17f3f3424ded3b3afba7db20c0a5ac6d9ab4c6050e96653fa302f7bca0be45ad",
+      "bytes": 62622
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0079.png",
+      "sha256": "d56210293de36caf7427d4fd86ece40b121f04e41e7f2a27d156882eb22b0dd4",
+      "bytes": 62589
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0080.png",
+      "sha256": "2ad14133f10d94dd44aa692332c27bcac72051a84dcba2d5af2f409c36dc4178",
+      "bytes": 62707
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0081.png",
+      "sha256": "877c6870693b6119fdcabaad0c0cf3f6815ef43c4f8cf9b24beed91048bd5308",
+      "bytes": 62801
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0082.png",
+      "sha256": "3a7436b594a3d859d1a4ab8a7dd0fdac48cfa9f8e2d90bb0fa2ee2e036fd0cd6",
+      "bytes": 62773
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0083.png",
+      "sha256": "347ba8adc2d66fc05f82747090a08537b2d6f9dad7bb93df9f3d3d0d5cae68f3",
+      "bytes": 62766
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0084.png",
+      "sha256": "27520f0f23ae1f134cd9243d884949bbce6cb7b2670b1fa1785ab4e3081d00b0",
+      "bytes": 62835
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0085.png",
+      "sha256": "30ecbc73d8c17cf4605f1ac287e38b7c509bd782a35ef0bc84437d8cd28fd83b",
+      "bytes": 62923
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0086.png",
+      "sha256": "2663b90e32b11be6753ba7aaa965c7f71fd99a72d3d0fc5ad6ff5539a0ee9a02",
+      "bytes": 63035
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0087.png",
+      "sha256": "0b4b156774f1e83b4a97cf5292991a15c2c8d5350d21790d1ec492854dbfb677",
+      "bytes": 63127
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0088.png",
+      "sha256": "81b18a5c83ddb4cbb4600d7f0949d493a7f519ba07d24da3e53f3f3051b5679f",
+      "bytes": 63079
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0089.png",
+      "sha256": "c2d3250f49d70ed0e87391a12f6724f2f83b167bf6c20ee6a7aaa5a7096b7893",
+      "bytes": 63094
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0090.png",
+      "sha256": "acebb8d0175c8875aa86f41b267fd5c47c3ebe9fb021b19daba8ecf7de32210c",
+      "bytes": 63141
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0091.png",
+      "sha256": "11cd0cdd6353be9a98c7ba2235b145d1f32de0158c4f845531f6d6ad9e1a0f9c",
+      "bytes": 63359
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0092.png",
+      "sha256": "6844cc17ba41e01e838492eadbfa39a8be793ec2aa1cf856728136be4138a5f8",
+      "bytes": 63269
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0093.png",
+      "sha256": "3141ea107683343d2fde3623e3cbc22266ae1cf6d979f265c0767421d4926aa5",
+      "bytes": 63376
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0094.png",
+      "sha256": "74ec2ea75021a239037a429d831d2108c6b364a2bff854801437c655e68e3241",
+      "bytes": 63357
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0095.png",
+      "sha256": "452f6f4ca307eb609df257009fbf50328ee52941e24c47d1dfdc7b001d7ded1c",
+      "bytes": 63284
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0096.png",
+      "sha256": "adcaf1b238e088a206b2623e88d8ff128dbee42916866f8695f9fbed10fe055c",
+      "bytes": 63184
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0097.png",
+      "sha256": "c083499a445cfdeeb88649d76475a5ed178c34f48e668c9b23ee1c56de901e98",
+      "bytes": 63201
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0098.png",
+      "sha256": "ce924e821ed86195668c97cfb54968cf08ebf781df4a9cf5dab5d9ad3f2c3c25",
+      "bytes": 63354
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0099.png",
+      "sha256": "18181aa0dae3fa6050ed4f7558fc08ad8c9ab895c2f264c28f84c894b2218a1e",
+      "bytes": 63205
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0100.png",
+      "sha256": "871dcd061f87208295a791af5fda9c5691a89ddd16c1115814ecfe4f62942de2",
+      "bytes": 63379
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0101.png",
+      "sha256": "15fb29e4a204ba2de66526741c54e5b1fc3df9995209bfe77b8e9928c4e6c85c",
+      "bytes": 63288
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0102.png",
+      "sha256": "37c49cee04a6ccc27d56397e7e96d20591090c674f2d3e1805b2bbcfe67d7839",
+      "bytes": 63191
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0103.png",
+      "sha256": "da98b1c92613f96cb2e7765396a12fd3dd17cc7fe8011492cb3dc208a0f933b8",
+      "bytes": 63247
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0104.png",
+      "sha256": "731405e19b3a457f335285a92f67fce32f73958f01f6380e635ae728ceafdfb8",
+      "bytes": 63375
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0105.png",
+      "sha256": "3bdd8634840149bf61f995ad4fa6f715839056e6ff36a36381be6883c19c0bcd",
+      "bytes": 63300
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0106.png",
+      "sha256": "38eb13aa23f2bff116aea529bb69a8fd7f362ea2b1c05db3079db1c409a2e99c",
+      "bytes": 63529
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0107.png",
+      "sha256": "501dd387bc008172bf48b2f7144f38c27e4ac2d27f55c9e882e724118502282d",
+      "bytes": 63303
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0108.png",
+      "sha256": "a5406ec5305fa2510fa7b747268209c18155aaca0966c3e6a92cb58e7f12e0be",
+      "bytes": 63234
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0109.png",
+      "sha256": "25b3e775df447afba4204041405b5af62362d529ebe8f1e787e23b348aded175",
+      "bytes": 63269
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0110.png",
+      "sha256": "71f9ab04bbac6e8e0db7e8bbb07e05793ef6952ecd8ba8c4f2cf477faeeab1b6",
+      "bytes": 63366
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0111.png",
+      "sha256": "e2a1515b8fcd223a6413768282c201bc839c66fffcfdc1113b24e24fa72deb86",
+      "bytes": 63323
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0112.png",
+      "sha256": "43e5d495b839ac6913e8dbef6ff3326875070a87f76787f5017b184b5fbfbbea",
+      "bytes": 63307
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0113.png",
+      "sha256": "e72e888524c3e05ce2d236d738972a41dab78782ca2597779fd230f21bf253dc",
+      "bytes": 63166
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0114.png",
+      "sha256": "3945d9ccab440acd997fbe722247cc2ca2a6c7f160d9070467b8a89726a59931",
+      "bytes": 63137
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0115.png",
+      "sha256": "24f457647a9bc08ec2da0885cd4927ce6e02673ea6669a8a4f0a982c5b1bc590",
+      "bytes": 63149
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0116.png",
+      "sha256": "a7548bede55d9219199d5893f73142f77ba102d8252b4f79348bba70ce1420fe",
+      "bytes": 63096
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0117.png",
+      "sha256": "3d62eb0d2b405079f1754b711b22f0d2b8873a75745588358b88cdf3756a4a1f",
+      "bytes": 62983
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0118.png",
+      "sha256": "60d4fc9f3d3097a4d8e90b44b809b3b5bbe8a35fb0e4d166b6bc0cf0c9e9370c",
+      "bytes": 63123
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0119.png",
+      "sha256": "6f0a3b3d065a101704fcf4f8698ac4147cf15263cac07791200c337810afa5f3",
+      "bytes": 63038
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0120.png",
+      "sha256": "b195defbd3d2c3d1a8022363eea29fa8bfd96830fc171b84d9b5e338b45e7072",
+      "bytes": 63015
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0121.png",
+      "sha256": "6a248ecbff175ea976a6b20de7f33aa142da6c1406835bb97e1e067f5e11675c",
+      "bytes": 63090
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0122.png",
+      "sha256": "b419851bcc422a2951045358f9ef21287e2009ffb3e98671b480f58098054310",
+      "bytes": 63090
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0123.png",
+      "sha256": "40a58617398f6502357113d40735d0ac551b6102ade6036614483b156c3937ef",
+      "bytes": 63065
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0124.png",
+      "sha256": "593beee9fd5c2a5530b8ec36d2fb09a973706aca6ee371702628d85d3cac8b46",
+      "bytes": 63193
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0125.png",
+      "sha256": "7f4b9ee73edda6ec7579c04ef4e4b57b72508e2866021467ffec0889b9b34332",
+      "bytes": 63348
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0126.png",
+      "sha256": "7003bc975ee3702dbd56931cd417ba43a7e44026716cb679ba874cade85b3e7c",
+      "bytes": 63316
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0127.png",
+      "sha256": "624b9ebb9259a50b07f6f45fca7261c8595c753443c8097b6100ff9ad0d44ebb",
+      "bytes": 63357
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0128.png",
+      "sha256": "d54cb7d5c5bbe2f68f26b706f97f464388a08d0aff78a0453fe1c51e8e691fd5",
+      "bytes": 63321
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0129.png",
+      "sha256": "804772dabc3128c080ad7ca1de10b8192a7d94e422a864f97c54da55ed25b848",
+      "bytes": 63459
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0130.png",
+      "sha256": "fceefee7829d4a6988a3bc41e2ef589df2f73731c71e48a954f19905ca3ea6ea",
+      "bytes": 63420
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0131.png",
+      "sha256": "4a4b04ddbeee5043884690dfaed34a62b66435f2d8400935e5fdfd8d0a34d398",
+      "bytes": 63673
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0132.png",
+      "sha256": "b48ef1de73e1c8afe25cdfcc42551d506da668501f1fb592e40ebb72887b6672",
+      "bytes": 63624
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0133.png",
+      "sha256": "445a1db47f6a2e7247681e130bce1ef614735bdd77537b15ddf9238ea7bdb46e",
+      "bytes": 63762
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0134.png",
+      "sha256": "1c251c14c3824c4c6b63e579a5cebfed61a60d477cef4f7956502b4241af48c5",
+      "bytes": 63702
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0135.png",
+      "sha256": "dfe5f1c8e743dbc261b8998f5003085b501a78149e1262c720cc6ebfdfa7b8e2",
+      "bytes": 63888
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0136.png",
+      "sha256": "35eae4881eba23b3e20883c9a61b781ef6d44f8397d3e3194e73cb3cfeba28fd",
+      "bytes": 63835
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0137.png",
+      "sha256": "de5db5957e0435ce53e863de48852cdb8b59b8c67437b77d97b979fb8c61b6b3",
+      "bytes": 63914
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0138.png",
+      "sha256": "5e3ac7f4ee422afc4459f1fcd93ea4bc6936a055a95c9900b54ffa7e3701d556",
+      "bytes": 63961
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0139.png",
+      "sha256": "e610e9e4fd9ddc4b2af9816dfcc6be1d0db36ecab5a6baa0cfe4172c49995fb7",
+      "bytes": 63923
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0140.png",
+      "sha256": "f2d4feb1bf2159a7a0869345361f62529c237a88233099213b1936dffe87676f",
+      "bytes": 63850
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0141.png",
+      "sha256": "84c2b146b906218cf460aac93659c4b79d339ee0f9c942f8f4d976f9feb3b6ad",
+      "bytes": 63950
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0142.png",
+      "sha256": "2da4af791137305edcd0c770b9aa368c012b617d07fcc72eab424d868b3a773a",
+      "bytes": 64117
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0143.png",
+      "sha256": "d13d520227f3386723378580eaf3f3be21ee5b824de8b9f385a2a68b3529b32b",
+      "bytes": 64192
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0144.png",
+      "sha256": "10f9d5de103f10a6f27ef678daebc097a55a5882160ee6418079d326aba37767",
+      "bytes": 64196
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0145.png",
+      "sha256": "a81b98567161562d9828533be7e12c20e8212926a52546361c5bfd890035640d",
+      "bytes": 64187
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0146.png",
+      "sha256": "6b4233d9989f2c4eba70eac86d71ff96e011517b2c9e0d928df6e30f213198d4",
+      "bytes": 64111
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0147.png",
+      "sha256": "8db3150ac96da564414988323aaea1719562bd9f650d1f4d0f82d0b0b64d7736",
+      "bytes": 64182
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0148.png",
+      "sha256": "e092fe843f938d8d85dff99b431f44e53c3fc6725c0fcf40279c903b2121aa74",
+      "bytes": 64136
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0149.png",
+      "sha256": "1ddae31518da3ed90a6e6485ff804c6279d9e3ed720506ea053cbd43b4077b73",
+      "bytes": 64276
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0150.png",
+      "sha256": "0b374f036c24bf2031dc010ac2e7bf736464f567df04bc4eeaeb501c0416d514",
+      "bytes": 64426
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0151.png",
+      "sha256": "dc6a0b2a63215fd96ad7ce7ba733328b4ae796d52d02b50f97693f215f93c4d7",
+      "bytes": 64186
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0152.png",
+      "sha256": "4fd10d03829324d654b7b4af3240e4e7a102ac944131c52f95ee413500bebf40",
+      "bytes": 64180
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0153.png",
+      "sha256": "175e486674130f1e0cc93017c7483cc57cae579a2e3fd356b4bb4da09a187a2d",
+      "bytes": 64177
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0154.png",
+      "sha256": "a30bb20b1e70c056946955ac7fd478e882e6f8bbc84c501de50160161d46938d",
+      "bytes": 64156
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0155.png",
+      "sha256": "42c06f8eb23c9aa776c6ac134ef8b4b0f5857565beb8e77e600ea7ccf1b3e3f1",
+      "bytes": 64148
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0156.png",
+      "sha256": "176d49abe71a7634d40b6d4525f638e1e567f65ac9472353b731158b19fa97f8",
+      "bytes": 64052
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0157.png",
+      "sha256": "5dab3f1918188fccf1c7616201e92bf20ff8601c5160b755ab0c3c050d1157da",
+      "bytes": 63988
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0158.png",
+      "sha256": "c4181f9cb2f766c4caf55d5d8b78840db85273016f8c70f0ac9e55ed84287077",
+      "bytes": 64081
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0159.png",
+      "sha256": "1bb1dc88832eaf39588b404df7599134f042418fb1ae1187225a2327954372d0",
+      "bytes": 64014
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0160.png",
+      "sha256": "7c3f6c66b3e73a7b8fdfad4f54e1ce7457d6a252d208593c912e4b3cefdb673b",
+      "bytes": 64117
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0161.png",
+      "sha256": "b4f98b9f77b31bc4771591b9059da8b282a641b51f20e3d78cb91062b51e7a47",
+      "bytes": 64205
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0162.png",
+      "sha256": "dc9c42ee7505185958b1e614633c2bd20a8d719466bc3158f4f765e9d6b2b94c",
+      "bytes": 64100
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0163.png",
+      "sha256": "e284fd2a8e48b5160abe0a8bb9de54dff1f9e3d448ba3f9c41f5e86d6f75cdbc",
+      "bytes": 64141
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0164.png",
+      "sha256": "7c4f6ed6b1ad635fc3f78ad8a68f5f4522ae67dfff24d85a70418f3354970bf1",
+      "bytes": 64095
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0165.png",
+      "sha256": "bd641dc87e11d6fbe9c42069a56916c4b7b16f9372f16005c9fc239dd5368720",
+      "bytes": 64227
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0166.png",
+      "sha256": "5c13966ef1e8c15c7c31b6e73f91e03051fc80dfba404e0817a92fb146ea1ff3",
+      "bytes": 64071
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0167.png",
+      "sha256": "cef0fa478cf2e115b26f9f3605851bb03d874661ef3988f6fe9f3f6d496b9e2e",
+      "bytes": 64125
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0168.png",
+      "sha256": "5b7b641aefcc146d506114f17f2f285fbbaf04f4094ec1ba581b577c924478bc",
+      "bytes": 64115
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0169.png",
+      "sha256": "c94677360ca76fb402d878077f7ecbb0b9732efc266a994bb44a1ec2d7a2558d",
+      "bytes": 63974
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0170.png",
+      "sha256": "f82b972756c791432707bc045b60440f339fee787193939705451a41d2850753",
+      "bytes": 63996
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0171.png",
+      "sha256": "3572d82ff50d14116a21b4089db51cb2b35db84e915dab79caa649208e9102c8",
+      "bytes": 63925
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0172.png",
+      "sha256": "a510cae5873fcb21e753d2d7499f3c8e85df62406ae5f53d128aaf71e79f6e71",
+      "bytes": 63953
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0173.png",
+      "sha256": "6a645d3552ab97c2d4536a12fa3f124c3e0196fd5f8b9224956a28c52eae41c8",
+      "bytes": 63920
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0174.png",
+      "sha256": "4a9f8dc28c28271bc879ebde83f3a1e79b30d0b3c5d967fe4a2f60febdd75d6b",
+      "bytes": 63936
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0175.png",
+      "sha256": "df4ea5d6d897e29a065c4226850801ac31c8dff6831c3960123e383f2bdcd75f",
+      "bytes": 63878
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0176.png",
+      "sha256": "c8d5fe608ef43a0517427535c207e42886d3a19305d205f61981cf609951a5d1",
+      "bytes": 63839
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0177.png",
+      "sha256": "09d9bd9415b9eb6b64c2b81f8ebe303ba72e83234515bcfa3194d6fb86be9522",
+      "bytes": 63875
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0178.png",
+      "sha256": "b84e6939b8610e691b76c63d354b3d80ffab90117a29f870204fc2c769b03671",
+      "bytes": 63778
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0179.png",
+      "sha256": "aa59de138f680b0d1896439d550dfc3b785c2753dbbdfd1c70f5fb09ddce2f42",
+      "bytes": 63771
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0180.png",
+      "sha256": "17749f1a1bb359ba28f1a0ee26c71bffc05333b9f432a7fe7f2097f846721484",
+      "bytes": 63707
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0181.png",
+      "sha256": "be5b566aaabd5cb9d5085cc8e9e5c2bb2f6d0420b872641eb3d9ed45cb6b6ed7",
+      "bytes": 63720
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0182.png",
+      "sha256": "d0b7cf0d8cdde4401ad07d97f2e76c532bc7c8a2385e08e8aa4e5ac46f0745e4",
+      "bytes": 63805
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0183.png",
+      "sha256": "77bd06b850e8d130eceb14bfb841633608832caf37419c8f9e8d418ddabe3d45",
+      "bytes": 63906
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0184.png",
+      "sha256": "5bf2c82b295906648aad0c0efbb90d9b90a2bd9d952dc2feeecfe936ac822076",
+      "bytes": 63920
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0185.png",
+      "sha256": "99e17c9bb2376362d5dfc2d52a3d8bda139256e4f2c2b8b7b4e5edb9e35276b0",
+      "bytes": 64029
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0186.png",
+      "sha256": "6ff78b5675ced07a0ccb16ded8145fff6e2dd03be74ae9366bf251f38bad30cb",
+      "bytes": 63972
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0187.png",
+      "sha256": "ad1e42c9d982589a578770740b7dcd9f4af8789205813a5f74cf0cad07d5d8ac",
+      "bytes": 64098
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0188.png",
+      "sha256": "acf9b16de5c1780dfd0fde20b26245495bb8e138ce1c2543f5bdd216e8714918",
+      "bytes": 64038
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0189.png",
+      "sha256": "d724e37c1afd49043c898f87ea5054cb9f650e8dc17c12d75cfb78d0cf2ba5f8",
+      "bytes": 64196
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0190.png",
+      "sha256": "dc95eca453a1d56dccfd555666e55bedc2ad4e4e989f64bb7cbafa6aa3c331ff",
+      "bytes": 64199
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0191.png",
+      "sha256": "59148ac5056e0dae123320e0da9c9ccb37ddb5af1786b459bd53553c6eca0fd4",
+      "bytes": 64156
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0192.png",
+      "sha256": "86dd6846eb5847838e2b4cb456e1ef77b4ef5c4dc328792c9891f8e7857139e4",
+      "bytes": 64297
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0193.png",
+      "sha256": "8dee6dace435e8a40c9f00ec78ce71bc579a31c3c375164cc563fbd2b393bea1",
+      "bytes": 64138
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0194.png",
+      "sha256": "661dade8d18908a61bd67f5f0be4df016fec0d003fd2c8920cbde588ea03bd51",
+      "bytes": 64379
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0195.png",
+      "sha256": "347033163fa70c009299ee58a09ebac9b5aca56f80b11d8214a039559d2158f6",
+      "bytes": 64467
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0196.png",
+      "sha256": "8539b0607c129e9e7964a321b3c3531040c1366625dba26610c8778b081446c2",
+      "bytes": 64277
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0197.png",
+      "sha256": "f46af47ba77b237ec1b2a77c5a9f884f3a3da1e66c0c7183f21692b3b4fe40d0",
+      "bytes": 64174
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0198.png",
+      "sha256": "bf4a99287607c30e402f2f47f1b7f9e2ffe820e2c14aa7d0ef2d0710f834f008",
+      "bytes": 64272
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0199.png",
+      "sha256": "7ae00613ca9d48f50e0b9624af726cfb1802c36512c670a90986bb2a47fca89f",
+      "bytes": 64218
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0200.png",
+      "sha256": "e90bccc713fab43fcfd9e06049e063ae53c55a2ea7bbe91f1c9070d4c63d12cc",
+      "bytes": 64172
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0201.png",
+      "sha256": "2ad0aa23c87f9b95a2f5657a68e4a3473191ba506d87692f72c26b985d52abb5",
+      "bytes": 64199
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0202.png",
+      "sha256": "f859c70a02997af5fea33f29aad09245d968db18fe1b269ceebb0a00c9792c46",
+      "bytes": 64132
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0203.png",
+      "sha256": "b872f4002ad8d610165cfa7875880f3035cde395f6b512cccfd6d2666a5bb5d2",
+      "bytes": 64120
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0204.png",
+      "sha256": "090d5443fac09bede1a90a09ef88d1b841e110958ef70ec46cd86e98118d410c",
+      "bytes": 64103
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0205.png",
+      "sha256": "1ff1dbf3371cd89151cb2877b416f082242e1d598ee9f2e8f341156181b55293",
+      "bytes": 64094
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0206.png",
+      "sha256": "cc84329fc14a4fd8702dba0f14fd04549aeed154ee6316a3608ea62eb49bd2d9",
+      "bytes": 64168
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0207.png",
+      "sha256": "eb0d54e6b84c970641d2aea4e32530b24e3c06406efd0e838c1b073637a4c63d",
+      "bytes": 64213
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0208.png",
+      "sha256": "f779b719a73a917b3c9b5e182d83e7c0f928dffe9afa105647984e9d561b5ec7",
+      "bytes": 64360
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0209.png",
+      "sha256": "814118ddc5063822ae501f5e83acf9b700f5c05ae65279936c069480a55276ec",
+      "bytes": 64398
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0210.png",
+      "sha256": "eef9f8ccdd27f7882bd6dac08fc399d0af0c0b269858fba256fbf014d5cbbf45",
+      "bytes": 64552
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0211.png",
+      "sha256": "c41d0acf578c7217a394c39ee19ab8a7cfee255d75690d1e30b4cbcdd78255f7",
+      "bytes": 64361
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0212.png",
+      "sha256": "fa9108935fe086006a936b1f6a5d8a6cd613911e4e7d19c6183a12d4cc9e18f6",
+      "bytes": 64375
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0213.png",
+      "sha256": "6dcd3cb34de3c65c469234eae90753b2cb968d6da3701e800c7f9b82cf70bb34",
+      "bytes": 64277
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0214.png",
+      "sha256": "e4b77994c60f5cd50bf4ed72c79d4008e91a8384338acda52e4220b3d405e75b",
+      "bytes": 64141
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0215.png",
+      "sha256": "df90e79d608b94e7b9bb7c26367afd8db5cc7d630e450685b0f5f10727e3b3ea",
+      "bytes": 64329
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0216.png",
+      "sha256": "213c0dce4192b4426444e278c0f8f963bd05b419b7d054307aa97143b97ce0ef",
+      "bytes": 64231
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0217.png",
+      "sha256": "cd82a011582280d8e4f0b57be79e95874690f3d885001c48e37b3e91ff91228a",
+      "bytes": 64211
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0218.png",
+      "sha256": "9da0002341834e6faea51649479fb4bb8d449876e66a2873f6edf2d979dc72d2",
+      "bytes": 64251
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0219.png",
+      "sha256": "a232822e3a7aaf19b74cd4e25785fb9a9934836aa2ab63c1ecbf4599099f16ca",
+      "bytes": 64282
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0220.png",
+      "sha256": "08f16ae3133c5a285cfbb2e0d007f318d1ef772d1db79a720fe087cc4429cf97",
+      "bytes": 64088
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0221.png",
+      "sha256": "052707e5a3c933a92d028418797fef5a8f47d850aaa4bbda2cc65a227e7071b4",
+      "bytes": 63967
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0222.png",
+      "sha256": "c6fbebd63c9a437fe36c9baeb6d3e48bd1ce99b658b51c922c9db18786380642",
+      "bytes": 64083
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0223.png",
+      "sha256": "85d2335e656d8d9e4f9424d1ee926da4a797296315ebd31ff55cd7394627c4b5",
+      "bytes": 63840
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0224.png",
+      "sha256": "85c204e45d9dd650fb3437ad96733a8a1a758709fc2e1ab1d62f85d84e016b43",
+      "bytes": 64018
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0225.png",
+      "sha256": "8dae8702ea945ed3a4473003c17fedd84c94e7480eb0785b79b80709c5f7f544",
+      "bytes": 63735
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0226.png",
+      "sha256": "b1df08ddb05248257e7d711f78053a9906fc6fc82601c6669b1f03d807b6d90f",
+      "bytes": 63806
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0227.png",
+      "sha256": "2f8195cfaa3e6e0b2888561c943b7e7af391c5fab10655953b23f12f0d3b524a",
+      "bytes": 63790
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0228.png",
+      "sha256": "9a1d2a77fedcf1c40316f3ee36b70c38cfa3710001d79f5aaa9f09a87ad9b706",
+      "bytes": 63684
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0229.png",
+      "sha256": "357c9e7b71af19ee534789c0ae60f439eb6fc7018b2f73e7a230e5633e88359b",
+      "bytes": 63605
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0230.png",
+      "sha256": "ac933beea38d330f88d5402e23f86b20c86508e47cdff8b841d8cbb99434d55f",
+      "bytes": 63570
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0231.png",
+      "sha256": "7ec284fd4340ee2ad6ad8f8f4941e3e634d8da297b2f432c6475889aa1f608b0",
+      "bytes": 63578
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0232.png",
+      "sha256": "c9b672580033a5377effe8147eb4c850e835d9f92dde40af3dc6e06cf1eb1ef0",
+      "bytes": 63480
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0233.png",
+      "sha256": "992006ec02482a14ff50ce6d8c3250f2d4ebdd0690e97b32df142ccd776aa4c2",
+      "bytes": 63354
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0234.png",
+      "sha256": "6a0e2f53c84da4669c41c6d9514cbcd66538c2b35973b312fbca6d731a513f2f",
+      "bytes": 63362
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0235.png",
+      "sha256": "7d0307f2e7578073573f8df372d4d54e99423de5477cfe35c53024ae82bf0266",
+      "bytes": 63284
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0236.png",
+      "sha256": "a24db1928cfe3b0ddcd863d0615d4f839127bd08f472d94e716b50088d449b84",
+      "bytes": 63355
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0237.png",
+      "sha256": "cb029d5bb5d24b6290ed8a76ccdb5472a6d3174857202addc090ff791f6b05a8",
+      "bytes": 63183
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0238.png",
+      "sha256": "97bced64ec66d1ce90c272b09e10659b10da8a48c70491eaa4593b983d1fa2b8",
+      "bytes": 63162
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0239.png",
+      "sha256": "3a19884ce9ec01a6ffd6a22c0a87c28c4538627fd6a722f9b4c8e11c63532dff",
+      "bytes": 63154
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/moonlit/0240.png",
+      "sha256": "8b3349b67d6d372b51be6036d2d80b36fe0e171d1b6211573b165c9d57cea620",
+      "bytes": 63074
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0000.png",
+      "sha256": "89884b79714c44c6babde5bd1dfdd4b9ee073c721fb3e9a2d40d5083d2552a67",
+      "bytes": 75531
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0001.png",
+      "sha256": "f8e400b6b9eb3740e0a80e579ea66e6b55cc1e957b3400c38bed382c7de01dde",
+      "bytes": 75490
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0002.png",
+      "sha256": "f9cd3eb271e76fedb58f0fadd0a31329d2c8b21ae2d1c9d6963f097e153d05bf",
+      "bytes": 75656
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0003.png",
+      "sha256": "14819a9f8abeae6fccdf5e08ab4b120a8893c1725fcd14650c48d3d7ef0a22d6",
+      "bytes": 75529
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0004.png",
+      "sha256": "2ff5ecc43b72bcdd63b3c26a3bc2a69f26bc2e9c3555de3fc023962fa2df091a",
+      "bytes": 75803
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0005.png",
+      "sha256": "eae2d40e319af4cd891bfd460461bfb26a8c7dc6ee48f24baadac12c154d1ade",
+      "bytes": 75786
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0006.png",
+      "sha256": "7185d94367b3a156cab43b27909df48cdcdbc3fd728264a3715a29e0ebe42bce",
+      "bytes": 75751
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0007.png",
+      "sha256": "200d98e18548bd21f243804d66e671da579694e837ce61e35f5ae4a7e07d55cb",
+      "bytes": 75828
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0008.png",
+      "sha256": "95f2ef6a7ebe1d759800a106ee67ac681b6f45f63a77ebb24a66c621bf5738ef",
+      "bytes": 75910
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0009.png",
+      "sha256": "6d079041e2ee767aa12ab74954d2f81dc9db03a94d6862045d8cc4291a63cca0",
+      "bytes": 76003
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0010.png",
+      "sha256": "835ae5d8e3fc5d88b9616be270b3fc2af33c00c60baae20f688f4be39fb0a89b",
+      "bytes": 75869
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0011.png",
+      "sha256": "aa5934a84dba5167c0656ece2a45f037e15096e9db9df62be36e1345aedba9fd",
+      "bytes": 76092
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0012.png",
+      "sha256": "f12382b7c13ac46e706db172188f9208e231b22717a98b2b87e4cc5d6453660f",
+      "bytes": 75992
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0013.png",
+      "sha256": "91e21bbe60f4a70e283485894ceb5f302517cc9ef692863bf0f1aa298fb54c95",
+      "bytes": 76084
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0014.png",
+      "sha256": "40026589a89dd574a9f57bceac6d36192fbf54323348e62b3d589eea3d14b111",
+      "bytes": 76041
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0015.png",
+      "sha256": "5f30c77969de0e50a1423b00e9095828b980e363a6837f7e2e1ac91465eedddb",
+      "bytes": 75995
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0016.png",
+      "sha256": "94699b365f6843edea91f72ed5b8c921901ae9db1de332af02fd5cc013842146",
+      "bytes": 76150
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0017.png",
+      "sha256": "c1b1db9f0e0573af023681fd8f5e30889738d90c97cee706ac5047d910bb0133",
+      "bytes": 76168
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0018.png",
+      "sha256": "691b1cb8e2cbe0b2cadae73a143f96530a7d991b397b68bcf8232d57b21ce00d",
+      "bytes": 76302
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0019.png",
+      "sha256": "34d96b7b05e2e78bf8f1e696e5e3302de438bc3e2048ca61eaac8d82a8996dfe",
+      "bytes": 76173
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0020.png",
+      "sha256": "b35288b1001ef5e53eb2dc792df611796cc90f2645fa7818f80fb6b384b2faac",
+      "bytes": 76273
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0021.png",
+      "sha256": "1d65b3acb0bb83c4440860ca39db4aaa868616c4edb21f5c05ec28c7074cee1a",
+      "bytes": 76077
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0022.png",
+      "sha256": "cd466e4b748bd7cbddf272a693f95baef80cb3e8c3d853c834962917d00d5c70",
+      "bytes": 76158
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0023.png",
+      "sha256": "edb374b075975c8b4e56194c2f96a23b4e9e6ea440e8f46a4ca04feffc8c6aba",
+      "bytes": 76229
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0024.png",
+      "sha256": "519ddf5ff2e2fe5282d889d659985fa22156a0595210d35b3dd08fdbfedc4de5",
+      "bytes": 76203
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0025.png",
+      "sha256": "b1d3f664327d5a5287707cfc57638e5256fec6db8a38869b0822ed698dccf906",
+      "bytes": 76326
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0026.png",
+      "sha256": "349ae8b71580d2e5b462d11fd161e2230402f3dd8f0a118826505119ff6927b1",
+      "bytes": 76404
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0027.png",
+      "sha256": "520e7c89a57764305f238659485e1fa416d2ecacb702958b3cef3972a74f6e55",
+      "bytes": 76222
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0028.png",
+      "sha256": "2cf5183db0229b2e12e2ddc1a823939fb9940bbc049dcb4c80c609e550e530ab",
+      "bytes": 76290
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0029.png",
+      "sha256": "b2ce683b38e0ccbf04653f8da84ab8c22e910821e28df9cabc134dcdfd7c0ba8",
+      "bytes": 76390
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0030.png",
+      "sha256": "07df09741742005cfb0215343e9880e3f29f5ce2891304da250d940e2102aa75",
+      "bytes": 76433
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0031.png",
+      "sha256": "4885c1c50de7dddb488b47b6722ee50d824493e13aeb8ac79a49d06dbce7253f",
+      "bytes": 76378
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0032.png",
+      "sha256": "95f6c5bca29c4f0b0f59e8fc4626f55cd6c56922b1f3806bb24aa57b02d40a9f",
+      "bytes": 76207
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0033.png",
+      "sha256": "dc4f6ac0a28ddd0dc502897974b8c34ded7aafb0a2275030176fef369694cc8d",
+      "bytes": 76256
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0034.png",
+      "sha256": "7980e649ba5deba0ae46e7df4e0530e541780cf98e90d5ded7624e29c0c39d6a",
+      "bytes": 76080
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0035.png",
+      "sha256": "7d396df25f0b5f4eb53e4a665476cfc020305c55969d30b7c5cb69979e7beb0e",
+      "bytes": 76287
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0036.png",
+      "sha256": "96f5b22ee9cb50b7915e6f9d6e6ead39b8af9270b075770f76211bf4ee7d578d",
+      "bytes": 76312
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0037.png",
+      "sha256": "e932db7d1a7e5b29f8a4710434006c878993fef58da483012d61bdfaf8ad46f1",
+      "bytes": 76144
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0038.png",
+      "sha256": "ac5261b453d4d80655a70e1172cae2752a3f5048b41f2cda31b57fe73fe50f48",
+      "bytes": 76429
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0039.png",
+      "sha256": "01b4e3c216d4cf73f4bcc05782801172ae0cb06b3c4ff8930c2169627215f823",
+      "bytes": 76368
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0040.png",
+      "sha256": "e7379f2e4dc9256f31e3773132638795d878f8df063d7039f82600108bf20fe5",
+      "bytes": 76577
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0041.png",
+      "sha256": "bd710ecfac617916a18aa4e8aac051dde7601425c3d3f4d7cada2f2d150a2cbc",
+      "bytes": 76396
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0042.png",
+      "sha256": "dc6e7761c5437d54a292bc21aa565e7faa5f0e0362646813f89d29fe2d988d1f",
+      "bytes": 76426
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0043.png",
+      "sha256": "35c6121083833f36a997209208b6791af58d2fd4c4530858b83e7b3d6cde51fe",
+      "bytes": 76524
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0044.png",
+      "sha256": "43d6cd88bfafd0076e676a5c458d5e0329ef89afa7b6221c14b9dd5f9ebeb788",
+      "bytes": 76541
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0045.png",
+      "sha256": "bfb6c549e823d711e4d15e1048df17372b8271a957e1f873b31a651234cc7dd5",
+      "bytes": 76554
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0046.png",
+      "sha256": "04067f9d4681e230c6f22153f03d979de5819b8b1606abc44b2522beb66b3ce2",
+      "bytes": 76485
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0047.png",
+      "sha256": "fda741a4ead4852249a531be7b41ed4be978aefe7e0a29bb148e4aae90f58763",
+      "bytes": 76632
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0048.png",
+      "sha256": "f244006bfaaffb98e37275237a1cf90f9b94d519b6ee6a23c2b0a58bfd7451eb",
+      "bytes": 76551
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0049.png",
+      "sha256": "88fde0b27bd28d98ff70a04b901c2d31f01fa8e00d5ef3af840ad37aead56e53",
+      "bytes": 76729
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0050.png",
+      "sha256": "3a868261c6540e6430227340a874e13c1df20f376d6934e0361cb537005615f9",
+      "bytes": 76552
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0051.png",
+      "sha256": "c72091368a7930846cbe70cb086cf5d52758fe2873f4aa669eb2fcddd03ec4f3",
+      "bytes": 76649
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0052.png",
+      "sha256": "84e474b7e4a8c786baa6ec242a5d8fddc4970ed9d13ebab9c8f815c818f1816e",
+      "bytes": 76665
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0053.png",
+      "sha256": "8b2bc46f421cb31d5ff422da24075540ca96536e824ee4c5cb5c144620a95c38",
+      "bytes": 76757
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0054.png",
+      "sha256": "43636de9083fa44c4d223b7ce7f9153e7683606bf0d6403841a20e5c48d6a220",
+      "bytes": 76750
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0055.png",
+      "sha256": "46bf3fc2c27373af7912cce6f823db1b5f53f61f540b4636e57c282bc24d3086",
+      "bytes": 76850
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0056.png",
+      "sha256": "4b95362acdc4b0c7f098f4a53887aab40b7734ac906a62de3a52aa0c4bab5b40",
+      "bytes": 76978
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0057.png",
+      "sha256": "62e572b11d79e0fe091b19cd6d2899193b86b7f87dc166a9dfc55b13d865ad4b",
+      "bytes": 76895
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0058.png",
+      "sha256": "963c6b4476f2597148b97afcac5f16fa224cf9944185790b1b11a653a05a9ca9",
+      "bytes": 76863
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0059.png",
+      "sha256": "7fb8f6a3610116d5b3c68305490f5130da632ae601617a18e7e91ed9e9cb3d92",
+      "bytes": 76888
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0060.png",
+      "sha256": "6b3a53f812c5c67438d2ac7a3bdcb69e71dd9db9a249c142c2541ccc88e9b7ef",
+      "bytes": 77052
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0061.png",
+      "sha256": "ddf65ddd9c03779492b6a46d756022d26438f8ab0ac43f23affccced88912cf5",
+      "bytes": 76995
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0062.png",
+      "sha256": "857d31a0b01bd7ce7749f7fc42a7a58191f26ac0288e24fa169767e02affaff0",
+      "bytes": 76956
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0063.png",
+      "sha256": "58f7cf874b98ce92cecae0f1a449f0de6ae0500cc20fbdbba7529623b10b184d",
+      "bytes": 76974
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0064.png",
+      "sha256": "c94acaa22a31b863f5183e471fddec80ee5e430a5bded08beca30516382c60b5",
+      "bytes": 76961
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0065.png",
+      "sha256": "13c0554b18797955d1c56a530446be6c14f001ff52a72689f2cc3064f17889fb",
+      "bytes": 76884
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0066.png",
+      "sha256": "6c120a85857e4a93ac44d28cdcac795ac13b958bbda04f257ef066d533b12170",
+      "bytes": 76966
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0067.png",
+      "sha256": "f339d6d68b85318c0099b2df75819d6c80f61a347356d38b05984e8f84f40021",
+      "bytes": 77001
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0068.png",
+      "sha256": "03f5d92db579fcbbf751e8a27cc8010d7286266022bb4ba0466bf3f7cb6ed366",
+      "bytes": 76990
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0069.png",
+      "sha256": "bc1b013549140ce05544fa250f02b96c09947d64cc44a145e39cd7fdec21ab2c",
+      "bytes": 76948
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0070.png",
+      "sha256": "4d54434dbdb46c5649b381afc17b18ac1cd515a1fa5ba9e097af9ea223c7127f",
+      "bytes": 77056
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0071.png",
+      "sha256": "1cce7d8e8d88b2bdb1e73b8248d7530e7113be9c19de2c523bd8f128b5b89c1c",
+      "bytes": 77156
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0072.png",
+      "sha256": "f1aefbd9fe22209cc2f2906e4511bbc5f75b7cdd851676f1e84c6cde261daa47",
+      "bytes": 77105
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0073.png",
+      "sha256": "55a07a707f23fe17a4248b09653d78e1801da3f237f3abd2a7a15d641845d22b",
+      "bytes": 77165
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0074.png",
+      "sha256": "438c02d34671d2c205153765a070aff0f3b1232af095ff1a3648fb7bcefd5c4a",
+      "bytes": 77143
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0075.png",
+      "sha256": "3475a844936114162fd3526f3980916a7c1a5ac8aa4eb3d53db594b8f1667f47",
+      "bytes": 77104
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0076.png",
+      "sha256": "4f7dd49b8a4a920dd8fde57558335ef2a779465084e9c0e7295867badad5c03f",
+      "bytes": 76975
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0077.png",
+      "sha256": "9a10a6efc371de2e62a5896855789deb264228fc0192e54951731266048e62f0",
+      "bytes": 77061
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0078.png",
+      "sha256": "22000ce0faba3f2bbe83d1805393d1093ac6e3646a71d4eb3fe893aa8e886217",
+      "bytes": 76875
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0079.png",
+      "sha256": "6241b54c3e2031a880939e15f2b60696e222fb15258f1eaed5411b1c04d20d42",
+      "bytes": 77051
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0080.png",
+      "sha256": "6de971fadee17f52b689d50f8d7ea3809547537b6e2fc309d311a4b91d98ad6a",
+      "bytes": 77140
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0081.png",
+      "sha256": "c5a2b87aa440f719d19d72a55739841f65fa263732ffcd78430ee104b6d6ec27",
+      "bytes": 77006
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0082.png",
+      "sha256": "6db97b9adc3539bcb7ae85f56d4e3c99c246512f28773507f598b1bb4319a9da",
+      "bytes": 77078
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0083.png",
+      "sha256": "e45079efa40f5a87f5faf6159248acd56e71609cfd99da5caf9c944a24c906f6",
+      "bytes": 77030
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0084.png",
+      "sha256": "1bc49e1bb23f82473c87cd0da5c983cb44d1f01e2ef1be9798b60100d81b8c50",
+      "bytes": 77099
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0085.png",
+      "sha256": "69d1d4787d27ed0705eaf5182118502dc787b32885dc1c72f77f5b58b30c9c61",
+      "bytes": 77050
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0086.png",
+      "sha256": "410b1e0f95f2e785957a054e2fc70a836c2ac140b9cc7b80e2a73a9d0d5ae3d6",
+      "bytes": 77141
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0087.png",
+      "sha256": "6cbb55a38d4146c866e4799409589134554d6814a5b4dde7321a41d069eef540",
+      "bytes": 77362
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0088.png",
+      "sha256": "d379268cbf6a173202929e249091c9c615b7cb241b0d61f88dcbdf3b1f90daec",
+      "bytes": 77220
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0089.png",
+      "sha256": "e9fb24d7e5e953f396257d8a0fddfd68648efefce3c226956cf214453ea686d1",
+      "bytes": 77255
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0090.png",
+      "sha256": "51a237b4c0629f464fdc02780e6d3b6462375a0311add0853c6c7f02610d9dea",
+      "bytes": 77324
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0091.png",
+      "sha256": "19efe9dc390ece2cb2b556cf68f2bd14cf17f37b4ebead5b2f727e6941dd6444",
+      "bytes": 77251
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0092.png",
+      "sha256": "7609a1a909fcdb3d93b25f8c2b8593885a7d874b62106ade7751c819fb3b9f7a",
+      "bytes": 77330
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0093.png",
+      "sha256": "3e355bf77511386282ca4962f028c50acf821d5ee22d170e8b7a5002526ad081",
+      "bytes": 77329
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0094.png",
+      "sha256": "f2e1ab3c07dbdf7f714e2edf8e225f9040376af3df350e6a46b2bdc284326443",
+      "bytes": 77437
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0095.png",
+      "sha256": "0cd5bd31b5bc06e0eef2afab2e79220020cfbd4f0040cad70100de5c4f0e5849",
+      "bytes": 77357
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0096.png",
+      "sha256": "e13351dd23e057820d035f408958a71df57f9118447af1ef6d5e9c788bfcee0b",
+      "bytes": 77329
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0097.png",
+      "sha256": "f6ca27fb3f0e9d953b91d85b09df750182307876ae35fb97229eca0c4aa59250",
+      "bytes": 77405
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0098.png",
+      "sha256": "e90a27c78f6ab94b047fd8d43ea870ae79ce8c5b41a31548c3c671a826bace66",
+      "bytes": 77472
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0099.png",
+      "sha256": "f19a65506d2d35bf55da15e39ede1087cef041c5b1df7ad236dce06ee1f3884f",
+      "bytes": 77358
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0100.png",
+      "sha256": "3f05622930d842a52d4ccaca8e98e2b73686c5e4bf6eae366ab391421807c04a",
+      "bytes": 77440
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0101.png",
+      "sha256": "a8d92b2abb48b3166f14b96dd64be412fcec19754b91b69ccd5fbf75f6e10f79",
+      "bytes": 77562
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0102.png",
+      "sha256": "d17475a426a6e22f6e577a5960cd0b67857fa25e5cd0fbe0b9dc34df703e0cdf",
+      "bytes": 77419
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0103.png",
+      "sha256": "a38bc78414168297971996287e0bafa15a8fbe36badb2378786e0b6f686a039f",
+      "bytes": 77521
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0104.png",
+      "sha256": "bbadd792ddf32f6e711702d3f0fca762dcedbf3ed8705381e1e5cce695e230b8",
+      "bytes": 77388
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0105.png",
+      "sha256": "1f65e6898f59fbc7922c3cce31c5f36036d19f5112913e7a695d26d24e7e5a01",
+      "bytes": 77453
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0106.png",
+      "sha256": "2ff3eefde9013643f968c9f3a263d1051977e18f1dbf270390d2277181b36d87",
+      "bytes": 77430
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0107.png",
+      "sha256": "6fd7f948d3b838cba891c598a3be489fe44fe66d4592fc5ece842922909fb15d",
+      "bytes": 77640
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0108.png",
+      "sha256": "3cff00455fb16a5976ea18e3e6d65148863df9e1fc4ec427739e9c82541c3eee",
+      "bytes": 77403
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0109.png",
+      "sha256": "4b01c6c50ffe1d336d6dc312e256cad8f1d39365f36037b4e5db887c1eb8750c",
+      "bytes": 77552
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0110.png",
+      "sha256": "b7feae5301096bd44dfb937d6cdaf27ce6deb2ec451dcf0e13b761a5bf8e49d9",
+      "bytes": 77473
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0111.png",
+      "sha256": "7d242cee2c58176559a2cc8b9b1455754e9a71d8aa6baabb36a24f620bc55660",
+      "bytes": 77621
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0112.png",
+      "sha256": "649b2d65ca51873b8b630039d5cee10447eb7e3e7209cdc3d9ae3a1c3cffc04d",
+      "bytes": 77539
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0113.png",
+      "sha256": "ebbd12efd4b3a6ea93d341ed04168d6ccc1ba4c2d806fab0eb0d9e024b85aa85",
+      "bytes": 77542
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0114.png",
+      "sha256": "43f26c9e2e8223ca69e0494445e589907f0411caabbe1cf91445041a2f4300d5",
+      "bytes": 77462
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0115.png",
+      "sha256": "56b956be739b6f51cabd0ab0cf07ca1ed0218ab8af74f9787e07058fd2036866",
+      "bytes": 77350
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0116.png",
+      "sha256": "f45e750ee3b7019a6901f935bdd8258d6b91c11a0aef658b76e5ae411202f99c",
+      "bytes": 77436
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0117.png",
+      "sha256": "4064ae4b62178adbe641c167cde0db4f76806e3de9c18583edbe98c0b7416d79",
+      "bytes": 77285
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0118.png",
+      "sha256": "1217dea9d8848bcc875776e1d6cf77d022d6c7de48d869ecb935676b0173d132",
+      "bytes": 77350
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0119.png",
+      "sha256": "70acd1a01cd88df8f7a049acb35067aa7f32b07fbba9d6007773adb259d557c9",
+      "bytes": 77367
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0120.png",
+      "sha256": "9d0b37cc778c81144949d2ece734556922bca4ffbde62e292081522f80e3fe7b",
+      "bytes": 77244
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0121.png",
+      "sha256": "b26e6dd0bedacc82b1ee47b4adaf32b863b07a264bf1eae5e9f8a74528302f61",
+      "bytes": 77353
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0122.png",
+      "sha256": "63d105bcfce6396a4b55c4a08fb139933f4b85f6f939746731ff8358e97c668f",
+      "bytes": 77405
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0123.png",
+      "sha256": "b020bf49a6b2e21c264f9acc6e36ed96cab3a927802a592d748fe45043ccf433",
+      "bytes": 77352
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0124.png",
+      "sha256": "25c2b25583a278fc12c44366f6e3135d70eacc8b44839e0fa6e7c3539e1e7e6f",
+      "bytes": 77402
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0125.png",
+      "sha256": "ac4b7a23fb9341f3861b5c9abd1ee15569bfb47b7336408fd488e548975dd890",
+      "bytes": 77513
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0126.png",
+      "sha256": "a5b54c2ac64b153d3a29c3eb22f0382fd28affa23db11394f8d21953ac4251be",
+      "bytes": 77727
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0127.png",
+      "sha256": "c5cc0e7fd63a178c7a596ccc2f27c293ff643e970600441261c4be0236ba0152",
+      "bytes": 77691
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0128.png",
+      "sha256": "d465d4be63877c0851274f8a38af916c6a16cdf4026b8b2450f48f3bd94b2b11",
+      "bytes": 77548
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0129.png",
+      "sha256": "beb2c1e0ee7640242871ed64fdc444c93a740017c9ca0e91d632421bb31eb843",
+      "bytes": 77446
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0130.png",
+      "sha256": "96d500032aecb573b8cb6ff165eeebc0022303c436e11261a07061dc0d14842e",
+      "bytes": 77710
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0131.png",
+      "sha256": "44d7da4bc5e14a7690607635b81b32591f2d74fe9d580b5a3ba4cae8c62b1b79",
+      "bytes": 77726
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0132.png",
+      "sha256": "2e9dd101fd05b6486424ea9561938b506437f4f3c83f949d8333e90dfc37802d",
+      "bytes": 77751
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0133.png",
+      "sha256": "217ffff4b93842b0de017b367df34beebc53d582c1f428f075a95596c6fd26c5",
+      "bytes": 77672
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0134.png",
+      "sha256": "6bd05776ab802df26bc2d2fb6d2745f9ae4e40b394e0d089274668b10494c304",
+      "bytes": 77760
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0135.png",
+      "sha256": "a1a5929d0a68572902c817a240b9f8c300b95304d4964c3ec56a59ac4a0c3851",
+      "bytes": 77772
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0136.png",
+      "sha256": "60d4e2967a810f7f7ba7333dd42828c17ef9847c2983918d4972fe6e90a5ec65",
+      "bytes": 77690
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0137.png",
+      "sha256": "69131364e212875fa9b576ad4574d5ff8e968ba2f972a95b304b857f7fe5ac26",
+      "bytes": 77646
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0138.png",
+      "sha256": "384b011429b4c56c1a600f8604605c7abcdec87bd372a8b3d641b27ae5596fc7",
+      "bytes": 77889
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0139.png",
+      "sha256": "03e4c3e63f1d6b604c1f1a4b041b5a228ab57946dce5b58349c6b98164f8584a",
+      "bytes": 77826
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0140.png",
+      "sha256": "cbfc4fae2a4d1879592dcef708a418d28eebbc5aaefd787cd03948215c76c18d",
+      "bytes": 77690
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0141.png",
+      "sha256": "fe997cc182a3212777038d96c08f4d3df381cc78c60b967bbe85a84349a75621",
+      "bytes": 77645
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0142.png",
+      "sha256": "516ec3d5ed90e5d90938ea5dc955a13e1d6699ad3cab31bfc8a7dcf929f83dfb",
+      "bytes": 77635
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0143.png",
+      "sha256": "62ea46b3dd5ab52764ecac6d690fafc97c0635d2512309b68b94ed014a2b4b09",
+      "bytes": 77733
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0144.png",
+      "sha256": "caf77906748385b4cca05bf1c6c2f041362308d8726143ee91c79b6076bdc9bd",
+      "bytes": 77767
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0145.png",
+      "sha256": "51ef299c8b8e9ae7c2859e34e2e3a49fbe2c30173a918f827148c22e5a2fee38",
+      "bytes": 77782
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0146.png",
+      "sha256": "237745c9fd931c9146857b4ca62084c6f9b9b617c620c4f866db663f1ead4f22",
+      "bytes": 77738
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0147.png",
+      "sha256": "0770cc7d3b3e72c075d089a172dafbceb116152cc5070b6f0840b1a3525baec8",
+      "bytes": 77666
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0148.png",
+      "sha256": "a608565fd9e90ae23b4b729dd7530dc1906adb666566e82b461bbbad8aebc3c8",
+      "bytes": 77657
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0149.png",
+      "sha256": "28215e0e7032890f3a9f52461be79f75cc75be931e911094dfae4145180ea68d",
+      "bytes": 77781
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0150.png",
+      "sha256": "b0d931ac9d32731b7a5170bcda008ba8d4fc71bc77dc0e2774b3cb593d3baf1d",
+      "bytes": 77731
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0151.png",
+      "sha256": "a5e3edcb8f9a88821ac1e9243d1345812e151611f92162eff7a61c7b9b5d0bdc",
+      "bytes": 77762
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0152.png",
+      "sha256": "f54bceea3fbac17961d6b8a80fab079e4edb24cd41c4836a16449b5c80893c66",
+      "bytes": 77689
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0153.png",
+      "sha256": "79e86deea2340ccb8acf153c2c4f926248c7ea45f9d9af4cbcb4d39fbda42ac0",
+      "bytes": 77675
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0154.png",
+      "sha256": "578f36639af9569c40aef91cd1bbb8386a0c5a9e9b54afb1246c62d7a8c764c7",
+      "bytes": 77542
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0155.png",
+      "sha256": "d2f856087e024a75dffd56aef68f5abb8c6989288be4763659fefc08b8a04a73",
+      "bytes": 77665
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0156.png",
+      "sha256": "3a5d181b634bbbfecd7b34a1906829de578f37ee5c53d0c6f4c1612d204b56b4",
+      "bytes": 77701
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0157.png",
+      "sha256": "5349b4762ee7158d32da0a24b114eb4087748cd6bf08a13f41f8fdd4dcd0890a",
+      "bytes": 77566
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0158.png",
+      "sha256": "5dbfbd99a8725f6e06022d987d5ae9df1f67ed7c332a5cd6c6f1bb1485769534",
+      "bytes": 77703
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0159.png",
+      "sha256": "004fdce46dcf6478c2ecf001cc7141e9d5f17d7dc2962f279d711aa3ea238b94",
+      "bytes": 77606
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0160.png",
+      "sha256": "4e1283cac73738c7582f6470c1566c4ff05c8009624ee0964c62a84f8a8cf494",
+      "bytes": 77536
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0161.png",
+      "sha256": "1a9bcd3e1cbaa04c77bbb25beded0055c8e878c398d6b73eb5f273c7238ac5ae",
+      "bytes": 77582
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0162.png",
+      "sha256": "36f5e348852d0cda7a3fcd08777596d84c4dc9685f5ce4edd87fd7ea6a4bd40f",
+      "bytes": 77627
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0163.png",
+      "sha256": "1ab7c4aa358c1afc64bc63a5802f10977600453382ba8b68c72404717fa6e2fa",
+      "bytes": 77675
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0164.png",
+      "sha256": "fb3b065a2cc804f3efc37cf5a53b18e361426382e75cdd37b6b11183a425a4d6",
+      "bytes": 77636
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0165.png",
+      "sha256": "2aac1a871d56e400d7ca00863b9dd951edc9ca0ef40e929a411a2e9cecfdc522",
+      "bytes": 77707
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0166.png",
+      "sha256": "6d9c53d70fd656cdcffba7ce7fcf28a6b0bfe1fd8c388a3b3dd8cba4ffa1adbc",
+      "bytes": 77739
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0167.png",
+      "sha256": "08ed64ad2a7193ee6c676243278f692b9a2dca56fa3740156c8e6482f0ee94e5",
+      "bytes": 77687
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0168.png",
+      "sha256": "85130b32ef0bb13f34b3e77d395d48ca4bf1610c67255ddd9cd42d7de41f61f0",
+      "bytes": 77720
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0169.png",
+      "sha256": "da8c53f62d77acea25e6ef7b80632acc5d8bb5187fad474c3b47b66de356001c",
+      "bytes": 77766
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0170.png",
+      "sha256": "401d5956a8130e902065cce6596a7333c3039e981b5884244e09afcc25c785d4",
+      "bytes": 77646
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0171.png",
+      "sha256": "5445c10a48d3468ad3366466a956269a43dde92ee2e9024e8d635ca293e23973",
+      "bytes": 77624
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0172.png",
+      "sha256": "11bd722bd62c70276210e760063562fd366bf11866f56a4c2a9c41121e1a215e",
+      "bytes": 77718
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0173.png",
+      "sha256": "8d65dac0f0342ff830f8a77cb8fb7f92521b475e6529bee32c7bb513283d58ba",
+      "bytes": 77746
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0174.png",
+      "sha256": "1477a88e3cc877dd63479a9a092806936508c35c27f5c5802ec72dbe165b7d53",
+      "bytes": 77726
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0175.png",
+      "sha256": "dd599366931e6aafba0528cf430ad62880b58a117e1665d9949abd2bd35e91fe",
+      "bytes": 77595
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0176.png",
+      "sha256": "7a23cf43e52cfbc33648ab16b47d59d36666a2594f3f4293211ae334d45bb5dc",
+      "bytes": 77606
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0177.png",
+      "sha256": "d1ca171de7c73880ffe36204f86f398ce1b3dda74a7ddce13025546571ae234d",
+      "bytes": 77625
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0178.png",
+      "sha256": "a41a02aa7a4137f0ad537d182e5c0cc5e2583bdd3d1ed1ce79ad0b37cbfcbd62",
+      "bytes": 77543
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0179.png",
+      "sha256": "bf70bb1f85b69559ca3eb82645cdbcc581f79886fc90b6f6c984c1c923d9d88f",
+      "bytes": 77504
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0180.png",
+      "sha256": "6b1e1beec78886d5953a31d860bce639970dc0f761587961ae5c5ea0398cdde8",
+      "bytes": 77529
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0181.png",
+      "sha256": "1b77d1f92706025bc1d81406c15eeed7eb6984ff4040fd4c153a7564d99d8fab",
+      "bytes": 77580
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0182.png",
+      "sha256": "747b24d8deebd1c75736c102a719628aaeecd1c57e50039efb4a3678b9ee3cc8",
+      "bytes": 77566
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0183.png",
+      "sha256": "e7bbb96b221249cfb28d30ac4a0ad7a63f1fd12945a28b621b0f2d277212e8d5",
+      "bytes": 77493
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0184.png",
+      "sha256": "2724e7c1d02d4ca9eca3500d0b19980c8c76df7707c6f8cea8d78c71e4275a64",
+      "bytes": 77490
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0185.png",
+      "sha256": "497e767111160ad412906afa7ca4fb1826be64fa4b024f2e31feaa7b13ca5e2b",
+      "bytes": 77627
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0186.png",
+      "sha256": "28cba6b6327b2f652804b987b161a1d3e0ad0e2b7b271bab8bb89b914e826cc8",
+      "bytes": 77629
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0187.png",
+      "sha256": "0ed11730ac81f4ed858add13746940eda99edc7a842650e4bb50805bedb3b188",
+      "bytes": 77756
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0188.png",
+      "sha256": "f994ba1b3e884ef6c9c91650b35ac770c35b7f09bd7955150a15a0ec9d5be2ee",
+      "bytes": 77553
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0189.png",
+      "sha256": "db5ea5c93c82b5a1ebba022e0079ab816c6b25d9f4e22ce5b2ab368617548e9d",
+      "bytes": 77596
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0190.png",
+      "sha256": "f6a7651fe32af6eb8e898692e2f90937ded70eb385a07333d4d687ac21dd38e9",
+      "bytes": 77642
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0191.png",
+      "sha256": "595fc233458cdd5e305f9849fb14be31827f3e1a2e83a10ed1c5f7c14c24f68c",
+      "bytes": 77808
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0192.png",
+      "sha256": "54252c5875c4e347d8d2b0bdc65be2db3b8bc6bbbc1af31b258b9da12ba541e4",
+      "bytes": 77761
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0193.png",
+      "sha256": "d419d6ac4fbe7c1a23d7ca2aef0daa70a466430cec5672000ac85e33cd7336e1",
+      "bytes": 77689
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0194.png",
+      "sha256": "8e44582b5dcca99e884b7115d662b2076c826548d977c522bc7b3d0159edb7f1",
+      "bytes": 77555
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0195.png",
+      "sha256": "aecf621aaacc21b0a2e1cdc37b9aa57c19347363d5f51d2caaf735b9fc5b1a1e",
+      "bytes": 77730
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0196.png",
+      "sha256": "2cebc083bd4482e5cbd924fb7d7dcf1260b18b93c8772dddd1b3e15d773483d9",
+      "bytes": 77515
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0197.png",
+      "sha256": "1430b1cafbe0e906fd4955f5d47ba18d901feee29dbad8fb7ee0531fb7d582bf",
+      "bytes": 77465
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0198.png",
+      "sha256": "dd1b3b52baf394363a50e1e79fa0ef37a5dd51e08998494cd3cb749aa6050942",
+      "bytes": 77487
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0199.png",
+      "sha256": "63d6a1d2174068d142a79415c32f9a0a9599fc6bc639fefc2e65f253c97305cf",
+      "bytes": 77501
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0200.png",
+      "sha256": "40af596e7b365b055131e32ad4beebbc15019100a46359e70ceef36b86843c2c",
+      "bytes": 77632
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0201.png",
+      "sha256": "903d46f4006a8548aaa84fa84db64232a08540a588f98f3da1f942320cccf39a",
+      "bytes": 77517
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0202.png",
+      "sha256": "707826fbbda24d107ef0518549a26443da085b8e691bccff8bcede9a73b07783",
+      "bytes": 77661
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0203.png",
+      "sha256": "7edd77f3d45900223f8df294035c41b30b91bfe5e8532efd9d3300c356322725",
+      "bytes": 77582
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0204.png",
+      "sha256": "fecd6b9c4eae5dbb693d636c64ff3e0a2bd87d59086b312a387cb7a97a4cbbbd",
+      "bytes": 77536
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0205.png",
+      "sha256": "298e12dc15c3e19b65fc0ee4b029f55bf47a7e325b794e9f823d97614bbe75ee",
+      "bytes": 77548
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0206.png",
+      "sha256": "9fcbca159f203ea44f6e61113fc20a4902425a02445f2c1ac4be3a6738f42d54",
+      "bytes": 77472
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0207.png",
+      "sha256": "95c10677d5aa575bea89b9a77265067d363548b8cdfcdcf3d997980ffdd8f331",
+      "bytes": 77506
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0208.png",
+      "sha256": "64a2feccb5a9bf39dd18c912484ce5a5607f8591296743c4f63e7faab675e043",
+      "bytes": 77604
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0209.png",
+      "sha256": "65a023f651825a396e7635e77e0470344f322b7cbf7ca4efb184d2569a4e6b49",
+      "bytes": 77419
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0210.png",
+      "sha256": "7b782f065455d3838e46362ea3475a90eb0111ae5b06a1e29695c4143f5fbc4a",
+      "bytes": 77538
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0211.png",
+      "sha256": "efbf26d436e88279d7c04e97bc0b173ab290a6b4d07c05d83ea5e21604ba377e",
+      "bytes": 77554
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0212.png",
+      "sha256": "bb86fe34e280317e7e9027285dc29849432b678b4bd7abd4dc770dc54590082e",
+      "bytes": 77543
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0213.png",
+      "sha256": "cb4353f05ecca9c295f8bc7acfc076c701c832c0597e89ecac7fcf9aee7c1a82",
+      "bytes": 77568
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0214.png",
+      "sha256": "cdcb51ced1f8b6cb9482a46cc992651c0daae0dab95354f9d9cda6f2dfb1c998",
+      "bytes": 77416
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0215.png",
+      "sha256": "4f63bfefffa905cdcbc2a5749e619da18321c13287794e4f16bcd833d7d1243d",
+      "bytes": 77500
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0216.png",
+      "sha256": "a4e25cd04254e94ef5304c78b976783227049df960378c98e528b88fa50d1b93",
+      "bytes": 77365
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0217.png",
+      "sha256": "84f7f2c7026614c09f2021e69a5755048cb25a8210ef9f07fc1cf1b19a7a6acb",
+      "bytes": 77459
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0218.png",
+      "sha256": "a0ed906936f1dd74f22935296223475f953f9739b9434f86dec152efe86b3888",
+      "bytes": 77498
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0219.png",
+      "sha256": "c912a2a57a3a02e1fe98658aeae7c7c49cd139cb69740353a4a6b6c7720a7174",
+      "bytes": 77485
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0220.png",
+      "sha256": "3191a9fb514d231073e93d842b5ddc82b9fafd605bad956fa57b8cf2078fed73",
+      "bytes": 77424
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0221.png",
+      "sha256": "df7475959591dd25106241531fc0c266fd0756f2b75b77bf99c9f49d678f36f4",
+      "bytes": 77386
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0222.png",
+      "sha256": "9d6dedf2d516b365c2396d9477c11b4c4b550a31e97cb4897ee9ee967fe7de6f",
+      "bytes": 77308
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0223.png",
+      "sha256": "907b294177d71287319689f6e50a9e461bfbd77e6c159d0c8761f81792376f92",
+      "bytes": 77317
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0224.png",
+      "sha256": "0e86bdd25dc301387afeb1b6341c1a5f2f8f3927de9d4c7033b15f4a1c3fb60b",
+      "bytes": 77282
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0225.png",
+      "sha256": "fd41577489232c0c58f591bfbe61cac7356e989455b2a598faf5bc8f85594810",
+      "bytes": 77457
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0226.png",
+      "sha256": "a4517d8c3323df41072865441b4d49b9aeac8e8661c8efaad11e334b7bdaa895",
+      "bytes": 77231
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0227.png",
+      "sha256": "91339afaeb2d8e04d393a9960dcf499ef9bf29ceb33fbf0c7ed801c913121d7f",
+      "bytes": 77280
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0228.png",
+      "sha256": "fc41a4c03a6a57201d8752a8f1e6f3219f2b20d45728717c6ebf3f8a78a7d1da",
+      "bytes": 77314
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0229.png",
+      "sha256": "4a7bbc489784c5cf9a365b435d9b64a1092a5e959569b0ce715785e32015086a",
+      "bytes": 77124
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0230.png",
+      "sha256": "7ce667abd34476a8130c035cec1784a097d1db601998cea2b93a86dc5d51b7ab",
+      "bytes": 77292
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0231.png",
+      "sha256": "85562581a7aec10f1a5619357e1688e0e12ae300ab41954e191a364142af8c60",
+      "bytes": 77242
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0232.png",
+      "sha256": "0f98dca940c18472a40e8efb535b801e92310c6e02d63d6daf0d705223fb7000",
+      "bytes": 77134
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0233.png",
+      "sha256": "c248b4699f4c23326f8d1e6b67e55fa0a3aa9e561362397c82240277e3b0496f",
+      "bytes": 77153
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0234.png",
+      "sha256": "fc995a8847b606ae6a514584973f1bcdbc77f5794020d7cfb233395ca7fa8784",
+      "bytes": 77129
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0235.png",
+      "sha256": "66030760d5ff7bbb937b04e2638d455a24f9eb8e163e1bc8d7084910c02e42d7",
+      "bytes": 77037
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0236.png",
+      "sha256": "df3f7c492919f6425988e3503d419426237ff0c0024e090dcfce49c04b819c9b",
+      "bytes": 77037
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0237.png",
+      "sha256": "40614a8038ea0a115e73ed55f1fb0bdd04210bada4bd6863627e3b4ef32209ff",
+      "bytes": 76941
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0238.png",
+      "sha256": "153f33f2547636d98edb69b892b87c0f76d0766622b6d8197aafbda8c96d13dd",
+      "bytes": 76844
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0239.png",
+      "sha256": "98843f5298735a3e1c485fcc0e57010a3dce9df1934c39acb65cf432e388cafe",
+      "bytes": 76847
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/neutral/0240.png",
+      "sha256": "b6e9eafd380f0dc7c066851b7715f0cbce40fe3b0ee536db3cf67a807549dd40",
+      "bytes": 76879
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/red_ash_moonlit.png",
+      "sha256": "8f9c78a8de5bfd06ac284835292f01b67b4008045fc6c0987f519eb117ca1cbd",
+      "bytes": 63138
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/red_ash_neutral.png",
+      "sha256": "704f7f64e0bd35242c81f45b9438b4555b461f838ecb845e2468236a0346d6cf",
+      "bytes": 63901
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/reverse_moonlit.png",
+      "sha256": "e706402cf1213397f94e51cd9859b220f274e7b6a8bd6203be3bdc2cb55d49c3",
+      "bytes": 22674
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/seawater_moonlit.png",
+      "sha256": "025d5c2157ce5c65a20d9e25ae587f81022bd0cff8cdd95e7945b241ce93df74",
+      "bytes": 34444
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/seawater_neutral.png",
+      "sha256": "b50155c9c3e6ba3204af8c4cdce7e01c0a21ef249cde30268ab6fb59290aba23",
+      "bytes": 34455
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0000.png",
+      "sha256": "7b7aa2d38ab907a4c0788129b27b37f42b12984bf77bf925db7d30a8833a20e1",
+      "bytes": 43272
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0001.png",
+      "sha256": "d15e8ef0cc14a4885f4ce7c9cf47ce49358bd911183565982d35692f7a235d2e",
+      "bytes": 43302
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0002.png",
+      "sha256": "175ee1fc26c6e9632a8710063d6ed0863e5d9eb3a1ea3c57a0a9b8e6e355b6ba",
+      "bytes": 43351
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0003.png",
+      "sha256": "40831cd3ba4b77051598c4ab52f6e70bce3a400786fbac15972a5c0e43cd0caf",
+      "bytes": 43484
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0004.png",
+      "sha256": "140c12ca6795d7afd49fbbf68e32db0edde9d9feeccdff1c0d3194cde553bae8",
+      "bytes": 43577
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0005.png",
+      "sha256": "57561bfb7851f44f16339b7c6b99c21e376decb95378e07aa3da737d041b5426",
+      "bytes": 43689
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0006.png",
+      "sha256": "9df33617af5714bf529f7ac4dc0d42fefd62f4a66cda666316818e4f055e7789",
+      "bytes": 43811
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0007.png",
+      "sha256": "fe4b40f7dbb00cd9a2fc086c5a306416d72028f48302211c41663c2f21325067",
+      "bytes": 43859
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0008.png",
+      "sha256": "165d10bdaebd40753331e1a46042d85241e070d926e565368802332fd5521e9c",
+      "bytes": 43981
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0009.png",
+      "sha256": "81bf921c948f36a3f5e0b3cc33bc97f2e67f2395e515569df9629d2e9a536bf2",
+      "bytes": 44176
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0010.png",
+      "sha256": "884539e41ee6fe3d054b4d2938af72638c214f93966783032984fb684fdd0a3f",
+      "bytes": 44136
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0011.png",
+      "sha256": "27228e04046ffc8caba4a2bcd68b35a0a1e083a1373631a51588179b85dccb98",
+      "bytes": 44148
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0012.png",
+      "sha256": "dba8a7ccd66a6e61250e7be974cff95341e6f5aaf27a0d8fb001b753be7fe98d",
+      "bytes": 44182
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0013.png",
+      "sha256": "387b7406e9c924f0d005793d5b94dcfaa9e9d1ab7a8d757cc980da59a83e9d57",
+      "bytes": 44149
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0014.png",
+      "sha256": "987912233385fe75bf1f2cb8e92e1ad1eab2991c0de057e656444d80f82ee333",
+      "bytes": 44198
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0015.png",
+      "sha256": "cfbe0469ba03ad0036b9119df017bbb07649be85402297d10bd88479340f2082",
+      "bytes": 44154
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0016.png",
+      "sha256": "9c65e85ef909a1078302ea551e70c26bba7b558ceb960718d208729e35fa7ec9",
+      "bytes": 44134
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0017.png",
+      "sha256": "86f1046b3cea8a9d9edcc7959d1265a21e4b938ec74e12eef838379bff23f41d",
+      "bytes": 44189
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0018.png",
+      "sha256": "8f51325659fc194b5a6c3ef48b6eb7977a174eaa9bbf0ca5021f51292bd15c78",
+      "bytes": 44100
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0019.png",
+      "sha256": "1292a0857fa240d2241e0db06e4007e8fa8e18d2a45dfbb9d5ecd662096229a7",
+      "bytes": 44055
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0020.png",
+      "sha256": "61dfbd3e484d40559008d311387895eff878c7dec12fc7e35d51a555a78519c2",
+      "bytes": 44116
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0021.png",
+      "sha256": "6afddcc9f5788f430a82e6ed6e9cc83834d03bec4ed191ecabf6b160d65e3958",
+      "bytes": 44155
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0022.png",
+      "sha256": "a8319cf0da706bbe2652478eb69297a28942e772144ea64591743eb63900076c",
+      "bytes": 44151
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0023.png",
+      "sha256": "f598a3c376e5e3684c658cab9b21307a057f6435d98be42180f6d5c1d754bce4",
+      "bytes": 44213
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0024.png",
+      "sha256": "a4664795125e7a4c3881dfd0cc9324187eea19b5c49f7dabe6971e97111ba261",
+      "bytes": 44113
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0025.png",
+      "sha256": "230f3d58cf6cd29f002f6a8e21c8d68d48d6e7e2fc82e27152aad86273e40d2e",
+      "bytes": 43925
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0026.png",
+      "sha256": "d917803397d6f4b3b30952f5dacc8a5cba1a559bc929abfca4825eb2dc4a7b92",
+      "bytes": 44037
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0027.png",
+      "sha256": "308293eadd7bb2015658c4558b0bacaf1c00a0d3311e53247bc9f87456414edf",
+      "bytes": 44026
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0028.png",
+      "sha256": "bafedee9f8c923d94818b0ba43205a47121820c20d17fd377419b5a40dc3db5e",
+      "bytes": 44032
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0029.png",
+      "sha256": "6972375ae2547a789d6f53324fdd1ce383cd5d23cedd2adcbfdc600a6a35abf7",
+      "bytes": 43968
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0030.png",
+      "sha256": "d5b435da6aef8f02454151ff3b1b66f3eb8895e23d405e54107d9fd60964d49e",
+      "bytes": 43837
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0031.png",
+      "sha256": "d52d3795560e9e3fb9d40b02aebca9e3b826c7ff158c750d91f4fb62d0ebdb80",
+      "bytes": 43611
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0032.png",
+      "sha256": "ac42effa0afc6341ac7bd7b78bb328a2a6dbb502727e9856d688a445004dc38f",
+      "bytes": 43566
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0033.png",
+      "sha256": "7260a8b93f5f6f35c66cf1f8a0737ea4ab2df70397b877b45bc0f65d1806c753",
+      "bytes": 43238
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0034.png",
+      "sha256": "853b5e640f9c185b05bfde3fcd9c44a9a126a7b989cd198aea759d0951bb83b3",
+      "bytes": 43283
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0035.png",
+      "sha256": "59920d633a0f28d8931ca380a42447957b5c1b614c0a445dad9e64320eba96a8",
+      "bytes": 43138
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0036.png",
+      "sha256": "70d38e706a883e2768f996ae95933cf786b2f32854182514b81e655c3a105cf9",
+      "bytes": 42991
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0037.png",
+      "sha256": "c1af44df7cca12d3823c2b0b5806429c55e941a6a2630c044a2153e53f2437a4",
+      "bytes": 43044
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0038.png",
+      "sha256": "f058316f81a5a2442777e370e912325e8be578d24828bd023293efea18c7d6a9",
+      "bytes": 43080
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0039.png",
+      "sha256": "e9cf2d4ae98e6745ec8c8442a0e351d542b3097bb11263999513d19b48abb92e",
+      "bytes": 43171
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0040.png",
+      "sha256": "19f46a42723c3410cc59c9ddd06b0e80304330354d235ab4d6ac2bd2268b1f5b",
+      "bytes": 43204
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0041.png",
+      "sha256": "947768a93d7d312aad7cd1d02a82606caa78372aedce06fd91fbd7aa1e62a1c6",
+      "bytes": 43152
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0042.png",
+      "sha256": "b252f3eb3bfe62769712547c33337672edd4b68fdd75141b4dc36a8715706879",
+      "bytes": 43316
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0043.png",
+      "sha256": "87d30a6211e2a4131fdd5e6eb5a16a856ec2ceec88b31753d4c84a83c803468e",
+      "bytes": 43363
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0044.png",
+      "sha256": "b91ac247b50337b274114c2d13ffa888eb3441d5a0b8b7e25f3d4cb14d2eced6",
+      "bytes": 43587
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0045.png",
+      "sha256": "5273f5bcdf64b7739be27aa95b10357ca8b8e7b79a8c0928ae097e138ba27a12",
+      "bytes": 43677
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0046.png",
+      "sha256": "972c23483c9e5a67cac419356e8a43a90a8d79642ebac07a740df24c29738ce4",
+      "bytes": 43635
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0047.png",
+      "sha256": "fed04973940fdbae2816ab5cefbcf8d3ab680b26fba6b9fe5c4aff2be06a7f9f",
+      "bytes": 43665
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0048.png",
+      "sha256": "54f474b01a7e33eaffa9e14322a10e013a87843dcc896a859bfa565e86d22a38",
+      "bytes": 43677
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0049.png",
+      "sha256": "237694cd2a1ec7aab3a9b18356adb50cedf40448dd84c326fc7e6970a4714610",
+      "bytes": 43564
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0050.png",
+      "sha256": "b27083ffa42667feb4b722be1689827222ac95f54475f76d224ae2256defe563",
+      "bytes": 43448
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0051.png",
+      "sha256": "f816eb9458a945b14c05e039f5cee2120f077cac2195e703eb985496c771f11e",
+      "bytes": 43386
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0052.png",
+      "sha256": "667fa0cad7d81f77dcdebe750cf6034a0b5f25c806ffe4bca9c91f7b5be91374",
+      "bytes": 43337
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0053.png",
+      "sha256": "e9e2abb9003a2d20bcc104f11aba33e58f35d7d271e12ed4bf65af171c6e2cb2",
+      "bytes": 43520
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0054.png",
+      "sha256": "20cdcbff5d496b535509304a9aa9f139d27376525dd2c801a9f4aa9f26d3af23",
+      "bytes": 43779
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0055.png",
+      "sha256": "3019e9e872a2b37f465727123379a416a15e11991711d48d30c373f10e3595f2",
+      "bytes": 43946
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0056.png",
+      "sha256": "8aac43eab26dac3a7408ee17f15b317fe34c774e7f6c214cb3ba31ee23875a52",
+      "bytes": 44048
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0057.png",
+      "sha256": "d4c54d3e5dda44466b4ddab835aa9d1e713f6bdcc0d13aac89714076bad6f960",
+      "bytes": 44117
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0058.png",
+      "sha256": "f75368434047f844ac0e73a9537ce88305ffd35c598fdc27a67aafed85c4729a",
+      "bytes": 43977
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0059.png",
+      "sha256": "39bc32db183cbb521845dba57c8f9bdbfb9b6e361df3d08304d10fd670cf51a5",
+      "bytes": 43939
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0060.png",
+      "sha256": "f568c61f169d8b4deef185ec2ced0f50afaa066ed663204a52b7a81ae586241a",
+      "bytes": 43878
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0061.png",
+      "sha256": "a392b0b138433f395183f380e299a756e66d1769509bbd77e33a91767cfe9db9",
+      "bytes": 43899
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0062.png",
+      "sha256": "f08e259c0418ce795bf37cbc9b7d0ad6b0292fd31f9051ff3504110578e75740",
+      "bytes": 43890
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0063.png",
+      "sha256": "37697a1c8ff8c40af498b8344bb704084818efa7511709041999bb5a09f4d11e",
+      "bytes": 44072
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0064.png",
+      "sha256": "9d33826ee7966f0ca8907a2187b1cf15ffae71a04333c56029fc5f17b2463bf5",
+      "bytes": 44141
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0065.png",
+      "sha256": "767701e7795fc28846c1fab1ae1cc2e0db2df05121b8be8d2c3c82cdceee9f44",
+      "bytes": 43968
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0066.png",
+      "sha256": "66a09c560dbbe7102249340dff72f5f8d0e915b7401d00bee2b938f5c3f31160",
+      "bytes": 43902
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0067.png",
+      "sha256": "dd6ae9c8a5e6afe1aa9dce451445f0e86a00b530e8dc8ef688673b4dd1969e0c",
+      "bytes": 43794
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0068.png",
+      "sha256": "d04b6ae25ecdd0c575d429dc12b54a467c690296fde1f257f0e0a5f34328dd94",
+      "bytes": 43759
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0069.png",
+      "sha256": "3774eda1dbe1a805a84e484e038acf85d51b7b217c27406d9c6250f8f79157b6",
+      "bytes": 43757
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0070.png",
+      "sha256": "ebcc87b7cb8684b89aa83046db47ced60a9bed7e3b4380141b5f2324a18138f2",
+      "bytes": 43791
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0071.png",
+      "sha256": "d9cc9dbbf131b3d705f4e99b788bb7dd744f602025f9b30b133951dd4d241555",
+      "bytes": 44005
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0072.png",
+      "sha256": "4ece4a335321ed315596c2e15a43023b8ff23d8d6bf67a0f6fa58edaf5cad601",
+      "bytes": 44152
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0073.png",
+      "sha256": "a8d2e968af50d8d1c49dfaa690933ad0a74b1b8445a6e50841d2671c5f0ef30e",
+      "bytes": 44116
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0074.png",
+      "sha256": "e44b3121392c221c632f15138ad9be9ebf4b82695914f4a45a758aca55729642",
+      "bytes": 44207
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0075.png",
+      "sha256": "b7a05ab4f53e4ed84f6dd152fd3bd08cb30caa914529b08cccf49e289c38e81c",
+      "bytes": 44169
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0076.png",
+      "sha256": "948b982c1076394b2d635baf85e318091a01e62cee53c835b4ccbe0d94063433",
+      "bytes": 43957
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0077.png",
+      "sha256": "b58d51d09c5d5f70cea587021d85886db2e6f6f8422b3f6311fc0ba632b55a25",
+      "bytes": 43846
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0078.png",
+      "sha256": "21895c1aece8a289a5e1aa3eae05aadfbb4512b9bd6502e444b5f7d77fba49f2",
+      "bytes": 43759
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0079.png",
+      "sha256": "835899bbb98da6f39a3793d1ad7828f237b25ea338f1ed191495aebd3902b511",
+      "bytes": 43809
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0080.png",
+      "sha256": "730204444a4a0b24e92f5f4427e89eded327e8e47a667c5a8fded4285d8e04ba",
+      "bytes": 43789
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0081.png",
+      "sha256": "cee44ddbcd3b9975eec68f824cfa1f0a7793bb6d6808f272791922012c930b20",
+      "bytes": 43667
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0082.png",
+      "sha256": "439045cfd1d6e4b7fd4522b1c0307e41dfeb65f9c5532326f843b39e7d134eba",
+      "bytes": 43568
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0083.png",
+      "sha256": "5ee96dae8662e3a6fb09dbde6f04b14bfa76e35790aff43c8168d9f80d2bfb5d",
+      "bytes": 43604
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0084.png",
+      "sha256": "d265d171dee51d4dab5070d307b37536cbc2a4172371c47ec5bbaf493b87970c",
+      "bytes": 43530
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0085.png",
+      "sha256": "d683c84d16534237f254f86ca61601c4cc2eae66f9786a571897d7171bc86c5e",
+      "bytes": 43536
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0086.png",
+      "sha256": "0a41d172511f36451dcc804eaab9f2a0504a9021764453749853b46cdce7765e",
+      "bytes": 43561
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0087.png",
+      "sha256": "42671f4a985d88b9cde0d0d0709f6062e05e0647a1386411516fe921aae35d79",
+      "bytes": 43578
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0088.png",
+      "sha256": "c3fb77806e6c91487fb761f4d664f2e022bf036b79f9e63411413c8ee29ffc52",
+      "bytes": 43647
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0089.png",
+      "sha256": "c96cb15e6c8ccb5ee262179c24804284a606a2d3ce9556f276abbd4ddaca81f6",
+      "bytes": 43959
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0090.png",
+      "sha256": "cc675649d0fa6a33b4d9ecb9521c09b7a99d87d47483bbf01ba30796960a28ba",
+      "bytes": 43964
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0091.png",
+      "sha256": "58221fec5dafb657fd4566f195bb0c771c03bddd51c8ee65df9914090db509cd",
+      "bytes": 44068
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0092.png",
+      "sha256": "59f1f263a97377e78726fa646c7ebeb471661932c9280cecb57834b786af8aef",
+      "bytes": 44005
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0093.png",
+      "sha256": "b5ecdf1bb1bc67de436d04038997907c8216a1c6c17cd2bf813a9a9b70ee65f1",
+      "bytes": 44088
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0094.png",
+      "sha256": "6a9295466ef69df13ee82ce22e8c524bbf442e19eb72a80d35ee4961312808b4",
+      "bytes": 44018
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0095.png",
+      "sha256": "bf5a05242cf55be9a631c8e7b3a2ac7849ff64a44554d2033eaf195d62dff0d8",
+      "bytes": 44157
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0096.png",
+      "sha256": "9e08a8015ed383303d6712ae384fd219ab3d991bee98b878b7636766393e4361",
+      "bytes": 44059
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0097.png",
+      "sha256": "694f3a0f6d851d3a09ef3f880e2b4b0278029afe2572db85101a187e88b42498",
+      "bytes": 44176
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0098.png",
+      "sha256": "099ee3d43dde72906af5c2b669d620734c02149240ba6c311d97b0b3764ed159",
+      "bytes": 44185
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0099.png",
+      "sha256": "440e266dbc2c6bfa92bcff98c7e667eebe9224f2728b1455a32b0a49d4b4adcc",
+      "bytes": 44188
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0100.png",
+      "sha256": "62e8d71f0805091531bcc6b1657c81f2436e30856ae81e19b8ffd22f81b02230",
+      "bytes": 44051
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0101.png",
+      "sha256": "7159fd719dfee2a0397885c19b3d9540c64516e32e82f88b925467528dec1255",
+      "bytes": 44033
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0102.png",
+      "sha256": "91b8b86d8b33a0b336b9b3e2ac357de5156f2122cd93f5ff564872cf93695539",
+      "bytes": 44175
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0103.png",
+      "sha256": "96e0f34040ac3f377510991c6abb99850dcd7c86614a839bf297be6839dbc3b1",
+      "bytes": 44018
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0104.png",
+      "sha256": "aceba4a231e2bda6eaa0347a82c646f5e20eceb640a73064d7a30aaa35dec876",
+      "bytes": 44074
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0105.png",
+      "sha256": "addc733c7be7075462d4a5b827e1e987d8cf649e9aafd1dc181f63f5117958cd",
+      "bytes": 44040
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0106.png",
+      "sha256": "4dd0bdce0ba3b64909cafbc1052c4660dc6da61fec1ef99976e3f3807eefc836",
+      "bytes": 43923
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0107.png",
+      "sha256": "1e5e7180b070e1c867061c6f715b3371e877d83b7722711572d9601aa627f8f3",
+      "bytes": 43839
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0108.png",
+      "sha256": "2f2def547e61d12d7de04d8b50760030d486a4203af0540531d35caf5436b811",
+      "bytes": 43781
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0109.png",
+      "sha256": "522abc3602481c69d91b3cdf105f04129f439c36f29580813a8fe7f68e39186a",
+      "bytes": 43767
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0110.png",
+      "sha256": "1e07e189f929bcb144883357effbc88b695affceef72e0cf1a72cb1809375312",
+      "bytes": 43754
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0111.png",
+      "sha256": "57e52204f5e21994b21c5386195f51dc80f881c2ea550fc5d2d771237124f1b7",
+      "bytes": 43760
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0112.png",
+      "sha256": "1c837294cc37f84f8bcbb9cf921dbe9f3e3a62d24d32bd92e5aad0f2123d0719",
+      "bytes": 43735
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0113.png",
+      "sha256": "9da3d994e7755bdc0d0e11d2d2084c5fc540e22290533936586cfe481236096c",
+      "bytes": 43753
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0114.png",
+      "sha256": "a47f882eef221a743f0708f2f50b60c05680f5bb769f1b4b1119696ac7aa37e2",
+      "bytes": 43647
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0115.png",
+      "sha256": "37b2dd047e39e8088bfafddbad7fbf4b59d97d2640c9508c95578d2a768ca7fb",
+      "bytes": 43655
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0116.png",
+      "sha256": "4fc428b4d9f6292fde7eafa1abc961b63b6ab4312a82882877c1568f5c59eb78",
+      "bytes": 43481
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0117.png",
+      "sha256": "17ed3a5ee9f63087a080d2166ef030e087be528943486a9989acd14e12cb621c",
+      "bytes": 43476
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0118.png",
+      "sha256": "ddff86257450c6e0cd02434cfeb923cdc356cbe9331a1d49e54ce36846662cff",
+      "bytes": 43523
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0119.png",
+      "sha256": "5fe6f0291a4d0d6622ef55532d61ee07fcf379897232d4dac55fb092f98304b9",
+      "bytes": 43436
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0120.png",
+      "sha256": "352b012450b407daf80fcde4d9c7ee3da2a6a8f46e9e5439807d4339b7d817f8",
+      "bytes": 43411
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0121.png",
+      "sha256": "5bd487c592095f52a237c9fcef51b202c8c1248e2a4aa7cbae607f5fb2c135c7",
+      "bytes": 43324
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0122.png",
+      "sha256": "79ff0370648607210816357d24e2747cd78ede85def14b55c83c64ac3384f1f9",
+      "bytes": 43433
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0123.png",
+      "sha256": "e4ac1b93cb12f84c9ee56c02f142b32d14b16236795a6b5c876010a691879bb3",
+      "bytes": 43497
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0124.png",
+      "sha256": "bdbfa6c3fb3be28dbc214aca9dcd6dfd88c05eefa8a0e546fd85446d423cf5aa",
+      "bytes": 43522
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0125.png",
+      "sha256": "676d63d8322bafcbf1887b0f11e352e7af97654875f0da2ec399e2d43c8cdb03",
+      "bytes": 43605
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0126.png",
+      "sha256": "07f2f0554367ca13998c6f300e2dd363bddf1ad89a782ecced772b078cd99c5d",
+      "bytes": 43688
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0127.png",
+      "sha256": "f47939d3a7fec14dda7e280eb3174ea313330f1b392987d645a8af8264cc4885",
+      "bytes": 43792
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0128.png",
+      "sha256": "888a17d1b5e028594605e8eed105b2f9a0ad8a821bde3e5ba12b5bf3cf7360ba",
+      "bytes": 43807
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0129.png",
+      "sha256": "c47254831a818a2b1478db58037f17afe2dbe5c272220f893296e0d9fb4acef2",
+      "bytes": 43850
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0130.png",
+      "sha256": "2083b74a90e1e46a525b8c5b37cf9b9768f333435aa730451144813498dd7a81",
+      "bytes": 43893
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0131.png",
+      "sha256": "53794d2a3ae4b01d29cea8ea9e307f671aa5fee6ca488e09187b32f21506d1fe",
+      "bytes": 44047
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0132.png",
+      "sha256": "a733d7f97d6d808926abee960c541091a57c0c00a67c66522d7c9c703f520802",
+      "bytes": 44033
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0133.png",
+      "sha256": "309eccc8c2c769b9f5fb41ddc740d65198f5ae2885b80c362263277133f523a7",
+      "bytes": 43988
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0134.png",
+      "sha256": "4ff19f8cb695044cb2ca89df0c43bfc3e1327fb8fcfd0b8917388d90f814152d",
+      "bytes": 43864
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0135.png",
+      "sha256": "1ccefccd159b3d8e35051b233e342a0b8a32549d30db6f834bccd50b3b864149",
+      "bytes": 43969
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0136.png",
+      "sha256": "37e5cb0ff69060c31872dbdf086a114bb73e887ccf4f0d524bb0818d0ecbf411",
+      "bytes": 44014
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0137.png",
+      "sha256": "704a80b216a7e26f7e5f5d19f022ee90edf8904b8f4325bcb6a39df6287777ca",
+      "bytes": 43901
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0138.png",
+      "sha256": "7d1565d13821dc0ba4a1aa20ddd094394e6514b4f62ef409176e6b8b0f1e361f",
+      "bytes": 43945
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0139.png",
+      "sha256": "ed37f6dd6d923fd14d78d865b779ed93b446573a724e1649009dceadfb7471ac",
+      "bytes": 43880
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0140.png",
+      "sha256": "c013d653f457e1879a6afae358e5f41e406699e74645833307067139672d6035",
+      "bytes": 43824
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0141.png",
+      "sha256": "d1022a382f259e40b52fcd9bea814536b6f465d4a3097ef9c71bf9fbdf3b68fa",
+      "bytes": 43786
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0142.png",
+      "sha256": "fa927cbc6e0e3f8ef2698f96da611c41f03866191319dbf0cd167bbc5705f6ba",
+      "bytes": 43824
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0143.png",
+      "sha256": "f630f8acec39a7e4eba1c205a3e1ff4969588f8082b8dffcf7026ab82de6bbad",
+      "bytes": 43807
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0144.png",
+      "sha256": "f3b66c8818a8959d43c8b8d8181a3e37745aca065d2a9d9e7d130cab170b0841",
+      "bytes": 43853
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0145.png",
+      "sha256": "e34870fb469eb9a28f1e7048ccbfc0739c09832e62b179f6c1be73d4df0f52be",
+      "bytes": 43724
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0146.png",
+      "sha256": "7643f8967ced2442d2ff6fa52b5abe94e008e7dd58a9f262f68630014c7092b7",
+      "bytes": 43770
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0147.png",
+      "sha256": "458eeaf4d1211566ebc6d4203b45efdc1eec72cd6ea8c2eb06c8bdef8b766bcd",
+      "bytes": 43808
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0148.png",
+      "sha256": "8400341030c6e1ec7c0098e05498a8dcc14eeb4cf2a701209619b19248992cb9",
+      "bytes": 43783
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0149.png",
+      "sha256": "031e9774625683b067810a8bbf612c35fb71786028f04f6f95dcc91b472b1000",
+      "bytes": 43767
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0150.png",
+      "sha256": "2cbfa29bfdeb930ec7d415d10c6da44c69708ed45a4c65a7e6416fb12fe3c393",
+      "bytes": 43828
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0151.png",
+      "sha256": "816a6c60f6f916e180a6b89923c311502a41711300741fd6e14706383db7b6aa",
+      "bytes": 43602
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0152.png",
+      "sha256": "065aae97c082078d5a9962724f0ae82c4c9462943ee8cda68843b5752615dbbc",
+      "bytes": 43541
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0153.png",
+      "sha256": "07d3e26422318a56531c12e9d7e19d31210057545a177b0964a245aba69a3fdb",
+      "bytes": 43354
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0154.png",
+      "sha256": "0d3cb13ba982199da0bd05422ebf993ed22961b9688e21f4f7b1952342daf029",
+      "bytes": 43256
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0155.png",
+      "sha256": "645c860e6acc93567818c670f657556ca57105e10dc97e1236d014fc48cca99a",
+      "bytes": 43046
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0156.png",
+      "sha256": "fa18935b8d093ccfab3730a9a1171c8c4156a31f7267f79193492e15fbd85313",
+      "bytes": 42913
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0157.png",
+      "sha256": "bd911d0f19dba775c2ea79cc6fb3897dfd2bde2ae7d03b240d2598ff5fd1229c",
+      "bytes": 42927
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0158.png",
+      "sha256": "1d88f42fb376b1e5abd7be5a801970a8d933b9521a92f999be2b835d222170cd",
+      "bytes": 42923
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0159.png",
+      "sha256": "52497e5fb545a2cd85bfb9de8e38cdd372ee37afba7d6f08c3b57dbe486e2aba",
+      "bytes": 42994
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0160.png",
+      "sha256": "32cd8f4f0f97c380b54357de717b881a6b3178ed0187f474c95a1523909ad41a",
+      "bytes": 43023
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0161.png",
+      "sha256": "a59b753c1820b1627e48bd157c40a59536e85cc1999fb2b2d4dd82a2f181e987",
+      "bytes": 43082
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0162.png",
+      "sha256": "c32542f9d2bab35d0459115a0fbc796641d21cd13c8665768aab0959d825c468",
+      "bytes": 43175
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0163.png",
+      "sha256": "00ddfc0aca978439d62ee87969967ce770e4fec43b7732cf17e5f7136dcd32f2",
+      "bytes": 43347
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0164.png",
+      "sha256": "e12827ed80e08a008990b894cdc189da25bcd78249f3c33fe863f037dcb32587",
+      "bytes": 43427
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0165.png",
+      "sha256": "3015fcab818b90462146f9fffb1ebf4e0c2757cd5b98a141b6260ebbe80b5dd2",
+      "bytes": 43531
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0166.png",
+      "sha256": "0a3a5be8bedb66bd31c555764bb0195207b165043f705326de99ac4188b48e37",
+      "bytes": 43618
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0167.png",
+      "sha256": "598de7b5402348d57e397856f0018b6b8213f65f21d7abe817e72b332ba7080d",
+      "bytes": 43635
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0168.png",
+      "sha256": "fbe666e5bf668a44ef37fce11fe339b1be2a7ec6dd68710069f136e65a3b3f6a",
+      "bytes": 43622
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0169.png",
+      "sha256": "40895bf9bc6ef5b20419623557ddb35a922fb5eb3f863e546307c715576acbd6",
+      "bytes": 43513
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0170.png",
+      "sha256": "0f8fa680c7e528f37abbdcfe13461f173436d5722ef87f65eb78aa16b6daeb13",
+      "bytes": 43302
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0171.png",
+      "sha256": "b47bf9aba300335633f4f01e26515b9a5ec443979e2fb42ee31f5561b7293aae",
+      "bytes": 43346
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0172.png",
+      "sha256": "76d53136f18c3299c3d93934e2e746b3ced449fc04440fc037de55472607b8cd",
+      "bytes": 43460
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0173.png",
+      "sha256": "43e2635744d92b5198a0d46591f8423b556cb6d512ef72ddbc8dded292d285ae",
+      "bytes": 43560
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0174.png",
+      "sha256": "da50666d99fa64062c6e8242a4433ada3bb05ae92de3257bd3de97f71f08a644",
+      "bytes": 43769
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0175.png",
+      "sha256": "a2bf7f09dc5040ed6fd6eb4118e493e2f452a3c7d1cd53cb7b542d9ece3f9df4",
+      "bytes": 43835
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0176.png",
+      "sha256": "f26a432bad209fccf99fa1f3aa35a1963037f4cd07ea4fcddeeff90a71f9ffd5",
+      "bytes": 43873
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0177.png",
+      "sha256": "40a354e2925c6706a7e1eba4800b48b211098db886309fca4feab552d3225a38",
+      "bytes": 43873
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0178.png",
+      "sha256": "9a5a02ffc4f173584cc658eacec79f6814c3764dc4e8f19b38c1b29f056ada38",
+      "bytes": 43925
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0179.png",
+      "sha256": "d239d2948a101f44cdfdc5cc81e76324aaf64ce7211cc73bf03aafe81a2bb2e5",
+      "bytes": 43839
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0180.png",
+      "sha256": "9c08a43dbd82766db01d8ddc9c4ffc2c0b607113d063ff46b94b18671dd5a4c5",
+      "bytes": 43610
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0181.png",
+      "sha256": "b7aec35742956e83ba3e11e7c086f5c759186f6ed1c6c4de7a76f5c14f97e7bf",
+      "bytes": 43851
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0182.png",
+      "sha256": "163b30768ea8d86eaf3468452446ad83f5a618935404a267cc880e30f8636ede",
+      "bytes": 43990
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0183.png",
+      "sha256": "2bd87cef35b1f322cdde780e906860a502aded8da57f7646d021bdb1e6936be7",
+      "bytes": 43956
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0184.png",
+      "sha256": "0bdaa4c2e6a038752fd50ec3d90a58f77fbf8d8e061d044b5ce8ffb8aa2060c5",
+      "bytes": 43975
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0185.png",
+      "sha256": "2c251bc6da8f1f2bd8bf945e78c9155327a0717fd693c8a77bc2115c4b735214",
+      "bytes": 43832
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0186.png",
+      "sha256": "cf6b3c743e91a8af3d4ad567edccd4c58ce6f5d70edd638b3316787ddf7e9677",
+      "bytes": 43763
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0187.png",
+      "sha256": "3e9a94f9ce90e52218b8610c3586f44eed342e7b60cfe866d321fec9155b7ccc",
+      "bytes": 43658
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0188.png",
+      "sha256": "862c13cec33fe959fd111cde5675389f431adef0c1b34c7bdae22a6d24328677",
+      "bytes": 43644
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0189.png",
+      "sha256": "931445e6d862691359809d1f0b66d472bb84f2db4e0711eb55236e32a9521dc9",
+      "bytes": 43587
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0190.png",
+      "sha256": "7ec65850ad6302142e5b71c776542c75fdf732a16375ace3ff3ea8f25b421c4a",
+      "bytes": 43627
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0191.png",
+      "sha256": "f6256f3ed10137809f403329f2c15149c1b968a5ef3b51bf5e1743de6d927de1",
+      "bytes": 43733
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0192.png",
+      "sha256": "afa036f31b57596900fc7fe8e22adc9dbd778bfc7200bd5fc4873f55b2ab5571",
+      "bytes": 43909
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0193.png",
+      "sha256": "d59c5e626085ba6a136330ebdee951c33c1610947e0fd43e39986b2acbe89f92",
+      "bytes": 43984
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0194.png",
+      "sha256": "61f8aa69080c2175ec506055ce926bbc080d384f0762f7745db057e07e0bdbf3",
+      "bytes": 43924
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0195.png",
+      "sha256": "d782d56a92f532d8541c355b482c7e16c2a70fa4fcaf3e7bfe213cdb22a228df",
+      "bytes": 43895
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0196.png",
+      "sha256": "f0893ce3f5a48a5cc01cc305ae05df53b7dcaed95b9e9df2c270f8ca9b6264c4",
+      "bytes": 43733
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0197.png",
+      "sha256": "3533b8993baff5dcbb6b71c92b803c37544e6d568f07e6fb492def0a5ea607b9",
+      "bytes": 43563
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0198.png",
+      "sha256": "07b5478d9710617d597b98576c2567c8d217790c36d438ad18336035c1fa9776",
+      "bytes": 43515
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0199.png",
+      "sha256": "602d3059bc1d5d164ca8d268c16c733ae9169675a9f4af73e78e2b07a58ff586",
+      "bytes": 43405
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0200.png",
+      "sha256": "ba99be94f6ae0af74ccd754766fc6219ae56cb231b5c5d44e5aa39c5ffa6c44a",
+      "bytes": 43393
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0201.png",
+      "sha256": "20daa9090e8505d5767961bee871ac41e8512427e3f67b48000f2f3039b117e4",
+      "bytes": 43399
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0202.png",
+      "sha256": "1e7743efa2d6a71d102fd698b9038008f7fb4ca7a846b5aef6d8d23ae63522cc",
+      "bytes": 43296
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0203.png",
+      "sha256": "202f2c35dcf7926039e2e31476b9d9f00c60b1ba189e4e8226ff1a174d080db7",
+      "bytes": 43272
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0204.png",
+      "sha256": "d37e6034a2f892bde0407819940e37fb5a0a0c2ff8f4055260fd98f630450414",
+      "bytes": 43250
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0205.png",
+      "sha256": "01b2c31cf6da3ac2dd1bef26b289984b13c22b49a659a91613dafbca15a92b97",
+      "bytes": 43357
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0206.png",
+      "sha256": "c9348b85f34b62e278189e19d773f031442a35cb8b3a46c50cecdfbd124bb979",
+      "bytes": 43466
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0207.png",
+      "sha256": "c77fbecd367b1d2080ec2ef11d8415a1cb9e2445165c919537198f02cbd8073c",
+      "bytes": 43590
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0208.png",
+      "sha256": "4da198ce007b31dacc80293adcd9c89c41efa56a444cb64cf8cb90400948afa6",
+      "bytes": 43741
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0209.png",
+      "sha256": "88d6025f3687ce462c3303ce160003f1424e8885954af0837db795fb8636e1d5",
+      "bytes": 43759
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0210.png",
+      "sha256": "25e45077e196be30a01ac705118e083e9a2b909ad0d43be5cfdfb610264236c6",
+      "bytes": 43915
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0211.png",
+      "sha256": "2acab2a1dc6752194fbe26f7fd6252154dea289406da46a1ab18787b9e873784",
+      "bytes": 43948
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0212.png",
+      "sha256": "d0ff3168334fdcca30b4c5a59aeaf96f0d96f1c1b600d10c593512c7e0ee037f",
+      "bytes": 44009
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0213.png",
+      "sha256": "66a9e15b3e09c3f0715d64c9daeaea34d57940f919123f3f2f6abddbb71e9a34",
+      "bytes": 44005
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0214.png",
+      "sha256": "f9eca3648f31eb41c2777a710350577c03cb7e5e383047849ea9a83ad93d7344",
+      "bytes": 44086
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0215.png",
+      "sha256": "347016d4cf1ffeaeb8bd74ce6f9ae27253ac3fa32f0e895d8752bfd024cb28a6",
+      "bytes": 44153
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0216.png",
+      "sha256": "ae341716cc96e2fb593eba9f2696e3b8923ab04cd3d566d23dd94504564365b5",
+      "bytes": 44164
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0217.png",
+      "sha256": "b06545b1a08aa3f90cac51f28910bb824e9e979213c8d6eeaf321d0da506db7b",
+      "bytes": 44122
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0218.png",
+      "sha256": "0e614bc31b11da28a0d7366025ee921862f9bcc4d9408412b02235ba0dd590be",
+      "bytes": 44023
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0219.png",
+      "sha256": "e89ac3d097760bc2ced73cbc710e8c1d6f0eb4aafdf84f12b5f89db344f64c4c",
+      "bytes": 44104
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0220.png",
+      "sha256": "c979e9d600308211e0173f3a983aab592467186b3c58b62f13622f008cc6346a",
+      "bytes": 44093
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0221.png",
+      "sha256": "09c5b5947586602850ac75dfaaf5b469c12374033d6e7a2885b737dcdfc2a4ab",
+      "bytes": 44061
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0222.png",
+      "sha256": "22a12f6f950e2a78e21baf3f98179ca5e845977f0809787360e2b5715e45f2d6",
+      "bytes": 44059
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0223.png",
+      "sha256": "c58b475c044664a905bc7bf88079f14c46a54c6aa6aa00d9d6bf8d79053899f8",
+      "bytes": 43979
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0224.png",
+      "sha256": "898ff9469534fb823f071a914a244fd8e17ab861019ea68128b9dd6d88cc20ea",
+      "bytes": 44033
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0225.png",
+      "sha256": "ac9a00fb55638fcc20f4d530d6925a2e6d9dfd9dde131c23017d58325228f594",
+      "bytes": 44044
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0226.png",
+      "sha256": "14afbf22a7536c8f4c48b4a960e28eca1081b8258b510e866731423875a6d2b4",
+      "bytes": 44052
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0227.png",
+      "sha256": "b2aabd7b113251126af8681a8564f7d2785703008f071383ae6aef3d2b749320",
+      "bytes": 44065
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0228.png",
+      "sha256": "afeca4e068f85035bc00a123398559c3c39d6f59a26996b084e275651a22dd4c",
+      "bytes": 43968
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0229.png",
+      "sha256": "2464f645e803fffae1ed315a875c895bb408148407fcf54d8cea97cb282565c8",
+      "bytes": 43909
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0230.png",
+      "sha256": "4814c8df99fe82589e45dd1e4d20c5afb2aa04b83bbaf09f917c46f9027928a3",
+      "bytes": 43785
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0231.png",
+      "sha256": "bb07694de118d83d459552e648eed531363e580b3788c5175d0144e2cd5cd65b",
+      "bytes": 43929
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0232.png",
+      "sha256": "15ad141f5342aa3ab83b66debfee8ebb863ecfb6e7fa2ba17433788e4a5f163d",
+      "bytes": 43869
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0233.png",
+      "sha256": "1f26cd0c19bbeb7306bd41f296af5e4277e525bf7fa74c79c8a34f5181ab2066",
+      "bytes": 43598
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0234.png",
+      "sha256": "92d6e38ceda5ff7570a028d63aa41ad237eeec20a2132cbdaaee0e173ce06ddd",
+      "bytes": 43618
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0235.png",
+      "sha256": "8df25b9b23f31ca630ac52b8486310836f58a27833e88bd1871d59f5375faa07",
+      "bytes": 43537
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0236.png",
+      "sha256": "eef0605dac472b695dde754d70a7598e430b5e375145ff38e825bde3caac41b7",
+      "bytes": 43540
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0237.png",
+      "sha256": "40702fc8c23a3d022a4055662607eb0d4b141227516855fbe8716bda6d8a6d61",
+      "bytes": 43401
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0238.png",
+      "sha256": "baf480184017fc386bc0dc08b4d192a33c54af5121533f0a9b764e1d004e3a6d",
+      "bytes": 43339
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/water_loop/0239.png",
+      "sha256": "15d47812c9f507f9e66f1faebec67d33421106d85a6da33a96a3a5827d5f8ede",
+      "bytes": 43378
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/wet_basalt_moonlit.png",
+      "sha256": "2f027808f2b3834e4e0356bc9290722efffdfe5db1388d880bec19df85d04277",
+      "bytes": 55318
+    },
+    {
+      "path": "assets/story/fire_veinhold_material_study/wet_basalt_neutral.png",
+      "sha256": "dd407a8da878e7ee2e5c58a6bd93aea79984d3db99634231de0d9c064f3d8064",
+      "bytes": 59273
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+      "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89",
+      "bytes": 482634
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+      "sha256": "b6093bad03f91b4333ee5c0c5dbf1f5b149d1a3fcab42cbc336fdf12407790cb",
+      "bytes": 741666
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+      "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479",
+      "bytes": 8111
+    },
+    {
+      "path": "assets/ui/gallery/fire_veinhold_material_study.png",
+      "sha256": "3d8648a8b33f73f3a053e142e9db5dbfbb95613e9952547727ef67965aad8d7e",
+      "bytes": 32058
+    },
+    {
+      "path": "cutscene_gallery.py",
+      "sha256": "a0ab90b9332781b1c99fbdb8723dc7b197dd4938d1faef47e9cc0e4161d1d6f8",
+      "bytes": 20690
+    },
+    {
+      "path": "docs/GALLERY.md",
+      "sha256": "9fa2320b548686d7fb49802f5570a2773d9252cdd435b2d9d439324fd215f4b5",
+      "bytes": 14714
+    },
+    {
+      "path": "docs/REFERENCE_TO_3D_STANDARD.md",
+      "sha256": "4e9fa5b7e93068a499ca9224eafb15f4f6240d8c385e0aec57df6f8c206b3add",
+      "bytes": 26825
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/asset_validation.json",
+      "sha256": "6759a8fcbd2a42411d8906cffe427170c63413954bc510d37d7f6f55d884d373",
+      "bytes": 400
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/gallery_contact_sheet.png",
+      "sha256": "050ad578982cfb5e0dfacd875c537d25ca75a4005c65d5ff52f363d35317ce6c",
+      "bytes": 4324816
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/gallery_motion.mp4",
+      "sha256": "5c21ac52475dfc4dfdf08fee3cb1aec4881a2bf4dd1e00fd5e836175f795e76e",
+      "bytes": 16144904
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/cast_far_moonlit.png",
+      "sha256": "587f4a9f3ca10cb9bbf2647cfb01f0b2f46622088041a9ea554e57a762690d74",
+      "bytes": 177914
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/cast_far_neutral.png",
+      "sha256": "205f9500db9be36258b05664406ac756e69dc4f564974ddb50908f38c1a4fa56",
+      "bytes": 198492
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/cast_middle_moonlit.png",
+      "sha256": "265b88ea8c5de8f5be2cbb7d4903106a221a053106bedb5effa0f7a824a1ab1c",
+      "bytes": 172522
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/cast_middle_neutral.png",
+      "sha256": "b757817371daa75ff7584a23aed1f7b7c136a6d1a24c394e2e270513bb773fa4",
+      "bytes": 187185
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/cast_near_moonlit.png",
+      "sha256": "daa057246cf1bd4cb0238fa16a11a58f9166445690028735f44f62282ffd8802",
+      "bytes": 183385
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/cast_near_neutral.png",
+      "sha256": "ca592ea68f6f9a4ad1ebd254c2448f23e9702b25f29eb8125c226450a853cc34",
+      "bytes": 197796
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/coast_moonlit.png",
+      "sha256": "00f7553a807c628f3e25f6a7319e6318c72ca06539df0b9bbb95d3b4d8bdeea7",
+      "bytes": 164826
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/coast_neutral.png",
+      "sha256": "8d99464edb144c570279c7b296defae25da69061dc4eb424d169e0a08d96b43e",
+      "bytes": 215776
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/crater_ash_moonlit.png",
+      "sha256": "f701dd2b1c9b9ad0949d4645e70885b576f588f84cd4629f81c8a64b01d5c621",
+      "bytes": 154677
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/crater_ash_neutral.png",
+      "sha256": "792b1f355fc4a0343e60d6b0b90b95fd4373547e2282a125e4fbcbd30cb6d4e7",
+      "bytes": 157761
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/dry_basalt_moonlit.png",
+      "sha256": "df1bd7b627c6555b320daa7192ed826dd999988b6f698ec5e0d9a83918e9e42d",
+      "bytes": 182668
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/dry_basalt_neutral.png",
+      "sha256": "a38e284013f53e1b2651807272dff1fed6dead943120d08a1203d6dbb8b25671",
+      "bytes": 204397
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/ground_moonlit.png",
+      "sha256": "14d7cf18d06760fbdb624c6710abefb1a7d4a885fb1954202da571cd3a9797f7",
+      "bytes": 173640
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/ground_neutral.png",
+      "sha256": "c79e0824f611ff6fd809265bd056bcf0a7c5c160b7974e2e75e3c2e134892d46",
+      "bytes": 210447
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/hardy_scrub_moonlit.png",
+      "sha256": "58a30d801a7f85c2975b289849582326c95ec20c3613cd78e39c64a6e4a88dad",
+      "bytes": 182276
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/hardy_scrub_neutral.png",
+      "sha256": "39b5c4df3212e6a5b13e09b62bf3e339117cfe5160800401082f8b4b531a4f63",
+      "bytes": 207752
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/merovar_moonlit.png",
+      "sha256": "6652a075da07212417d3c51bf526c69b48f44e6269d756841adecaaf36bb0650",
+      "bytes": 67759
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/moonlit_motion.png",
+      "sha256": "c3cdd2426d4de4c7c7ef553c5af1840108dda09e86ea98144bcbc9bdbb010ed3",
+      "bytes": 164828
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/neutral_motion.png",
+      "sha256": "80f1f67ab0c0775c21459efbe0c87ca106953e4112a5a609a8e4b1ceb8a978b0",
+      "bytes": 216404
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/red_ash_moonlit.png",
+      "sha256": "ec544d200d217c70a9e9790e2fa75287c1ca546dd32082bdc4eaf2bfa3b61402",
+      "bytes": 167415
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/red_ash_neutral.png",
+      "sha256": "8d0fb5edf4a9483aedfd77f3f3d5bedba7222dac6902b836b169c9ac72c9b384",
+      "bytes": 187875
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/reverse_moonlit.png",
+      "sha256": "a1973d11b54b600420594aa1385a53887c41dcd3f854877fd7da937184be0992",
+      "bytes": 60158
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/seawater_moonlit.png",
+      "sha256": "8529a4caeb3d521316fe1503b3936cb718672ebdf5c9c029b8453f8a8b5b15f1",
+      "bytes": 83621
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/seawater_neutral.png",
+      "sha256": "b42de8dde577744bd507dd62d841715ee69ec4bc9a2382f6f5152360350f1233",
+      "bytes": 76345
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/water_loop_motion.png",
+      "sha256": "35b916587fc62d2b54aef2406ae947f85ae3a5d69db6c774657d3a14100fba48",
+      "bytes": 111508
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/wet_basalt_moonlit.png",
+      "sha256": "d203f9bcd3482c6b6675c368d55681cb833d59c3bc726b6c2b351cadea9b05b2",
+      "bytes": 161092
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game/wet_basalt_neutral.png",
+      "sha256": "4619ebfa2d9b671dd3c18d0ba851ee86fd476620775499ee5352a158da5597eb",
+      "bytes": 172600
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/game_validation.json",
+      "sha256": "b41c06dc85d5f50e5555e8447e9c0556d606da59ef80de0009975b45c4951bbe",
+      "bytes": 7222
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/local_checks.json",
+      "sha256": "f5ff461f21f23de6ea488f698d467b0b63a97dda7ae3c5f2353b8821363b831b",
+      "bytes": 913
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/render_validation.json",
+      "sha256": "c07351c9d081acd6da3e8ea1daff1ea58941a87fce4ef79abed54c2cf6860053",
+      "bytes": 1273
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_material_study/scene_inspection.json",
+      "sha256": "073971020d3d0a7572e90891b7c8d12f015ce843c1d7a797398dc3b9aac90f83",
+      "bytes": 2657
+    },
+    {
+      "path": "gallery_session.py",
+      "sha256": "eedec6594e386d991242bc93fb4a91f6e6f8feaf933d996d82136ec895c76b9a",
+      "bytes": 10971
+    },
+    {
+      "path": "material_study_player.py",
+      "sha256": "3443fda29cb68aee2018a2adf14bb19a99df728c34346678e7efc4dc47aca765",
+      "bytes": 7491
+    },
+    {
+      "path": "tests/test_material_study.py",
+      "sha256": "cb357ebf5efafdaf75943bca06b70d2023d2cba60f7cda4928dd11cfb5f8b571",
+      "bytes": 4790
+    },
+    {
+      "path": "tests/test_material_study_gallery.py",
+      "sha256": "ef292a1e9b65661058e71db1108a9d98ee69d144f7a66838297d63a7b79d9242",
+      "bytes": 3173
+    },
+    {
+      "path": "tools/README.md",
+      "sha256": "9c128d88c0199e30ed47d27dec362c67d233bcbd77b7b5fa13702d25268ef5de",
+      "bytes": 64176
+    },
+    {
+      "path": "tools/build_fire_veinhold_material_study.py",
+      "sha256": "f879649a5d7ccb720cd050f45a4ca757d2bbb1759169005e35ba40014909b907",
+      "bytes": 964
+    },
+    {
+      "path": "tools/capture_fire_veinhold_material_study.py",
+      "sha256": "c17f909e5a4d2667377c77355e89c96d402b33e86e8d7114822a3eda5c4ab0f0",
+      "bytes": 6740
+    },
+    {
+      "path": "tools/check_fire_veinhold_material_study.py",
+      "sha256": "68ef3efe08ffa2ea68f6708e250ea9654c7b89ac9b87c7e209cd740a14358e43",
+      "bytes": 2733
+    },
+    {
+      "path": "tools/check_frozen_material_study.py",
+      "sha256": "581eb3fc244542b1c12fa19f6d8cfccf401456c9ffcfec91c59dbde7b079c9c7",
+      "bytes": 1642
+    },
+    {
+      "path": "tools/export_fire_veinhold_material_study.py",
+      "sha256": "82264cf764ff9d4992a243cda416047b9ce15c8e101f457c70910ad9e213a450",
+      "bytes": 4094
+    }
+  ]
+}

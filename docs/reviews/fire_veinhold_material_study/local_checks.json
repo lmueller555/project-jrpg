@@ -1,0 +1,27 @@
+{
+  "candidate_id": "material-study-r3",
+  "focused_regression": {
+    "tests": 80,
+    "subtests": 125,
+    "passed": true,
+    "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest -q tests/test_material_study.py tests/test_material_study_gallery.py tests/test_gallery_session.py tests/test_gallery_catalogue.py tests/test_gallery_ui.py",
+    "note": "Run before additional incomplete-export guard; final 8-test smoke below includes that guard."
+  },
+  "final_smoke": {
+    "tests": 8,
+    "passed": true,
+    "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest -q tests/test_material_study.py tests/test_material_study_gallery.py"
+  },
+  "environment": {
+    "blender": "4.3.2",
+    "python": "3.12",
+    "pygame": "2.6.1",
+    "Pillow": "13.0.0",
+    "pytest": "9.2.0"
+  },
+  "github_actions": {
+    "added": false,
+    "invoked": false,
+    "base_workflows": []
+  }
+}

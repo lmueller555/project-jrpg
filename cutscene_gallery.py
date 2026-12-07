@@ -148,6 +148,16 @@ def _ice_reaper_film(game, playback):
     game.music.play('those_i_swore_to_save', fade_ms=0)
 
 
+def _fire_veinhold_material_study(game, playback):
+    from material_study_player import MaterialStudyPlayer
+    playback.hold_seconds = 0.
+    game.opening_audio.set_paused(True)
+    game.music.stop()
+    game.cinematic = MaterialStudyPlayer(game)
+    game.cinematic.start(on_finish=playback.done)
+    playback.watch(lambda: not game.cinematic.active)
+
+
 def _fire_veinhold_film(game, playback, shot_id=None):
     from fire_veinhold_opening import FireVeinholdOpening
     playback.hold_seconds = 0.
@@ -404,6 +414,10 @@ GALLERY_ENTRIES = (
     _entry('ice_reaper_opening', 'Ice Reaper: Frozen Clearing (32s)', 'Scene Studies',
            'A coordinated rescue, Rhea’s awakening and a fiery confrontation with the Ice Reaper.',
            _ice_reaper_film, True),
+    GalleryEntry('fire_veinhold_material_study', 'Fire Veinhold — Materials & Lighting Study',
+           'Scene Studies', 'Local Blender study: matched materials, fixed moonlight, cast calibration and 60 FPS motion.',
+           'assets/ui/gallery/fire_veinhold_material_study.png',
+           'P: pause · [ / ]: study · R: restart · Esc: Gallery', _fire_veinhold_material_study),
     GalleryEntry('mira_arm_rig', 'Mira: Aether Arm Rig', 'Scene Studies',
            'A 45-second wearable arm-rig art study with local power-routing controls. '
            'Future techniques are animation previews; they do not change battle rules.',

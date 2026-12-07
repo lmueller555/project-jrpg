@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "asset_id": "fire_veinhold_material_study_r1",
+  "scope": "Representative 100 m coastal material bay, six materials, fixed lighting, cast calibration and bounded Gallery study; not complete-island acceptance.",
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "units": "METRIC",
+  "unit_scale": 1.0,
+  "axes": "X east, Y north, Z up",
+  "sea_datum_m": 0.0,
+  "terrace_elevation_m": 35.0,
+  "cliff_width_m": 100.0,
+  "terrace_depth_m": 60.0,
+  "dimension_tolerance_m": 0.01,
+  "logical_size": [
+    480,
+    320
+  ],
+  "presentation_size": [
+    960,
+    640
+  ],
+  "fps": 60,
+  "cycles_samples": 16,
+  "seed": 19,
+  "use_animated_seed": false,
+  "denoising": false,
+  "threads": 5,
+  "view_transform": "Standard",
+  "exposure": 0.0,
+  "moon": {
+    "azimuth_degrees": 120.0,
+    "elevation_degrees": 15.0,
+    "diameter_degrees": 0.8
+  },
+  "budgets": {
+    "committed_bytes": 67108864,
+    "decoded_texture_bytes": 67108864,
+    "cache_frames": 16
+  },
+  "texture": {
+    "path": "textures/pixel_atlas.png",
+    "interpolation": "Closest",
+    "rock_tile_m": 6.0,
+    "ash_tile_m": 7.0
+  },
+  "materials": [
+    "dry_basalt",
+    "wet_basalt",
+    "red_ash",
+    "crater_ash",
+    "hardy_scrub",
+    "seawater"
+  ],
+  "motion": {
+    "neutral": 4.0,
+    "moonlit": 4.0,
+    "water_loop": 4.0
+  },
+  "future_scope": [
+    "complete island",
+    "fortress",
+    "reservoir machinery",
+    "bridges",
+    "smoke animation",
+    "character animation",
+    "opening replacement"
+  ],
+  "texture_provenance": {
+    "tool": "image_gen",
+    "generation": "exec-9a01a2c3-17bb-4b71-8f7b-547dc34f6b8f",
+    "note": "Four quadrant color atlas generated against the approved material sheet; wet rock reuses dry-rock albedo, water uses a non-emissive shader."
+  },
+  "cast": [
+    {
+      "name": "Lucan",
+      "file": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+      "canvas": [
+        128,
+        128
+      ],
+      "anchor": [
+        64,
+        116
+      ],
+      "body_height_m": 1.8
+    },
+    {
+      "name": "Iselin",
+      "file": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "anchor": [
+        512,
+        960
+      ],
+      "body_height_m": 1.72
+    },
+    {
+      "name": "Crown soldier",
+      "file": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+      "canvas": [
+        768,
+        1024
+      ],
+      "anchor": [
+        384,
+        960
+      ],
+      "body_height_m": 1.78
+    }
+  ],
+  "lighting_presets": {
+    "neutral": {
+      "key_energy": 3.0,
+      "diffuse_fill_strength": 0.55,
+      "exposure": 0
+    },
+    "moonlit": {
+      "key_energy": 1.1,
+      "diffuse_fill_strength": 0.7,
+      "exposure": 0.65
+    }
+  },
+  "presentation_palette": {
+    "colors": 128,
+    "method": "one fixed palette derived from the lossless study proofs, no dithering, shared across every frame",
+    "source": "palette.json",
+    "note": "Declared pixel color pipeline; raw Cycles RGB frames retained outside Git for comparison."
+  },
+  "adaptive_sampling": {
+    "enabled": true,
+    "minimum_samples": 4,
+    "threshold": 0.15,
+    "maximum_samples": 16
+  },
+  "water_loop": {
+    "period_seconds": 4,
+    "phase_radians": 6.283185307179586,
+    "reflective_patch_threshold": 0.63,
+    "reflection_note": "Anisotropic 4D noise creates short irregular wavelets; periodic bump phase, non-emissive physical reflections and fixed moon. No banded noise or painted reflection path."
+  },
+  "foliage": "Low bent-leaf clusters with upward shading normals and brightened olive atlas"
+}

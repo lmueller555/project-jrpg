@@ -1,0 +1,177 @@
+{
+  "route": "Title \u2192 Gallery \u2192 Fire Veinhold \u2014 Materials & Lighting Study",
+  "candidate_id": "material-study-r3",
+  "logical_size": [
+    480,
+    320
+  ],
+  "picture_size": [
+    960,
+    640
+  ],
+  "fps": 60,
+  "normal": {
+    "dry_basalt_neutral": {
+      "source_frame": "dry_basalt_neutral.png",
+      "production_picture_sha256": "40d4e2fe9a7a0b72f9a643cbd468e691912568f371b5776a574cdc3af09d1bff",
+      "game_capture": "game/dry_basalt_neutral.png"
+    },
+    "dry_basalt_moonlit": {
+      "source_frame": "dry_basalt_moonlit.png",
+      "production_picture_sha256": "e98ca4c04bd0f70747816fb108ab4eb7c3dd8e38dd36eddfa75fb5d1dc768a13",
+      "game_capture": "game/dry_basalt_moonlit.png"
+    },
+    "wet_basalt_neutral": {
+      "source_frame": "wet_basalt_neutral.png",
+      "production_picture_sha256": "9376c4d7bb34838095d119a5bc5938b10f7ee80559c49a0198d316cfb42af25f",
+      "game_capture": "game/wet_basalt_neutral.png"
+    },
+    "wet_basalt_moonlit": {
+      "source_frame": "wet_basalt_moonlit.png",
+      "production_picture_sha256": "5cb13819cbfb7e67961c23fd3e7c3b644eeaf116a997b859506fb2bec2b1273f",
+      "game_capture": "game/wet_basalt_moonlit.png"
+    },
+    "red_ash_neutral": {
+      "source_frame": "red_ash_neutral.png",
+      "production_picture_sha256": "6e43011b68dc325fc97afb98841ae0ac33e14bf509ad2017b3f6a8cf950202d6",
+      "game_capture": "game/red_ash_neutral.png"
+    },
+    "red_ash_moonlit": {
+      "source_frame": "red_ash_moonlit.png",
+      "production_picture_sha256": "fa4b1b5a09efb58260e71749cbd1be8645ac494465269fc1e7cd9121a90a3a3d",
+      "game_capture": "game/red_ash_moonlit.png"
+    },
+    "crater_ash_neutral": {
+      "source_frame": "crater_ash_neutral.png",
+      "production_picture_sha256": "d606b502b66557b4a032a819bd99d00831053f324531cc1f1710cfca259db6fc",
+      "game_capture": "game/crater_ash_neutral.png"
+    },
+    "crater_ash_moonlit": {
+      "source_frame": "crater_ash_moonlit.png",
+      "production_picture_sha256": "e82773fdabd662ba8a52a75de9186ac433d43685728bf944692301dab5c91734",
+      "game_capture": "game/crater_ash_moonlit.png"
+    },
+    "hardy_scrub_neutral": {
+      "source_frame": "hardy_scrub_neutral.png",
+      "production_picture_sha256": "374c0cdbd9c884391c3810ef48bb99f3a7a6446c58a6fdb787c1acc47ac17df2",
+      "game_capture": "game/hardy_scrub_neutral.png"
+    },
+    "hardy_scrub_moonlit": {
+      "source_frame": "hardy_scrub_moonlit.png",
+      "production_picture_sha256": "75dd009126963345787040d76f38e04513a0ac486462a15cf65a9dc46df1121e",
+      "game_capture": "game/hardy_scrub_moonlit.png"
+    },
+    "seawater_neutral": {
+      "source_frame": "seawater_neutral.png",
+      "production_picture_sha256": "5605782e8734b997a974baf7bb92f2209f44dc703522f3d6fe88d803c276f0dc",
+      "game_capture": "game/seawater_neutral.png"
+    },
+    "seawater_moonlit": {
+      "source_frame": "seawater_moonlit.png",
+      "production_picture_sha256": "f477572d63152662d4c58ac31f8a7be0b5d8022125d75089aea6400ffbcf65f0",
+      "game_capture": "game/seawater_moonlit.png"
+    },
+    "coast_neutral": {
+      "source_frame": "coast_neutral.png",
+      "production_picture_sha256": "a77a7bf2abd860d0ff5246a2fde815e4c646cfd6985c9183f9804f07efc37f15",
+      "game_capture": "game/coast_neutral.png"
+    },
+    "coast_moonlit": {
+      "source_frame": "coast_moonlit.png",
+      "production_picture_sha256": "d084a7f3ecd5cbbc6b6ca064421666f3c9769a58ca6408282035c49769ec1599",
+      "game_capture": "game/coast_moonlit.png"
+    },
+    "merovar_moonlit": {
+      "source_frame": "merovar_moonlit.png",
+      "production_picture_sha256": "f8857838ef647213d5b86640dcb9c568a1fc81358173e1430eb04bc07a95243a",
+      "game_capture": "game/merovar_moonlit.png"
+    },
+    "reverse_moonlit": {
+      "source_frame": "reverse_moonlit.png",
+      "production_picture_sha256": "5d17b5d3a2954f6f55b48fd933bd45b750ece251ed27b256176987dfd223e3a5",
+      "game_capture": "game/reverse_moonlit.png"
+    },
+    "ground_neutral": {
+      "source_frame": "ground_neutral.png",
+      "production_picture_sha256": "b01b3340aed572667342eaad65eddaa9831eef854f5b04c66d23b9a89c4ab063",
+      "game_capture": "game/ground_neutral.png"
+    },
+    "ground_moonlit": {
+      "source_frame": "ground_moonlit.png",
+      "production_picture_sha256": "f69a422b0050144cf1601a2b0304dde985146cd4f5f6676ea87f7cbcdfe52581",
+      "game_capture": "game/ground_moonlit.png"
+    },
+    "cast_near_neutral": {
+      "source_frame": "cast_near_neutral.png",
+      "production_picture_sha256": "3e4c9339a70243808086d785015a480a3a74f78f51141b4a62c3e46238aaba57",
+      "game_capture": "game/cast_near_neutral.png"
+    },
+    "cast_near_moonlit": {
+      "source_frame": "cast_near_moonlit.png",
+      "production_picture_sha256": "a2b1c6170d8eb91d66a2f7ac151d6524efa9ed72142da2e42155a16065cd72a6",
+      "game_capture": "game/cast_near_moonlit.png"
+    },
+    "cast_middle_neutral": {
+      "source_frame": "cast_middle_neutral.png",
+      "production_picture_sha256": "3876512fdcf49c042ee88f5abebf487069f549f90074d632b4b8d3d981e57ceb",
+      "game_capture": "game/cast_middle_neutral.png"
+    },
+    "cast_middle_moonlit": {
+      "source_frame": "cast_middle_moonlit.png",
+      "production_picture_sha256": "1f67a2a54911edee11f7eae44e54d7a7a0ec2673c7d21814cb9d5e4645ecc3fd",
+      "game_capture": "game/cast_middle_moonlit.png"
+    },
+    "cast_far_neutral": {
+      "source_frame": "cast_far_neutral.png",
+      "production_picture_sha256": "7cf8fe5b1e5d55b2c29ab4ed15a5ffa2d16f4eec980df757a29b0a9fd64f1a49",
+      "game_capture": "game/cast_far_neutral.png"
+    },
+    "cast_far_moonlit": {
+      "source_frame": "cast_far_moonlit.png",
+      "production_picture_sha256": "4064e72c2a9a43dfa4b950ed750fbf413afc720ce0a2d48fab361904bc88dbc7",
+      "game_capture": "game/cast_far_moonlit.png"
+    },
+    "neutral_motion": {
+      "source_frame": "neutral/0000.png",
+      "production_picture_sha256": "ab9a40f4e39453ea7ed3a3e825a30228a565c18009927b9dd0ae8f484ec47d50",
+      "game_capture": "game/neutral_motion.png"
+    },
+    "moonlit_motion": {
+      "source_frame": "moonlit/0000.png",
+      "production_picture_sha256": "ecf544fd5df4e109df1d683c0cbb8c7b4a44cbecfe3b83c2e66a206c6896d7a2",
+      "game_capture": "game/moonlit_motion.png"
+    },
+    "water_loop_motion": {
+      "source_frame": "water_loop/0000.png",
+      "production_picture_sha256": "8ae68ecde4c367be3bc03c5ce5ede664d064742af7e8018c6d7f0a6109b9da91",
+      "game_capture": "game/water_loop_motion.png"
+    }
+  },
+  "reduced_motion": {
+    "neutral_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "samples": 240
+    },
+    "moonlit_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "samples": 240
+    },
+    "water_loop_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "samples": 480
+    }
+  },
+  "peak_cache_frames": 16,
+  "parent_progress_restored": true,
+  "save_settings_bytes_unchanged": true,
+  "natural_gallery_return": true,
+  "draw_timing": {
+    "samples": 960,
+    "median_ms": 6.315726001048461,
+    "p95_ms": 13.891609996790066,
+    "maximum_ms": 61.197541013825685
+  }
+}

@@ -40,6 +40,15 @@ and the approved main-island material/pixel-finish references. Its logical-rende
 calibration is separate from the existing clips' native rendering. The approved
 reference sheets do not change current playback or register a new Gallery entry.
 
+**Scene Studies** also contains **Fire Veinhold — Materials & Lighting Study**,
+an isolated Blender calibration bay. It presents matched neutral/moonlit materials,
+coast and cast views plus three four-second 60 FPS studies. Use `[` / `]` to select
+a case, P to pause, R to restart and Esc to return. Reduced Motion holds a static
+representative frame for moving cases. Its 480×320 logical frames enlarge exactly
+2× for 960×640 presentation. See the [source recipe](../assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md)
+and [local review evidence](reviews/fire_veinhold_material_study/README.md).
+It does not replace the prologue or advance a journey.
+
 ## Controls
 
 | Where | Input | Action |
@@ -100,7 +109,7 @@ it does not duplicate dialogue, animation or camera scripts.
 | `fire_veinhold_shot_07` | Shot 7 — Fire Veinhold — The Infiltrators (5s) | Track backward and tilt down to the running trio's faces, preserving Lucan's lead and the Crown soldier's ten-foot trail |
 | `fire_veinhold_shot_08` | Shot 8 — Fire Veinhold — Bridge Ascent (8s) | Continue the frontal running phase, rise above Lucan and widen to the frozen approach and guards advancing from the fortress |
 
-There are 29 current entries. The old flashforward, relief-caravan arrival
+There are 30 current entries. The old flashforward, relief-caravan arrival
 and MQ04 lantern-assembly fixtures are removed. Elira's private household
 lantern retrieval/placement remains ordinary remembrance, without a festival.
 Mill intake scenes use the retained encounter-complete facts. Regional scenes

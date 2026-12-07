@@ -1,0 +1,47 @@
+{
+  "candidate_id": "material-study-r3",
+  "scene": {
+    "blender_version": "4.3.2",
+    "engine": "CYCLES",
+    "object_count": 545,
+    "polygon_count": 49224,
+    "units": "METRIC",
+    "unit_scale": 1.0,
+    "cliff_width_m": 100,
+    "terrace_depth_m": 60,
+    "terrace_elevation_m": 35,
+    "logical_size": [
+      480,
+      320
+    ],
+    "texture_bytes": 13957776,
+    "moon_direction": [
+      0.8365163207054138,
+      -0.4829629063606262,
+      0.258819043636322
+    ],
+    "terrace_vertex_elevations_m": [
+      35.0
+    ],
+    "terrace_dimensions_m": [
+      100.0,
+      60.0
+    ]
+  },
+  "render_timing_seconds": {
+    "samples": 723,
+    "median": 2.3528529389877804,
+    "p95": 3.261152070015669,
+    "maximum": 5.072255217004567
+  },
+  "review_video": {
+    "width": 960,
+    "height": 640,
+    "r_frame_rate": "60/1",
+    "duration": "16.000000",
+    "nb_frames": "960"
+  },
+  "water_endpoint_rgb_identical": true,
+  "independent_first_frame_rebuild_rgb_identical": true,
+  "note": "Timing measures this local 5-CPU host, not a guaranteed game framerate. 60 Hz is the authored playback clock. Review video is a compressed convenience copy; lossless runtime bank/native captures govern pixels. Raw RGB files and intermediate bakes remain outside Git."
+}
