@@ -1,9 +1,10 @@
-# Fire Veinhold main island — approved base reference sheets
+# Fire Veinhold main island — approved reference package
 
 **Status: user-approved reference art and measured construction controls.**
-The user approved these sheets and requested their merge before creation and
-review of the eight perspective views. This package does not contain those
-unapproved views, a finished Blender asset or a cinematic runtime replacement.
+The user approved the base sheets, all eight elevated perspectives and the
+Merovar-side nighttime establishing painting. This package contains their
+approved artwork and construction metadata. A finished Blender asset and
+cinematic runtime replacement remain later work.
 
 Follow the repository's [reference-to-3D standard](../../../../../../../docs/REFERENCE_TO_3D_STANDARD.md).
 It owns the workflow and acceptance rubric; this folder owns the asset-specific
@@ -16,6 +17,8 @@ three-reviewer acceptance of a completed 3D conversion.
 - [Painted elevations and sections R4](painted_elevations_sections_R4.png).
 - [Measured master site plan R3](main_island_master_site_plan_R3.svg).
 - [Measured elevations and sections R2](main_island_elevations_sections_R2.svg).
+- [Eight approved elevated perspectives](perspectives/README.md).
+- [Approved Merovar-side nighttime establishing study](nighttime/README.md).
 
 The measured companions and [geometry.json](geometry.json) govern exact geometry.
 The paintings establish the visual treatment. The numeric validation of the
@@ -70,10 +73,11 @@ All plotted horizontal/vertical units match, and the four measured elevations
 share a common drawing scale. Do not invent a tall mountain by exaggerating one
 axis or stretch the shorter north–south views to fill the page.
 
-The next package will contain eight elevated perspective views of this same
-layout. Their cameras and direction labels must be recorded and their landmarks
-must remain fixed. They require the user's separate review before merge. The
-existing cinematic remains unchanged while the environment reference is built.
+The eight approved elevated perspectives record camera directions around the
+same layout. Their landmarks must remain fixed. The approved nighttime study
+adds the moonlit sky, water and terrain treatment; additional night angles and
+detail/material sheets remain future work. The existing cinematic remains
+unchanged while the environment reference is built.
 
 ## Measured verification and reproduction
 

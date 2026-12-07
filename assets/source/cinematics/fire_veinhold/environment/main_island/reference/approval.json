@@ -14,8 +14,8 @@
   "standard": "docs/REFERENCE_TO_3D_STANDARD.md",
   "scope": "Reference art and measured construction controls only. No finished 3D asset or gameplay integration.",
   "pending": [
-    "Eight perspective reference views: require separate user review before merge.",
-    "Subsequent reference sheets and completed 3D asset acceptance."
+    "Additional nighttime angles and detail/material references.",
+    "Completed 3D conversion, independent acceptance and later cinematic integration."
   ],
   "measurement_note": "Measured companions govern exact geometry; the painted images have not received pixel-level dimensional certification.",
   "files": [
@@ -72,6 +72,16 @@
       "source_sha256": "34455230f1ba2adb6f7e1637dbabdf5b128a0d0d4086fb83c8764fea97da2dfa",
       "stored_sha256": "8b94a3d9eec581edfad5eb7f34b23e36865ad865b848082fa6aefb08ecd380e4",
       "operation": "Removed trailing line whitespace only; parsed SVG tags, attribute tokens, text and child order unchanged."
+    }
+  ],
+  "approved_supplements": [
+    {
+      "manifest": "perspectives/approval.json",
+      "scope": "Eight user-approved elevated perspective paintings and their guide-camera metadata."
+    },
+    {
+      "manifest": "nighttime/approval.json",
+      "scope": "User-approved Merovar-side nighttime establishing painting and its lighting-guide metadata."
     }
   ]
 }
