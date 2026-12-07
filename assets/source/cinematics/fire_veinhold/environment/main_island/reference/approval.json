@@ -14,7 +14,7 @@
   "standard": "docs/REFERENCE_TO_3D_STANDARD.md",
   "scope": "Reference art and measured construction controls only. No finished 3D asset or gameplay integration.",
   "pending": [
-    "Detail/material references and any additional required lighting views.",
+    "Shoreline/foreland and material references; any additional required lighting views.",
     "Completed 3D conversion, independent acceptance and later cinematic integration."
   ],
   "measurement_note": "Measured companions govern exact geometry; the painted images have not received pixel-level dimensional certification.",
@@ -86,6 +86,10 @@
     {
       "manifest": "nighttime/reverse_approval.json",
       "scope": "User-approved ESE-side nighttime painting looking WNW, with fixed-moon construction settings."
+    },
+    {
+      "manifest": "crater_summit/approval.json",
+      "scope": "User-approved crater/summit painting, measured companion and construction source."
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "status": "user_approved_reference_art",
+  "file": "painted_crater_summit_R2.png",
+  "sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+  "pixel_size": [
+    1536,
+    1024
+  ],
+  "approved_base_commit": "df730f010ce56e3c8dfd403d51ba605f24aac2f2",
+  "construction_controls": "construction_controls.json",
+  "measured_companion": "crater_summit_construction_guide.png",
+  "panels": [
+    "North-up summit plan",
+    "SW\u2013NE A\u2013A section",
+    "SW looking NE summit oblique",
+    "Fractured wall, dry floor and residual steam fissures"
+  ],
+  "geometry_authority": "Existing approved geometry.json and build_sheets.py remain authoritative for metric construction. Painted annotations communicate design intent; generated strokes and dimension leaders are not pixel-level certified measurements.",
+  "scope": "User-approved painted crater/summit reference, measured construction companion and portable reproduction source. No finished 3D model or runtime integration.",
+  "revision_note": "R2 is the approved painted sheet; earlier painted drafts are excluded. Review-time proposed/awaiting-approval annotations are retained byte-for-byte; this manifest records the subsequent user approval.",
+  "approval_basis": "User explicitly approved the revised crater and summit sheet and requested merging it into main before creating the shoreline/foreland reference.",
+  "approved_detail": "Two shallow non-emissive residual-steam surface fissures in the northwest portion of the flat crater floor; no magma, cave or new deep opening.",
+  "files": [
+    {
+      "path": "painted_crater_summit_R2.png",
+      "bytes": 3344781,
+      "sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7"
+    },
+    {
+      "path": "crater_summit_construction_guide.png",
+      "bytes": 533933,
+      "sha256": "a56a3d27cdf45cd100491e0882c6caf4b12996a87c9cffdfa0af43c45dcacb42"
+    },
+    {
+      "path": "construction_controls.json",
+      "bytes": 1238,
+      "sha256": "6db97e31039f0e00c2de89ed38b7b6b35ef3a8b0b812c2239c347742123ad79f"
+    },
+    {
+      "path": "build_crater_guide.py",
+      "bytes": 5525,
+      "sha256": "bd1b643b5380b73195f3e1bb21c2378f772ba04e585a565a52acc3a3bf65feb7"
+    }
+  ]
+}

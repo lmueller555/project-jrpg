@@ -1,0 +1,54 @@
+{
+  "status": "User-approved crater/summit construction inputs and surface-detail reference.",
+  "units": "metres",
+  "approved_base_commit": "df730f010ce56e3c8dfd403d51ba605f24aac2f2",
+  "summit_center_world_xy": [
+    350.0,
+    280.0
+  ],
+  "opening_plan_axes": [
+    480,
+    360
+  ],
+  "high_rim_ne": {
+    "world_xyz": [
+      519.7056274847714,
+      407.27922061357856,
+      620
+    ]
+  },
+  "low_rim_sw": {
+    "world_xyz": [
+      180.29437251522862,
+      152.72077938642144,
+      560
+    ]
+  },
+  "floor_elevation": 500,
+  "floor_flat_axes_derived": [
+    264,
+    198
+  ],
+  "section_A": {
+    "direction_xy": [
+      0.8,
+      0.6
+    ],
+    "opening_chord": 424.26406871192853,
+    "vertical_exaggeration": 1
+  },
+  "proposed_vent_surface_points_xyz": [
+    [
+      310.0,
+      320.0,
+      500
+    ],
+    [
+      325.0,
+      330.0,
+      500
+    ]
+  ],
+  "vent_note": "Two shallow surface fissures with faint residual steam in the NW portion of the flat crater floor. No large geometry removal or crater elevation change. The proposed_ field preserves the original guide identifier; user approval is recorded in approval.json.",
+  "source_sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073"
+}
