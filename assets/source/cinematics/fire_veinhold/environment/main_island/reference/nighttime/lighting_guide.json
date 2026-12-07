@@ -1,0 +1,24 @@
+{
+  "status": "Recorded framing and lighting construction guide for the user-approved nighttime painting.",
+  "approved_island_reference_commit": "1d165f3648ab65d4f41171618fa1f2acedbae23b",
+  "camera": {
+    "location_metres": [
+      -4619.3974609375,
+      1913.4171142578125,
+      36.70000076293945
+    ],
+    "from": "WNW / Merovar side",
+    "looking": "ESE",
+    "eye_height_above_footing_m": 1.7,
+    "footing_elevation_m": 35,
+    "eye_elevation_m": 36.7,
+    "lens_mm": 35,
+    "upward_tilt_degrees": 3
+  },
+  "moon": {
+    "world_azimuth_degrees_from_north": 120,
+    "elevation_degrees": 15,
+    "apparent_diameter_degrees": 0.8
+  },
+  "note": "Observer placement and footing are reference-staging aids, not new mainland/bridge distances. Numeric settings describe the disposable guide, not a numerically certified painted camera match. Future night views keep one fixed world-space moon direction."
+}

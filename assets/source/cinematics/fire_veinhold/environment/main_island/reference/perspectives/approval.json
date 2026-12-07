@@ -1,0 +1,121 @@
+{
+  "status": "user_approved_reference_art",
+  "approved_base_pr": "https://github.com/lmueller555/project-jrpg/pull/688",
+  "approved_base_commit": "1d165f3648ab65d4f41171618fa1f2acedbae23b",
+  "reference_scope": "Eight painted elevated views of the same main island and inactive volcano. No finished 3D conversion or runtime integration.",
+  "camera_guide_contract": {
+    "azimuth_spacing_degrees": 45,
+    "elevation_degrees": 35,
+    "lens_mm": 50,
+    "source": "camera_manifest.json"
+  },
+  "measurement_note": "Camera values bind the measured massing guides. Painted art is generated from those guides and the approved master; exact construction dimensions remain governed by the approved measured package. No three-reviewer 96/100 asset pass is claimed.",
+  "views": [
+    {
+      "id": "view_01_wnw",
+      "file": "view_01_wnw.png",
+      "from": "WNW",
+      "looking": "ESE",
+      "pixel_size": [
+        1513,
+        1040
+      ],
+      "sha256": "ed9934e6ba026f796cd61bbd3e3d64de947183737827cede241841b0666b09af",
+      "camera_id": "view_01_wnw",
+      "bytes": 2702533
+    },
+    {
+      "id": "view_02_nnw",
+      "file": "view_02_nnw.png",
+      "from": "NNW",
+      "looking": "SSE",
+      "pixel_size": [
+        1512,
+        1040
+      ],
+      "sha256": "5ea2d0ee48fca1cae120c1d4fb7c3ac48da2462cf377fc9cc4ae64111eb9a37a",
+      "camera_id": "view_02_nnw",
+      "bytes": 2619902
+    },
+    {
+      "id": "view_03_nne",
+      "file": "view_03_nne.png",
+      "from": "NNE",
+      "looking": "SSW",
+      "pixel_size": [
+        1512,
+        1040
+      ],
+      "sha256": "91f11137807a05c1053b2f0b15494968643a5c518cd4f8e381f5419deed5749a",
+      "camera_id": "view_03_nne",
+      "bytes": 2687415
+    },
+    {
+      "id": "view_04_ene",
+      "file": "view_04_ene.png",
+      "from": "ENE",
+      "looking": "WSW",
+      "pixel_size": [
+        1512,
+        1040
+      ],
+      "sha256": "33279933dc1c579df595cf23a3d1ec6b81467bc450652e95128fa5a62c8d9780",
+      "camera_id": "view_04_ene",
+      "bytes": 2740422
+    },
+    {
+      "id": "view_05_ese",
+      "file": "view_05_ese.png",
+      "from": "ESE",
+      "looking": "WNW",
+      "pixel_size": [
+        1512,
+        1040
+      ],
+      "sha256": "bef62833f64522e1055ea2e299bac7b251dc8892958565393d1963d1205af023",
+      "camera_id": "view_05_ese",
+      "bytes": 3048900
+    },
+    {
+      "id": "view_06_sse",
+      "file": "view_06_sse.png",
+      "from": "SSE",
+      "looking": "NNW",
+      "pixel_size": [
+        1512,
+        1040
+      ],
+      "sha256": "d545941f89672470e176e904b7c53f85cef641c42147999af3cd6be84d93d0ac",
+      "camera_id": "view_06_sse",
+      "bytes": 2874415
+    },
+    {
+      "id": "view_07_ssw",
+      "file": "view_07_ssw.png",
+      "from": "SSW",
+      "looking": "NNE",
+      "pixel_size": [
+        1512,
+        1040
+      ],
+      "sha256": "ba1dba1967da407567fd7921973a61df1dceb7114b23a8af6ec3f64b356a8d2d",
+      "camera_id": "view_07_ssw",
+      "bytes": 2832076
+    },
+    {
+      "id": "view_08_wsw",
+      "file": "view_08_wsw.png",
+      "from": "WSW",
+      "looking": "ENE",
+      "pixel_size": [
+        1513,
+        1040
+      ],
+      "sha256": "eb23c5147db153e51608882fbc43af381f40e56fbd5fb00cfdfce93844a5fbf8",
+      "camera_id": "view_08_wsw",
+      "bytes": 3103920
+    }
+  ],
+  "approval_basis": "User explicitly approved all eight perspective images in conversation before requesting the ground-level nighttime study, and then requested merging the approved references.",
+  "guide_retention": "Disposable rough camera-guide renders are not retained. camera_manifest.json records their construction settings; its camera IDs bind the views."
+}

@@ -1,0 +1,176 @@
+{
+  "status": "Recorded construction-camera settings for user-approved perspective paintings; rough guides are not accepted 3D assets.",
+  "approved_reference_commit": "1d165f3648ab65d4f41171618fa1f2acedbae23b",
+  "geometry_source_sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d",
+  "builder_source_sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073",
+  "cameras": [
+    {
+      "id": "view_01_wnw",
+      "number": 1,
+      "from": "WNW",
+      "looking": "ESE",
+      "location_metres": [
+        -6005.216961323364,
+        2487.442310373084,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 292.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_02_nnw",
+      "number": 2,
+      "from": "NNW",
+      "looking": "SSE",
+      "location_metres": [
+        -2487.4423103730833,
+        6005.216961323364,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 337.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_03_nne",
+      "number": 3,
+      "from": "NNE",
+      "looking": "SSW",
+      "location_metres": [
+        2487.4423103730837,
+        6005.216961323364,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 22.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_04_ene",
+      "number": 4,
+      "from": "ENE",
+      "looking": "WSW",
+      "location_metres": [
+        6005.216961323364,
+        2487.4423103730837,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 67.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_05_ese",
+      "number": 5,
+      "from": "ESE",
+      "looking": "WNW",
+      "location_metres": [
+        6005.216961323364,
+        -2487.4423103730837,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 112.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_06_sse",
+      "number": 6,
+      "from": "SSE",
+      "looking": "NNW",
+      "location_metres": [
+        2487.4423103730837,
+        -6005.216961323364,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 157.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_07_ssw",
+      "number": 7,
+      "from": "SSW",
+      "looking": "NNE",
+      "location_metres": [
+        -2487.4423103730833,
+        -6005.216961323364,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 202.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    },
+    {
+      "id": "view_08_wsw",
+      "number": 8,
+      "from": "WSW",
+      "looking": "ENE",
+      "location_metres": [
+        -6005.216961323364,
+        -2487.442310373084,
+        4731.348998363113
+      ],
+      "target_metres": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "azimuth_from_north_degrees": 247.5,
+      "elevation_degrees": 35,
+      "lens_mm": 50,
+      "sensor_width_mm": 36
+    }
+  ],
+  "vertex_count": 34722,
+  "triangle_count": 66842,
+  "guide_sampling_metres": 16,
+  "render_resolution": [
+    1600,
+    1100
+  ],
+  "note": "These values describe the disposable massing guides supplied when creating the paintings. Painted camera matching is approximate; measured base controls govern exact construction geometry."
+}
