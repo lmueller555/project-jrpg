@@ -14,7 +14,7 @@
   "standard": "docs/REFERENCE_TO_3D_STANDARD.md",
   "scope": "Reference art and measured construction controls only. No finished 3D asset or gameplay integration.",
   "pending": [
-    "Additional nighttime angles and detail/material references.",
+    "Detail/material references and any additional required lighting views.",
     "Completed 3D conversion, independent acceptance and later cinematic integration."
   ],
   "measurement_note": "Measured companions govern exact geometry; the painted images have not received pixel-level dimensional certification.",
@@ -82,6 +82,10 @@
     {
       "manifest": "nighttime/approval.json",
       "scope": "User-approved Merovar-side nighttime establishing painting and its lighting-guide metadata."
+    },
+    {
+      "manifest": "nighttime/reverse_approval.json",
+      "scope": "User-approved ESE-side nighttime painting looking WNW, with fixed-moon construction settings."
     }
   ]
 }

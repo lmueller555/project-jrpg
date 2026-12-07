@@ -121,7 +121,7 @@ existing asset guides.
 The approved [main-island reference sheets](assets/source/cinematics/fire_veinhold/environment/main_island/reference/README.md)
 provide the painted art and measured construction controls for the Fire Veinhold
 environment, including eight approved elevated perspectives and the approved
-Merovar-side nighttime establishing study.
+Merovar-side and reverse-side nighttime studies.
 
 The [tool catalogue](tools/README.md) documents retained builders and captures.
 Historical material under `docs/reviews/` preserves its original context;
