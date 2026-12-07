@@ -2,9 +2,9 @@
 
 The production Game is played from MQ03 availability to completion. Only completed MQ01/MQ02 prerequisites and the initial player station are seeded. All six main conversations, the cart release, player walking, NPC following and door transfers use the normal quest controllers. Temporary saves leave ordinary journeys untouched.
 
-- [Complete quest overview](quest.gif) — travel is compressed; every main dialogue page remains.
+- [Complete quest overview](https://raw.githubusercontent.com/lmueller555/project-jrpg/309cad401a8f9fabfa527d96f95002d2530e8ec6/docs/reviews/regent_quest/quest.gif) — travel is compressed; every main dialogue page remains.
 - [Cart release](cart_release.gif) — Mr. Venn and his cart visibly depart.
-- [Actual NPC following](following.gif) — movement is sampled at ten frames per second.
+- [Actual NPC following](https://raw.githubusercontent.com/lmueller555/project-jrpg/309cad401a8f9fabfa527d96f95002d2530e8ec6/docs/reviews/regent_quest/following.gif) — movement is sampled at ten frames per second.
 - [Preparations inside the dining room](preparations.png)
 - [Welcome and meal](welcome.png)
 - [Aldric and Serene's discussion](discussion.png)
@@ -16,4 +16,4 @@ The player walks from the dining room through the hall and courtyard to meet the
 
 `capture.json` records room transitions, dialogue locations and actual facing-change timestamps. Sustained follower turns respect the shared minimum turn interval; brief pauses remain in the measurement; scripted poses, dialogue, prolonged idle and room transfers are separate. The following clip uses ordinary collision-aware pathfinding, not direct actor movement.
 
-Reproduce with `python tools/capture_regent_quest.py`.
+Historical capture command at the original review revision: `python tools/capture_regent_quest.py`.

@@ -33,7 +33,7 @@ attached to the injured worker; tool overlays are removed before travel.
 
 Review artifacts:
 
-- [Full contact sheet](contact_sheet.png) and [animated sequence](rescue.gif).
+- [Full contact sheet](contact_sheet.png) and [animated sequence](https://raw.githubusercontent.com/lmueller555/project-jrpg/309cad401a8f9fabfa527d96f95002d2530e8ec6/docs/reviews/sanctuary_rescue/rescue.gif).
 - [Discovery](call.png), [examination](examine.png), [Vespermaw reveal](reveal.png).
 - [Lifting before release](free_worker.png), [after release](free_worker_after_cue.png),
   [treatment after its cue](treatment_after_cue.png),
@@ -60,7 +60,7 @@ Greenwell ownership, and the caretaker receive gesture. The numbered cue-after
 stills supplement the phase samples. These pictured phases do not certify every
 unrelated Sanctuary interaction or ambient NPC.
 
-Reproduce with:
+Historical capture command at the original review revision::
 
 ```sh
 SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy \
