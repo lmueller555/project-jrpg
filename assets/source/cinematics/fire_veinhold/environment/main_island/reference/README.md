@@ -2,8 +2,9 @@
 
 **Status: user-approved reference art and measured construction controls.**
 The user approved the base sheets, all eight elevated perspectives and the
-paired nighttime paintings, crater/summit detail and shoreline/foreland detail. This package contains their
-approved artwork and construction metadata. A finished Blender asset and
+paired nighttime paintings, crater/summit and shoreline/foreland detail, and the
+materials/lighting pixel-finish sheet. This package contains their approved
+artwork and construction metadata. A finished Blender asset and
 cinematic runtime replacement remain later work.
 
 Follow the repository's [reference-to-3D standard](../../../../../../../docs/REFERENCE_TO_3D_STANDARD.md).
@@ -21,13 +22,16 @@ three-reviewer acceptance of a completed 3D conversion.
 - [Approved Merovar-side and reverse-side nighttime studies](nighttime/README.md).
 - [Approved crater and summit detail](crater_summit/README.md).
 - [Approved shoreline and foreland detail](shoreline_foreland/README.md).
+- [Approved materials, lighting and pixel finish](materials_lighting/README.md).
 
 The measured companions and [geometry.json](geometry.json) govern exact geometry.
 The paintings establish the visual treatment. The numeric validation of the
 measured drawings is not a pixel-level certification of the generated artwork.
 When a painted feature differs from its measured companion, retain the measured
-geometry and the approved material/style treatment rather than changing scale
-to fit a painterly approximation.
+geometry rather than changing scale to fit a painterly approximation. The newer
+approved materials/lighting sheet governs the pixel finish where older paintings
+use finer brushwork; their landforms, geological palette and lighting intent remain
+reference targets.
 
 [approval.json](approval.json) records the approval scope and exact hashes of the
 retained images, controls and builder. Earlier painted drafts are superseded;
@@ -78,8 +82,10 @@ axis or stretch the shorter north–south views to fill the page.
 The eight approved elevated perspectives record camera directions around the
 same layout. Their landmarks must remain fixed. The paired approved nighttime
 studies add the moonlit sky, water and terrain treatment from opposite sides;
-the materials and lighting detail sheet remains future work. The existing cinematic remains
-unchanged while the environment reference is built.
+the approved materials/lighting sheet defines the finish compatible with the Ice
+Reaper cast. Follow the central standard for the initial 480×320-to-960×640
+calibration and moving-camera checks. Production Blender conversion and technical
+acceptance remain future work; the existing cinematic is unchanged.
 
 ## Measured verification and reproduction
 

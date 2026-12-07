@@ -86,11 +86,129 @@ Use an agreed palette, readable dark outlines and consistent pixel texture
 treatment as specified by the approved references.
 
 Artwork/texture pixels, 3D world units and display pixels are different units.
-Record their relationship. The current Fire Veinhold [Gallery](GALLERY.md) uses
-native 960×640 cinematic detail and 60 FPS; use that as the initial presentation
-target unless the reference contract explicitly establishes another target.
-This does not impose a 24×24 texture or an overworld sprite scale on scenery.
+Record their relationship. Fire Veinhold delivery remains **960×640 at 60 FPS**.
+For the new Blender environment, begin the style trial at **480×320 logical
+pixels**, enlarged exactly **2× with nearest-neighbor sampling** to 960×640.
+This is the starting calibration, not proof that the final render settings have
+passed review. Record the selected production grid after the cast/motion study.
+It does not impose 24×24 textures or an overworld sprite scale on scenery.
 
+### 2.1 Approved pixel finish and reference priority
+
+New Blender cinematic scenery must share the visual language of the Ice Reaper
+cinematic and the pixel character cast: visible pixel clusters, stepped contours,
+controlled highlight/shadow ramps, textured shading and readable dark accents.
+Preserve substantial geometry, depth and negative space while authoring that
+finish through materials and presentation. A large polygon count alone does not
+establish quality; judge the resulting picture alongside the actual sprites.
+
+The approved [main-island materials and lighting sheet](../assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/README.md)
+is the Fire Veinhold finish target. Measured plans and sections retain authority
+for dimensions, silhouettes, elevations and interfaces. Earlier paintings retain
+landform, geological detail, palette and lighting intent; the newer approved
+sheet governs the pixel treatment when their finer brushwork differs. This is
+an appearance revision, not permission to move the coast or redesign the volcano.
+Other scenes retain their own pinned palettes and material identities.
+
+Pin the actual Ice Reaper frame and current cast assets used for comparison.
+Its existing player uses a 480×320 viewport and integer sprite enlargement;
+that is a useful calibration reference, not a guarantee that every shot or actor
+has identical texel density. The reference sheet is a painted art target, not a
+completed shader, certified pixel grid or in-game acceptance result.
+
+### 2.2 Modeling, textures and outlines
+
+- Build real silhouettes, recesses, terrain shelves and connection geometry.
+  Simplify tiny dressing when needed for legibility without removing signature
+  features or altering measured forms.
+- Author hand-painted pixel textures with deliberate clustered marks, small
+  controlled color ramps and restrained dithering. Choose texture resolution
+  and UV scale from the intended camera distances; record the relationship
+  between texture pixels, physical surface size and screen pixels.
+- Use **Closest/nearest sampling for authored pixel-color textures**. Keep UVs
+  stable on the surfaces. Treat normal, roughness and other data maps according
+  to their intended data/color-space role; tune fine-frequency detail to avoid
+  sparkling highlights. Record all filtering and shader choices.
+- Match the cast's apparent detail size at planned near, middle and far framing.
+  Avoid dense subpixel ground noise or surfaces so coarse that established
+  character features appear to belong to another style. Preserve material
+  identity under neutral inspection as well as moonlight.
+- Use thin near-black silhouette/crease accents and grouped shadows, calibrated
+  at the logical render size. A roughly one-logical-pixel edge is a useful
+  starting study, not a blanket line around every stone. Reduce distant line
+  clutter and retain the approved occlusion/depth cues.
+- Keep color and texture treatment anchored to each scene's approved references.
+  Block geometry, blurry textures or a coarse image filter alone cannot replace
+  the authored material treatment.
+
+### 2.3 Rendering and compositing
+
+Keep the logical pixel grid coherent through scenery, sprite integration and
+scene effects. Record intentional differences in actor pixel scale. Use the
+actual approved sprites in the calibration study rather than redrawing a
+character solely to fit an environment test. Preserve authored anchors and
+use intended integer enlargement; avoid unplanned fractional sprite scaling.
+UI text may continue to use its independent display-resolution rendering.
+
+Render the chosen logical picture with reproducible camera, color-management,
+exposure, sampling and outline settings, then enlarge by an integer nearest
+step for delivery. Do not smooth-scale that enlarged picture afterward. Retain
+lossless logical and enlarged examples; evaluate decoded movie output separately
+for softened edges, ringing, banding or damaged pixel clusters.
+
+Sampling, denoising, antialiasing and shadow settings must balance stable motion
+with crisp pixel structure. Record and judge their actual output rather than
+prescribing one untested switch combination for every engine. Avoid random
+per-frame material noise. Motion blur, bloom and depth of field must preserve
+material readability and the approved pixel finish; use separately authored
+fast-camera accents where the shot calls for them instead of blurring the whole
+sequence. Logical resolution does not lower the authored **60 FPS** timing target.
+
+### 2.4 Lighting, reflections and atmosphere
+
+Use controlled light/value groups and a restrained palette while retaining
+convincing cast shadows, readable forms and local surface response. A dry rock,
+wet rock and water surface must remain distinguishable. Pixel treatment must
+retain the approved moonlit water rather than discard its lighting detail.
+
+For the main island, the paired approved night guides keep the moon at world
+azimuth **120°**, elevation **15°**, apparent diameter **0.8°**. These are recorded
+lighting-guide targets, not an astronomical or story-calendar claim. Keep the
+light in world space as the camera moves: WNW-looking-ESE shows the moon and
+broken reflection path; ESE-looking-WNW has the moon behind the camera, light
+on the facing slopes and no repeated broad foreground moonlight path.
+
+Water uses discrete, broken wave highlights with view-dependent reflections;
+wet basalt uses restrained local highlights and a dark wet band. Dry basalt,
+rust-red ash, crater rubble and scrub remain non-emissive. Residual steam stays
+faint and non-emissive. Build coherent evolving smoke/steam volumes or layered
+effects with proper depth and transparent edges; visible rectangular textures,
+repeating pasted blocks and sudden disappearances fail the intended finish.
+
+Neutral inspection and intended night lighting need separate reproducible
+presets. Avoid lifting every shadow into an equal bright blue or crushing
+all geology into black. Atmospheric depth may soften distant values while
+preserving the planned pixel treatment and landmark readability.
+
+### 2.5 Calibrate with cast and a moving camera
+
+Before extending one accepted material treatment across the entire environment,
+prepare a compact representative study with basalt, ash, vegetation and water
+plus the actual cast at planned screen sizes. Capture neutral and night views,
+near/middle/far framing, and the camera motions relevant to the shot: slow drift,
+orbit, crest/handoff or rapid zoom as applicable. A full character action sequence
+is not required to perform this scenery calibration.
+
+Inspect at logical size, delivered 960×640 and actual game presentation. Look for
+texture crawling, moiré, sparkling water, outline pops, shadow noise, foliage
+flicker, sprite halos, disappearing detail and pixel-density mismatch. Compare
+adjacent frames and continuous playback, including the motion/state loop seams
+and Reduced Motion where applicable. Resolve defects before freezing settings.
+
+Record the chosen grids, filtering, texture scales, lights, color pipeline,
+compositing order, render/encoding settings and study evidence in the asset
+record. These checks supplement the existing likeness and technical gates;
+they do not replace any required view or change the three-reviewer threshold.
 Judge detail at the native presentation size. Magnified crops supplement those
 views. Downsampling, blur, darkness or oversized previews must not conceal poor
 geometry, missing details or a departure from the approved pixel-art treatment.

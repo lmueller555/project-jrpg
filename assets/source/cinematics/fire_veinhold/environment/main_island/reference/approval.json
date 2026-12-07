@@ -14,7 +14,7 @@
   "standard": "docs/REFERENCE_TO_3D_STANDARD.md",
   "scope": "Reference art and measured construction controls only. No finished 3D asset or gameplay integration.",
   "pending": [
-    "Materials and lighting detail reference; any additional required views.",
+    "Production calibration and any additional required reference views.",
     "Completed 3D conversion, independent acceptance and later cinematic integration."
   ],
   "measurement_note": "Measured companions govern exact geometry; the painted images have not received pixel-level dimensional certification.",
@@ -94,6 +94,10 @@
     {
       "manifest": "shoreline_foreland/approval.json",
       "scope": "User-approved shoreline/foreland painting, measured companion and construction source."
+    },
+    {
+      "manifest": "materials_lighting/approval.json",
+      "scope": "User-approved material/light samples and Ice Reaper-compatible pixel finish; measured geometry remains authoritative."
     }
   ]
 }

@@ -5,6 +5,19 @@ island, dormant volcano, fortress, reservoir, two bridges, Merovaran mainland,
 distant active volcanic island and frozen-guard endpoint. This is an offline
 renderer: gameplay remains Pygame and reads bounded, prerendered frame banks.
 
+## New environment production guidance
+
+The commands and reconstruction notes below reproduce the retained continuation
+implementation. New Blender environment assets follow the
+[reference-to-3D standard](../../../../../docs/REFERENCE_TO_3D_STANDARD.md#2-establish-shared-scene-and-pixel-art-conventions)
+and the [approved main-island reference package](../environment/main_island/reference/README.md),
+including its materials/lighting pixel-finish target. Those sources own the new
+geometry and finish contract; older projection/material recipes here retain their
+implementation and provenance context. This documentation update does not rebuild
+or replace the current exports. Existing faction identities retain their scope.
+
+## Reproduce the retained implementation
+
 Rebuild with Blender 4.3 or newer and Pillow in the calling Python environment:
 
 ```sh

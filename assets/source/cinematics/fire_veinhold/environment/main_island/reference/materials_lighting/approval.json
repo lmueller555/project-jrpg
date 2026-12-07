@@ -1,0 +1,88 @@
+{
+  "status": "user_approved_reference_art_and_pixel_finish",
+  "file": "painted_materials_lighting_pixel_study_R1.png",
+  "pixel_size": [
+    1536,
+    1024
+  ],
+  "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3",
+  "approved_base_commit": "1509e63dd7120a82465a2890c2112ac87f8d7d57",
+  "scope": "Approved painted materials, lighting and pixel-finish target. No shader, production render or runtime integration. Existing measured geometry remains authoritative.",
+  "materials": [
+    "Dry basalt",
+    "Wet basalt",
+    "Rust-red ash",
+    "Crater ash and talus",
+    "Hardy scrub",
+    "Seawater"
+  ],
+  "lighting_states": [
+    "Neutral inspection",
+    "Moonlit"
+  ],
+  "fixed_moon_guide": {
+    "world_azimuth_degrees_from_north": 120,
+    "elevation_degrees": 15,
+    "apparent_diameter_degrees": 0.8
+  },
+  "paired_views": [
+    "WNW looking ESE: visible moon and broken specular path",
+    "ESE looking WNW: moon behind camera, facing slopes illuminated, no broad foreground specular path"
+  ],
+  "reference_inputs": [
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+    },
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245"
+    },
+    {
+      "repository_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2"
+    },
+    {
+      "repository_path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+      "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+    },
+    {
+      "repository_path": "assets/cinematics/companions/lucan/stand_front.png",
+      "sha256": "06a0155700f78a8780ae7514c92728b942c8f21e07c397773bc22713840ac65d"
+    },
+    {
+      "repository_path": "cinematic_player.py",
+      "sha256": "28e4975cd991df40aeeeb2fe15362b541cf3cca996e0bba817bdeaddef1aeef0"
+    },
+    {
+      "repository_path": "ice_reaper_opening.py",
+      "sha256": "2fe70a6109869d79a61ae829455400d70c64178867e12013c8a953cc8867e91c"
+    }
+  ],
+  "review_note": "The approved pixel finish governs the new Blender environment appearance. Existing measured geometry, landforms, geological palette and fixed-moon intent remain authoritative; original paintings remain retained references. Finished 3D likeness and technical acceptance remain later gates.",
+  "approval_basis": "User explicitly approved this materials/lighting pixel study, requested merging it into main and directed updating Blender asset documentation to establish this visual style.",
+  "approved_finish": "Visible pixel clusters, stepped edges and controlled shading ramps informed by actual Ice Reaper captures and Lucan sprite. Existing island geometry and geological palette retained.",
+  "production_calibration": {
+    "reference_ice_reaper_viewport": [
+      480,
+      320
+    ],
+    "first_trial_render": [
+      480,
+      320
+    ],
+    "nearest_neighbour_output": [
+      960,
+      640
+    ],
+    "note": "Approved starting calibration: test 480\u00d7320 enlarged nearest-neighbor to 960\u00d7640, then record production settings against actual cast and camera-motion evidence before asset acceptance. The painted sheet itself is not certified to one exact pixel grid or physical color pipeline."
+  },
+  "review_time_labels": "The pinned artwork retains its original style-study/awaiting-review footer; this manifest records the subsequent approval.",
+  "files": [
+    {
+      "path": "painted_materials_lighting_pixel_study_R1.png",
+      "bytes": 2836841,
+      "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+    }
+  ]
+}
