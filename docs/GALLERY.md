@@ -35,6 +35,11 @@ New Game keeps the bedroom opening until the full prologue and playable handoff
 are ready. See the [scene guide](narrative/scenes/FIRE_VEINHOLD_PROLOGUE.md) and
 [current complete 60 FPS Gallery evidence](reviews/veinhold_crown_soldier_side_integration/README.md).
 
+Future Blender replacements follow the [reference-to-3D standard](REFERENCE_TO_3D_STANDARD.md#2-establish-shared-scene-and-pixel-art-conventions)
+and the approved main-island material/pixel-finish references. Its logical-render
+calibration is separate from the existing clips' native rendering. The approved
+reference sheets do not change current playback or register a new Gallery entry.
+
 ## Controls
 
 | Where | Input | Action |
