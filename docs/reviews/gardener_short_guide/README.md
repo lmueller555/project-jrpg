@@ -7,8 +7,8 @@
 
 Status: superseded by the [retracted-rope handoff](../gardener_retracted_rope/README.md). Retained as a historical review record.
 
-- [6× looping well close-up](well_drawing.gif): the complete approach, attachment, draw, retrieval and departure sequence.
-- [Full watering trip](full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
+- [6× looping well close-up](https://raw.githubusercontent.com/lmueller555/project-jrpg/a36d8a3c485d059ef8f8421c909b8dd46d8c86a9/docs/reviews/gardener_short_guide/well_drawing.gif): the complete approach, attachment, draw, retrieval and departure sequence.
+- [Full watering trip](https://raw.githubusercontent.com/lmueller555/project-jrpg/a36d8a3c485d059ef8f8421c909b8dd46d8c86a9/docs/reviews/gardener_short_guide/full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
 - [6× watering montage](../gardener_near_side/watering.gif): the unchanged four flower patches and two raised window troughs.
 - PNG fallbacks: [covered retrieval pose](well_drawing.png), [full route](full_routine.png), and [watering](../gardener_well/watering.png).
 
