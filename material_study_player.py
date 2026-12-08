@@ -1,5 +1,6 @@
 """Isolated, bounded playback of the local Blender material study."""
 from collections import OrderedDict
+from io import BytesIO
 from pathlib import Path
 import hashlib
 import json
@@ -90,7 +91,7 @@ class MaterialStudyPlayer:
             data=path.read_bytes()
             if hashlib.sha256(data).hexdigest()!=self.data['files'][name]['sha256']:
                 raise ValueError('Study frame checksum mismatch')
-            image=pygame.image.load(str(path)).convert()
+            image=pygame.image.load(BytesIO(data),path.name).convert()
             if image.get_size()!=(480,320):raise ValueError('Study frame dimensions changed')
             # Evict before insertion: decoded cache never exceeds its declared bound.
             while len(self._cache)>=self.cache_limit:self._cache.popitem(last=False)
@@ -134,11 +135,23 @@ class MaterialStudyPlayer:
         state=self.state_at(self.elapsed)
         frame=self.render_frame()
         pygame.transform.scale(frame,(480,320),canvas)
-        pygame.transform.scale(frame,ui_surface.get_size(),ui_surface)
+        # Embedded Gallery space may be fractional after reserving its toolbar.
+        # Keep scenery pixels integer-sized and center the picture within it.
+        ui_surface.fill('#101925')
+        factor=min(ui_surface.get_width()//480,ui_surface.get_height()//320)
+        self.picture_rect=None
+        if factor:
+            picture=frame if factor==2 else canvas if factor==1 else pygame.transform.scale(canvas,(480*factor,320*factor))
+            self.picture_rect=picture.get_rect(center=ui_surface.get_rect().center)
+            ui_surface.blit(picture,self.picture_rect)
         painter=self.game.ui.painter(ui_surface)
+        if not factor:
+            painter.text('Enlarge the window to view this study.',(240,160),role='label',color='#e7dbba',anchor='center')
         painter.rect('#111c29',pygame.Rect(4,4,472,19))
         label=f'{state["index"]+1}/{len(self.cases)} · {state["label"]}'
+        if self.reduced_motion:label+=' · Reduced Motion'
         painter.text(label,(9,8),role='small',color='#e7dbba')
         painter.text('[ / ] · Study    P · Pause    Esc · Gallery',(9,307),role='small',color='#e7dbba')
+        painter.text(self.data.get('candidate_id','study'),(472,307),role='small',color='#e7dbba',anchor='topright')
         if self.paused or not self.focused:
             painter.text('Paused',(240,160),role='label',color='#e7dbba',anchor='center')

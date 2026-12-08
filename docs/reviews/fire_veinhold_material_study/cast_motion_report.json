@@ -1,0 +1,3889 @@
+{
+  "candidate_id": "material-study-r24",
+  "source_freeze_sha256": "6e4c1efd0c92e5e695dbe474bfee7406954d2149c21bdfb1add56b01e5a781cf",
+  "cast_source_freeze_sha256": "51eb35a156d1b90e1409288b5b8db35091160a961bccce7d6cdea7ce8cf80ec2",
+  "blend_sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016",
+  "rendered_files": {
+    "cast_neutral/0000.png": "a84454b393fbebb8e6ddd527a7512f29f30fbed7083d685197455b515af7fbf1",
+    "cast_neutral/0001.png": "349f7142a6fb1e04322ed74a565531447050d4661248c9688c5e5d4c5d0866a8",
+    "cast_neutral/0002.png": "becfc64995530f374b0e0feca90fc5a1e138f4e894a361a050f9fc66b0a7e4e4",
+    "cast_neutral/0003.png": "181c00b35f754953b5a2553e6a61c0c6bf8e7d5bc7897e536ee6316219679708",
+    "cast_neutral/0004.png": "2798a6b82ae2a6d23ffc496900ee5e1a81549c91288369f9237f1ef130c113f8",
+    "cast_neutral/0005.png": "d75a7fe51367b69327cebb44d0be95c7205dee2369fbdc9192622c694583991a",
+    "cast_neutral/0006.png": "3cdd67824caccfa1c59fa1231f36c741f9d3f32cc57a7df1c8aef7d4d466a8b4",
+    "cast_neutral/0007.png": "21b78aad7ac6f51e3d54941fc492e08c70031df6c822dcccd3aa57c23e089e23",
+    "cast_neutral/0008.png": "4e8f409174b10b854b44ccfff2e645ed7528897673a646bff383e9371454fe52",
+    "cast_neutral/0009.png": "24984ae158cae2918b1a2164a9222cbc6f6db040e63d6c97880ea142d4e61771",
+    "cast_neutral/0010.png": "e204d1c6177ab69a660ecf9cc32bbeb678a201d9126d2a1d9a09faf1dd2ce4e4",
+    "cast_neutral/0011.png": "f25a3887a69a9300e804652342bbae524ef561bb7275105763fbc96e457e5fa9",
+    "cast_neutral/0012.png": "502d101da509d833d6c802e41ef591071a6f7dfb2b2f0e4f7775cdf8afe78de1",
+    "cast_neutral/0013.png": "b26d106fb45967002278fa85c590da25b5f069dda72292bf1dd2deb5352e8b83",
+    "cast_neutral/0014.png": "9052d0bca51d05ac9787092c505042afb7a8113efe650d5c515a286e337c963e",
+    "cast_neutral/0015.png": "d1601408dacf0fa1cba54b3a44187df3b107e58856e1608c6f0ed28962abfe8c",
+    "cast_neutral/0016.png": "7ffc22ff802e4d0f649d714b6ac6ac00d14578f0dc23ce5ecc990a1fcf720610",
+    "cast_neutral/0017.png": "bc21dc38c0c9fb31c01ae577a49d52a85ed95388cdf720cba86d78ba9d791fe2",
+    "cast_neutral/0018.png": "0e2086398df6985d7c6f58ab1dc5fc53282f42715367a836a4b1e501fa81fc80",
+    "cast_neutral/0019.png": "0ca3908c9740ac527772b9d4bf04df56dcece2933c6acfdf7b979849c35eaa67",
+    "cast_neutral/0020.png": "31880a42e1c1cd77357225ae0759ad9d4df33beaad49d92ef660b80f60fb32f4",
+    "cast_neutral/0021.png": "b53d769d90e31cb522685d6f1eaaa966c8b7dc463d14a15e6646d69bc64bcb81",
+    "cast_neutral/0022.png": "3173d8bbaf5aed025fe83ffa5444773da5a444b23776ca5fe7960a837a9dda52",
+    "cast_neutral/0023.png": "e02c6322e384d8465c1f5c49be849b4a6850d80e1e45318eefbdf92975d448ae",
+    "cast_neutral/0024.png": "a19b527469b1284cb6f8b3e94ad2a9d17fbe03f5e07ead0e1f0729c71953c4cf",
+    "cast_neutral/0025.png": "be44fd29df90cbed773d71b9fd89ab3c1c047d171745728c34da320183c6e393",
+    "cast_neutral/0026.png": "f72d7823b091962c315dd98eb5fc6fc891b83c00ed8365302668b21351a80347",
+    "cast_neutral/0027.png": "bab6674279559a1dd732fd9164d0849ecedd10a1887bdae44ef1c846becbd2cc",
+    "cast_neutral/0028.png": "f9ff8be53d30d4f7c9f21ae38a156f291833f7977043db96b089113efdb2ba17",
+    "cast_neutral/0029.png": "926e5415af340c93b144ccdc8998b10a7ec03ecaf35e34c897fe1ea64d4d15ad",
+    "cast_neutral/0030.png": "3f2f1b7664c7ed64cf5362c785bb56128c9ce0e4f2b2499ebe09ed2e260f600c",
+    "cast_neutral/0031.png": "6831b7ebee9f81fc0172a2cae4595ddb2f21d70bc690d969007233d6590152f3",
+    "cast_neutral/0032.png": "34534851dc0c71b5a6f3e7527adcd851657eb1113fa1ce9348f1dc5006f55296",
+    "cast_neutral/0033.png": "8e711bcc0ad4dc8d6f0d39e39ea0587a8a29a8fbbf15767fe9e40b24fffd105d",
+    "cast_neutral/0034.png": "b7e97d214474c1e6f0203d13fb88c078c0443d886529c97493273ca461f09197",
+    "cast_neutral/0035.png": "7f9dadaefeb89b8e32c6c902c467406a7e353bc599bcbe3237e76e30c67b1c3d",
+    "cast_neutral/0036.png": "cda25050fe2a3c2cd50a8a7169b2e85de232d66a775059ccffadc31ff49d3e79",
+    "cast_neutral/0037.png": "2f98fe1fa988388a32df93812191f27bd8e332531688c07ed0c55d28eeb1f0b7",
+    "cast_neutral/0038.png": "80db171b5414d6549dc5283633a8f90406971696311d34ca3bd7c20dc12f25da",
+    "cast_neutral/0039.png": "3395679fe5a57df1e33350767559a6f60874e60d5ec8c00bde35b56ffb2d2b4f",
+    "cast_neutral/0040.png": "13a4709b4c5f381ca008e0d6f830bb113e5058fc0e1c37d04cbaca40d2e5defc",
+    "cast_neutral/0041.png": "df6c2df48171bed7eb2389716ec8e00f58729da5ec7ff5efb899e44f3e4e6113",
+    "cast_neutral/0042.png": "1a777c08e6fa2c89c406a6cb5923f252651376e11a7ac9383e89d305cd67abb8",
+    "cast_neutral/0043.png": "6db383722144de807cfd92162949f05cd9af17498838eceab776bb3aa1060a88",
+    "cast_neutral/0044.png": "69587c965b6a7d4404baa5b4d97041e4dac349d8d6bdc674044a839f437da6d3",
+    "cast_neutral/0045.png": "d0db84558a616675fd52d0d65e0d2453de03be3aaecd71f5c3698316ea4e4afc",
+    "cast_neutral/0046.png": "a1cf2d7cb20f7931889a1f406da9087b5c447855f1acaff8abc17420138336a1",
+    "cast_neutral/0047.png": "80fdedc1b2302e46f345a1772a8cf74d956523c3e44a888f8279ec7eedff8b59",
+    "cast_neutral/0048.png": "13fe0a16358aac1f787a7b4d508fe0d4de91b5ede130cce7b88f0b84947fd74a",
+    "cast_neutral/0049.png": "daef47ac9424652625ecd5a8e8a163cf4cb313b1d12300c7db6cf636d1fb8957",
+    "cast_neutral/0050.png": "ddc863cf10ea6e37f38fbef0c69fc69c5715e36f4746f19acaadb3655efae4a4",
+    "cast_neutral/0051.png": "b8cca895c9dd21253fccd19ae9ed5d22618fa2423a003b236ec9445a5d419cf0",
+    "cast_neutral/0052.png": "4386707a66a71080e58ac931c4d0928778e3bd37f7046381aad018e5cc7c6bf9",
+    "cast_neutral/0053.png": "f0fa336d57e91282b1f61701afb186185273b58220840492031c8fdd9722594a",
+    "cast_neutral/0054.png": "6b33abe6b4756745e35cec7bd181f969bc940e0de0c6db0bffa24461f92f9923",
+    "cast_neutral/0055.png": "3db83963f72ecc94e5da46f066fd023a103544bd5a029553265063041a114e8f",
+    "cast_neutral/0056.png": "083ff3a3cbf71da60efeda6e5177d860473176822b444f5d0036f64a48c6a5de",
+    "cast_neutral/0057.png": "ed2dcbae28a61ac21c4abdfc4d7052d0df32c9cf1fc38fd27f38e55592f62a5d",
+    "cast_neutral/0058.png": "280f9f7c95909fb3fe9f42c44df57c49d919847df3f6db15b0f3cca208b8f4e7",
+    "cast_neutral/0059.png": "8e71551389d3d47c0df59f9ebd043c246f37197db8651e92e6e1500dfc6fccb4",
+    "cast_neutral/0060.png": "f1d7e692f35739b08b7d0dfb858ae0c6c8cf9ce3b812077b454006596e664613",
+    "cast_neutral/0061.png": "ccfe29209ec5bae7df32c3e056f833b0b1fabf9001ad04e60d0ea92d66cd422d",
+    "cast_neutral/0062.png": "9963a14d342048e7b23e00c075dccee35d9feb7cfa2f7f30ad3d2fb40d0d8574",
+    "cast_neutral/0063.png": "62f8070b5f8a7e8e3835bdb12dfc213a23562c7ca6f77f3e49cc9d9da250c222",
+    "cast_neutral/0064.png": "703b3f31fde398b580c9120eaa9c9715c302c87e190081657c47358fef2332a3",
+    "cast_neutral/0065.png": "6678623dce3e511fc846f083f2f8c09049b26a51f5a4078b000e6c0236f54df8",
+    "cast_neutral/0066.png": "3911cb6eb700c63bd381bb9f7bee69fc6744a4783a8a628473eaf5ec87151251",
+    "cast_neutral/0067.png": "20340d9a5653c8a611c61a765ab40ab7c173bf60c8564b32425545ca24350f50",
+    "cast_neutral/0068.png": "a8ca05afcc0b8232ef2cad9445296c0378e7009f3f8c48f89106374875b11db5",
+    "cast_neutral/0069.png": "1f07d0b71981e707f2ce12566011a86310dbf0cf4a736e143fd2f3e63bb30527",
+    "cast_neutral/0070.png": "deaa6b6ef73dbf37fe7eed871e71b7ae45bbac8f77c4fbf2d2744cd58df1fbee",
+    "cast_neutral/0071.png": "ec9170628690d9d8c0751a9ecf386b4b0d8eb5f0827327e14655294d39538d00",
+    "cast_neutral/0072.png": "0af1cacd3b1fe64825433001dd08d83551747077b27edef1a69369e0bc29ece5",
+    "cast_neutral/0073.png": "602f07d09904e323acd16d50c2f75fdfe750a34db8a68e2d5ec89400c3343376",
+    "cast_neutral/0074.png": "667c69b6b30757030b5577caa79eacc261208ccdf4a208faae0189605cf1dec4",
+    "cast_neutral/0075.png": "3c5ceec89227a683545dc1aedceddef59161f0d6ac3f45e922bf5ecf223d031b",
+    "cast_neutral/0076.png": "9d12c609c54e1e3e0c19266c8d4e644b4e340a8e47a23d5972c144f6c8009f33",
+    "cast_neutral/0077.png": "c24f41ada89fc0cd345c68e9582c3febd27d2ce716a53dfd3ebabc4df46a93f4",
+    "cast_neutral/0078.png": "43a97ce4e585555bdee469d0e8a5b2c23f8a43dfd98aa44369468557a63bd452",
+    "cast_neutral/0079.png": "49fdab3f32e8b2fbbf3b151b800c9059f0ba0272d621cf887dd0afc48b825b93",
+    "cast_neutral/0080.png": "fc129e003ca528cc873cc019192296c695e9efe30e737a30efda94da5c6d232c",
+    "cast_neutral/0081.png": "6c3f24c86661dc0a3eda47d8f55a91baccc6dc2b39963fa623c3908d38412afd",
+    "cast_neutral/0082.png": "b16c3cc6a540037779abcd7c2f71e5b3c20947e5df62a1c7626f5c2b7b478444",
+    "cast_neutral/0083.png": "4a94b9fe1ea92dc63d9c739a63325d5b16911421d765833863693d2485c6791d",
+    "cast_neutral/0084.png": "0d10568c6d57d5fefce5a6173614d36137902a17e354cd8ff55dd71592502901",
+    "cast_neutral/0085.png": "236c2278f9afcf6d2f6de6b8810b48b6d9bf994a1b46685ec059d217a9d6d450",
+    "cast_neutral/0086.png": "5fb6237c3e860b7262cf66bc7624b17d6cdb378a54cbd69e7b157184a293689e",
+    "cast_neutral/0087.png": "9b9b7b6b507f5b87c14da19efb6ec96b8dd6ad5f1d306d70fd5ff073f460f3cd",
+    "cast_neutral/0088.png": "0e20fbc9276b13b60c12ec243ec4e435754e896084a27635d98eb45b047dc584",
+    "cast_neutral/0089.png": "d01aee78c5bc90423addc867fe94c9a05e14040287a3e9698627fc765b5cf4ed",
+    "cast_neutral/0090.png": "008bbd74af4fe401b6320fd5f67ee3dbe1248f00caeb3b569288dff8da5f9e72",
+    "cast_neutral/0091.png": "c59bcb845eec6c9c2eb5a0b2e5c580a02f90097c3ee76bcf609e58545ba2b496",
+    "cast_neutral/0092.png": "6ed1b858519ece0199c89dd778576d0a0879d41e76a90258a834ca4a3f61afa7",
+    "cast_neutral/0093.png": "0315efccbf09eb7c91b97b0acfd1912be38e070ce034481d7767059401f4935b",
+    "cast_neutral/0094.png": "605e208ef013d38a920cbf450c99917e290dca04289a25ed76ffaa999f34eff0",
+    "cast_neutral/0095.png": "4bd0cf82ef1d6d9d3832bbab4171504ac3c34f9954c83e3840d9edee4e653c55",
+    "cast_neutral/0096.png": "ee0e552bd0b316ca3156e15bc4da5a7f98a30156cabf8af6c9dd3eccd3a62a87",
+    "cast_neutral/0097.png": "c49eda25dd0bbe54853b13f4ed24de6f55204572bbfca97a05e7f807d5d5e6c5",
+    "cast_neutral/0098.png": "71a2265a1f94dc813390428c5248183c8c39d7e6b9af3bee72531ff7dc218553",
+    "cast_neutral/0099.png": "60c0bb4d2caf69cbb0704ecffe4029d48285982e2765af6b27a6ae0babaaa78b",
+    "cast_neutral/0100.png": "1fafcf5d177171190e939537f65ab74ee7fb4e02bea5b8658446adfd01c2ae1e",
+    "cast_neutral/0101.png": "c9b3112368e68f59003d82c881614708f60f6e72331439b17cb4f8142ca835a4",
+    "cast_neutral/0102.png": "1a540cf567270f469b31c328f270c4930f4727ea2e8aba9c7b315c352c458d6a",
+    "cast_neutral/0103.png": "89e092e59b77fff4a15c125c21b9e5fd9811160367c56158bc92184c423edfc5",
+    "cast_neutral/0104.png": "cf8f653950334839791e55fac539d072369e4a9e6679eceb3d9ff5ec05318ac6",
+    "cast_neutral/0105.png": "3255efdb32b3250253c1d398fd51900f645028727401adb1b460c68e89b1e2f2",
+    "cast_neutral/0106.png": "c28a27ec9bf24ae403f4c088118917e95ddbe1cce5e38c4e296ab682ceddc007",
+    "cast_neutral/0107.png": "f05f97a312ac5d5bb292fcfaf5d3ae471944fb85d49bff0f382ae2c3b4dbaf19",
+    "cast_neutral/0108.png": "0645e33d264f074626de58077f14eb06dbaf54b8b91e80bdc517c7abb49d9008",
+    "cast_neutral/0109.png": "157b972dfe8f04148ea9eb89b30d5418fd4031fd506eb45f4d7773c98a234516",
+    "cast_neutral/0110.png": "b0facce4d2e69f18ef322c4baeb5fc9ade4c9ba76b31e033ad799bd1e12e6bf0",
+    "cast_neutral/0111.png": "11c4632e49557fc7ed9b09e50ca289f8c309e45d35d124b5093ee2adbfcae3c2",
+    "cast_neutral/0112.png": "59a552601ea264430e21e5b4d967172726c6d7aaf122f63c4bbae4d6154d2557",
+    "cast_neutral/0113.png": "6bcca11a3f2e4bf9c8a4ec36a8820ae22eea56bfe96ddb10aa45dfea70661bb2",
+    "cast_neutral/0114.png": "6140c8ff028885d0192e3794fd8b557283d775146654dac5b2ada4a9d88f6e2f",
+    "cast_neutral/0115.png": "3625d22ce220bb17fb36002bcc6141825c3ce80e4e720c32ec7b0b340c2ad24b",
+    "cast_neutral/0116.png": "76e50cdba06c14232d1df57eca59d8511b7af35a6b1ab55106be823f68734e9a",
+    "cast_neutral/0117.png": "899ca319712fcd7c3add79f4186ea8fa33f3c8da7f799f02d8c63c06df335340",
+    "cast_neutral/0118.png": "4fd2cdb1bc3256edb2d680e35497db7342a2bffe49c5f5d896089ae7bb113e82",
+    "cast_neutral/0119.png": "a72265714a17ab621f243c777e449d99cb4883bd066eeaec8a4b03452f72319d",
+    "cast_neutral/0120.png": "059f4ceacc582c0995bf20977dbc33a04c270766ad7ed89d62db1982fdb2b4f3",
+    "cast_moonlit/0000.png": "1f29c04a8b5a0245627da62594bed5cc9d234f427de8a2000e0425a9b874a7af",
+    "cast_moonlit/0001.png": "653b12fba8bef91e521e1d50a4076dd9e15c5ab38e595feda38fdb41a4f2beef",
+    "cast_moonlit/0002.png": "774be23a1604f95a078e4327699e6840a37e5bd2e54ff011c8d1c4d779996b6d",
+    "cast_moonlit/0003.png": "dc32992ea6b9d24823154479b994e8ed30546750bc4f5b834c715d96800944c6",
+    "cast_moonlit/0004.png": "ff24d9a9b3fa9016f12e687590200791f30d3513ceaae3989fc8869133278178",
+    "cast_moonlit/0005.png": "a23b550b8311ab416cebc9dbc98fd32342250d07d55ee0665582288b2ffe0738",
+    "cast_moonlit/0006.png": "b22ab662113ef9df1f7b8e32430d77d84418bb1b024d9b211a7fc3a86794cf0a",
+    "cast_moonlit/0007.png": "271c05870e2e8fac9d8d4b0fdfe99832cee46b345a37de510f8926b0fade8f1d",
+    "cast_moonlit/0008.png": "3f7115168a2e29abec4858b0a078439b53d04ec9aad868a788cfd189d70283f5",
+    "cast_moonlit/0009.png": "f0c3b02089486e755c50164093d0d69bf7d47a41259724d0218f5f73d407dae4",
+    "cast_moonlit/0010.png": "c89b3b3b939b769164813601d8d9b3e14306b051be1f22fe7891af2a9b654dc2",
+    "cast_moonlit/0011.png": "793276131293290ef51e86a6230114d5af01c73413b50f343ec1dacc22756cb7",
+    "cast_moonlit/0012.png": "3bb771615e164a641d3550d1b8a2551f50ccd4e96cac61e59ae17e9d4de2e09f",
+    "cast_moonlit/0013.png": "766ade4813e31be9dc6ced359f6b6e6c9803e39871a249c5b6b839ba8dde39f8",
+    "cast_moonlit/0014.png": "96a24f2b9f2de8ba012b83cd4c825364a0d4a5fa69fb8e5a6b40a2f1fa8c1243",
+    "cast_moonlit/0015.png": "7a30c5079a780ab6bad08445467da0e466adb0d2ffed3e31ad868dccb52f923b",
+    "cast_moonlit/0016.png": "84d145031e4c95e15034e64e1f8bfc6d309a8701e74b8c6ead3bd49cf48eb39d",
+    "cast_moonlit/0017.png": "572b98e1c9e1f4745a2a4f4daea6602a49206d8e3b6812f4260f74962f2a335d",
+    "cast_moonlit/0018.png": "1bfde39f12b0426d0bf79d85bcc73048af70e1c6d31893028e88720c180ecc1d",
+    "cast_moonlit/0019.png": "0a680555a38ac33760099fdb95fe0038b684b011e110c08ee5c7d8bc6a863124",
+    "cast_moonlit/0020.png": "e8be0db4dcc6746bf5c80996042b8da96f09131ee9be0d76a10453def96f9c63",
+    "cast_moonlit/0021.png": "920ebf3d989ce17f043a75f54fbb17ebf33d9a596658a73672abf4d3183698fa",
+    "cast_moonlit/0022.png": "61b7b369b76f4786f5458308ba0c6927a117fe70b41fcece0fdf92cef4d421dd",
+    "cast_moonlit/0023.png": "c9fe6adb6e3bc9c710eb32aa5a361ebda7927219917221acc58a0bf171b7c345",
+    "cast_moonlit/0024.png": "f77292ba2762c1a158edac24fcafb746eae99aeb46b4f82128bc110d9e935374",
+    "cast_moonlit/0025.png": "dd9cb460fea3949931d10d50d928fb5c7dbb6707cd0d4a8127ab5f0954a6bc35",
+    "cast_moonlit/0026.png": "fc70b3943a963bbd3190236612ec44cc647317ddee500b46175d009bd4f0176f",
+    "cast_moonlit/0027.png": "8e09552fcaa0f504245ae8dc57f69cab3c6c8100b33486ff8538eccb1dda63e9",
+    "cast_moonlit/0028.png": "066feaa7f052ba4bcacc3196e257c76732d8c34e18c8786f376c0fafa81a1a0f",
+    "cast_moonlit/0029.png": "404956f22f42f6eb54b9b2a6d2b273e95f0eb3bb4f8a5a27d32c918bd276e08c",
+    "cast_moonlit/0030.png": "fd4dd21b8f30bbf9e724dbf0461a120274437931f12c33ce513e7870257e662e",
+    "cast_moonlit/0031.png": "d959ccf4cf476db8d49aa468d273d744af5184733e966ca2f12c72fa4ef02c4e",
+    "cast_moonlit/0032.png": "9b5875272fb3af87d110011dccfbf7a01f1c7a347bfc4e06b0e4a2c825d68951",
+    "cast_moonlit/0033.png": "18d8d6b3f428934faeafa3c818325f00337defd5e91283afb71079b003505598",
+    "cast_moonlit/0034.png": "61333f367ec6639e67e5d3bfbcadf11a7d4422a44547858b4b6206680714871e",
+    "cast_moonlit/0035.png": "b24bda76b193c8a5e0cdf78efe35c708537f08e14be4c88eeb173a46b5d57927",
+    "cast_moonlit/0036.png": "b2802edc7dc184e6edd4ce6c1cf4d5f708388173114aaba28d00434e69445ffb",
+    "cast_moonlit/0037.png": "a77410a677cb7ca99c387c473edf07d6cffc4b70cac48aad50c12c2bff1dcf4e",
+    "cast_moonlit/0038.png": "6ed309f01810713f0fb0413efcecb24c475af133cfad3656eac81701162c3b5f",
+    "cast_moonlit/0039.png": "8d8d6bd9949418d377bed8b684e96efa98192a3ef02b04167e61495c3881a0d6",
+    "cast_moonlit/0040.png": "82749f8a3b42d896f245e583e18e1a6c9de8e8702312606ec1cd3713b71475db",
+    "cast_moonlit/0041.png": "63d58ddabdde7627f204dd15001253ff3e5c787fd01ef0253e0ef974f4b971b5",
+    "cast_moonlit/0042.png": "29265cdd3c629663ac71ac5619aaf53398bc88b4559f430a588814b3f7d6d145",
+    "cast_moonlit/0043.png": "fb03f2b652858a282bbe8aa0a297cd2747d3645175031885ea1ee6e71f59e1b8",
+    "cast_moonlit/0044.png": "0e259e5fe4cb426bf6f2de21343dee3323784d67e09e6640183822c0bdf7c6b5",
+    "cast_moonlit/0045.png": "4b02b73fa29261cb42c36235349771f61a80d78320adc685128e2966ece1932d",
+    "cast_moonlit/0046.png": "b5754b38ef460848cfb45b286710bb669d916e2a023fd99680416e5d5b8d20cc",
+    "cast_moonlit/0047.png": "a646ee1647a8e39e02a6b0a1e448c81e9bd85ef3be82862c43ef8759a3044c6b",
+    "cast_moonlit/0048.png": "ffba23ea2356874acdb42046db7d1e2557d514fff926d6480c9b56f7fd1860bd",
+    "cast_moonlit/0049.png": "97b756b6fb5785fe68d117c93af1a7eb5bc1ff2e2135c91c6b6de8e0a3ae27da",
+    "cast_moonlit/0050.png": "a511014eba0ff2a73a46b67b3f3bc53903fdc890cbbe0b9a9a184d4334e6d951",
+    "cast_moonlit/0051.png": "ac9d18745a3dd418afe90db9e411391320842a152ec4ca5f694981447a626954",
+    "cast_moonlit/0052.png": "d722bcc785ee2b8eafad14e16c9d599bb52ceee168f7f7ab223d1148a14ca756",
+    "cast_moonlit/0053.png": "99a4c4e6f771a6040653481e7dd839de9ead1966b59a85f8d440ec1e0ac57590",
+    "cast_moonlit/0054.png": "b8d44c9716c93988d099dd1a33d2c58651f2c70f1c66105eda9ba56ee8ea3075",
+    "cast_moonlit/0055.png": "b02aaea186abacc47efac9f094a7f65a0e517649eec1d033cc4712b70c718184",
+    "cast_moonlit/0056.png": "ac6042055c0342b7655c59324f52cfa743474038e8ca8f7a01c576f935c8e142",
+    "cast_moonlit/0057.png": "b25fa6f0c8ee649a55cb8a69210458b4a150cc79815a8536c1838d0075539366",
+    "cast_moonlit/0058.png": "124ae1603176a2946438083cd18de66ba1aa03400b313a6c85d7955ec605ba99",
+    "cast_moonlit/0059.png": "d783b46a9b1ce2a21527e1ca56fed11f832ce2c8190d4f12659ab037e9ecdc1a",
+    "cast_moonlit/0060.png": "12a201492e93c6e4990216fffd6d1e225711a5e24508c97eab181648d6230a8a",
+    "cast_moonlit/0061.png": "2ffc69f4f26cb9a602ef33b8a613ea9ab77b75f83afa1002d00ace21e4c00b59",
+    "cast_moonlit/0062.png": "e02772c4abad61179c1e5e804197b54084cb2a46417ee515e90708e3d6219604",
+    "cast_moonlit/0063.png": "cca5c3fe987fcac8356b25b634faf62eabc33e4c821ce01927da3dad6d8322f9",
+    "cast_moonlit/0064.png": "1851994159e5d4e4a5b658b4df7f4374a23a771b957ab03861a76d90ca72d0f2",
+    "cast_moonlit/0065.png": "ec28562723e6468019ed2ad96a36bcc61d42e8eaf777e8c72e21966981cb0042",
+    "cast_moonlit/0066.png": "1be4758e4a1aedd19cd535fca36a2649692e9187d0091336e252b88ad51e223f",
+    "cast_moonlit/0067.png": "1a740ebd22e1786921c93f1da69ce1b3e789abc43ea452c382691b68d4109222",
+    "cast_moonlit/0068.png": "125e5b47f81a8c25ad77b14beca1c1aa15bd0955b752b092356e3d8eb1097ec8",
+    "cast_moonlit/0069.png": "b4010cde1dafc1c1e404a448de902d59bb7ca4690c0f8f3b2299cd53b7c3adbf",
+    "cast_moonlit/0070.png": "12b32806737712b8320a6833768008b0a71591c7a701e8833010d464d80d0f1e",
+    "cast_moonlit/0071.png": "e3c83d5d5fe63bfa0673f7e2d59f5e97dd6d597ef6e0cb68fb89f4c131a62ddc",
+    "cast_moonlit/0072.png": "3a3fd7143237ed855ef2d1a7a283e4c7185d42bd50446a4b32a8ae8fb807fc78",
+    "cast_moonlit/0073.png": "08301da599525fb901fb89f46f843386f033c2ea08a317c8d88d98df52c56df6",
+    "cast_moonlit/0074.png": "a7bc2a35ec3208dfb4f68e4e6ae1786f977367c928947e3ec962d333ec24717d",
+    "cast_moonlit/0075.png": "cd8140fb0c24e4bc978b4ea671a6830c9af9eb3aee44c3a4e05787fa33c8449f",
+    "cast_moonlit/0076.png": "ef1b634100cc92835d762874e61313e5baa154ca63988e98c11fb961e40cf757",
+    "cast_moonlit/0077.png": "a20b4079e69e550a97ccba358f87ee558ed881486b835163dda92a790c418eb7",
+    "cast_moonlit/0078.png": "d48ffd582f16f86ea33ef79d5b55c436926acf038d8025c4f83659bbf24d1ad4",
+    "cast_moonlit/0079.png": "72fef0c8f12539d371ad4d6c73754be4290c494a1720ddbf4dbc538464245c9b",
+    "cast_moonlit/0080.png": "12dcc4623b113e2e45312ebef7e854ed57a8b54f4d7647663699092ded9c04de",
+    "cast_moonlit/0081.png": "9040e56ca37b203b4e000a49e60614762ebbced697edf3c7534ef62fe0e79488",
+    "cast_moonlit/0082.png": "23d0f544248fbf10e8d1baf2e0ffb53cb88a483eb58a73553939e9fc54af59f9",
+    "cast_moonlit/0083.png": "9e11311c764f6e38804c4db23c7d580a006de135917ac741891812d47afb4199",
+    "cast_moonlit/0084.png": "acadd3ba70b07f4811c34ae148a0dfb1279f115f287711e5def5ebac4858bfa0",
+    "cast_moonlit/0085.png": "3e3b032e085df423e57c3a801d029d93efb5b74c7cb5b5cf03f34b9058f80eb7",
+    "cast_moonlit/0086.png": "53630f331071258d9922b4609a7b4a7c4f4fcbaf4c01b5242adb91efde5c9420",
+    "cast_moonlit/0087.png": "5ac3ce80bc345f71fdb54c3475e06ecbe1965b7ed8c31925d141865bb8dd67b5",
+    "cast_moonlit/0088.png": "489d73cf543a1f93245c1f44c0285f57fc54154b5912d73d5c389c2d0e6a99c5",
+    "cast_moonlit/0089.png": "ff6de31f9227eebc8ae4b5726a89cab8317c80cf2e9f1a131aee24c498d1af0b",
+    "cast_moonlit/0090.png": "72308773db2e1d7a76cf64d4218de17ea95987c6fdbe260832774640688696f7",
+    "cast_moonlit/0091.png": "1a6e37b6b79b0d35567bbb24c65cff9d59c7da06691a2846d9752a47735bac94",
+    "cast_moonlit/0092.png": "45814941bc87d1d9bd02ff5de4e9232a21bd45d7526f35515c85910e73115f04",
+    "cast_moonlit/0093.png": "45e76d320e83cb52774bfe3e7edff90f62c1e938a6ca65f67156aa09def7a173",
+    "cast_moonlit/0094.png": "7e9f08dd1b7278b26bbce3b3fad62b9735dafc48027200a39c54019f8e93e336",
+    "cast_moonlit/0095.png": "1d204771b48402787267b593f7dc12291731354c41edbe729c67d3397e9a98ca",
+    "cast_moonlit/0096.png": "0aba992906260676d6619b8b0359f0eeeca56d877eabf2c0afbe99f88d7da8f7",
+    "cast_moonlit/0097.png": "1eff1fa5423e891239a486e77dd8c1f3e6bc6a31f9ec14df43ce670a16ca6db7",
+    "cast_moonlit/0098.png": "5a69af823061dfab71bf26ef7cc1117544263d4c4fcfd2d2d4b8078b926f9ed3",
+    "cast_moonlit/0099.png": "b3f61e79404fbf7cc1b5cc3bd76b9ee743afee8ddc6ee764d788ee2c95fe1126",
+    "cast_moonlit/0100.png": "cc6d20860db3b642810076ac11212334ad4a51d847b05e2b41d76a56e1414f98",
+    "cast_moonlit/0101.png": "5e283366138bce390243a711aa5c4ce6397958eea61cf74f15a96f394dfbd61a",
+    "cast_moonlit/0102.png": "a288c1e4ef08c99165b2ee39d2f54b5b41a1cd9a17573458ceae5785f1c4307d",
+    "cast_moonlit/0103.png": "6a73e5287b1fa10478a182593a4b0a88342eab48de5b1ab549a0eadf28c12a94",
+    "cast_moonlit/0104.png": "952329a65608b6e15ab71a3f5ae07aa57d2defa565b1111666f9cc4d70781ab0",
+    "cast_moonlit/0105.png": "4da5493cc1674b14ec0db50c1874b9dc8cd4520301045bfd81af71d3516fd2fc",
+    "cast_moonlit/0106.png": "5034d5b2a1c8a7cd03cc4364970b704a4d8863ad03aee401a8d4d90d68ccba7f",
+    "cast_moonlit/0107.png": "1927cebb18e4371f04e1d67e81f8bece6492963e14b8207b2adf156f29fc06cb",
+    "cast_moonlit/0108.png": "5850eecd759105851481408a7511f4a7102655091c905fea14d18140c5b1f378",
+    "cast_moonlit/0109.png": "bb0fcc7aa0174e81633674c3ff1ad352098f712b440b5899623907da097c9654",
+    "cast_moonlit/0110.png": "f3bd59cc2761cd6ba9087aaae3d8eb79fadf6270aecb1b2d96e1f924c6dc9a21",
+    "cast_moonlit/0111.png": "f841f76881ae3904278fe00c0d7d3f4c570940a9e5af2c0665a02cc283f3cbd1",
+    "cast_moonlit/0112.png": "eec03cad2c7b7570c03161e268bc6bfbf03385b05e014569eec4e1443cb937cb",
+    "cast_moonlit/0113.png": "8159491a398de8f65dd8976392898a826fa4fa256d8dc3809b9df828a3b06ff5",
+    "cast_moonlit/0114.png": "4a307914ac77d32be6ac2e82aa6021498ca8680525f7a963f967517bd57c53b1",
+    "cast_moonlit/0115.png": "9ef597108d31ae54d4e76a7f04fe7ee76554102641b2af1c85cbbd88c1dce09f",
+    "cast_moonlit/0116.png": "8a29e694205c0b2c017a8f79b38f558772f50d6d04823d990a84bf6f99ec45bf",
+    "cast_moonlit/0117.png": "901ad495fc1c9e2ae9d53c4fee1b42b142a8e88ca495b931aa0adcd61c44aae0",
+    "cast_moonlit/0118.png": "95a1048ef1517df37f1b78532d8d6c50aa12c3c5c9ce2232eb7e8deaac387267",
+    "cast_moonlit/0119.png": "f9ddbec062b28382deff3776b91164f0f1d1ae753f840151e1012d30bad8fd84",
+    "cast_moonlit/0120.png": "7e9eead2a13ab57ef65509f79bdc932f556aff690f2720e5c53a6e8267967dfc"
+  },
+  "camera_samples": {
+    "cast_neutral": [
+      {
+        "index": 0,
+        "position": [
+          4.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704514503479004,
+          -2.808689814060017e-08,
+          0.4182243347167969
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 1,
+        "position": [
+          3.998629331588745,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704403638839722,
+          -2.7477984332335836e-08,
+          0.41809719800949097
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 2,
+        "position": [
+          3.9945180416107178,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704073429107666,
+          -1.4144363902346413e-08,
+          0.41771557927131653
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 3,
+        "position": [
+          3.9876692295074463,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3703522682189941,
+          -4.9952717517953715e-09,
+          0.4170796871185303
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 4,
+        "position": [
+          3.9780876636505127,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3702754974365234,
+          3.535840065183038e-08,
+          0.4161894917488098
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 5,
+        "position": [
+          3.9657795429229736,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3701767921447754,
+          2.3151843109303627e-08,
+          0.4150448143482208
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 6,
+        "position": [
+          3.9507534503936768,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3700565099716187,
+          3.6231142530596117e-08,
+          0.41364583373069763
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 7,
+        "position": [
+          3.9330196380615234,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3699151277542114,
+          3.169856199747301e-08,
+          0.4119925796985626
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 8,
+        "position": [
+          3.912590503692627,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3697524070739746,
+          7.857379813458465e-08,
+          0.410084992647171
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 9,
+        "position": [
+          3.889479637145996,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.369569182395935,
+          -6.740184232967295e-08,
+          0.40792331099510193
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 10,
+        "position": [
+          3.8637032508850098,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3693649768829346,
+          -4.86009810174437e-09,
+          0.40550747513771057
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 11,
+        "position": [
+          3.8352789878845215,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3691411018371582,
+          7.4292749729920615e-09,
+          0.4028376638889313
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 12,
+        "position": [
+          3.8042261600494385,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3688974380493164,
+          -1.1932662857816467e-08,
+          0.39991387724876404
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 13,
+        "position": [
+          3.770565986633301,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.368634581565857,
+          -4.923938590195576e-09,
+          0.39673662185668945
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 14,
+        "position": [
+          3.7343215942382812,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3683533668518066,
+          -2.4533964193551583e-08,
+          0.3933058977127075
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 15,
+        "position": [
+          3.6955180168151855,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3680534362792969,
+          -9.57154355774037e-09,
+          0.3896220028400421
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 16,
+        "position": [
+          3.654181718826294,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3677361011505127,
+          4.344206061546174e-08,
+          0.38568544387817383
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 17,
+        "position": [
+          3.6103410720825195,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3674020767211914,
+          3.45201378593174e-08,
+          0.38149651885032654
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 18,
+        "position": [
+          3.564026117324829,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.367051601409912,
+          1.7644214977963202e-08,
+          0.37705591320991516
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 19,
+        "position": [
+          3.515268564224243,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3666855096817017,
+          4.626906502380734e-08,
+          0.3723641335964203
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 20,
+        "position": [
+          3.464101552963257,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3663049936294556,
+          3.267192738576341e-08,
+          0.3674219846725464
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 21,
+        "position": [
+          3.4105606079101562,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.365910291671753,
+          1.987000430858643e-08,
+          0.36223018169403076
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 22,
+        "position": [
+          3.354682207107544,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3655027151107788,
+          -1.767543444941566e-08,
+          0.35679006576538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 23,
+        "position": [
+          3.2965047359466553,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3650827407836914,
+          -1.4549748073022784e-08,
+          0.35110241174697876
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 24,
+        "position": [
+          3.2360680103302,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3646517992019653,
+          -3.6637956668528204e-08,
+          0.3451687693595886
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 25,
+        "position": [
+          3.1734132766723633,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.364210605621338,
+          -1.4087187416578217e-08,
+          0.3389905095100403
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 26,
+        "position": [
+          3.108583927154541,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3637601137161255,
+          1.400045768207292e-08,
+          0.3325693607330322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 27,
+        "position": [
+          3.041623830795288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3633018732070923,
+          -3.5181418667207254e-08,
+          0.3259071409702301
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 28,
+        "position": [
+          2.97257924079895,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362836480140686,
+          -2.8202876478644612e-08,
+          0.3190059959888458
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 29,
+        "position": [
+          2.9014976024627686,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362365484237671,
+          5.123199997569827e-08,
+          0.31186819076538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 30,
+        "position": [
+          2.8284270763397217,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3618899583816528,
+          1.3010442501126818e-08,
+          0.30449631810188293
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 31,
+        "position": [
+          2.753418207168579,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3614108562469482,
+          3.112908331104336e-08,
+          0.2968931496143341
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 32,
+        "position": [
+          2.6765224933624268,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3609302043914795,
+          -2.601766979637432e-08,
+          0.28906190395355225
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 33,
+        "position": [
+          2.597792148590088,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3604484796524048,
+          1.7173590549646178e-08,
+          0.28100576996803284
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 34,
+        "position": [
+          2.5172815322875977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.359967827796936,
+          1.9079458013493422e-08,
+          0.2727286219596863
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 35,
+        "position": [
+          2.4350457191467285,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3594890832901,
+          -1.6701161342780324e-08,
+          0.264234334230423
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 36,
+        "position": [
+          2.3511409759521484,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3590137958526611,
+          -1.6041644457231996e-08,
+          0.25552722811698914
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 37,
+        "position": [
+          2.265625,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3585436344146729,
+          -1.5312483725438142e-08,
+          0.24661202728748322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 38,
+        "position": [
+          2.178556203842163,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.358079433441162,
+          2.4426030975632784e-08,
+          0.23749366402626038
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 39,
+        "position": [
+          2.089994192123413,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3576228618621826,
+          -4.453305280094355e-08,
+          0.2281772792339325
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 40,
+        "position": [
+          2.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3571759462356567,
+          1.0473217848527838e-08,
+          0.21866902709007263
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 41,
+        "position": [
+          1.9086350202560425,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3567392826080322,
+          3.163677320117131e-09,
+          0.20897449553012848
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 42,
+        "position": [
+          1.8159619569778442,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.356314778327942,
+          1.555316586632216e-08,
+          0.1991003453731537
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 43,
+        "position": [
+          1.7220443487167358,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3559036254882812,
+          -2.7357049958709467e-09,
+          0.18905329704284668
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 44,
+        "position": [
+          1.6269465684890747,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.355507493019104,
+          1.2661576676009645e-08,
+          0.17884045839309692
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 45,
+        "position": [
+          1.5307337045669556,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3551276922225952,
+          2.2018561196546216e-08,
+          0.16846942901611328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 46,
+        "position": [
+          1.4334717988967896,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3547652959823608,
+          -2.272737109620948e-09,
+          0.15794797241687775
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 47,
+        "position": [
+          1.3352274894714355,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3544214963912964,
+          2.1800889982159788e-09,
+          0.14728431403636932
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 48,
+        "position": [
+          1.2360680103302002,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3540977239608765,
+          7.641793864365809e-09,
+          0.13648700714111328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 49,
+        "position": [
+          1.136061429977417,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3537951707839966,
+          4.996771885146245e-09,
+          0.12556496262550354
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 50,
+        "position": [
+          1.035276174545288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3535152673721313,
+          -4.186977431430705e-09,
+          0.11452732980251312
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 51,
+        "position": [
+          0.9337814450263977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3532583713531494,
+          9.643317255836337e-09,
+          0.1033836081624031
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 52,
+        "position": [
+          0.831646740436554,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.353026032447815,
+          1.725207354752456e-08,
+          0.09214355051517487
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 53,
+        "position": [
+          0.7289420962333679,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3528189659118652,
+          1.6882097497727955e-08,
+          0.08081717789173126
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 54,
+        "position": [
+          0.6257378458976746,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352637529373169,
+          4.386557783675471e-11,
+          0.06941472738981247
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 55,
+        "position": [
+          0.5221047401428223,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3524829149246216,
+          2.603783855192887e-09,
+          0.05794669687747955
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 56,
+        "position": [
+          0.4181138575077057,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3523554801940918,
+          -2.8415030328687862e-09,
+          0.046423714607954025
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 57,
+        "position": [
+          0.31383639574050903,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352256178855896,
+          7.082617603515473e-09,
+          0.03485659509897232
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 58,
+        "position": [
+          0.209343820810318,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352184772491455,
+          1.7188784839916593e-09,
+          0.02325623482465744
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 59,
+        "position": [
+          0.10470779240131378,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3521417379379272,
+          -9.23346399339664e-10,
+          0.0116336764767766
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 60,
+        "position": [
+          2.4492937051703357e-16,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3521274328231812,
+          -1.8675836224696005e-24,
+          2.721437781061507e-17
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 61,
+        "position": [
+          -0.10470779240131378,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3521417379379272,
+          9.23346399339664e-10,
+          -0.0116336764767766
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 62,
+        "position": [
+          -0.209343820810318,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352184772491455,
+          -1.7188784839916593e-09,
+          -0.02325623482465744
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 63,
+        "position": [
+          -0.31383639574050903,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352256178855896,
+          -7.082617603515473e-09,
+          -0.03485659509897232
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 64,
+        "position": [
+          -0.4181138575077057,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3523554801940918,
+          2.8415030328687862e-09,
+          -0.046423714607954025
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 65,
+        "position": [
+          -0.5221047401428223,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3524829149246216,
+          -2.603783855192887e-09,
+          -0.05794669687747955
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 66,
+        "position": [
+          -0.6257378458976746,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352637529373169,
+          -4.386557783675471e-11,
+          -0.06941472738981247
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 67,
+        "position": [
+          -0.7289420962333679,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3528189659118652,
+          -1.6882097497727955e-08,
+          -0.08081717789173126
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 68,
+        "position": [
+          -0.831646740436554,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.353026032447815,
+          -1.725207354752456e-08,
+          -0.09214355051517487
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 69,
+        "position": [
+          -0.9337814450263977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3532583713531494,
+          -9.643317255836337e-09,
+          -0.1033836081624031
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 70,
+        "position": [
+          -1.035276174545288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3535152673721313,
+          4.186977431430705e-09,
+          -0.11452732980251312
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 71,
+        "position": [
+          -1.136061429977417,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3537951707839966,
+          -4.996771885146245e-09,
+          -0.12556496262550354
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 72,
+        "position": [
+          -1.2360680103302002,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3540977239608765,
+          -7.641793864365809e-09,
+          -0.13648700714111328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 73,
+        "position": [
+          -1.3352274894714355,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3544214963912964,
+          -2.1800889982159788e-09,
+          -0.14728431403636932
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 74,
+        "position": [
+          -1.4334717988967896,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3547652959823608,
+          2.272737109620948e-09,
+          -0.15794797241687775
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 75,
+        "position": [
+          -1.5307337045669556,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3551276922225952,
+          -2.2018561196546216e-08,
+          -0.16846942901611328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 76,
+        "position": [
+          -1.6269465684890747,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.355507493019104,
+          -1.2661576676009645e-08,
+          -0.17884045839309692
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 77,
+        "position": [
+          -1.7220443487167358,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3559036254882812,
+          2.7357049958709467e-09,
+          -0.18905329704284668
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 78,
+        "position": [
+          -1.8159619569778442,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.356314778327942,
+          -1.555316586632216e-08,
+          -0.1991003453731537
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 79,
+        "position": [
+          -1.9086350202560425,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3567392826080322,
+          -3.163677320117131e-09,
+          -0.20897449553012848
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 80,
+        "position": [
+          -2.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3571759462356567,
+          -1.0473217848527838e-08,
+          -0.21866902709007263
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 81,
+        "position": [
+          -2.089994192123413,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3576228618621826,
+          4.453305280094355e-08,
+          -0.2281772792339325
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 82,
+        "position": [
+          -2.178556203842163,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.358079433441162,
+          -2.4426030975632784e-08,
+          -0.23749366402626038
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 83,
+        "position": [
+          -2.265625,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3585436344146729,
+          1.5312483725438142e-08,
+          -0.24661202728748322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 84,
+        "position": [
+          -2.3511409759521484,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3590137958526611,
+          1.6041644457231996e-08,
+          -0.25552722811698914
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 85,
+        "position": [
+          -2.4350457191467285,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3594890832901,
+          1.6701161342780324e-08,
+          -0.264234334230423
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 86,
+        "position": [
+          -2.5172815322875977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.359967827796936,
+          -1.9079458013493422e-08,
+          -0.2727286219596863
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 87,
+        "position": [
+          -2.597792148590088,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3604484796524048,
+          -1.7173590549646178e-08,
+          -0.28100576996803284
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 88,
+        "position": [
+          -2.6765224933624268,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3609302043914795,
+          2.601766979637432e-08,
+          -0.28906190395355225
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 89,
+        "position": [
+          -2.753418207168579,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3614108562469482,
+          -3.112908331104336e-08,
+          -0.2968931496143341
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 90,
+        "position": [
+          -2.8284270763397217,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3618899583816528,
+          -1.3010442501126818e-08,
+          -0.30449631810188293
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 91,
+        "position": [
+          -2.9014976024627686,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362365484237671,
+          -5.123199997569827e-08,
+          -0.31186819076538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 92,
+        "position": [
+          -2.97257924079895,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362836480140686,
+          2.8202876478644612e-08,
+          -0.3190059959888458
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 93,
+        "position": [
+          -3.041623830795288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3633018732070923,
+          3.5181418667207254e-08,
+          -0.3259071409702301
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 94,
+        "position": [
+          -3.108583927154541,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3637601137161255,
+          -1.400045768207292e-08,
+          -0.3325693607330322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 95,
+        "position": [
+          -3.1734132766723633,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.364210605621338,
+          1.4087187416578217e-08,
+          -0.3389905095100403
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 96,
+        "position": [
+          -3.2360680103302,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3646517992019653,
+          3.6637956668528204e-08,
+          -0.3451687693595886
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 97,
+        "position": [
+          -3.2965047359466553,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3650827407836914,
+          1.4549748073022784e-08,
+          -0.35110241174697876
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 98,
+        "position": [
+          -3.354682207107544,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3655027151107788,
+          1.767543444941566e-08,
+          -0.35679006576538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 99,
+        "position": [
+          -3.4105606079101562,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.365910291671753,
+          -1.987000430858643e-08,
+          -0.36223018169403076
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 100,
+        "position": [
+          -3.464101552963257,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3663049936294556,
+          -3.267192738576341e-08,
+          -0.3674219846725464
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 101,
+        "position": [
+          -3.515268564224243,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3666855096817017,
+          -4.626906502380734e-08,
+          -0.3723641335964203
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 102,
+        "position": [
+          -3.564026117324829,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.367051601409912,
+          -1.7644214977963202e-08,
+          -0.37705591320991516
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 103,
+        "position": [
+          -3.6103410720825195,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3674020767211914,
+          -3.45201378593174e-08,
+          -0.38149651885032654
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 104,
+        "position": [
+          -3.654181718826294,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3677361011505127,
+          -4.344206061546174e-08,
+          -0.38568544387817383
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 105,
+        "position": [
+          -3.6955180168151855,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3680534362792969,
+          9.57154355774037e-09,
+          -0.3896220028400421
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 106,
+        "position": [
+          -3.7343215942382812,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3683533668518066,
+          2.4533964193551583e-08,
+          -0.3933058977127075
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 107,
+        "position": [
+          -3.770565986633301,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.368634581565857,
+          4.923938590195576e-09,
+          -0.39673662185668945
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 108,
+        "position": [
+          -3.8042261600494385,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3688974380493164,
+          1.1932662857816467e-08,
+          -0.39991387724876404
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 109,
+        "position": [
+          -3.8352789878845215,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3691411018371582,
+          -7.4292749729920615e-09,
+          -0.4028376638889313
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 110,
+        "position": [
+          -3.8637032508850098,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3693649768829346,
+          4.86009810174437e-09,
+          -0.40550747513771057
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 111,
+        "position": [
+          -3.889479637145996,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.369569182395935,
+          6.740184232967295e-08,
+          -0.40792331099510193
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 112,
+        "position": [
+          -3.912590503692627,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3697524070739746,
+          -7.857379813458465e-08,
+          -0.410084992647171
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 113,
+        "position": [
+          -3.9330196380615234,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3699151277542114,
+          -3.169856199747301e-08,
+          -0.4119925796985626
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 114,
+        "position": [
+          -3.9507534503936768,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3700565099716187,
+          -3.6231142530596117e-08,
+          -0.41364583373069763
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 115,
+        "position": [
+          -3.9657795429229736,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3701767921447754,
+          -2.3151843109303627e-08,
+          -0.4150448143482208
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 116,
+        "position": [
+          -3.9780876636505127,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3702754974365234,
+          -3.535840065183038e-08,
+          -0.4161894917488098
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 117,
+        "position": [
+          -3.9876692295074463,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3703522682189941,
+          4.9952717517953715e-09,
+          -0.4170796871185303
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 118,
+        "position": [
+          -3.9945180416107178,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704073429107666,
+          1.4144363902346413e-08,
+          -0.41771557927131653
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 119,
+        "position": [
+          -3.998629331588745,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704403638839722,
+          2.7477984332335836e-08,
+          -0.41809719800949097
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 120,
+        "position": [
+          -4.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704514503479004,
+          2.808689814060017e-08,
+          -0.4182243347167969
+        ],
+        "lens_mm": 40
+      }
+    ],
+    "cast_moonlit": [
+      {
+        "index": 0,
+        "position": [
+          4.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704514503479004,
+          -2.808689814060017e-08,
+          0.4182243347167969
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 1,
+        "position": [
+          3.998629331588745,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704403638839722,
+          -2.7477984332335836e-08,
+          0.41809719800949097
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 2,
+        "position": [
+          3.9945180416107178,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704073429107666,
+          -1.4144363902346413e-08,
+          0.41771557927131653
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 3,
+        "position": [
+          3.9876692295074463,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3703522682189941,
+          -4.9952717517953715e-09,
+          0.4170796871185303
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 4,
+        "position": [
+          3.9780876636505127,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3702754974365234,
+          3.535840065183038e-08,
+          0.4161894917488098
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 5,
+        "position": [
+          3.9657795429229736,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3701767921447754,
+          2.3151843109303627e-08,
+          0.4150448143482208
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 6,
+        "position": [
+          3.9507534503936768,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3700565099716187,
+          3.6231142530596117e-08,
+          0.41364583373069763
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 7,
+        "position": [
+          3.9330196380615234,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3699151277542114,
+          3.169856199747301e-08,
+          0.4119925796985626
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 8,
+        "position": [
+          3.912590503692627,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3697524070739746,
+          7.857379813458465e-08,
+          0.410084992647171
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 9,
+        "position": [
+          3.889479637145996,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.369569182395935,
+          -6.740184232967295e-08,
+          0.40792331099510193
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 10,
+        "position": [
+          3.8637032508850098,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3693649768829346,
+          -4.86009810174437e-09,
+          0.40550747513771057
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 11,
+        "position": [
+          3.8352789878845215,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3691411018371582,
+          7.4292749729920615e-09,
+          0.4028376638889313
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 12,
+        "position": [
+          3.8042261600494385,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3688974380493164,
+          -1.1932662857816467e-08,
+          0.39991387724876404
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 13,
+        "position": [
+          3.770565986633301,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.368634581565857,
+          -4.923938590195576e-09,
+          0.39673662185668945
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 14,
+        "position": [
+          3.7343215942382812,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3683533668518066,
+          -2.4533964193551583e-08,
+          0.3933058977127075
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 15,
+        "position": [
+          3.6955180168151855,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3680534362792969,
+          -9.57154355774037e-09,
+          0.3896220028400421
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 16,
+        "position": [
+          3.654181718826294,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3677361011505127,
+          4.344206061546174e-08,
+          0.38568544387817383
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 17,
+        "position": [
+          3.6103410720825195,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3674020767211914,
+          3.45201378593174e-08,
+          0.38149651885032654
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 18,
+        "position": [
+          3.564026117324829,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.367051601409912,
+          1.7644214977963202e-08,
+          0.37705591320991516
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 19,
+        "position": [
+          3.515268564224243,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3666855096817017,
+          4.626906502380734e-08,
+          0.3723641335964203
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 20,
+        "position": [
+          3.464101552963257,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3663049936294556,
+          3.267192738576341e-08,
+          0.3674219846725464
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 21,
+        "position": [
+          3.4105606079101562,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.365910291671753,
+          1.987000430858643e-08,
+          0.36223018169403076
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 22,
+        "position": [
+          3.354682207107544,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3655027151107788,
+          -1.767543444941566e-08,
+          0.35679006576538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 23,
+        "position": [
+          3.2965047359466553,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3650827407836914,
+          -1.4549748073022784e-08,
+          0.35110241174697876
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 24,
+        "position": [
+          3.2360680103302,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3646517992019653,
+          -3.6637956668528204e-08,
+          0.3451687693595886
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 25,
+        "position": [
+          3.1734132766723633,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.364210605621338,
+          -1.4087187416578217e-08,
+          0.3389905095100403
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 26,
+        "position": [
+          3.108583927154541,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3637601137161255,
+          1.400045768207292e-08,
+          0.3325693607330322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 27,
+        "position": [
+          3.041623830795288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3633018732070923,
+          -3.5181418667207254e-08,
+          0.3259071409702301
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 28,
+        "position": [
+          2.97257924079895,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362836480140686,
+          -2.8202876478644612e-08,
+          0.3190059959888458
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 29,
+        "position": [
+          2.9014976024627686,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362365484237671,
+          5.123199997569827e-08,
+          0.31186819076538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 30,
+        "position": [
+          2.8284270763397217,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3618899583816528,
+          1.3010442501126818e-08,
+          0.30449631810188293
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 31,
+        "position": [
+          2.753418207168579,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3614108562469482,
+          3.112908331104336e-08,
+          0.2968931496143341
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 32,
+        "position": [
+          2.6765224933624268,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3609302043914795,
+          -2.601766979637432e-08,
+          0.28906190395355225
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 33,
+        "position": [
+          2.597792148590088,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3604484796524048,
+          1.7173590549646178e-08,
+          0.28100576996803284
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 34,
+        "position": [
+          2.5172815322875977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.359967827796936,
+          1.9079458013493422e-08,
+          0.2727286219596863
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 35,
+        "position": [
+          2.4350457191467285,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3594890832901,
+          -1.6701161342780324e-08,
+          0.264234334230423
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 36,
+        "position": [
+          2.3511409759521484,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3590137958526611,
+          -1.6041644457231996e-08,
+          0.25552722811698914
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 37,
+        "position": [
+          2.265625,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3585436344146729,
+          -1.5312483725438142e-08,
+          0.24661202728748322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 38,
+        "position": [
+          2.178556203842163,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.358079433441162,
+          2.4426030975632784e-08,
+          0.23749366402626038
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 39,
+        "position": [
+          2.089994192123413,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3576228618621826,
+          -4.453305280094355e-08,
+          0.2281772792339325
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 40,
+        "position": [
+          2.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3571759462356567,
+          1.0473217848527838e-08,
+          0.21866902709007263
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 41,
+        "position": [
+          1.9086350202560425,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3567392826080322,
+          3.163677320117131e-09,
+          0.20897449553012848
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 42,
+        "position": [
+          1.8159619569778442,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.356314778327942,
+          1.555316586632216e-08,
+          0.1991003453731537
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 43,
+        "position": [
+          1.7220443487167358,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3559036254882812,
+          -2.7357049958709467e-09,
+          0.18905329704284668
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 44,
+        "position": [
+          1.6269465684890747,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.355507493019104,
+          1.2661576676009645e-08,
+          0.17884045839309692
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 45,
+        "position": [
+          1.5307337045669556,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3551276922225952,
+          2.2018561196546216e-08,
+          0.16846942901611328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 46,
+        "position": [
+          1.4334717988967896,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3547652959823608,
+          -2.272737109620948e-09,
+          0.15794797241687775
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 47,
+        "position": [
+          1.3352274894714355,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3544214963912964,
+          2.1800889982159788e-09,
+          0.14728431403636932
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 48,
+        "position": [
+          1.2360680103302002,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3540977239608765,
+          7.641793864365809e-09,
+          0.13648700714111328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 49,
+        "position": [
+          1.136061429977417,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3537951707839966,
+          4.996771885146245e-09,
+          0.12556496262550354
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 50,
+        "position": [
+          1.035276174545288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3535152673721313,
+          -4.186977431430705e-09,
+          0.11452732980251312
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 51,
+        "position": [
+          0.9337814450263977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3532583713531494,
+          9.643317255836337e-09,
+          0.1033836081624031
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 52,
+        "position": [
+          0.831646740436554,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.353026032447815,
+          1.725207354752456e-08,
+          0.09214355051517487
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 53,
+        "position": [
+          0.7289420962333679,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3528189659118652,
+          1.6882097497727955e-08,
+          0.08081717789173126
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 54,
+        "position": [
+          0.6257378458976746,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352637529373169,
+          4.386557783675471e-11,
+          0.06941472738981247
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 55,
+        "position": [
+          0.5221047401428223,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3524829149246216,
+          2.603783855192887e-09,
+          0.05794669687747955
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 56,
+        "position": [
+          0.4181138575077057,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3523554801940918,
+          -2.8415030328687862e-09,
+          0.046423714607954025
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 57,
+        "position": [
+          0.31383639574050903,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352256178855896,
+          7.082617603515473e-09,
+          0.03485659509897232
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 58,
+        "position": [
+          0.209343820810318,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352184772491455,
+          1.7188784839916593e-09,
+          0.02325623482465744
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 59,
+        "position": [
+          0.10470779240131378,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3521417379379272,
+          -9.23346399339664e-10,
+          0.0116336764767766
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 60,
+        "position": [
+          2.4492937051703357e-16,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3521274328231812,
+          -1.8675836224696005e-24,
+          2.721437781061507e-17
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 61,
+        "position": [
+          -0.10470779240131378,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3521417379379272,
+          9.23346399339664e-10,
+          -0.0116336764767766
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 62,
+        "position": [
+          -0.209343820810318,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352184772491455,
+          -1.7188784839916593e-09,
+          -0.02325623482465744
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 63,
+        "position": [
+          -0.31383639574050903,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352256178855896,
+          -7.082617603515473e-09,
+          -0.03485659509897232
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 64,
+        "position": [
+          -0.4181138575077057,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3523554801940918,
+          2.8415030328687862e-09,
+          -0.046423714607954025
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 65,
+        "position": [
+          -0.5221047401428223,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3524829149246216,
+          -2.603783855192887e-09,
+          -0.05794669687747955
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 66,
+        "position": [
+          -0.6257378458976746,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.352637529373169,
+          -4.386557783675471e-11,
+          -0.06941472738981247
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 67,
+        "position": [
+          -0.7289420962333679,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3528189659118652,
+          -1.6882097497727955e-08,
+          -0.08081717789173126
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 68,
+        "position": [
+          -0.831646740436554,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.353026032447815,
+          -1.725207354752456e-08,
+          -0.09214355051517487
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 69,
+        "position": [
+          -0.9337814450263977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3532583713531494,
+          -9.643317255836337e-09,
+          -0.1033836081624031
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 70,
+        "position": [
+          -1.035276174545288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3535152673721313,
+          4.186977431430705e-09,
+          -0.11452732980251312
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 71,
+        "position": [
+          -1.136061429977417,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3537951707839966,
+          -4.996771885146245e-09,
+          -0.12556496262550354
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 72,
+        "position": [
+          -1.2360680103302002,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3540977239608765,
+          -7.641793864365809e-09,
+          -0.13648700714111328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 73,
+        "position": [
+          -1.3352274894714355,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3544214963912964,
+          -2.1800889982159788e-09,
+          -0.14728431403636932
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 74,
+        "position": [
+          -1.4334717988967896,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3547652959823608,
+          2.272737109620948e-09,
+          -0.15794797241687775
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 75,
+        "position": [
+          -1.5307337045669556,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3551276922225952,
+          -2.2018561196546216e-08,
+          -0.16846942901611328
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 76,
+        "position": [
+          -1.6269465684890747,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.355507493019104,
+          -1.2661576676009645e-08,
+          -0.17884045839309692
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 77,
+        "position": [
+          -1.7220443487167358,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3559036254882812,
+          2.7357049958709467e-09,
+          -0.18905329704284668
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 78,
+        "position": [
+          -1.8159619569778442,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.356314778327942,
+          -1.555316586632216e-08,
+          -0.1991003453731537
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 79,
+        "position": [
+          -1.9086350202560425,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3567392826080322,
+          -3.163677320117131e-09,
+          -0.20897449553012848
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 80,
+        "position": [
+          -2.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3571759462356567,
+          -1.0473217848527838e-08,
+          -0.21866902709007263
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 81,
+        "position": [
+          -2.089994192123413,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3576228618621826,
+          4.453305280094355e-08,
+          -0.2281772792339325
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 82,
+        "position": [
+          -2.178556203842163,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.358079433441162,
+          -2.4426030975632784e-08,
+          -0.23749366402626038
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 83,
+        "position": [
+          -2.265625,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3585436344146729,
+          1.5312483725438142e-08,
+          -0.24661202728748322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 84,
+        "position": [
+          -2.3511409759521484,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3590137958526611,
+          1.6041644457231996e-08,
+          -0.25552722811698914
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 85,
+        "position": [
+          -2.4350457191467285,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3594890832901,
+          1.6701161342780324e-08,
+          -0.264234334230423
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 86,
+        "position": [
+          -2.5172815322875977,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.359967827796936,
+          -1.9079458013493422e-08,
+          -0.2727286219596863
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 87,
+        "position": [
+          -2.597792148590088,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3604484796524048,
+          -1.7173590549646178e-08,
+          -0.28100576996803284
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 88,
+        "position": [
+          -2.6765224933624268,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3609302043914795,
+          2.601766979637432e-08,
+          -0.28906190395355225
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 89,
+        "position": [
+          -2.753418207168579,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3614108562469482,
+          -3.112908331104336e-08,
+          -0.2968931496143341
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 90,
+        "position": [
+          -2.8284270763397217,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3618899583816528,
+          -1.3010442501126818e-08,
+          -0.30449631810188293
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 91,
+        "position": [
+          -2.9014976024627686,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362365484237671,
+          -5.123199997569827e-08,
+          -0.31186819076538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 92,
+        "position": [
+          -2.97257924079895,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.362836480140686,
+          2.8202876478644612e-08,
+          -0.3190059959888458
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 93,
+        "position": [
+          -3.041623830795288,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3633018732070923,
+          3.5181418667207254e-08,
+          -0.3259071409702301
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 94,
+        "position": [
+          -3.108583927154541,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3637601137161255,
+          -1.400045768207292e-08,
+          -0.3325693607330322
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 95,
+        "position": [
+          -3.1734132766723633,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.364210605621338,
+          1.4087187416578217e-08,
+          -0.3389905095100403
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 96,
+        "position": [
+          -3.2360680103302,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3646517992019653,
+          3.6637956668528204e-08,
+          -0.3451687693595886
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 97,
+        "position": [
+          -3.2965047359466553,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3650827407836914,
+          1.4549748073022784e-08,
+          -0.35110241174697876
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 98,
+        "position": [
+          -3.354682207107544,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3655027151107788,
+          1.767543444941566e-08,
+          -0.35679006576538086
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 99,
+        "position": [
+          -3.4105606079101562,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.365910291671753,
+          -1.987000430858643e-08,
+          -0.36223018169403076
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 100,
+        "position": [
+          -3.464101552963257,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3663049936294556,
+          -3.267192738576341e-08,
+          -0.3674219846725464
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 101,
+        "position": [
+          -3.515268564224243,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3666855096817017,
+          -4.626906502380734e-08,
+          -0.3723641335964203
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 102,
+        "position": [
+          -3.564026117324829,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.367051601409912,
+          -1.7644214977963202e-08,
+          -0.37705591320991516
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 103,
+        "position": [
+          -3.6103410720825195,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3674020767211914,
+          -3.45201378593174e-08,
+          -0.38149651885032654
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 104,
+        "position": [
+          -3.654181718826294,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3677361011505127,
+          -4.344206061546174e-08,
+          -0.38568544387817383
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 105,
+        "position": [
+          -3.6955180168151855,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3680534362792969,
+          9.57154355774037e-09,
+          -0.3896220028400421
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 106,
+        "position": [
+          -3.7343215942382812,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3683533668518066,
+          2.4533964193551583e-08,
+          -0.3933058977127075
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 107,
+        "position": [
+          -3.770565986633301,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.368634581565857,
+          4.923938590195576e-09,
+          -0.39673662185668945
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 108,
+        "position": [
+          -3.8042261600494385,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3688974380493164,
+          1.1932662857816467e-08,
+          -0.39991387724876404
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 109,
+        "position": [
+          -3.8352789878845215,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3691411018371582,
+          -7.4292749729920615e-09,
+          -0.4028376638889313
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 110,
+        "position": [
+          -3.8637032508850098,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3693649768829346,
+          4.86009810174437e-09,
+          -0.40550747513771057
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 111,
+        "position": [
+          -3.889479637145996,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.369569182395935,
+          6.740184232967295e-08,
+          -0.40792331099510193
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 112,
+        "position": [
+          -3.912590503692627,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3697524070739746,
+          -7.857379813458465e-08,
+          -0.410084992647171
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 113,
+        "position": [
+          -3.9330196380615234,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3699151277542114,
+          -3.169856199747301e-08,
+          -0.4119925796985626
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 114,
+        "position": [
+          -3.9507534503936768,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3700565099716187,
+          -3.6231142530596117e-08,
+          -0.41364583373069763
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 115,
+        "position": [
+          -3.9657795429229736,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3701767921447754,
+          -2.3151843109303627e-08,
+          -0.4150448143482208
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 116,
+        "position": [
+          -3.9780876636505127,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3702754974365234,
+          -3.535840065183038e-08,
+          -0.4161894917488098
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 117,
+        "position": [
+          -3.9876692295074463,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3703522682189941,
+          4.9952717517953715e-09,
+          -0.4170796871185303
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 118,
+        "position": [
+          -3.9945180416107178,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704073429107666,
+          1.4144363902346413e-08,
+          -0.41771557927131653
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 119,
+        "position": [
+          -3.998629331588745,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704403638839722,
+          2.7477984332335836e-08,
+          -0.41809719800949097
+        ],
+        "lens_mm": 40
+      },
+      {
+        "index": 120,
+        "position": [
+          -4.0,
+          3.0,
+          38.0
+        ],
+        "rotation_euler": [
+          1.3704514503479004,
+          2.808689814060017e-08,
+          -0.4182243347167969
+        ],
+        "lens_mm": 40
+      }
+    ]
+  },
+  "frame_times_seconds": [
+    6.222446508996654,
+    5.869981816998916,
+    5.7882994190149475,
+    6.0009242160012946,
+    5.85590676398715,
+    5.97829313998227,
+    5.721993376006139,
+    5.921506704995409,
+    5.791684646013891,
+    5.7975705999997444,
+    5.906316503009293,
+    6.359265209001023,
+    6.282236244995147,
+    6.128776073019253,
+    5.8161764339893125,
+    5.8831432159931865,
+    5.8157310470123775,
+    5.915475366986357,
+    5.807057509984588,
+    5.860751631989842,
+    5.842406804003986,
+    5.776896552008111,
+    6.246823838009732,
+    5.882080515992129,
+    7.104406049998943,
+    6.089249476994155,
+    6.2719134660146665,
+    6.1298039490066,
+    6.039362730982248,
+    6.334662745997775,
+    5.9321635859960224,
+    5.952305430022534,
+    5.906749582994962,
+    6.096415025007445,
+    6.074841533001745,
+    6.013532957993448,
+    5.910870641993824,
+    6.0126723339781165,
+    6.015133726992644,
+    5.949330525996629,
+    6.076569122000365,
+    6.059277430991642,
+    6.208771645993693,
+    6.264515712013235,
+    6.076001969981007,
+    6.1010353220044635,
+    5.9973941129865125,
+    6.019213884981582,
+    6.093221012997674,
+    6.115694876993075,
+    6.2736092589912005,
+    5.993143933999818,
+    5.9547746519965585,
+    6.0399392269901,
+    6.044390644005034,
+    6.0529330230201595,
+    7.072674354974879,
+    6.764272236003308,
+    6.212263799010543,
+    6.01088832700043,
+    6.0843421210011,
+    6.186391682975227,
+    5.979466829012381,
+    5.994081524986541,
+    6.236046323989285,
+    6.4821819360076915,
+    6.464559049025411,
+    6.182508411991876,
+    6.166569689987227,
+    6.750856747996295,
+    7.025906310009304,
+    6.463127835013438,
+    6.316794229991501,
+    6.612600386026315,
+    6.183596458984539,
+    5.961551168002188,
+    6.141495669988217,
+    6.096277739008656,
+    6.036985368002206,
+    6.344567402993562,
+    5.993687317008153,
+    6.122330107988091,
+    6.556187234004028,
+    6.042127703985898,
+    6.024174035002943,
+    5.991246866004076,
+    5.988875485985773,
+    6.09140902699437,
+    5.994858652004041,
+    5.927911726001184,
+    6.094636731984792,
+    5.935566799016669,
+    5.952543699007947,
+    5.895097706990782,
+    6.019580544001656,
+    6.009966328012524,
+    5.98484651799663,
+    5.856284890003735,
+    5.854997757996898,
+    6.189517690014327,
+    5.942824586003553,
+    6.109006312006386,
+    6.002737249014899,
+    5.895929960999638,
+    5.825091926992172,
+    6.187770821998129,
+    5.9394801250018645,
+    6.01529786302126,
+    5.965040652983589,
+    5.875638308003545,
+    5.724839063972468,
+    5.784250678989338,
+    5.917066862020874,
+    5.76833382199402,
+    5.804542930010939,
+    5.728849427978275,
+    5.779340537992539,
+    5.907048708002549,
+    5.809583893977106,
+    5.802952703990741,
+    5.795160109002609,
+    5.960590656002751,
+    5.808368109021103,
+    5.637489614979131,
+    5.67978714700439,
+    5.801290503994096,
+    6.164824009989388,
+    5.880278453987557,
+    5.8546057540224865,
+    5.872583693009801,
+    5.7955581579881255,
+    5.8596245819935575,
+    6.373191707010847,
+    5.755673045001458,
+    5.834171463997336,
+    5.784852890006732,
+    5.825971976009896,
+    6.297034390998306,
+    5.801208646997111,
+    5.917146844993113,
+    5.7544185029983055,
+    5.746211391990073,
+    5.873093243018957,
+    5.8727874100150075,
+    5.701295826991554,
+    5.827967813995201,
+    5.912927911995212,
+    5.952467014983995,
+    6.533432591008022,
+    5.920474534999812,
+    5.870081700995797,
+    5.84762080598739,
+    5.954836497985525,
+    6.009453471982852,
+    6.160827417013934,
+    6.021784371987451,
+    5.8492711469880305,
+    6.052825322985882,
+    6.065184720995603,
+    5.944239753007423,
+    5.990232440002728,
+    5.981474412983516,
+    6.282781641988549,
+    6.352594416006468,
+    6.192995484016137,
+    5.7736566759995185,
+    5.907108829997014,
+    5.980332470993744,
+    6.435298721014988,
+    6.112176595022902,
+    6.053152788022999,
+    5.906074539001565,
+    5.891855180991115,
+    5.961427072004881,
+    5.855955598992296,
+    5.892930395988515,
+    5.965114859980531,
+    5.9285170789808035,
+    5.955978145007975,
+    6.036221179005224,
+    5.8416991909907665,
+    7.0194329069927335,
+    6.464547983981902,
+    6.094682028982788,
+    5.883061688015005,
+    6.04786246799631,
+    6.112672252987977,
+    6.136538366001332,
+    6.375291370990453,
+    5.903891169989947,
+    5.831510328018339,
+    5.901657177018933,
+    6.054622480995022,
+    5.972256220993586,
+    5.964389097993262,
+    6.1046842700161505,
+    5.980672590987524,
+    5.911575138015905,
+    6.67298930301331,
+    6.49106274501537,
+    5.892072760994779,
+    5.888621302001411,
+    6.057398448989261,
+    5.883595068997238,
+    5.841006536997156,
+    5.826232881983742,
+    5.839120551012456,
+    5.937355272995774,
+    5.819281703996239,
+    6.04440875898581,
+    6.379371440998511,
+    5.915315453981748,
+    6.011506605020259,
+    6.0930673830152955,
+    6.269828396994853,
+    5.800575511006173,
+    6.121381932985969,
+    6.870772577996831,
+    7.1613783560169395,
+    5.849359927000478,
+    5.793221499974607,
+    5.821102576999692,
+    5.972024303016951,
+    6.084363536007004,
+    6.013611421978567,
+    5.773190367006464,
+    5.643221797014121,
+    6.6472619860142,
+    6.517362978018355,
+    6.213269691012101,
+    6.422385045996634,
+    7.514893603976816,
+    7.0902312679972965,
+    7.016170014016097,
+    6.193090053013293,
+    5.763435684988508,
+    5.8173052910133265,
+    6.544235044013476,
+    6.024290321976878,
+    5.948584737983765,
+    5.882812940981239,
+    5.812842774990713
+  ],
+  "source_unchanged": true
+}

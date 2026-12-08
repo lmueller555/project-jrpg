@@ -1,0 +1,17 @@
+{
+  "pass": false,
+  "candidate_id": "material-study-r16",
+  "frozen_manifest_sha256": "9e777b899dfb201cbdb6fd6bd6b627443580f609aef24e59f09a1bc7eebe0c38",
+  "actual_gate_rejected": true,
+  "gate_assertion": "/root/material_final_b",
+  "review_totals": [
+    97,
+    95,
+    96
+  ],
+  "findings": [
+    "Reviewer B total95 is below96.",
+    "Reviewer B materials17 is below18.",
+    "No approval is issued; individual A/C passes cannot carry to changed inputs."
+  ]
+}

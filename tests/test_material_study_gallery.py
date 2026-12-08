@@ -24,6 +24,17 @@ class MaterialStudyGalleryTests(unittest.TestCase):
                 self.assertFalse(session.game.save_store.enabled);self.assertFalse(session.game.save_progress())
                 game.draw()
                 self.assertIsNotNone(game.gallery_session,game.gallery.error)
+                # Real Gallery toolbar/layout at ordinary and larger windows
+                # must preserve whole source pixels instead of stretching them.
+                for window_size in [(960,640),(960,720),(1440,1000)]:
+                    game.window=pygame.display.set_mode(window_size);game.draw()
+                    rect=scene.picture_rect;self.assertIsNotNone(rect)
+                    factor=rect.width//480
+                    self.assertIn(factor,(1,2,3));self.assertEqual(rect.size,(480*factor,320*factor))
+                    source=scene._frame(scene.state_at(scene.elapsed)['frame'])
+                    for x in (24,159,320):
+                        for dx,dy in ((0,0),(factor-1,factor-1)):
+                            self.assertEqual(session.game.ui_surface.get_at((rect.x+x*factor+dx,rect.y+160*factor+dy)),source.get_at((x,160)))
                 pygame.event.clear();pygame.event.post(pygame.event.Event(pygame.WINDOWFOCUSGAINED));game.handle_events()
                 def key(code):
                     pygame.event.post(pygame.event.Event(pygame.KEYDOWN,key=code,repeat=False))

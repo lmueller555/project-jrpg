@@ -258,6 +258,11 @@ submission as incomplete; do not claim an in-game pass from offline renders.
 | Native-size game captures | Demonstrate actual presentation; enlarged crops must be labeled |
 | Provenance manifest | Bind references, asset, dependencies, renders and captures to the reviewed revision |
 
+Retain the actual media files cited by evidence reports in the reviewed package.
+Validate each report-to-media hash and its source-render binding before freezing
+and merging. A file list can hash correctly while containing a stale image that
+contradicts its report; that package remains incomplete.
+
 Any asset-specific non-applicability must be declared in its contract before
 modeling. Static assets need their specified static states. Animated smoke,
 water, alarms and other effects additionally require continuous playback covering

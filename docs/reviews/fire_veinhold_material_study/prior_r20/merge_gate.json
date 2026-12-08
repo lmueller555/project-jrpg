@@ -1,0 +1,22 @@
+{
+  "pass": false,
+  "candidate_id": "material-study-r20",
+  "frozen_manifest_sha256": "74a29827dcd8720b35d88805b7d7a76ccf9f88034fb95770b92e44b2f5258812",
+  "actual_gate_rejected": true,
+  "gate_assertion": "/root/material_final_a",
+  "review_totals": [
+    96,
+    97,
+    96
+  ],
+  "review_decisions": [
+    "FAIL",
+    "PASS",
+    "INCOMPLETE"
+  ],
+  "findings": [
+    "Reviewer A materials17 is below18 despite total96.",
+    "Reviewer C found a stale reproduction PNG in the frozen review folder; the actual saved scene reproduces correctly.",
+    "A separate total and category pass from reviewer B cannot carry to a changed candidate."
+  ]
+}

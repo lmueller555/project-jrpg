@@ -22,10 +22,10 @@
     640
   ],
   "fps": 60,
-  "cycles_samples": 16,
+  "cycles_samples": 32,
   "seed": 19,
   "use_animated_seed": false,
-  "denoising": false,
+  "denoising": true,
   "threads": 5,
   "view_transform": "Standard",
   "exposure": 0.0,
@@ -43,7 +43,12 @@
     "path": "textures/pixel_atlas.png",
     "interpolation": "Closest",
     "rock_tile_m": 6.0,
-    "ash_tile_m": 7.0
+    "ash_tile_m": 7.0,
+    "packed_color_atlas_size": [
+      256,
+      256
+    ],
+    "note": "256px source and packed production atlas match byte-for-byte; Closest surface lookup, topology-localized highlights and distance-faded fine marks."
   },
   "materials": [
     "dry_basalt",
@@ -69,8 +74,10 @@
   ],
   "texture_provenance": {
     "tool": "image_gen",
-    "generation": "exec-9a01a2c3-17bb-4b71-8f7b-547dc34f6b8f",
-    "note": "Four quadrant color atlas generated against the approved material sheet; wet rock reuses dry-rock albedo, water uses a non-emissive shader."
+    "generation": "exec-a8388f50-5ade-4344-a5d2-c4231ff85edd",
+    "note": "Approved-reference-derived selected fine mineral clusters, rust/crater ash and a dedicated neutral micrograin quadrant. New production texture, not a changed reference target.",
+    "authoring_source": "textures/pixel_atlas_source.png",
+    "production_preparation": "Exact 256x256 nearest resample from retained generated source; the actual PNG bytes are loaded and packed without an in-memory size override."
   },
   "cast": [
     {
@@ -120,28 +127,194 @@
       "exposure": 0
     },
     "moonlit": {
-      "key_energy": 1.1,
-      "diffuse_fill_strength": 0.7,
-      "exposure": 0.65
+      "key_energy": 2.6,
+      "diffuse_fill_strength": 0.85,
+      "exposure": 0.75
     }
   },
   "presentation_palette": {
     "colors": 128,
-    "method": "one fixed palette derived from the lossless study proofs, no dithering, shared across every frame",
+    "method": "One shared 128-color semantic palette; exact squared RGB nearest-color mapping with a 24-bit lookup cache, no dithering or spatial filtering, independent of frame order",
     "source": "palette.json",
-    "note": "Declared pixel color pipeline; raw Cycles RGB frames retained outside Git for comparison."
+    "note": "One fixed128 palette. Within22 water slots,18 protect near surface and4 protect distant sea values (2each light) so quiet far water does not jump to unrelated gray ramp entries. No dithering or per-frame palette.",
+    "water_allocation": {
+      "near": 18,
+      "far_neutral": 2,
+      "far_moonlit": 2,
+      "far_controls": [
+        {
+          "camera": "cast_far",
+          "crop_xyxy": [
+            0,
+            68,
+            480,
+            90
+          ]
+        },
+        {
+          "camera": "coast",
+          "crop_xyxy": [
+            0,
+            24,
+            70,
+            90
+          ]
+        }
+      ]
+    },
+    "quantizer": "exact_rgb_nearest_24bit"
   },
   "adaptive_sampling": {
     "enabled": true,
-    "minimum_samples": 4,
-    "threshold": 0.15,
-    "maximum_samples": 16
+    "minimum_samples": 16,
+    "threshold": 0.05,
+    "maximum_samples": 32
   },
   "water_loop": {
     "period_seconds": 4,
     "phase_radians": 6.283185307179586,
-    "reflective_patch_threshold": 0.63,
-    "reflection_note": "Anisotropic 4D noise creates short irregular wavelets; periodic bump phase, non-emissive physical reflections and fixed moon. No banded noise or painted reflection path."
+    "reflection_note": "Pixel albedo with fixed world-space near/far UVs and small periodic drift; physical periodic wave normals and view-dependent white reflections.",
+    "reflective_patch_source": "authored_noncolor_crest_mask",
+    "normal_height_mix": 0.62,
+    "far_roughness_add": 0.18,
+    "normal_noise_scale": 0.65,
+    "normal_noise_detail": 1.0,
+    "normal_gate_range": [
+      0.4,
+      0.64
+    ],
+    "normal_gate_interpolation": "SMOOTHERSTEP",
+    "wave_scale": 0.08,
+    "wave_distortion": 2.5,
+    "reflection_breakup_scale": 0.8,
+    "reflection_breakup_threshold": 0.4,
+    "bump_strength": 0.45,
+    "bump_distance_m": 0.12,
+    "roughness_range": [
+      0.18,
+      0.34
+    ],
+    "diffuse_normal_fade_m": [
+      60,
+      180
+    ]
   },
-  "foliage": "Low bent-leaf clusters with upward shading normals and brightened olive atlas"
+  "foliage": "Dense rounded individual leaf surfaces, olive/yellow-green crown accents, short splayed dry tufts.",
+  "candidate_id": "material-study-r24",
+  "denoiser": "OPENIMAGEDENOISE",
+  "blender_build_hash": "32f5fdce0a0a",
+  "blender_archive_sha256": "4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6",
+  "grain_quantiles": [
+    0.046268873968335664,
+    0.05903961037948785,
+    0.06982960928547899
+  ],
+  "surface_finish": "Authored thin broken stepped crest control map, pale non-emissive crest color under neutral/night light, physical view-dependent reflection, fixed world heading and quiet distant diffuse normals. Basalt vertical mineral restraint, moon direction, periodic timing and approved targets unchanged.",
+  "water_texture": {
+    "path": "textures/pixel_water.png",
+    "authoring_source": "textures/pixel_water_source.png",
+    "production_size": [
+      256,
+      256
+    ],
+    "generation": "exec-a5182b41-4c39-4939-a923-c1e9cbd15e51",
+    "tile_metres": [
+      6.0,
+      20.0
+    ],
+    "lod_distance_m": [
+      20,
+      110
+    ],
+    "note": "Short isolated stepped wavelet albedo groups at calibrated near/far metric scales, no painted moon path. Irregular masked periodic normals and view-dependent physical reflection.",
+    "uv_drift_amplitude": [
+      0.014,
+      0.01
+    ],
+    "far_albedo_fade_m": [
+      100,
+      220
+    ],
+    "far_albedo_fade_max": 1.0,
+    "world_uv_warp_scale": 0.18,
+    "world_uv_warp_m": 1.4,
+    "base_detail_weight": 0.55
+  },
+  "camera_calibration": "Material close-ups about32\u201336 degrees down and coast about28 degrees down, matching approved material/shoreline views; retained low full-profile pairs independently expose 3D mass and gaps.",
+  "basalt_texture": {
+    "path": "textures/pixel_basalt.png",
+    "authoring_source": "textures/pixel_basalt_source.png",
+    "production_size": [
+      256,
+      256
+    ],
+    "generation": "exec-ed586b7e-7106-4cff-b0d9-015f99a0112e",
+    "note": "Dedicated clustered charcoal/warm-gray albedo with restrained ochre mineral groups and broken weathering seams; actual geometry supplies fracture depth."
+  },
+  "basalt_surface": {
+    "mark_min_luma": 0.04,
+    "warm_b_to_r": 0.55,
+    "cluster_axes": [
+      3.0,
+      3.0,
+      0.7
+    ],
+    "cluster_threshold": 0.63,
+    "restraint": 0.78,
+    "restrained_color": [
+      0.026,
+      0.032,
+      0.043
+    ],
+    "mineral_fade_m": [
+      12,
+      45
+    ]
+  },
+  "render_order": [
+    "water_loop",
+    "neutral",
+    "moonlit"
+  ],
+  "crest_mask": {
+    "path": "textures/pixel_crest_mask.png",
+    "authoring_source": "textures/pixel_crest_mask_source.png",
+    "generation_record": "textures/crest_mask_generation.json",
+    "production_size": [
+      256,
+      256
+    ],
+    "authoring_size": [
+      1254,
+      1254
+    ],
+    "colorspace": "Non-Color",
+    "tile_metres": [
+      8.0,
+      40.0
+    ],
+    "lod_distance_m": [
+      20,
+      120
+    ],
+    "heading_rotation_degrees": 60.0,
+    "reflection_gate": [
+      0.15,
+      0.7
+    ],
+    "color_gate": [
+      0.2,
+      0.8
+    ],
+    "color_fade_m": [
+      80,
+      180
+    ],
+    "pale_weight": 0.8,
+    "pale_color": [
+      0.32,
+      0.48,
+      0.58
+    ]
+  }
 }

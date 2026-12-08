@@ -1,0 +1,17 @@
+{
+  "pass": false,
+  "candidate_id": "material-study-r13",
+  "frozen_manifest_sha256": "38b6980fd0eaaa85f7b63c33d5979c49de3c1e23222f05b9330d694b70fc55d4",
+  "failures": [
+    {
+      "reviewer": "/root/material_final_b",
+      "total": 92,
+      "decision": "FAIL",
+      "below_floors": [
+        "materials",
+        "detail"
+      ]
+    }
+  ],
+  "merged": false
+}

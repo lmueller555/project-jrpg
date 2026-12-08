@@ -2,7 +2,10 @@
 from pathlib import Path
 import hashlib
 import json
+import sys
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from tools.verify_fire_veinhold_saved_scene import check_reproduction_evidence
 REVIEW=ROOT/'docs/reviews/fire_veinhold_material_study'
 FLOORS={'silhouette':29,'forms':24,'materials':18,'lighting':14,'detail':9}
 MAXIMA={'silhouette':30,'forms':25,'materials':20,'lighting':15,'detail':10}
@@ -12,6 +15,7 @@ def check():
     for item in freeze['files']:
         p=ROOT/item['path'];assert p.is_file(),item['path']
         assert hashlib.sha256(p.read_bytes()).hexdigest()==item['sha256'],f'Frozen input changed: {p}'
+    check_reproduction_evidence(REVIEW)
     identities=set();results=[]
     for number in range(1,4):
         r=json.loads((REVIEW/f'reviewer_{number}.json').read_text())

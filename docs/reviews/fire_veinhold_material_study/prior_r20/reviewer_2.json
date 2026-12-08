@@ -1,0 +1,209 @@
+{
+  "reviewer_id": "/root/material_final_b",
+  "creator_id": "/root",
+  "candidate_id": "material-study-r20",
+  "frozen_manifest_sha256": "74a29827dcd8720b35d88805b7d7a76ccf9f88034fb95770b92e44b2f5258812",
+  "source_freeze_sha256": "5c3c3e903865f6a6250bf8116ad756cda7c8df6418fe182ffd943cade367e454",
+  "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+  "reference_contract_sha256": "47c9f25a664073a816049b459843bf4d2e4d7ce5930ebb60ebda1cafb1146581",
+  "runtime_manifest_sha256": "5a6c1eec29af2bb18e76d26128d50ab1f4e42630c5dbc1068a65790a59046a40",
+  "cast_source_freeze_sha256": "314560edffd7efb8f9f528eef4c55c8767c973adea2f88c96a3a3c3be96b72d8",
+  "approved_finish_reference": {
+    "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+    "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+  },
+  "scores": {
+    "silhouette": 30,
+    "forms": 24,
+    "materials": 19,
+    "lighting": 14,
+    "detail": 10
+  },
+  "total": 97,
+  "decision": "PASS",
+  "blockers": [],
+  "mandatory_gate": {
+    "minimum_total": 96,
+    "category_floors": {
+      "silhouette": 29,
+      "forms": 24,
+      "materials": 18,
+      "lighting": 14,
+      "detail": 9
+    },
+    "all_category_floors_met": true,
+    "zero_blockers": true,
+    "individual_review_only": true
+  },
+  "scope": "Predeclared generic 100 x 60 m diagnostic coastal material bay, terrace Z35/sea Z0; six material families, fixed world moon, original cast calibration and isolated Gallery frame-bank player. No whole-island contour, volcano, fortress, bridges, character action, collision, sound or movie-player acceptance is conferred.",
+  "independence": {
+    "declaration": "I did not create or modify the candidate, evidence or repository. I did not read current or historical peer reports or scores. I reviewed the complete current frozen candidate against the pinned references and standard afresh. Earlier personal observations were not inherited scores or approvals. All new diagnostics and this report were written under /tmp. No merge, publication or GitHub Actions were performed.",
+    "creator_is_reviewer": false,
+    "peer_reports_read": false,
+    "candidate_or_evidence_modified": false
+  },
+  "rubric_findings": {
+    "silhouette": "30/30. Full/profile/coast/reverse and saved-scene masks show a coherent generic metric bay: broad mostly intact column crowns with occasional shallow chips, vertical prisms, outward ledges, talus, deep gaps and the separate terrace. The scope does not promise the full island contour. No missing submitted silhouette signature was identified.",
+    "forms": "24/25. Actual saved geometry and moving views establish real depth, separated cliff caps, grounded outward benches and coherent recesses. The remaining small-group fracture regularity is deduction B-F1 below.",
+    "materials": "19/20. All six families retain distinct readable identities in neutral and moonlit game presentation: quiet charcoal basalt with clustered gray/warm mineral marks, darker wet bands, warm red ash, dark crater ash, olive/yellow-green scrub with dry tips and deep blue water. The former black sample floors and warm far-neutral water palette specks are absent in this current package. Water crest hierarchy remains a minor finish difference, B-M1.",
+    "lighting": "14/15. Fixed world moon and opposite view behave consistently; the reflection changes with view rather than being pasted onto the water. Night preserves land, crevices, wet bands and original cast readability. Selected pale-blue edge emphasis remains weaker than the approved finish sheet, B-L1.",
+    "detail": "10/10. Current native pictures provide characteristic clustered mineral/ochre wear, small chipped facets, rubble and ledge crevices, segmented grass/dry tips, varied contact foam and small splash surfaces. Original cast hair/face silhouettes and foreground rock occlusion remain readable. No separate detail deduction is warranted after avoiding double-counting the finish issues in other categories."
+  },
+  "deductions": [
+    {
+      "id": "B-F1",
+      "category": "forms",
+      "points": 1,
+      "severity": "minor",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png \u2014 dry/wet basalt rows; earlier shoreline painting used only for column geology",
+      "evidence": [
+        "docs/reviews/fire_veinhold_material_study/game/dry_basalt_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/basalt_profile_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/compare_dry_basalt_moonlit.png"
+      ],
+      "discrepancy": "Several short sample shafts, particularly the small side columns, still read as conspicuous near-even three-piece horizontal tiers. The approved basalt treatment more often carries a longer unequal vertical facet run between displaced fracture heights. The added longer two-part shafts and varied coast columns substantially improve this, but the small sample group retains some stacked-block regularity.",
+      "effect": "A local residual regularity in the basalt mass/fracture rhythm; actual volume and negative spaces remain sound.",
+      "remedy": "Vary the remaining small-group fracture heights and plane offsets selectively, retaining the broad caps, the long uninterrupted facets and the established metric rig."
+    },
+    {
+      "id": "B-M1",
+      "category": "materials",
+      "points": 1,
+      "severity": "minor",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png \u2014 seawater row, neutral and moonlit",
+      "evidence": [
+        "docs/reviews/fire_veinhold_material_study/compare_seawater_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/compare_seawater_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/seawater_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/temporal_water_loop_seam.png"
+      ],
+      "discrepancy": "At the higher-angle material view, the water field remains dominated by many similarly short blue dash/wavelet marks. The approved sheet has a clearer hierarchy of short marks, medium stepped crest runs and unequal dark gaps. The new separate reflection clusters correct the former fine crowded white stipple at low angle; that corrected defect is not being deducted again.",
+      "effect": "Water reads as coherent pixel water, but its medium-scale painted crest variety is slightly flatter than the approved finish.",
+      "remedy": "Introduce a restrained minority of medium stepped crest groups and more unequal quiet gaps in the diffuse wavelet hierarchy. Preserve physical view-dependent reflection, subdued far water, the fixed palette and the verified loop; do not bake a white moon path into albedo."
+    },
+    {
+      "id": "B-L1",
+      "category": "lighting",
+      "points": 1,
+      "severity": "minor",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png \u2014 moonlit basalt and ledge edges",
+      "evidence": [
+        "docs/reviews/fire_veinhold_material_study/compare_dry_basalt_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/compare_wet_basalt_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/basalt_profile_moonlit.png"
+      ],
+      "discrepancy": "Selected exposed cap rims and ledge facets remain relatively muted blue-gray. The approved moonlit basalt row uses a more decisive broken pale-blue edge on selected exposed edges, separated from the darker blue side faces. Current lift improves state readability but does not quite reach that selective edge contrast.",
+      "effect": "A small loss of the approved moonlit facet emphasis, without global crushing or a missing lighting state.",
+      "remedy": "Lift a limited selection of genuinely moon-exposed narrow rim facets, preserving dark recesses and avoiding a uniform outline around every cap."
+    }
+  ],
+  "inspection_methods": {
+    "authority_read": [
+      "AGENTS.md",
+      "docs/REFERENCE_TO_3D_STANDARD.md",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/reference_contract.json",
+      "current scene config and relevant inspector/export/player/analysis code",
+      "current evidence README"
+    ],
+    "freeze_and_provenance": "Verified the requested freeze SHA and all 1175 frozen file sizes/hashes before inspection and again after inspection. Verified all 21 source-freeze entries, saved blend, runtime manifest and cast companion freeze. Verified all 991 raw report image hashes and candidate/source/blend provenance, all 990 bank file hashes and raw-source bindings, and exact RGB equality to the raw images quantized through the current shared 128-entry palette without dithering. Verified all 80 chronological sheet hashes and every one of their 960 source-frame RGB crops against the current bank.",
+    "actual_saved_scene": "Opened the exact saved .blend, not a rebuild, using official Blender 4.3.2 build 32f5fdce0a0a and the frozen inspect_scene.py in read-only background mode. Ran under the common compute lock and copied the inspector report under that lock to a reviewer-specific /tmp path. Examined its dimensions, actual geometry, packed images, material graph, wet slots, cap/deck separation, bench grounding, contact-surface winding and cast records alongside visual saved-scene masks/overlays and production pictures.",
+    "static_visual": "Visually inspected all 31 native 960x640 actual Gallery case captures through the 12 material/reference comparison boards, full coast/light/reverse boards and reviewer-local native contact pages retaining each image at 960x640. Covered both lights for all six families, full profiles/coast, ground, near/middle/far casts and the five motion-case representatives. Inspected actual IceReaper/cast style board, saved-scene masks, metric plan/front overlays, black-cap before/after board and ordinary outer-window capture. Approved crops remained labeled; earlier paintings were used for geology/light direction, not as an alternative surface-finish target.",
+    "chronological_visual": "Visually inspected all 80 ordered chronological sheets at original 1920x1038: 240 neutral coast +240 moonlit coast +240 isolated water +120 neutral cast +120 moonlit cast =960 unique played source frames. Each 480x320 logical frame retained 1x pixel size inside the four-column/twelve-frame sheet. Read pages in order, compared adjacent frames, then inspected all five worst-delta and all five worst-flash bursts, all five inclusive endpoints and the explicit water 239->0 seam. Raw water endpoint 240 was also directly viewed and numerically RGB-identical to phase zero.",
+    "video": "Decoded all 1200 frames of the actual 20-second 960x640/60 FPS Gallery H.264 capture under the common lock. Compared every decoded scene crop (rows 50..607, excluding HUD) with the exact expected 2x bank frame for the five-case order including both water loops. Visually inspected each case worst-codec-difference decoded native picture and decoded water-loop boundary frames 719 and 720. Other sequence continuity was visually assessed through the complete ordered source chronology. This was decoded-frame inspection, not a claim of human real-time viewing.",
+    "actual_continuous_player": "Independently ran the real Title -> Gallery -> study factory/player continuously across the five moving cases and natural return using the current production manifest, no encoder, under /tmp/jrpg-r20-review-compute.lock. Confirmed clock progression, cache bound, Gallery return and preserved persistent state. This automated actual playback establishes runtime/timing behavior; visual judgment used the described ordered/decoded images.",
+    "reduced_motion_and_window": "Verified hashes for all 15 retained RM start/middle/end captures; the three images for each moving case are byte-identical. Viewed the five unique RM native pictures. Viewed the ordinary 960x640 outer-window capture and independently confirmed its centered 480x320 1x picture at global rectangle [240,187,480,320] is RGB-identical to the current bank. Native game pictures use exact 2x when available."
+  },
+  "temporal_visual_findings": {
+    "neutral_and_moonlit_coast": "No blocking outline/cap state pop, disconnected ledge, sliding crevice or whole-pattern material replacement was identified across the complete source sequences and worst bursts. Ordinary one-pixel resampling of fine texture and contours during camera movement is present; this is not a zero-shimmer claim.",
+    "cast": "Both complete cast arcs and near/middle/far static states retain coherent rock occlusion, readable face/hair edges and no persistent rectangular alpha halo. Original sprite brightness and alpha-card character are explicit calibration allowances, not a new volumetric character claim. Far neutral/night water remains quiet in the final palette.",
+    "water": "Broken reflection groups evolve continuously; no blocking broad plate replacement or isolated whole-field flash was identified. Explicit 239->0 wrap lies within the observed adjacent-frame cadence; raw phase0/240 RGB identity and two identical runtime loops are verified. A brighter compact horizon region and fine blue wavelets remain visible, with the material hierarchy deduction stated above.",
+    "reduced_motion": "The five held views are stable at retained start/mid/end and remain readable. No RM motion leak was found."
+  },
+  "technical_findings": {
+    "own_scene_inspector": {
+      "pass": true,
+      "blender_version": "4.3.2",
+      "terrace_dimensions_m": [
+        100,
+        60
+      ],
+      "terrace_z_m": 35,
+      "sea_z_m": 0,
+      "moon_azimuth_deg": 119.9999927876594,
+      "moon_elevation_deg": 14.999994609680504,
+      "moon_diameter_deg": 0.7999999938029067,
+      "basalt_meshes": 140,
+      "upper_caps_separate_from_deck": 35,
+      "outward_grounded_benches": 3,
+      "shrub_meshes": 56,
+      "upward_contact_foam_faces": 457,
+      "decoded_8bit_texture_bytes": 8192000,
+      "packed_production_texture_byte_matches": true,
+      "wet_transition_and_masked_normal_graph_pass": true
+    },
+    "own_actual_player": {
+      "pass_check": true,
+      "draw_samples": 1205,
+      "median_ms": 3.857967007206753,
+      "p95_ms": 5.910748004680499,
+      "maximum_ms": 66.56424200627953,
+      "p95_target_ms": 16.666666666666668,
+      "encoding_during_measurement": false,
+      "peak_cache_frames": 16,
+      "natural_gallery_return": true,
+      "persistent_state_unchanged": true,
+      "qualification": "The defined p95 target passes. The 66.56 ms maximum is an observed outlier; I do not claim every frame met 16.67 ms or that this run proves perfectly paced real-time perception."
+    },
+    "decoded_capture": {
+      "frames": 1200,
+      "fps": 60,
+      "duration_seconds": 20,
+      "size": [
+        960,
+        640
+      ],
+      "crop_rows": [
+        50,
+        608
+      ],
+      "mean_case_RGB_MAE_0_to_255": {
+        "neutral": 2.1845,
+        "moonlit": 1.77719,
+        "water": 1.50268,
+        "cast_neutral": 1.75665,
+        "cast_moonlit": 1.54526
+      },
+      "qualification": "H.264 decoded values differ slightly from indexed PNGs; inspected worst examples retain readable pixel clusters and cast edges. Quantized production PNGs themselves matched exactly."
+    },
+    "frozen_records_reviewed_not_rerun": {
+      "tests": "90 tests plus 129 subtests passed, as recorded in frozen tests.txt/local_checks.json; I did not rerun that full suite.",
+      "saved_scene_reproduction": "Frozen saved-scene reproduction record reports exact default coast RGB and unchanged source; I verified its hash/provenance but did not rerender that RGB proof myself.",
+      "shader_negative_control": "Frozen shader regression records current saved-scene pass and actual old unmasked shader-link negative control rejection without source save.",
+      "black_cap_regression": "Frozen calibrated detector catches all six rejected R3 controls (360-1164 logical pixels) with 200-pixel lower bound, avoiding the legitimate 46-pixel crevice false positive. This is supplemental to the independently run geometric cap guard and current visual inspection.",
+      "source_plus_bank_bytes": 57968752,
+      "source_plus_bank_budget_bytes": 67108864,
+      "decoded_texture_budget_bytes": 67108864,
+      "published_idle_player_p95_ms": 6.14
+    },
+    "provenance_complete": true,
+    "freeze_unchanged_after_review": true,
+    "separate_technical_blockers": []
+  },
+  "limitations": [
+    "I inspected images through the image tool and motion through complete ordered source frames plus decoded capture samples and full-frame numeric binding. I did not watch a human real-time visual feed or listen to audio. The actual continuous player was exercised automatically; I do not equate its successful execution with personal real-time visual perception.",
+    "All 991 raw hashes and their bank quantization bindings were independently verified; this final round visually covered all delivered required states and played frames, rather than claiming a separate direct visual reading of every raw RGB PNG.",
+    "Source geometry was examined through actual saved-scene Blender queries, the frozen read-only inspector, saved-scene masks and multi-angle production pictures; no interactive manual mesh editing session was performed.",
+    "This individual PASS applies only to this exact frozen candidate and declared material-study scope. Three independent passes and separate applicable technical gates remain necessary for any collective acceptance. No prior pass or unfinished future-sequence requirement is carried into this result."
+  ],
+  "reviewer_diagnostics": [
+    "/tmp/material-r20-b-freeze-verification.json",
+    "/tmp/material-r20-b-media-verification.json",
+    "/tmp/material-r20-b-scene-inspection.json",
+    "/tmp/material-r20-b-blender.log",
+    "/tmp/material-r20-b-wall-clock.json",
+    "/tmp/material-r20-b-video/decoded_comparison.json",
+    "/tmp/material-r20-b-final-integrity.json",
+    "/tmp/material-r20-b-native"
+  ]
+}

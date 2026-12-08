@@ -34,6 +34,18 @@
     {
       "path": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
       "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
+    },
+    {
+      "path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+      "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2"
     }
   ],
   "signature_features": {
@@ -64,7 +76,8 @@
     "actual cast near/middle/far under both lights",
     "matched 4-second neutral and moonlit camera paths at60Hz",
     "4-second fixed-camera water loop with explicit seam",
-    "normal and Reduced Motion Gallery captures"
+    "normal and Reduced Motion Gallery captures",
+    "complete representative basalt outcrop profile under neutral and moonlit light"
   ],
   "permitted_surface_techniques": {
     "pixel_albedo": "Image-generated atlas mapped on actual volumes, Closest sampling and fixed metric UVs.",

@@ -42,10 +42,12 @@ reference sheets do not change current playback or register a new Gallery entry.
 
 **Scene Studies** also contains **Fire Veinhold — Materials & Lighting Study**,
 an isolated Blender calibration bay. It presents matched neutral/moonlit materials,
-coast and cast views plus three four-second 60 FPS studies. Use `[` / `]` to select
+coast and cast views plus two four-second 60 FPS coast sweeps, two two-second cast sweeps and an eight-second
+water case that repeats the four-second loop twice. The complete study lasts 72 seconds. Use `[` / `]` to select
 a case, P to pause, R to restart and Esc to return. Reduced Motion holds a static
 representative frame for moving cases. Its 480×320 logical frames enlarge exactly
-2× for 960×640 presentation. See the [source recipe](../assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md)
+2× for 960×640 native presentation. Smaller Gallery viewports letterbox at the largest
+whole-pixel scale rather than stretching the picture fractionally. See the [source recipe](../assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md)
 and [local review evidence](reviews/fire_veinhold_material_study/README.md).
 It does not replace the prologue or advance a journey.
 

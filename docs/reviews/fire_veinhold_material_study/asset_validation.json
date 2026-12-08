@@ -1,9 +1,12 @@
 {
   "pass": true,
-  "candidate_id": "material-study-r3",
-  "cases": 27,
-  "unique_logical_frames": 746,
-  "duration_seconds": 64,
+  "candidate_id": "material-study-r24",
+  "manifest_sha256": "0b1e7933cf8b97377824f2e4ccd18e40896776a49a71bbbe1026add5b61b5a79",
+  "source_freeze_sha256": "6e4c1efd0c92e5e695dbe474bfee7406954d2149c21bdfb1add56b01e5a781cf",
+  "blend_sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016",
+  "cases": 31,
+  "unique_logical_frames": 990,
+  "duration_seconds": 72,
   "logical_grid": [
     480,
     320
@@ -13,8 +16,30 @@
     640
   ],
   "fixed_palette_colors": 128,
-  "source_and_playback_bytes": 53479619,
+  "source_and_playback_bytes": 55546827,
   "source_and_playback_budget_bytes": 67108864,
   "water_loop_repetitions": 2,
+  "sample_floor_control_RGB": {
+    "dry_basalt_neutral.png": [
+      117.625,
+      66.953125,
+      55.3125
+    ],
+    "dry_basalt_moonlit.png": [
+      66.5625,
+      45.28125,
+      50.0
+    ],
+    "wet_basalt_neutral.png": [
+      121.703125,
+      69.140625,
+      56.40625
+    ],
+    "wet_basalt_moonlit.png": [
+      68.421875,
+      45.90625,
+      49.609375
+    ]
+  },
   "github_actions_used": false
 }

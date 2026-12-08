@@ -10,14 +10,22 @@ the standard.
 
 Build the isolated Blender coastal material study locally with
 `python tools/build_fire_veinhold_material_study.py --mode proof`, then
-`--mode render`. Raw output defaults to a temporary directory. Export a complete
+`--mode render`. Render the additional saved-scene cast sweep as shown in the
+source recipe before export. Raw output defaults to a temporary directory. Export a complete
 bank with `python tools/export_fire_veinhold_material_study.py --raw-dir PATH`;
 validate it with `python tools/check_fire_veinhold_material_study.py` and capture
 its real Gallery playback with `python tools/capture_fire_veinhold_material_study.py`.
 The [source recipe](../assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md)
 and [local review record](../docs/reviews/fire_veinhold_material_study/README.md)
-record dependencies, pixel delivery, evidence and independent acceptance. This
-workflow uses local commands, not GitHub Actions.
+record dependencies, pixel delivery, evidence and independent acceptance. Use the official Blender 4.3.2 build with OpenImageDenoise via `--blender PATH`
+or `BLENDER_BIN`. `prepare_fire_veinhold_material_textures.py` prepares/checks
+the packed 256px production PNGs. `compare_fire_veinhold_material_study.py`
+retains reference crops and actual mesh silhouette overlays;
+`analyze_fire_veinhold_material_motion.py` supplies ordered temporal diagnostics.
+`verify_fire_veinhold_saved_scene.py` checks exact saved-scene reproduction.
+`check_frozen_material_study.py` gates immutable evidence and all three reports.
+FFmpeg/libx264 encodes the review copy; game playback uses only the PNG bank.
+This workflow uses local commands, not GitHub Actions.
 
 Capture the Fire Veinhold prologue through its actual save-disabled Gallery
 runtime with `python tools/capture_fire_veinhold_opening.py`. It defaults to the

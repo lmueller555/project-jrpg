@@ -56,6 +56,30 @@ class MaterialStudyTests(unittest.TestCase):
 
 
 class MaterialStudyExportTests(unittest.TestCase):
+    def test_exact_palette_keeps_a_nearly_constant_water_band_quiet(self):
+        from PIL import Image
+        from tools.export_fire_veinhold_material_study import ExactPaletteQuantizer
+        palette=Image.new('P',(1,1))
+        palette.putpalette([0,0,0,255,255,255,4,21,47,8,27,51,10,32,52,80,110,150])
+        source=Image.new('RGB',(8,1))
+        source.putdata([(8,27,51),(8,28,51),(7,27,51),(7,27,50),
+                        (8,28,52),(7,26,50),(255,255,255),(0,0,0)])
+        result=ExactPaletteQuantizer(palette).quantize(source)
+        rgb=result.convert('RGB')
+        self.assertEqual([rgb.getpixel((x,0)) for x in range(8)],
+                         [(8,27,51)]*6+[(255,255,255),(0,0,0)])
+        self.assertEqual(result.getpalette(),palette.getpalette())
+
+    def test_exact_palette_result_does_not_depend_on_frame_order(self):
+        from PIL import Image
+        from tools.export_fire_veinhold_material_study import ExactPaletteQuantizer
+        palette=Image.new('P',(1,1));palette.putpalette([4,21,47,8,27,51,80,110,150])
+        a=Image.new('RGB',(3,1));a.putdata([(8,27,50),(7,26,50),(79,111,149)])
+        b=Image.new('RGB',(3,1));b.putdata([(80,110,150),(4,21,47),(8,28,51)])
+        first=ExactPaletteQuantizer(palette);forward=[first.quantize(i).tobytes() for i in [a,b]]
+        second=ExactPaletteQuantizer(palette);reverse=[second.quantize(i).tobytes() for i in [b,a]]
+        self.assertEqual(forward,reverse[::-1])
+
     def test_incomplete_bake_does_not_touch_existing_manifest(self):
         from unittest.mock import patch
         from tools import export_fire_veinhold_material_study as exporter
@@ -64,5 +88,46 @@ class MaterialStudyExportTests(unittest.TestCase):
             with patch.object(exporter,'DEST',dest):
                 with self.assertRaisesRegex(ValueError,'Incomplete'):exporter.export(folder/'missing')
             self.assertEqual(manifest.read_text(),'existing playable study')
+
+    def test_black_render_floor_is_rejected_in_each_fixed_inspection_view(self):
+        from PIL import Image
+        from tools.export_fire_veinhold_material_study import check_sample_floors
+        with tempfile.TemporaryDirectory() as temp:
+            folder=Path(temp)
+            names=[m+'_'+light+'.png' for m in ['dry_basalt','wet_basalt']
+                   for light in ['neutral','moonlit']]
+            def sample(name, floor):
+                image=Image.new('RGB',(480,320),floor)
+                # Preserve visible rock geometry while the background fails,
+                # matching the observed cached-render defect rather than an
+                # entirely blank render. Whole-image brightness is insufficient.
+                image.paste((30,35,45),(80,40,400,280))
+                image.save(folder/name)
+            for name in names:sample(name,(61,46,48))
+            self.assertEqual(len(check_sample_floors(folder)),4)
+            for name in names:
+                with self.subTest(view=name):
+                    sample(name,(0,0,0))
+                    with self.assertRaisesRegex(ValueError,'Missing ash sample floor'):
+                        check_sample_floors(folder)
+                    sample(name,(61,46,48))
+
+    def test_comparison_rejects_mixed_revisions_before_rendering_masks(self):
+        from unittest.mock import patch
+        from tools import compare_fire_veinhold_material_study as comparer
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);source=root/'source';source.mkdir()
+            bank=root/'assets/story/fire_veinhold_material_study';bank.mkdir(parents=True)
+            output=root/'review';output.mkdir()
+            (source/'scene_config.json').write_text(json.dumps({'candidate_id':'current'}))
+            manifest=bank/'manifest.json';manifest.write_text(json.dumps({'candidate_id':'current'}))
+            capture={'candidate_id':'old','manifest_sha256':hashlib.sha256(manifest.read_bytes()).hexdigest(),'normal':{}}
+            with patch.object(comparer,'ROOT',root),patch.object(comparer,'SOURCE',source),patch.object(comparer.subprocess,'run') as render:
+                (output/'game_validation.json').write_text(json.dumps(capture))
+                with self.assertRaisesRegex(AssertionError,'Stale'):comparer.comparisons('unused',output)
+                capture['candidate_id']='current';capture['manifest_sha256']='wrong'
+                (output/'game_validation.json').write_text(json.dumps(capture))
+                with self.assertRaises(AssertionError):comparer.comparisons('unused',output)
+                render.assert_not_called()
 
 if __name__=='__main__':unittest.main()

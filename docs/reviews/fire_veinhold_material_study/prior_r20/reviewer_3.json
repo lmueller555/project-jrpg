@@ -1,0 +1,648 @@
+{
+  "reviewer_id": "/root/material_final_c",
+  "creator_id": "/root",
+  "candidate_id": "material-study-r20",
+  "frozen_manifest_sha256": "74a29827dcd8720b35d88805b7d7a76ccf9f88034fb95770b92e44b2f5258812",
+  "reference_contract_sha256": "47c9f25a664073a816049b459843bf4d2e4d7ce5930ebb60ebda1cafb1146581",
+  "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+  "source_freeze_sha256": "5c3c3e903865f6a6250bf8116ad756cda7c8df6418fe182ffd943cade367e454",
+  "cast_source_freeze_sha256": "314560edffd7efb8f9f528eef4c55c8767c973adea2f88c96a3a3c3be96b72d8",
+  "runtime_manifest_sha256": "5a6c1eec29af2bb18e76d26128d50ab1f4e42630c5dbc1068a65790a59046a40",
+  "reference_revision": "a36d8a3c485d059ef8f8421c909b8dd46d8c86a9",
+  "references": [
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/lighting_guide.json",
+      "sha256": "309241988faadc6ee4d3efac664177bd3b543e3ef4ef7dca94ca0ced6c2252f1"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_lighting_guide.json",
+      "sha256": "980842e7a23ce579d2b1f2f6b0d1541af00c8bb096ed2254bfe54f2dc3f3e025"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+      "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+      "sha256": "b6093bad03f91b4333ee5c0c5dbf1f5b149d1a3fcab42cbc336fdf12407790cb"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+      "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
+    },
+    {
+      "path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+      "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2"
+    }
+  ],
+  "scope": "Predeclared representative 100 x 60 m coastal diagnostic bay, terrace Z35 / sea Z0; six material families, fixed world moon, pinned cast pixel calibration, and isolated Gallery presentation. No whole-island, volcano, fortress, bridge, smoke, action, collision or movie-player acceptance.",
+  "scores": {
+    "silhouette": 30,
+    "forms": 24,
+    "materials": 18,
+    "lighting": 14,
+    "detail": 10
+  },
+  "total": 96,
+  "decision": "INCOMPLETE",
+  "blockers": [
+    {
+      "id": "T1",
+      "kind": "frozen_evidence_provenance",
+      "standard": "docs/REFERENCE_TO_3D_STANDARD.md sections4,5,6 and7: required reproducible scene/capture provenance must bind the actual evidence; technical validity does not waive a contradictory frozen record.",
+      "finding": "The frozen review-folder saved_scene_coast_moonlit.png does not match either the PNG hash named by its reproduction report or the current bound raw coast proof. The current saved source itself reproduces correctly. This is an evidence-packaging contradiction, not a demonstrated failure of the current source render.",
+      "frozen_picture": "docs/reviews/fire_veinhold_material_study/saved_scene_coast_moonlit.png",
+      "frozen_picture_sha256": "d931779412a739dd48b31e8d86cf5ddc553babefab79e5aed6c016130f9d0725",
+      "frozen_report": "docs/reviews/fire_veinhold_material_study/saved_scene_reproduction.json",
+      "report_claimed_picture_sha256": "64348dbf35a6afbdf07ca339696795caacf4c6d9e43b509a757ba6c21ff3d50c",
+      "raw_picture": "/tmp/jrpg-r20-finalraw/coast_moonlit.png",
+      "raw_picture_sha256": "724782bf0c55cd88882fd6672a7d0e5621ee322619560883d635c7a8c788c1a1",
+      "comparison": {
+        "logical_size": [
+          480,
+          320
+        ],
+        "changed_pixels": 140261,
+        "total_pixels": 153600,
+        "mean_absolute_RGB_difference": 8.175364583333334,
+        "maximum_channel_difference": 119
+      },
+      "outside_frozen_package_creator_reproduction": "/tmp/jrpg-r20-saved-scene-check/saved_scene_coast_moonlit.png",
+      "outside_creator_reproduction_sha256": "64348dbf35a6afbdf07ca339696795caacf4c6d9e43b509a757ba6c21ff3d50c",
+      "outside_creator_reproduction_exact_to_raw_RGB_independently_verified": true,
+      "own_fresh_saved_scene_reproduction": "/tmp/material-c-r20-reproduction/saved_scene_coast_moonlit.png",
+      "own_fresh_reproduction_sha256": "25e544d7ba7919094d6d3e95a5bd257ff1c1f32c88b95ffd755a98f6b97f6bdf",
+      "own_fresh_reproduction_exact_to_raw_RGB": true,
+      "source_blend_unchanged": true,
+      "remedy": "Preserve this round; replace the stale review-folder PNG with the actual verified reproduction, regenerate all affected capture bindings and the common freeze, then have all reviewers verify and report against that exact corrected package. An unfrozen correct PNG does not silently repair the submitted freeze."
+    }
+  ],
+  "category_floors": {
+    "silhouette": 29,
+    "forms": 24,
+    "materials": 18,
+    "lighting": 14,
+    "detail": 9
+  },
+  "category_judgments": {
+    "silhouette": "30/30 for the declared generic bay. Actual saved-scene front/plan/perspective masks, dimensional overlays, coast stills and both complete camera paths show the required 100m face, 60m deck, 35m drop, grounded stepped lower edge and continuous solid land mass. Local profile crowns are intact with restrained chips. The contract does not pin a whole-island outer contour for this diagnostic sample; that larger silhouette has not been approved here.",
+    "forms": "24/25. Real prisms, oblique fractures, outward receding benches, angular rockfall and deep gaps remain coherent from profile/coast/cast cameras and throughout both coast sweeps. Actual source inspection confirms volumes and separation of every upper cap from the deck. The isolated sample retains a small broad-block proportion discrepancy described in F1.",
+    "materials": "18/20. All six families remain distinct under both lights: matte charcoal mineral basalt, darker wet geological band, muted red granular ash, dry cool crater ash with angular talus, olive/yellow-green small leaves and dry tufts, and cold blue rippled water. Thin dark accents and clustered color ramps survive actual 1x/2x Gallery display. M1/M2 describe the remaining foliage/water mark vocabulary differences. These are limited finish discrepancies; the materials retain the approved identities and authored pixel treatment.",
+    "lighting": "14/15. The saved moon direction and diameter match the pinned guides. The forward water camera has a broken reflection path; the reverse camera loses that path without moving the moon. Blue shadows remain readable, dry/wet floors do not turn black, and environmental materials are non-emissive. L1 concerns local cap/rim emphasis, rather than a wrong light direction or crushed scene.",
+    "detail": "10/10. Specified shallow irregular crown chips, segmented shafts, selective pale rim facets, sparse warm flecks, wet edges, grouped microstones, angular talus, short segmented dry grass tips, small leaf surfaces, interrupted contact foam and occasional small splash forms are present. No named detail is absent. Deductions for aggregate form/finish/readability are recorded once in their relevant categories."
+  },
+  "deductions": [
+    {
+      "id": "F1",
+      "category": "forms",
+      "points": 1,
+      "reference": "Approved pixel materials sheet dry/wet basalt neutral and moonlit panels: relatively slender unequal shaft runs and staggered fractured faces; shoreline panel A supports the same columnar geology.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/compare_dry_basalt_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/compare_dry_basalt_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/basalt_profile_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/game/basalt_profile_moonlit.png"
+      ],
+      "discrepancy": "The isolated central/right sample shafts still read somewhat broad and squat, with several large crosswise block courses. Their unequal fractures help, and the full coast reads convincingly tall, but this close sample has less of the target's slender longitudinal geological rhythm.",
+      "effect": "Small loss of reference-specific form character in the close/profile rig; no missing volume or false opening.",
+      "remedy": "Narrow a minority of the broad sample shafts and extend selected unequal shaft runs before a later art revision, preserving the current intact cap plates, varied fractures and genuine gaps."
+    },
+    {
+      "id": "M1",
+      "category": "materials",
+      "points": 1,
+      "reference": "Approved pixel materials sheet hardy-scrub neutral/moonlit panels: a few rounded yellow-olive crown highlight groups over deep clustered green shadows.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/compare_hardy_scrub_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/compare_hardy_scrub_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/hardy_scrub_neutral.png"
+      ],
+      "discrepancy": "The candidate retains more similarly sized individually highlighted leaf discs across each crown. Its olive/yellow-green range and sparse placement are correct, but the highlights spread more evenly than the target's fewer, stronger rounded crown clusters.",
+      "effect": "Close scrub reads slightly more granular and uniformly leafy than the approved grouped paint vocabulary; no green-rock substitution or foliage flicker was found.",
+      "remedy": "Consolidate selected leaf-tip values into fewer unequal yellow-olive crown groups while allowing more surrounding leaves to join the dark/medium masses. Keep the actual small leaf surfaces and narrow dry tips."
+    },
+    {
+      "id": "M2",
+      "category": "materials",
+      "points": 1,
+      "reference": "Approved pixel materials sheet seawater panels and clustered-shading inset: short irregular stepped ripple/crest groups with curved broken edges, dark intervals and discrete highlights.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/compare_seawater_neutral.png",
+        "docs/reviews/fire_veinhold_material_study/compare_seawater_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/merovar_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/water_loop_motion.png",
+        "docs/reviews/fire_veinhold_material_study/temporal_water_loop_worst_delta.png"
+      ],
+      "discrepancy": "Some close blue albedo marks and gray reflective tails remain straighter and more dash-like than the target's nested irregular crest groups. The low-angle reflection now breaks into unequal pieces separated by water, without the earlier broad flat slabs or dense fine mask glitter. The intended cold sea and view-dependent interrupted reflection are present.",
+      "effect": "Minor remaining difference in water mark vocabulary, most visible in isolated close water and lower foreground tails. It does not destroy the broken moon path or introduce a loop discontinuity.",
+      "remedy": "Bend and vary the minority of long straight tails and join selected blue marks into less uniformly oriented stepped crest groups, retaining the present temporal scale, dark gaps and quiet distance fade."
+    },
+    {
+      "id": "L1",
+      "category": "lighting",
+      "points": 1,
+      "reference": "Approved pixel materials sheet moonlit dry/wet basalt and crater panels: selected crisp pale-blue rims/caps against clearly darker face masses.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_material_study/compare_dry_basalt_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/compare_wet_basalt_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/compare_crater_ash_moonlit.png",
+        "docs/reviews/fire_veinhold_material_study/game/basalt_profile_moonlit.png"
+      ],
+      "discrepancy": "The candidate's selected night cap/rim accents are quieter and softer in value separation than the target's crisp blue edge emphasis. Faces, recesses and caps remain readable; the discrepancy is local highlight hierarchy.",
+      "effect": "A small loss of the target's chiseled night form emphasis at close/profile framing.",
+      "remedy": "Increase a restrained subset of cool cap/rim values or facet response while keeping the fixed world moon, dark recesses and selective rather than universal edge treatment."
+    }
+  ],
+  "inspection": {
+    "context_read": [
+      "AGENTS.md",
+      "docs/REFERENCE_TO_3D_STANDARD.md",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/reference_contract.json"
+    ],
+    "fresh_current_candidate_visual_review": true,
+    "stills": "Inspected all 26 current raw RGB proof pictures at logical 480x320 in own unmodified contact sheets, and all 31 actual native 960x640 normal Gallery captures in own 4-up sheets. Covered all six materials under both lights, complete basalt profiles, coast/ground, forward/reverse water and cast near/middle/far.",
+    "references_and_geometry_pictures": "Re-viewed the full pinned pixel materials sheet; all 15 frozen material/shoreline/forward/reverse comparison boards; actual Ice Reaper style board; four saved-scene masks (sample/front/plan/perspective); both metric contour overlays; and the specific black-cap before/after board. Comparison framing differences are explicitly labeled; these boards do not establish full-island acceptance.",
+    "ordered_motion": {
+      "path": "/tmp/jrpg-r20-chronology",
+      "pages_visually_inspected": 80,
+      "played_frames_visually_inspected": 960,
+      "neutral": "all 0000-0239,20pages",
+      "moonlit": "all 0000-0239,20pages",
+      "water_loop": "all 0000-0239,20pages",
+      "cast_neutral": "all 0000-0119,10pages",
+      "cast_moonlit": "all 0000-0119,10pages",
+      "method": "Fresh visual inspection of each ordered twelve-frame page, each tile at native logical480x320. Independently verified every page hash and every one of the960tile RGBs against the production indexed bank."
+    },
+    "boundaries_and_adjacencies": "Inspected all ten frozen worst-delta/worst-flash consecutive twelve-frame boards, all four coast/cast inclusive endpoint boards, and water234-239 ->0-5 seam board. Additionally inspected exact2x960x640 adjacent central pairs from both worst bursts for every moving case, and exact2x water238/239/0/1. Exact raw RGB equality of water0 and240 independently checked. No endpoint was silently replaced with an unrelated still.",
+    "normal_reduced_motion_window": "Inspected all15actual Reduced Motion begin/mid/end captures: each moving case holds the same representative picture. Independently verified pixel identity within each triple. Inspected ordinary_window_960x640.png and verified the centered480x320 picture is exact source1xRGB; all31native picture cores independently equal exact2xproduction RGB away from their UI overlays.",
+    "gallery_video": {
+      "path": "docs/reviews/fire_veinhold_material_study/gallery_motion.mp4",
+      "media": "actual20second60FPSGallery/player capture",
+      "method": "Independently decoded120samples at6Hz over the entire20seconds and visually inspected all10orderedtwelve-sample sheets, downsampled nearest to480x320. Covers neutral4s,night4s,water8s(two loops),castneutral2s,castnight2s. This is sampled decoded-media inspection, not a claim that I visually watched all1200encodedframes in real time."
+    },
+    "actual_scene": {
+      "method": "Opened the saved frozen material_study.blend with official Blender4.3.2 using its actual inspect_scene.py logic. Only the report output path was redirected in a /tmp wrapper; no rebuild and no save. Job serialized using flock /tmp/jrpg-r20-review-compute.lock.",
+      "report": "/tmp/material-c-r20-scene-inspection.json",
+      "result": "PASS",
+      "additional_fresh_render": "Independently ran verify_fire_veinhold_saved_scene.py with official Blender under the shared flock, raw-dir /tmp/jrpg-r20-finalraw and output /tmp/material-c-r20-reproduction. It rendered the saved default camera without rebuilding, relighting or saving and passed exact RGB equality to current raw coast proof."
+    },
+    "actual_continuous_runtime": {
+      "method": "Ran the actual Title/Gallery entry factory and production player continuously on a wall clock for all five moving cases,20seconds including bothwaterloops, under SDL dummy drivers and the shared review lock, no encoder. This establishes execution/cadence/cache/restoration evidence, separate from frame-based visual judgments.",
+      "report": "/tmp/material-r20-c-wall-clock.json",
+      "result": "PASS"
+    },
+    "signatures": {
+      "BASALT": "Verified actual fractured prisms, shelves and rockfall; inspected matte charcoal clusters, dark recesses and controlled highlights across bothlightstates/profiles/sweeps.",
+      "WET": "Actual wet material slots and transition attributes checked in savedscene; same geological albedo, dark irregular lower band, interrupted selective highlights and shorelinefoam inspected.",
+      "ASH": "Red-brown granular surface and cool dry crater patch remain distinct in raw,indexed,native and cast pictures,withactualangular talus;noenvironmentemission.",
+      "SCRUB": "Actual56shrubmeshes with small leaf surfaces,low sparse olive/yellow-green crowns and narrow drytufts inspected at close andgrounddistances. M1 records remainingcluster difference.",
+      "WATER": "True sea plane,physicalnonemissive shader,closestcolor/reflectionmaps andmaskedperiodicnormalgraph verified. All240loopframes,seam,andforward/reversepath inspected. M2 records remaining markgrammar difference.",
+      "LIGHT": "Actual120/15/.8worldmoon verified; neutral/night/reverse states visuallychecked. L1 records remaining local cap accent difference.",
+      "CAST": "Allthreepinnedunmodified sourcefiles/anchors bound bycontract andsourcefreeze; actualsourcecards inspected. Near/middle/far underbothlights andall240castplayedframes reviewed. Foregroundrock consistently occludes Iselin lowerbody without a card rectangle or detached halo."
+    }
+  },
+  "motion_findings": {
+    "coast": "All480neutral/night coastframes show coherent prisms, grounded ledges and real recesses through the path. I found no black cap cutout, cap pop, disconnected shelf or shadow/exposure jump. Mineral/ash clusters and small contact spots step locally with camera/pixel sampling, without an observed broad one-frame burst or whole-shore foam flash.",
+    "water": "All240loopframes show a slowly evolving interrupted path with unequal bright pieces and water gaps. Far field has small local scintillation, but no observed abrupt LOD band, ray fan, large flat reflected slab, broad flashing region or phase reset at239->0. The wrap looks comparable to neighboring changes; exact0/240RGB and frozen supplemental metrics support the observed seam continuity, but those numbers are not an art score.",
+    "cast": "Both120frame sweeps preserve recognizable face/hair/armor clusters, thin edges and coherent rock occlusion. No rectangular alpha matte, colored fringe, detached bright outline, transient filled-cap hole or new far-water transition band was observed. Ordinary moving pixel/card contour stepping is visible; I do not characterize it as zero pixel changes."
+  },
+  "inspection_limits": [
+    "Visual motion judgments are based on complete consecutive logical sourceframes, explicit adjacent/boundary frames at logical and exact2xsize, native static captures and6HzdecodedGalleryvideo samples. I did not perform human real-time perceptual watching of a physical display; the continuous runtime run is liveness/timing evidence, not that perceptual claim.",
+    "I did not visually inspect every encoded MP4frame; all960unique played sourceframes were visually inspected independently of that sampling. The MP4 is review evidence for the actual frame-bankplayer, not a delivered movie player.",
+    "I independently opened and inspected the actual saved scene using read-only Blender queries and rerendered its default moonlit coast. That fresh render is RGB-exact to the current raw proof. I did not rerender all991RGBsamples or independently rerun all90tests/129subtests. The frozen reproduction PNG/report contradiction remains explicitly blocking.",
+    "Genericbay scope excludes full-island silhouettes/eightperspectives, volcano, fortress, bridges, smoke/actions/audio/collision. Their absence is predeclared, and this decision does not accept any of them.",
+    "Framing in the material and geological comparison boards is adapted to the diagnostic rig and visibly labeled. No literalpixeloverlap score was used to hide framing differences or to assign likeness."
+  ],
+  "missing_required_evidence": [
+    "A correct saved-scene reproduction PNG bound to its report inside the submitted common frozen package. The correct outside-package PNG and own fresh rerender are available but do not fix the frozen contradiction."
+  ],
+  "independence": {
+    "non_creator": true,
+    "created_or_modified_candidate": false,
+    "peer_reports_or_scores_read": false,
+    "old_scores_or_approvals_carried": false,
+    "repository_or_frozen_evidence_modified": false,
+    "writes": "Only own diagnostic files,images,notes and report under /tmp.",
+    "statement": "Full rubric assessed independently against the same R20freeze and unchanged pinnedtarget. The four deductions above follow current pictures; they were not allocated to achieve a requested total. Current peer reports/scores remained unread."
+  },
+  "pass_rules": {
+    "all_category_floors_met": true,
+    "total_at_least_96": true,
+    "zero_blockers": false,
+    "required_views_states_signatures_and_scene_inspected": true,
+    "no_rounding_or_peer_averaging": true,
+    "decision_is_only_this_reviewer_on_this_freeze": true,
+    "complete_consistent_frozen_evidence": false
+  },
+  "technical_findings": {
+    "own_binding_verification": {
+      "freeze_sha256": "74a29827dcd8720b35d88805b7d7a76ccf9f88034fb95770b92e44b2f5258812",
+      "frozen_files_verified": 1175,
+      "mismatches": [],
+      "raw_counts": {
+        "raw_proof_report.json": 26,
+        "raw_motion_report.json": 723,
+        "cast_motion_report.json": 242
+      },
+      "raw991_verified": true,
+      "bank990_verified": true,
+      "raw_links990_verified": true,
+      "shared_palette_count": 1,
+      "chronology_pages_verified": 80,
+      "chronology_tiles_exact_to_bank": 960,
+      "native31_capture_cores_exact2x": 31,
+      "RM_capture_count_identical_by_case": 15,
+      "ordinary_exact1x": true,
+      "water_raw0_240_exactRGB": true
+    },
+    "internal_manifests": "Independently verified all21sourcefreeze entries, all4castcompanionfreeze entries andall11pinnedreference hashes. Final all1175frozenfile SHA/byte check repeated at end of visual review with zero changes.",
+    "own_saved_scene_inspection": {
+      "pass": true,
+      "candidate_id": "material-study-r20",
+      "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+      "source_freeze_sha256": "5c3c3e903865f6a6250bf8116ad756cda7c8df6418fe182ffd943cade367e454",
+      "blender_version": "4.3.2",
+      "cycles_max_samples": 32,
+      "adaptive_min_samples": 16,
+      "seed": 19,
+      "terrace_dimensions_m": [
+        100.0,
+        60.0
+      ],
+      "terrace_z_m": 35,
+      "sea_z_m": 0,
+      "source_moon_azimuth": 119.9999927876594,
+      "source_moon_elevation": 14.999994609680504,
+      "moon_diameter_deg": 0.7999999938029067,
+      "actual_basalt_mesh_count": 140,
+      "outward_grounded_benches": 3,
+      "noncoincident_cap_check": true,
+      "upper_cliff_cap_count": 35,
+      "upper_cliff_caps_separate_from_deck": true,
+      "wet_material_slot_and_transition_check": true,
+      "masked_crest_normal_graph_check": true,
+      "actual_shrub_mesh_count": 56,
+      "decoded_8bit_texture_bytes": 8192000,
+      "upward_contact_foam_faces": 457,
+      "all_images_packed": true,
+      "packed_production_atlas_matches_source": true,
+      "packed_water_albedo_matches_source": true,
+      "packed_basalt_albedo_matches_source": true,
+      "materials": {
+        "cast_original_Crown soldier": {
+          "pixel_color_sampling": [
+            "Closest"
+          ],
+          "role": "diagnostic cast or light"
+        },
+        "cast_original_Iselin": {
+          "pixel_color_sampling": [
+            "Closest"
+          ],
+          "role": "diagnostic cast or light"
+        },
+        "cast_original_Lucan": {
+          "pixel_color_sampling": [
+            "Closest"
+          ],
+          "role": "diagnostic cast or light"
+        },
+        "crater_ash": {
+          "pixel_color_sampling": [
+            "Closest",
+            "Closest"
+          ],
+          "role": "non_emissive_environment"
+        },
+        "dry_basalt": {
+          "pixel_color_sampling": [
+            "Closest",
+            "Closest"
+          ],
+          "role": "non_emissive_environment"
+        },
+        "dry_grass": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "dry_grass_tip": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "edge_chips": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "edge_rim": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "foam": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "foam_tip": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "leaf_middle": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "leaf_shadow": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "leaf_tip": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "Material": {
+          "pixel_color_sampling": [],
+          "role": "diagnostic cast or light"
+        },
+        "moon_disk_only": {
+          "pixel_color_sampling": [],
+          "role": "diagnostic cast or light"
+        },
+        "red_ash": {
+          "pixel_color_sampling": [
+            "Closest",
+            "Closest"
+          ],
+          "role": "non_emissive_environment"
+        },
+        "salt_wet": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "seawater": {
+          "pixel_color_sampling": [
+            "Closest",
+            "Closest",
+            "Closest"
+          ],
+          "role": "non_emissive_environment"
+        },
+        "thin_camera_silhouette": {
+          "pixel_color_sampling": [],
+          "role": "non_emissive_environment"
+        },
+        "wet_basalt": {
+          "pixel_color_sampling": [
+            "Closest",
+            "Closest"
+          ],
+          "role": "non_emissive_environment"
+        }
+      },
+      "actual_cast_cards": [
+        {
+          "name": "cast_ground_shallow_rills",
+          "source": null,
+          "anchor": []
+        },
+        {
+          "name": "cast_Lucan",
+          "source": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+          "anchor": [
+            64,
+            116
+          ]
+        },
+        {
+          "name": "cast_Iselin",
+          "source": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+          "anchor": [
+            512,
+            960
+          ]
+        },
+        {
+          "name": "cast_Crown soldier",
+          "source": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+          "anchor": [
+            384,
+            960
+          ]
+        }
+      ]
+    },
+    "own_continuous_player": {
+      "route": "Title \u2192 Gallery \u2192 Fire Veinhold \u2014 Materials & Lighting Study",
+      "wall_clock_playback": true,
+      "limit": "Timing and liveness check; independent visual review remains required.",
+      "candidate_id": "material-study-r20",
+      "manifest_sha256": "5a6c1eec29af2bb18e76d26128d50ab1f4e42630c5dbc1068a65790a59046a40",
+      "peak_cache_frames": 16,
+      "pass_check": true,
+      "natural_gallery_return": true,
+      "persistent_state_unchanged": true,
+      "draw_timing": {
+        "samples": 1205,
+        "median_ms": 3.5588800092227757,
+        "p95_ms": 4.959648998919874,
+        "maximum_ms": 16.511161986272782,
+        "target_frame_budget_ms": 16.666666666666668,
+        "p95_within_target": true,
+        "encoding_during_measurement": false
+      }
+    },
+    "frozen_records_inspected": {
+      "exact_saved_scene_RGB_reproduction": {
+        "pass": true,
+        "candidate_id": "material-study-r20",
+        "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+        "default_scene_reproduces_raw_coast_moonlit_exactly": true,
+        "source_unchanged": true,
+        "render": "saved_scene_coast_moonlit.png",
+        "render_sha256": "64348dbf35a6afbdf07ca339696795caacf4c6d9e43b509a757ba6c21ff3d50c",
+        "limits": "Exact default-camera reproduction; other proof poses and light presets are recorded in the builder/manifest."
+      },
+      "actual_shader_negative_control": {
+        "candidate_id": "material-study-r20",
+        "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+        "pass": true,
+        "actual_saved_scene_passes": true,
+        "unmasked_wave_counterexample_rejected": true,
+        "source_blend_unchanged": true,
+        "method": "Run actual inspector, replace bump height link in memory with bare wave, require specific inspector rejection. Never save."
+      },
+      "asset_validation": {
+        "pass": true,
+        "candidate_id": "material-study-r20",
+        "manifest_sha256": "5a6c1eec29af2bb18e76d26128d50ab1f4e42630c5dbc1068a65790a59046a40",
+        "source_freeze_sha256": "5c3c3e903865f6a6250bf8116ad756cda7c8df6418fe182ffd943cade367e454",
+        "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+        "cases": 31,
+        "unique_logical_frames": 990,
+        "duration_seconds": 72,
+        "logical_grid": [
+          480,
+          320
+        ],
+        "nearest_output": [
+          960,
+          640
+        ],
+        "fixed_palette_colors": 128,
+        "source_and_playback_bytes": 57968752,
+        "source_and_playback_budget_bytes": 67108864,
+        "water_loop_repetitions": 2,
+        "sample_floor_control_RGB": {
+          "dry_basalt_neutral.png": [
+            116.8125,
+            66.640625,
+            55.25
+          ],
+          "dry_basalt_moonlit.png": [
+            66.125,
+            45.1875,
+            50.0
+          ],
+          "wet_basalt_neutral.png": [
+            120.609375,
+            68.75,
+            56.328125
+          ],
+          "wet_basalt_moonlit.png": [
+            68.25,
+            46.890625,
+            51.140625
+          ]
+        },
+        "github_actions_used": false
+      },
+      "local_checks": {
+        "candidate_id": "material-study-r20",
+        "focused_regression": {
+          "tests": 90,
+          "subtests": 129,
+          "passed": true,
+          "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest -q tests/test_material_study.py tests/test_material_study_gallery.py tests/test_material_study_review_gate.py tests/test_gallery_session.py tests/test_gallery_catalogue.py tests/test_gallery_ui.py",
+          "log": "tests.txt"
+        },
+        "environment": {
+          "python": "3.12.14",
+          "pygame": "2.6.1",
+          "Pillow": "13.0.0",
+          "numpy": "2.5.5",
+          "pytest": "9.2.0",
+          "blender": "4.3.2",
+          "blender_build_hash": "32f5fdce0a0a",
+          "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+        },
+        "render_cost_observed": {
+          "motion_source_samples": 965,
+          "median_seconds_per_frame": 9.841385136998724,
+          "p95_seconds_per_frame": 16.819042158022057,
+          "maximum_seconds_per_frame": 20.81302732700715,
+          "note": "Local CPU authoring with concurrent jobs for part of bake; offline cost, not gameplay frame time."
+        },
+        "actual_playback_timing": {
+          "samples": 1205,
+          "median_ms": 3.865048987790942,
+          "p95_ms": 6.138957018265501,
+          "maximum_ms": 19.08558898139745,
+          "target_frame_budget_ms": 16.666666666666668,
+          "p95_within_target": true,
+          "encoding_during_measurement": false
+        },
+        "capture_timing": {
+          "samples": 1200,
+          "median_ms": 5.18019100127276,
+          "p95_ms": 8.957100013503805,
+          "maximum_ms": 40.892090008128434,
+          "target_frame_budget_ms": 16.666666666666668,
+          "p95_within_target": true
+        },
+        "capture_timing_note": "Encoding runs during review capture; idle actual-player timing above is the gameplay benchmark.",
+        "github_actions": {
+          "added": false,
+          "invoked": false,
+          "workflows": []
+        },
+        "scene_and_bank_validation": true,
+        "black_cap_regression": true,
+        "ordinary_window_exact_source_rgb": true,
+        "saved_scene_shader_negative_control": true,
+        "saved_scene_cast_proof_rgb_exact": {
+          "neutral": true,
+          "moonlit": true
+        }
+      },
+      "black_cap_regression": "Specific detector calibrated at200logicalpx retains all6rejectedR3controls and excludes46pxtinycleft; currentneutral/night have no detectedcaps. This was supplemented by actualsavedgeometrycap separation and fullvisualinspection. No darknessmetric supplied an art score.",
+      "provenance": "26rawproofs,723inclusivecoast/water and242inclusivecast hashes verified,allbindR20sourcefreeze/blend;castsource_unchanged true. All990indexedexport raw links verified.",
+      "presentation": "31nativecases,72s,990unique480x320indexedPNGs withone128palette;exact2x960x640native picturecores and ordinarywindow1xchecked; cache16;normal/RM/playerrestoration records pass.",
+      "tests": "Frozen90tests+129subtests pass record inspected; not independently rerun. No GitHubActions invoked by this reviewer.",
+      "exact_saved_scene_RGB_reproduction_note": "The frozen JSON claims a valid exact render but names a different PNG SHA from the frozen review-folder picture. T1 supersedes its unqualified pass claim. Both the outside-package creator render and my fresh saved-source render pass exact RGB equality."
+    },
+    "timing_limit": "Own idle headless software-surface player p954.9596489989ms,max16.5111619863ms,1205draws,under16.6667mstarget; noencoder. This local environment measurement is not a universalhardware guarantee or likeness score.",
+    "no_technical_likeness_waiver": true,
+    "late_contradiction": {
+      "id": "T1",
+      "kind": "frozen_evidence_provenance",
+      "standard": "docs/REFERENCE_TO_3D_STANDARD.md sections4,5,6 and7: required reproducible scene/capture provenance must bind the actual evidence; technical validity does not waive a contradictory frozen record.",
+      "finding": "The frozen review-folder saved_scene_coast_moonlit.png does not match either the PNG hash named by its reproduction report or the current bound raw coast proof. The current saved source itself reproduces correctly. This is an evidence-packaging contradiction, not a demonstrated failure of the current source render.",
+      "frozen_picture": "docs/reviews/fire_veinhold_material_study/saved_scene_coast_moonlit.png",
+      "frozen_picture_sha256": "d931779412a739dd48b31e8d86cf5ddc553babefab79e5aed6c016130f9d0725",
+      "frozen_report": "docs/reviews/fire_veinhold_material_study/saved_scene_reproduction.json",
+      "report_claimed_picture_sha256": "64348dbf35a6afbdf07ca339696795caacf4c6d9e43b509a757ba6c21ff3d50c",
+      "raw_picture": "/tmp/jrpg-r20-finalraw/coast_moonlit.png",
+      "raw_picture_sha256": "724782bf0c55cd88882fd6672a7d0e5621ee322619560883d635c7a8c788c1a1",
+      "comparison": {
+        "logical_size": [
+          480,
+          320
+        ],
+        "changed_pixels": 140261,
+        "total_pixels": 153600,
+        "mean_absolute_RGB_difference": 8.175364583333334,
+        "maximum_channel_difference": 119
+      },
+      "outside_frozen_package_creator_reproduction": "/tmp/jrpg-r20-saved-scene-check/saved_scene_coast_moonlit.png",
+      "outside_creator_reproduction_sha256": "64348dbf35a6afbdf07ca339696795caacf4c6d9e43b509a757ba6c21ff3d50c",
+      "outside_creator_reproduction_exact_to_raw_RGB_independently_verified": true,
+      "own_fresh_saved_scene_reproduction": "/tmp/material-c-r20-reproduction/saved_scene_coast_moonlit.png",
+      "own_fresh_reproduction_sha256": "25e544d7ba7919094d6d3e95a5bd257ff1c1f32c88b95ffd755a98f6b97f6bdf",
+      "own_fresh_reproduction_exact_to_raw_RGB": true,
+      "source_blend_unchanged": true,
+      "remedy": "Preserve this round; replace the stale review-folder PNG with the actual verified reproduction, regenerate all affected capture bindings and the common freeze, then have all reviewers verify and report against that exact corrected package. An unfrozen correct PNG does not silently repair the submitted freeze."
+    },
+    "own_fresh_saved_scene_reproduction": {
+      "pass": true,
+      "candidate_id": "material-study-r20",
+      "blend_sha256": "17ad82668916b9b78480bdee1ae0c55fef6b474ab2f2695283168d3997863a15",
+      "default_scene_reproduces_raw_coast_moonlit_exactly": true,
+      "source_unchanged": true,
+      "render": "saved_scene_coast_moonlit.png",
+      "render_sha256": "25e544d7ba7919094d6d3e95a5bd257ff1c1f32c88b95ffd755a98f6b97f6bdf",
+      "limits": "Exact default-camera reproduction; other proof poses and light presets are recorded in the builder/manifest."
+    },
+    "outside_creator_reproduction_RGB_independently_verified": true,
+    "end_of_review1175_frozen_hashes_unchanged": true
+  },
+  "report_status": "FINAL",
+  "decision_explanation": "The art assessment totals96 and meets all category floors, but the submitted frozen evidence has blockerT1. Therefore this report is not an approval of material-study-r20 on freeze74a29827dcd8720b35d88805b7d7a76ccf9f88034fb95770b92e44b2f5258812. The current saved source reproduces successfully; the frozen review-folder reproduction artifact is stale/misbound."
+}

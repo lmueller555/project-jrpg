@@ -1,27 +1,59 @@
 {
-  "candidate_id": "material-study-r3",
+  "candidate_id": "material-study-r24",
   "focused_regression": {
-    "tests": 80,
-    "subtests": 125,
+    "tests": 94,
+    "subtests": 129,
     "passed": true,
-    "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest -q tests/test_material_study.py tests/test_material_study_gallery.py tests/test_gallery_session.py tests/test_gallery_catalogue.py tests/test_gallery_ui.py",
-    "note": "Run before additional incomplete-export guard; final 8-test smoke below includes that guard."
-  },
-  "final_smoke": {
-    "tests": 8,
-    "passed": true,
-    "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest -q tests/test_material_study.py tests/test_material_study_gallery.py"
+    "command": "SDL_VIDEODRIVER=dummy SDL_AUDIODRIVER=dummy python -m pytest -q tests/test_material_study.py tests/test_material_study_gallery.py tests/test_material_study_review_gate.py tests/test_gallery_session.py tests/test_gallery_catalogue.py tests/test_gallery_ui.py",
+    "log": "tests.txt"
   },
   "environment": {
-    "blender": "4.3.2",
-    "python": "3.12",
+    "python": "3.12.14",
     "pygame": "2.6.1",
     "Pillow": "13.0.0",
-    "pytest": "9.2.0"
+    "numpy": "2.5.5",
+    "pytest": "9.2.0",
+    "blender": "4.3.2",
+    "blender_build_hash": "32f5fdce0a0a",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
   },
+  "render_cost_observed": {
+    "motion_source_samples": 965,
+    "median_seconds_per_frame": 8.826669650006806,
+    "p95_seconds_per_frame": 10.520938608009601,
+    "maximum_seconds_per_frame": 16.41480391100049,
+    "note": "Local CPU authoring with concurrent jobs for part of bake; offline cost, not gameplay frame time."
+  },
+  "actual_playback_timing": {
+    "samples": 1205,
+    "median_ms": 3.896618989529088,
+    "p95_ms": 5.747893010266125,
+    "maximum_ms": 76.63799700094387,
+    "target_frame_budget_ms": 16.666666666666668,
+    "p95_within_target": true,
+    "encoding_during_measurement": false
+  },
+  "capture_timing": {
+    "samples": 1200,
+    "median_ms": 5.2545645157806575,
+    "p95_ms": 9.759723005117849,
+    "maximum_ms": 24.84731000731699,
+    "target_frame_budget_ms": 16.666666666666668,
+    "p95_within_target": true
+  },
+  "capture_timing_note": "Encoding runs during review capture; idle actual-player timing above is the gameplay benchmark.",
   "github_actions": {
     "added": false,
     "invoked": false,
-    "base_workflows": []
-  }
+    "workflows": []
+  },
+  "scene_and_bank_validation": true,
+  "black_cap_regression": true,
+  "ordinary_window_exact_source_rgb": true,
+  "saved_scene_shader_negative_control": true,
+  "saved_scene_cast_proof_rgb_exact": {
+    "neutral": true,
+    "moonlit": true
+  },
+  "retained_reproduction_image_and_raw_proof_binding_verified": true
 }
