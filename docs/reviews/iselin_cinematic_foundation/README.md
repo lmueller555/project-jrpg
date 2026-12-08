@@ -13,7 +13,7 @@ the different camera slots are not interchangeable actor sizes.
 
 ## Captured mechanics
 
-The [normal preview](preview.gif), [quarter-speed preview](preview_slow.gif) and
+The [normal preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/a36d8a3c485d059ef8f8421c909b8dd46d8c86a9/docs/reviews/iselin_cinematic_foundation/preview.gif), [quarter-speed preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/a36d8a3c485d059ef8f8421c909b8dd46d8c86a9/docs/reviews/iselin_cinematic_foundation/preview_slow.gif) and
 [sample board](samples.png) use the production `Game.draw()` renderer through an
 actual isolated arrival Gallery child. They select the `relief` shot at its
 authored starting time and inject the
