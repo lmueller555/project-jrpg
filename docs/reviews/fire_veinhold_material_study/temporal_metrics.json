@@ -1,0 +1,1714 @@
+{
+  "candidate_id": "material-study-r24",
+  "manifest_sha256": "0b1e7933cf8b97377824f2e4ccd18e40896776a49a71bbbe1026add5b61b5a79",
+  "source_freeze_sha256": "6e4c1efd0c92e5e695dbe474bfee7406954d2149c21bdfb1add56b01e5a781cf",
+  "fps": 60,
+  "sequences": {
+    "neutral": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 0.0043222783133387566,
+        "maximum": 0.004465005826205015,
+        "worst_source_index": 120
+      },
+      "isolated_flash_fraction": {
+        "maximum": 4.557291666666667e-05,
+        "worst_source_index": 13
+      },
+      "ordered_source_frames": [
+        "neutral/0000.png",
+        "neutral/0001.png",
+        "neutral/0002.png",
+        "neutral/0003.png",
+        "neutral/0004.png",
+        "neutral/0005.png",
+        "neutral/0006.png",
+        "neutral/0007.png",
+        "neutral/0008.png",
+        "neutral/0009.png",
+        "neutral/0010.png",
+        "neutral/0011.png",
+        "neutral/0012.png",
+        "neutral/0013.png",
+        "neutral/0014.png",
+        "neutral/0015.png",
+        "neutral/0016.png",
+        "neutral/0017.png",
+        "neutral/0018.png",
+        "neutral/0019.png",
+        "neutral/0020.png",
+        "neutral/0021.png",
+        "neutral/0022.png",
+        "neutral/0023.png",
+        "neutral/0024.png",
+        "neutral/0025.png",
+        "neutral/0026.png",
+        "neutral/0027.png",
+        "neutral/0028.png",
+        "neutral/0029.png",
+        "neutral/0030.png",
+        "neutral/0031.png",
+        "neutral/0032.png",
+        "neutral/0033.png",
+        "neutral/0034.png",
+        "neutral/0035.png",
+        "neutral/0036.png",
+        "neutral/0037.png",
+        "neutral/0038.png",
+        "neutral/0039.png",
+        "neutral/0040.png",
+        "neutral/0041.png",
+        "neutral/0042.png",
+        "neutral/0043.png",
+        "neutral/0044.png",
+        "neutral/0045.png",
+        "neutral/0046.png",
+        "neutral/0047.png",
+        "neutral/0048.png",
+        "neutral/0049.png",
+        "neutral/0050.png",
+        "neutral/0051.png",
+        "neutral/0052.png",
+        "neutral/0053.png",
+        "neutral/0054.png",
+        "neutral/0055.png",
+        "neutral/0056.png",
+        "neutral/0057.png",
+        "neutral/0058.png",
+        "neutral/0059.png",
+        "neutral/0060.png",
+        "neutral/0061.png",
+        "neutral/0062.png",
+        "neutral/0063.png",
+        "neutral/0064.png",
+        "neutral/0065.png",
+        "neutral/0066.png",
+        "neutral/0067.png",
+        "neutral/0068.png",
+        "neutral/0069.png",
+        "neutral/0070.png",
+        "neutral/0071.png",
+        "neutral/0072.png",
+        "neutral/0073.png",
+        "neutral/0074.png",
+        "neutral/0075.png",
+        "neutral/0076.png",
+        "neutral/0077.png",
+        "neutral/0078.png",
+        "neutral/0079.png",
+        "neutral/0080.png",
+        "neutral/0081.png",
+        "neutral/0082.png",
+        "neutral/0083.png",
+        "neutral/0084.png",
+        "neutral/0085.png",
+        "neutral/0086.png",
+        "neutral/0087.png",
+        "neutral/0088.png",
+        "neutral/0089.png",
+        "neutral/0090.png",
+        "neutral/0091.png",
+        "neutral/0092.png",
+        "neutral/0093.png",
+        "neutral/0094.png",
+        "neutral/0095.png",
+        "neutral/0096.png",
+        "neutral/0097.png",
+        "neutral/0098.png",
+        "neutral/0099.png",
+        "neutral/0100.png",
+        "neutral/0101.png",
+        "neutral/0102.png",
+        "neutral/0103.png",
+        "neutral/0104.png",
+        "neutral/0105.png",
+        "neutral/0106.png",
+        "neutral/0107.png",
+        "neutral/0108.png",
+        "neutral/0109.png",
+        "neutral/0110.png",
+        "neutral/0111.png",
+        "neutral/0112.png",
+        "neutral/0113.png",
+        "neutral/0114.png",
+        "neutral/0115.png",
+        "neutral/0116.png",
+        "neutral/0117.png",
+        "neutral/0118.png",
+        "neutral/0119.png",
+        "neutral/0120.png",
+        "neutral/0121.png",
+        "neutral/0122.png",
+        "neutral/0123.png",
+        "neutral/0124.png",
+        "neutral/0125.png",
+        "neutral/0126.png",
+        "neutral/0127.png",
+        "neutral/0128.png",
+        "neutral/0129.png",
+        "neutral/0130.png",
+        "neutral/0131.png",
+        "neutral/0132.png",
+        "neutral/0133.png",
+        "neutral/0134.png",
+        "neutral/0135.png",
+        "neutral/0136.png",
+        "neutral/0137.png",
+        "neutral/0138.png",
+        "neutral/0139.png",
+        "neutral/0140.png",
+        "neutral/0141.png",
+        "neutral/0142.png",
+        "neutral/0143.png",
+        "neutral/0144.png",
+        "neutral/0145.png",
+        "neutral/0146.png",
+        "neutral/0147.png",
+        "neutral/0148.png",
+        "neutral/0149.png",
+        "neutral/0150.png",
+        "neutral/0151.png",
+        "neutral/0152.png",
+        "neutral/0153.png",
+        "neutral/0154.png",
+        "neutral/0155.png",
+        "neutral/0156.png",
+        "neutral/0157.png",
+        "neutral/0158.png",
+        "neutral/0159.png",
+        "neutral/0160.png",
+        "neutral/0161.png",
+        "neutral/0162.png",
+        "neutral/0163.png",
+        "neutral/0164.png",
+        "neutral/0165.png",
+        "neutral/0166.png",
+        "neutral/0167.png",
+        "neutral/0168.png",
+        "neutral/0169.png",
+        "neutral/0170.png",
+        "neutral/0171.png",
+        "neutral/0172.png",
+        "neutral/0173.png",
+        "neutral/0174.png",
+        "neutral/0175.png",
+        "neutral/0176.png",
+        "neutral/0177.png",
+        "neutral/0178.png",
+        "neutral/0179.png",
+        "neutral/0180.png",
+        "neutral/0181.png",
+        "neutral/0182.png",
+        "neutral/0183.png",
+        "neutral/0184.png",
+        "neutral/0185.png",
+        "neutral/0186.png",
+        "neutral/0187.png",
+        "neutral/0188.png",
+        "neutral/0189.png",
+        "neutral/0190.png",
+        "neutral/0191.png",
+        "neutral/0192.png",
+        "neutral/0193.png",
+        "neutral/0194.png",
+        "neutral/0195.png",
+        "neutral/0196.png",
+        "neutral/0197.png",
+        "neutral/0198.png",
+        "neutral/0199.png",
+        "neutral/0200.png",
+        "neutral/0201.png",
+        "neutral/0202.png",
+        "neutral/0203.png",
+        "neutral/0204.png",
+        "neutral/0205.png",
+        "neutral/0206.png",
+        "neutral/0207.png",
+        "neutral/0208.png",
+        "neutral/0209.png",
+        "neutral/0210.png",
+        "neutral/0211.png",
+        "neutral/0212.png",
+        "neutral/0213.png",
+        "neutral/0214.png",
+        "neutral/0215.png",
+        "neutral/0216.png",
+        "neutral/0217.png",
+        "neutral/0218.png",
+        "neutral/0219.png",
+        "neutral/0220.png",
+        "neutral/0221.png",
+        "neutral/0222.png",
+        "neutral/0223.png",
+        "neutral/0224.png",
+        "neutral/0225.png",
+        "neutral/0226.png",
+        "neutral/0227.png",
+        "neutral/0228.png",
+        "neutral/0229.png",
+        "neutral/0230.png",
+        "neutral/0231.png",
+        "neutral/0232.png",
+        "neutral/0233.png",
+        "neutral/0234.png",
+        "neutral/0235.png",
+        "neutral/0236.png",
+        "neutral/0237.png",
+        "neutral/0238.png",
+        "neutral/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0000_0011.png",
+          "sha256": "bd8493de57d87c9be3ab09ebdce009adcff113d9de904a055fbe3672096db798",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0012_0023.png",
+          "sha256": "67791a99990a344be909c8bddd10fbc5578ab1167c0143b2fcde3a564a780b9e",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0024_0035.png",
+          "sha256": "6c92f13f1a5379c875c261b597674b6e969aa6a3b11bd6421bf36d84ba910f85",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0036_0047.png",
+          "sha256": "1ad9fa0f26d04043f21542864187e60ee81448170710f19027da8c933aa7cee0",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0048_0059.png",
+          "sha256": "3b82f25cbc3e361f61983b64a5641048a1f75bedb1b2bd205c322c18af825615",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0060_0071.png",
+          "sha256": "432cc98269b90017e037382c5a75cf91faca424d1313d36c2a4377d2c1509955",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0072_0083.png",
+          "sha256": "2242d0dcf24b2640b13b17727192fef4f080252f8c376e08302a5e6c1edd5d3c",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0084_0095.png",
+          "sha256": "913d9ecb655726f280794c9859621fdb839001a2ccceda71a04dd71c13ba1ef0",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0096_0107.png",
+          "sha256": "80b396691ccde5a004668e2772ed6baa0fb515d9efcf3d62ed6d8e9c05f04df7",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0108_0119.png",
+          "sha256": "87eff8964fbcde15aececfeaa68b24a17134d6a4604cae40c0ca6b8fc9cde058",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0120_0131.png",
+          "sha256": "c1598b16dbb504c9f905a4638776181ce1c1e873fd7f2e5034afef2cca38c6a1",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0132_0143.png",
+          "sha256": "52767fcb107c7f911cb3f4c9ed8eee8067c4d14a72e87c488853f9e87dee8765",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0144_0155.png",
+          "sha256": "3483875085384635d2595befc67ec2154e30875954ba3157b07d5bc257592719",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0156_0167.png",
+          "sha256": "21897a407ffc59ef9587db34e89cd7b2a5af499921ee349cca7fd0c53c41bc04",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0168_0179.png",
+          "sha256": "bb21732d2cb2dd3acc22829b7bc55efc4fb0d4c90ea6f012f3517eb1e79b62df",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0180_0191.png",
+          "sha256": "59d746adc4c5a1826d343acd66cef0abf139e14a5be569ea6c4fa47c72963f4f",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0192_0203.png",
+          "sha256": "2d6b86bf7a36874593a7d34633b23d7f7c9bf05fe340577b2b90094647358809",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0204_0215.png",
+          "sha256": "defc67f9d89d808a7a2ec9269f64e26f63ab297af9ad187ee7144afb7854d370",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0216_0227.png",
+          "sha256": "cd74e64fd52db87c6d82d5c27d3d4d771bef8a7ff650e5127a38638a9f0414a8",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/neutral_0228_0239.png",
+          "sha256": "1ba190044373e2ee55e6f63d70bec069b5fbb15a967304df9e28a825bc21c4ae",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    },
+    "moonlit": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 0.0026493992190808058,
+        "maximum": 0.00274018757045269,
+        "worst_source_index": 97
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.0,
+        "worst_source_index": 1
+      },
+      "ordered_source_frames": [
+        "moonlit/0000.png",
+        "moonlit/0001.png",
+        "moonlit/0002.png",
+        "moonlit/0003.png",
+        "moonlit/0004.png",
+        "moonlit/0005.png",
+        "moonlit/0006.png",
+        "moonlit/0007.png",
+        "moonlit/0008.png",
+        "moonlit/0009.png",
+        "moonlit/0010.png",
+        "moonlit/0011.png",
+        "moonlit/0012.png",
+        "moonlit/0013.png",
+        "moonlit/0014.png",
+        "moonlit/0015.png",
+        "moonlit/0016.png",
+        "moonlit/0017.png",
+        "moonlit/0018.png",
+        "moonlit/0019.png",
+        "moonlit/0020.png",
+        "moonlit/0021.png",
+        "moonlit/0022.png",
+        "moonlit/0023.png",
+        "moonlit/0024.png",
+        "moonlit/0025.png",
+        "moonlit/0026.png",
+        "moonlit/0027.png",
+        "moonlit/0028.png",
+        "moonlit/0029.png",
+        "moonlit/0030.png",
+        "moonlit/0031.png",
+        "moonlit/0032.png",
+        "moonlit/0033.png",
+        "moonlit/0034.png",
+        "moonlit/0035.png",
+        "moonlit/0036.png",
+        "moonlit/0037.png",
+        "moonlit/0038.png",
+        "moonlit/0039.png",
+        "moonlit/0040.png",
+        "moonlit/0041.png",
+        "moonlit/0042.png",
+        "moonlit/0043.png",
+        "moonlit/0044.png",
+        "moonlit/0045.png",
+        "moonlit/0046.png",
+        "moonlit/0047.png",
+        "moonlit/0048.png",
+        "moonlit/0049.png",
+        "moonlit/0050.png",
+        "moonlit/0051.png",
+        "moonlit/0052.png",
+        "moonlit/0053.png",
+        "moonlit/0054.png",
+        "moonlit/0055.png",
+        "moonlit/0056.png",
+        "moonlit/0057.png",
+        "moonlit/0058.png",
+        "moonlit/0059.png",
+        "moonlit/0060.png",
+        "moonlit/0061.png",
+        "moonlit/0062.png",
+        "moonlit/0063.png",
+        "moonlit/0064.png",
+        "moonlit/0065.png",
+        "moonlit/0066.png",
+        "moonlit/0067.png",
+        "moonlit/0068.png",
+        "moonlit/0069.png",
+        "moonlit/0070.png",
+        "moonlit/0071.png",
+        "moonlit/0072.png",
+        "moonlit/0073.png",
+        "moonlit/0074.png",
+        "moonlit/0075.png",
+        "moonlit/0076.png",
+        "moonlit/0077.png",
+        "moonlit/0078.png",
+        "moonlit/0079.png",
+        "moonlit/0080.png",
+        "moonlit/0081.png",
+        "moonlit/0082.png",
+        "moonlit/0083.png",
+        "moonlit/0084.png",
+        "moonlit/0085.png",
+        "moonlit/0086.png",
+        "moonlit/0087.png",
+        "moonlit/0088.png",
+        "moonlit/0089.png",
+        "moonlit/0090.png",
+        "moonlit/0091.png",
+        "moonlit/0092.png",
+        "moonlit/0093.png",
+        "moonlit/0094.png",
+        "moonlit/0095.png",
+        "moonlit/0096.png",
+        "moonlit/0097.png",
+        "moonlit/0098.png",
+        "moonlit/0099.png",
+        "moonlit/0100.png",
+        "moonlit/0101.png",
+        "moonlit/0102.png",
+        "moonlit/0103.png",
+        "moonlit/0104.png",
+        "moonlit/0105.png",
+        "moonlit/0106.png",
+        "moonlit/0107.png",
+        "moonlit/0108.png",
+        "moonlit/0109.png",
+        "moonlit/0110.png",
+        "moonlit/0111.png",
+        "moonlit/0112.png",
+        "moonlit/0113.png",
+        "moonlit/0114.png",
+        "moonlit/0115.png",
+        "moonlit/0116.png",
+        "moonlit/0117.png",
+        "moonlit/0118.png",
+        "moonlit/0119.png",
+        "moonlit/0120.png",
+        "moonlit/0121.png",
+        "moonlit/0122.png",
+        "moonlit/0123.png",
+        "moonlit/0124.png",
+        "moonlit/0125.png",
+        "moonlit/0126.png",
+        "moonlit/0127.png",
+        "moonlit/0128.png",
+        "moonlit/0129.png",
+        "moonlit/0130.png",
+        "moonlit/0131.png",
+        "moonlit/0132.png",
+        "moonlit/0133.png",
+        "moonlit/0134.png",
+        "moonlit/0135.png",
+        "moonlit/0136.png",
+        "moonlit/0137.png",
+        "moonlit/0138.png",
+        "moonlit/0139.png",
+        "moonlit/0140.png",
+        "moonlit/0141.png",
+        "moonlit/0142.png",
+        "moonlit/0143.png",
+        "moonlit/0144.png",
+        "moonlit/0145.png",
+        "moonlit/0146.png",
+        "moonlit/0147.png",
+        "moonlit/0148.png",
+        "moonlit/0149.png",
+        "moonlit/0150.png",
+        "moonlit/0151.png",
+        "moonlit/0152.png",
+        "moonlit/0153.png",
+        "moonlit/0154.png",
+        "moonlit/0155.png",
+        "moonlit/0156.png",
+        "moonlit/0157.png",
+        "moonlit/0158.png",
+        "moonlit/0159.png",
+        "moonlit/0160.png",
+        "moonlit/0161.png",
+        "moonlit/0162.png",
+        "moonlit/0163.png",
+        "moonlit/0164.png",
+        "moonlit/0165.png",
+        "moonlit/0166.png",
+        "moonlit/0167.png",
+        "moonlit/0168.png",
+        "moonlit/0169.png",
+        "moonlit/0170.png",
+        "moonlit/0171.png",
+        "moonlit/0172.png",
+        "moonlit/0173.png",
+        "moonlit/0174.png",
+        "moonlit/0175.png",
+        "moonlit/0176.png",
+        "moonlit/0177.png",
+        "moonlit/0178.png",
+        "moonlit/0179.png",
+        "moonlit/0180.png",
+        "moonlit/0181.png",
+        "moonlit/0182.png",
+        "moonlit/0183.png",
+        "moonlit/0184.png",
+        "moonlit/0185.png",
+        "moonlit/0186.png",
+        "moonlit/0187.png",
+        "moonlit/0188.png",
+        "moonlit/0189.png",
+        "moonlit/0190.png",
+        "moonlit/0191.png",
+        "moonlit/0192.png",
+        "moonlit/0193.png",
+        "moonlit/0194.png",
+        "moonlit/0195.png",
+        "moonlit/0196.png",
+        "moonlit/0197.png",
+        "moonlit/0198.png",
+        "moonlit/0199.png",
+        "moonlit/0200.png",
+        "moonlit/0201.png",
+        "moonlit/0202.png",
+        "moonlit/0203.png",
+        "moonlit/0204.png",
+        "moonlit/0205.png",
+        "moonlit/0206.png",
+        "moonlit/0207.png",
+        "moonlit/0208.png",
+        "moonlit/0209.png",
+        "moonlit/0210.png",
+        "moonlit/0211.png",
+        "moonlit/0212.png",
+        "moonlit/0213.png",
+        "moonlit/0214.png",
+        "moonlit/0215.png",
+        "moonlit/0216.png",
+        "moonlit/0217.png",
+        "moonlit/0218.png",
+        "moonlit/0219.png",
+        "moonlit/0220.png",
+        "moonlit/0221.png",
+        "moonlit/0222.png",
+        "moonlit/0223.png",
+        "moonlit/0224.png",
+        "moonlit/0225.png",
+        "moonlit/0226.png",
+        "moonlit/0227.png",
+        "moonlit/0228.png",
+        "moonlit/0229.png",
+        "moonlit/0230.png",
+        "moonlit/0231.png",
+        "moonlit/0232.png",
+        "moonlit/0233.png",
+        "moonlit/0234.png",
+        "moonlit/0235.png",
+        "moonlit/0236.png",
+        "moonlit/0237.png",
+        "moonlit/0238.png",
+        "moonlit/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0000_0011.png",
+          "sha256": "c1b8877be6427c4cbb922a34038143afa83889a16394fd753ef2c09fde0f62f5",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0012_0023.png",
+          "sha256": "71601ee0e605d875cb38f58e52483a3e9f20082b1b40b30991c888f049cca10d",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0024_0035.png",
+          "sha256": "6c9ab0a005c05d34895ccd63cf4a5fe73369a2e8e574a02eb9873269c13e84ee",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0036_0047.png",
+          "sha256": "764c5ff629d8eac3248f676516484785d8dfb34750976383b0ca675cc1f88e75",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0048_0059.png",
+          "sha256": "faf19fa5b89fdf3b1573c03c47b5044ba82f8054ee06117f5c782348ae44c0a7",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0060_0071.png",
+          "sha256": "2d97039247a6ba62effbbfb6090939c3c7d19b974db428d0d5e9e049442836a4",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0072_0083.png",
+          "sha256": "db9382ed15490399d6e26d10853a129372b96b5799c221dddc697a19fb6c2ec1",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0084_0095.png",
+          "sha256": "9985713a9d25ad603f0d083fe563ddc4049b1682dccbef9a69ae4c5bafd67ff6",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0096_0107.png",
+          "sha256": "08e913db69faee46887346c5fed7c52ee4bb2bd8ce8b6c60c909be66d27ae540",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0108_0119.png",
+          "sha256": "1633a5a3d27f45ac6cd75d65e1af0603c94c5f06d5b05bd57086a97166d93f63",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0120_0131.png",
+          "sha256": "0ff74852a2c4cfc4c5213c1acb9827783535e5e71be33e2553145a1caa8bc099",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0132_0143.png",
+          "sha256": "79e2847e4fd10e39dae1883b9dc2e09d0f8fe7e1d73fca18a85e118c5c35d01a",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0144_0155.png",
+          "sha256": "463e01336481b90a2669ccad3d568b37db0e04c8ce88097bf8a0cbd8a0826f62",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0156_0167.png",
+          "sha256": "a9c046b769239ab2057240983babd4f0b67efbe453c97554322f00de40ff1b4c",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0168_0179.png",
+          "sha256": "31f630d5a78c6e457e2d9da4c91205f80d696c7e35a282f79c8e35fbbc2d7384",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0180_0191.png",
+          "sha256": "68ec76dbd2abf9aa074fc6b0d1f3cfb938880fc6af5e73dd2c02a3158ed46bf5",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0192_0203.png",
+          "sha256": "3fa3c5fdc794d1f523f8a32df4aaf215869a52bdb6e0b56b3e69b8b625c738e9",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0204_0215.png",
+          "sha256": "fb0c9f9e5886a659d78e5647e1d8210384990525cb3adc8c2d761d9702241768",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0216_0227.png",
+          "sha256": "bae2ba66e7b08c23f0b19f307060efa4dd1841456d903222019e42e903596282",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/moonlit_0228_0239.png",
+          "sha256": "a0b4c11a63c3717025d74a75fa07363f6c453d7fc2cf194873e118308b556fd1",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    },
+    "water_loop": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 0.0018054874381050467,
+        "maximum": 0.002140812110155821,
+        "worst_source_index": 139
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.00017578125,
+        "worst_source_index": 156
+      },
+      "loop_boundary_delta": 0.0016569902654737234,
+      "wrapped_seam_triplets": [
+        {
+          "source_index": 239,
+          "isolated_flash_fraction": 4.557291666666667e-05,
+          "maximum_middle_excursion": 0.42352938652038574
+        },
+        {
+          "source_index": 0,
+          "isolated_flash_fraction": 4.557291666666667e-05,
+          "maximum_middle_excursion": 0.3450980484485626
+        }
+      ],
+      "loop_to_median_delta_ratio": 0.917752309156369,
+      "all_frames_static": false,
+      "ordered_source_frames": [
+        "water_loop/0000.png",
+        "water_loop/0001.png",
+        "water_loop/0002.png",
+        "water_loop/0003.png",
+        "water_loop/0004.png",
+        "water_loop/0005.png",
+        "water_loop/0006.png",
+        "water_loop/0007.png",
+        "water_loop/0008.png",
+        "water_loop/0009.png",
+        "water_loop/0010.png",
+        "water_loop/0011.png",
+        "water_loop/0012.png",
+        "water_loop/0013.png",
+        "water_loop/0014.png",
+        "water_loop/0015.png",
+        "water_loop/0016.png",
+        "water_loop/0017.png",
+        "water_loop/0018.png",
+        "water_loop/0019.png",
+        "water_loop/0020.png",
+        "water_loop/0021.png",
+        "water_loop/0022.png",
+        "water_loop/0023.png",
+        "water_loop/0024.png",
+        "water_loop/0025.png",
+        "water_loop/0026.png",
+        "water_loop/0027.png",
+        "water_loop/0028.png",
+        "water_loop/0029.png",
+        "water_loop/0030.png",
+        "water_loop/0031.png",
+        "water_loop/0032.png",
+        "water_loop/0033.png",
+        "water_loop/0034.png",
+        "water_loop/0035.png",
+        "water_loop/0036.png",
+        "water_loop/0037.png",
+        "water_loop/0038.png",
+        "water_loop/0039.png",
+        "water_loop/0040.png",
+        "water_loop/0041.png",
+        "water_loop/0042.png",
+        "water_loop/0043.png",
+        "water_loop/0044.png",
+        "water_loop/0045.png",
+        "water_loop/0046.png",
+        "water_loop/0047.png",
+        "water_loop/0048.png",
+        "water_loop/0049.png",
+        "water_loop/0050.png",
+        "water_loop/0051.png",
+        "water_loop/0052.png",
+        "water_loop/0053.png",
+        "water_loop/0054.png",
+        "water_loop/0055.png",
+        "water_loop/0056.png",
+        "water_loop/0057.png",
+        "water_loop/0058.png",
+        "water_loop/0059.png",
+        "water_loop/0060.png",
+        "water_loop/0061.png",
+        "water_loop/0062.png",
+        "water_loop/0063.png",
+        "water_loop/0064.png",
+        "water_loop/0065.png",
+        "water_loop/0066.png",
+        "water_loop/0067.png",
+        "water_loop/0068.png",
+        "water_loop/0069.png",
+        "water_loop/0070.png",
+        "water_loop/0071.png",
+        "water_loop/0072.png",
+        "water_loop/0073.png",
+        "water_loop/0074.png",
+        "water_loop/0075.png",
+        "water_loop/0076.png",
+        "water_loop/0077.png",
+        "water_loop/0078.png",
+        "water_loop/0079.png",
+        "water_loop/0080.png",
+        "water_loop/0081.png",
+        "water_loop/0082.png",
+        "water_loop/0083.png",
+        "water_loop/0084.png",
+        "water_loop/0085.png",
+        "water_loop/0086.png",
+        "water_loop/0087.png",
+        "water_loop/0088.png",
+        "water_loop/0089.png",
+        "water_loop/0090.png",
+        "water_loop/0091.png",
+        "water_loop/0092.png",
+        "water_loop/0093.png",
+        "water_loop/0094.png",
+        "water_loop/0095.png",
+        "water_loop/0096.png",
+        "water_loop/0097.png",
+        "water_loop/0098.png",
+        "water_loop/0099.png",
+        "water_loop/0100.png",
+        "water_loop/0101.png",
+        "water_loop/0102.png",
+        "water_loop/0103.png",
+        "water_loop/0104.png",
+        "water_loop/0105.png",
+        "water_loop/0106.png",
+        "water_loop/0107.png",
+        "water_loop/0108.png",
+        "water_loop/0109.png",
+        "water_loop/0110.png",
+        "water_loop/0111.png",
+        "water_loop/0112.png",
+        "water_loop/0113.png",
+        "water_loop/0114.png",
+        "water_loop/0115.png",
+        "water_loop/0116.png",
+        "water_loop/0117.png",
+        "water_loop/0118.png",
+        "water_loop/0119.png",
+        "water_loop/0120.png",
+        "water_loop/0121.png",
+        "water_loop/0122.png",
+        "water_loop/0123.png",
+        "water_loop/0124.png",
+        "water_loop/0125.png",
+        "water_loop/0126.png",
+        "water_loop/0127.png",
+        "water_loop/0128.png",
+        "water_loop/0129.png",
+        "water_loop/0130.png",
+        "water_loop/0131.png",
+        "water_loop/0132.png",
+        "water_loop/0133.png",
+        "water_loop/0134.png",
+        "water_loop/0135.png",
+        "water_loop/0136.png",
+        "water_loop/0137.png",
+        "water_loop/0138.png",
+        "water_loop/0139.png",
+        "water_loop/0140.png",
+        "water_loop/0141.png",
+        "water_loop/0142.png",
+        "water_loop/0143.png",
+        "water_loop/0144.png",
+        "water_loop/0145.png",
+        "water_loop/0146.png",
+        "water_loop/0147.png",
+        "water_loop/0148.png",
+        "water_loop/0149.png",
+        "water_loop/0150.png",
+        "water_loop/0151.png",
+        "water_loop/0152.png",
+        "water_loop/0153.png",
+        "water_loop/0154.png",
+        "water_loop/0155.png",
+        "water_loop/0156.png",
+        "water_loop/0157.png",
+        "water_loop/0158.png",
+        "water_loop/0159.png",
+        "water_loop/0160.png",
+        "water_loop/0161.png",
+        "water_loop/0162.png",
+        "water_loop/0163.png",
+        "water_loop/0164.png",
+        "water_loop/0165.png",
+        "water_loop/0166.png",
+        "water_loop/0167.png",
+        "water_loop/0168.png",
+        "water_loop/0169.png",
+        "water_loop/0170.png",
+        "water_loop/0171.png",
+        "water_loop/0172.png",
+        "water_loop/0173.png",
+        "water_loop/0174.png",
+        "water_loop/0175.png",
+        "water_loop/0176.png",
+        "water_loop/0177.png",
+        "water_loop/0178.png",
+        "water_loop/0179.png",
+        "water_loop/0180.png",
+        "water_loop/0181.png",
+        "water_loop/0182.png",
+        "water_loop/0183.png",
+        "water_loop/0184.png",
+        "water_loop/0185.png",
+        "water_loop/0186.png",
+        "water_loop/0187.png",
+        "water_loop/0188.png",
+        "water_loop/0189.png",
+        "water_loop/0190.png",
+        "water_loop/0191.png",
+        "water_loop/0192.png",
+        "water_loop/0193.png",
+        "water_loop/0194.png",
+        "water_loop/0195.png",
+        "water_loop/0196.png",
+        "water_loop/0197.png",
+        "water_loop/0198.png",
+        "water_loop/0199.png",
+        "water_loop/0200.png",
+        "water_loop/0201.png",
+        "water_loop/0202.png",
+        "water_loop/0203.png",
+        "water_loop/0204.png",
+        "water_loop/0205.png",
+        "water_loop/0206.png",
+        "water_loop/0207.png",
+        "water_loop/0208.png",
+        "water_loop/0209.png",
+        "water_loop/0210.png",
+        "water_loop/0211.png",
+        "water_loop/0212.png",
+        "water_loop/0213.png",
+        "water_loop/0214.png",
+        "water_loop/0215.png",
+        "water_loop/0216.png",
+        "water_loop/0217.png",
+        "water_loop/0218.png",
+        "water_loop/0219.png",
+        "water_loop/0220.png",
+        "water_loop/0221.png",
+        "water_loop/0222.png",
+        "water_loop/0223.png",
+        "water_loop/0224.png",
+        "water_loop/0225.png",
+        "water_loop/0226.png",
+        "water_loop/0227.png",
+        "water_loop/0228.png",
+        "water_loop/0229.png",
+        "water_loop/0230.png",
+        "water_loop/0231.png",
+        "water_loop/0232.png",
+        "water_loop/0233.png",
+        "water_loop/0234.png",
+        "water_loop/0235.png",
+        "water_loop/0236.png",
+        "water_loop/0237.png",
+        "water_loop/0238.png",
+        "water_loop/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0000_0011.png",
+          "sha256": "58d63539347bf6ab2e5cdf67858aa0b93976dd93bdfecb7cc941d93926b10498",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0012_0023.png",
+          "sha256": "882a83477fdc49aac226c930b544bec47d65b343377006ab633a95c5408598f4",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0024_0035.png",
+          "sha256": "83f2133e14ae0cedc9154d6e78fc9a307fa294dbdba04dd64b04b70819274e32",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0036_0047.png",
+          "sha256": "d53663ef5e92a575d4faf31f883c0569c46a3b5495e5286e5d7784dc3fb7c0b8",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0048_0059.png",
+          "sha256": "eb435be8de333fb65c0b9ff57aef17432d4f05b31a65e4e06e610ed0989f8689",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0060_0071.png",
+          "sha256": "7d86245a44a30eae0041a007327bd6db63cc5dfca4c4657d0f7699055b4c77ff",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0072_0083.png",
+          "sha256": "31b6a466bb081e38081ea91b9f2a74bc14140c9a154c33c55407454ecda1d021",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0084_0095.png",
+          "sha256": "12219c4e000313efc0e2f0b7a6b13d6057006f8259262851e1c84e0041e7bd0e",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0096_0107.png",
+          "sha256": "56ff058db9224ecb33c1addb929165d2adc2d82a957a2069feee3d3eee20da5f",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0108_0119.png",
+          "sha256": "7e718d0dd2976e7b97536c03e5746a97166d42e21b03e65764bb1cf3a7a9f8ef",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0120_0131.png",
+          "sha256": "f0fd2b5aab5eb53fd6e24934d8d9641966227387a8b3e557290472681e91fbd2",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0132_0143.png",
+          "sha256": "dfbf82d90a568c929bdc36e011070d219073afe81be5abbfe3c680b0c621767c",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0144_0155.png",
+          "sha256": "915179c58eefeeb8817d962146b315eb48799354a406b3945f788fd5922f3ba3",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0156_0167.png",
+          "sha256": "108e0d6a26cf797d04840b54e63f08f80ea0d5c22fe951be6e17a97a7a192603",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0168_0179.png",
+          "sha256": "6ca09a913c4af3f47567bccc46c29ff0f40996f206a035c915336f7d4c2f8da3",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0180_0191.png",
+          "sha256": "a8da11773dadd7d40be861cbf7e7b9c415f84736c5e851f64ae0427a3b9a841c",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0192_0203.png",
+          "sha256": "c3cff570fec2f293a97c9679e56eacb5440299d7bb8c6f1438df31e22cdb874b",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0204_0215.png",
+          "sha256": "71c04568c06405f6ba821b2b4b19c0d933152d1e0731b98af68c30c15d36d07b",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0216_0227.png",
+          "sha256": "7ca8464d6b7bbdac2b12cc170b050a820703074218e221acadf1c3805c7c94bc",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/water_loop_0228_0239.png",
+          "sha256": "d2b722ddb8d0188baea28fabba810a4bd56c69c1ce0c1123438aff4c5da23961",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    },
+    "cast_neutral": {
+      "frames_inspected": 120,
+      "adjacent_pairs": 119,
+      "mean_absolute_rgb_delta": {
+        "median": 0.008120788261294365,
+        "maximum": 0.009366489015519619,
+        "worst_source_index": 58
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.00046875,
+        "worst_source_index": 60
+      },
+      "ordered_source_frames": [
+        "cast_neutral/0000.png",
+        "cast_neutral/0001.png",
+        "cast_neutral/0002.png",
+        "cast_neutral/0003.png",
+        "cast_neutral/0004.png",
+        "cast_neutral/0005.png",
+        "cast_neutral/0006.png",
+        "cast_neutral/0007.png",
+        "cast_neutral/0008.png",
+        "cast_neutral/0009.png",
+        "cast_neutral/0010.png",
+        "cast_neutral/0011.png",
+        "cast_neutral/0012.png",
+        "cast_neutral/0013.png",
+        "cast_neutral/0014.png",
+        "cast_neutral/0015.png",
+        "cast_neutral/0016.png",
+        "cast_neutral/0017.png",
+        "cast_neutral/0018.png",
+        "cast_neutral/0019.png",
+        "cast_neutral/0020.png",
+        "cast_neutral/0021.png",
+        "cast_neutral/0022.png",
+        "cast_neutral/0023.png",
+        "cast_neutral/0024.png",
+        "cast_neutral/0025.png",
+        "cast_neutral/0026.png",
+        "cast_neutral/0027.png",
+        "cast_neutral/0028.png",
+        "cast_neutral/0029.png",
+        "cast_neutral/0030.png",
+        "cast_neutral/0031.png",
+        "cast_neutral/0032.png",
+        "cast_neutral/0033.png",
+        "cast_neutral/0034.png",
+        "cast_neutral/0035.png",
+        "cast_neutral/0036.png",
+        "cast_neutral/0037.png",
+        "cast_neutral/0038.png",
+        "cast_neutral/0039.png",
+        "cast_neutral/0040.png",
+        "cast_neutral/0041.png",
+        "cast_neutral/0042.png",
+        "cast_neutral/0043.png",
+        "cast_neutral/0044.png",
+        "cast_neutral/0045.png",
+        "cast_neutral/0046.png",
+        "cast_neutral/0047.png",
+        "cast_neutral/0048.png",
+        "cast_neutral/0049.png",
+        "cast_neutral/0050.png",
+        "cast_neutral/0051.png",
+        "cast_neutral/0052.png",
+        "cast_neutral/0053.png",
+        "cast_neutral/0054.png",
+        "cast_neutral/0055.png",
+        "cast_neutral/0056.png",
+        "cast_neutral/0057.png",
+        "cast_neutral/0058.png",
+        "cast_neutral/0059.png",
+        "cast_neutral/0060.png",
+        "cast_neutral/0061.png",
+        "cast_neutral/0062.png",
+        "cast_neutral/0063.png",
+        "cast_neutral/0064.png",
+        "cast_neutral/0065.png",
+        "cast_neutral/0066.png",
+        "cast_neutral/0067.png",
+        "cast_neutral/0068.png",
+        "cast_neutral/0069.png",
+        "cast_neutral/0070.png",
+        "cast_neutral/0071.png",
+        "cast_neutral/0072.png",
+        "cast_neutral/0073.png",
+        "cast_neutral/0074.png",
+        "cast_neutral/0075.png",
+        "cast_neutral/0076.png",
+        "cast_neutral/0077.png",
+        "cast_neutral/0078.png",
+        "cast_neutral/0079.png",
+        "cast_neutral/0080.png",
+        "cast_neutral/0081.png",
+        "cast_neutral/0082.png",
+        "cast_neutral/0083.png",
+        "cast_neutral/0084.png",
+        "cast_neutral/0085.png",
+        "cast_neutral/0086.png",
+        "cast_neutral/0087.png",
+        "cast_neutral/0088.png",
+        "cast_neutral/0089.png",
+        "cast_neutral/0090.png",
+        "cast_neutral/0091.png",
+        "cast_neutral/0092.png",
+        "cast_neutral/0093.png",
+        "cast_neutral/0094.png",
+        "cast_neutral/0095.png",
+        "cast_neutral/0096.png",
+        "cast_neutral/0097.png",
+        "cast_neutral/0098.png",
+        "cast_neutral/0099.png",
+        "cast_neutral/0100.png",
+        "cast_neutral/0101.png",
+        "cast_neutral/0102.png",
+        "cast_neutral/0103.png",
+        "cast_neutral/0104.png",
+        "cast_neutral/0105.png",
+        "cast_neutral/0106.png",
+        "cast_neutral/0107.png",
+        "cast_neutral/0108.png",
+        "cast_neutral/0109.png",
+        "cast_neutral/0110.png",
+        "cast_neutral/0111.png",
+        "cast_neutral/0112.png",
+        "cast_neutral/0113.png",
+        "cast_neutral/0114.png",
+        "cast_neutral/0115.png",
+        "cast_neutral/0116.png",
+        "cast_neutral/0117.png",
+        "cast_neutral/0118.png",
+        "cast_neutral/0119.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0000_0011.png",
+          "sha256": "69b0c71f9932913e33caadcd5d1f8deb826b2bb18876e25c83a05123b847e035",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0012_0023.png",
+          "sha256": "9c82b4190b12d3c9b3661db09775adef44c1c1c94b7243d2e923f04936e764ed",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0024_0035.png",
+          "sha256": "619a05fb9ae1a4ae71d0172f527be9f456549fc3ee9f025639a5bd4876546b14",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0036_0047.png",
+          "sha256": "a7cb312bc8bcbf9570bde04619856270a2296da6c9257abbad81a11b2ef4e440",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0048_0059.png",
+          "sha256": "798be00e1932fcc91813dce2d6793722f72d8f2753ae6e51ef4edaffb164af91",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0060_0071.png",
+          "sha256": "0d70268f9b783946ac3b55264f2e3cdde1c8e0b26e8172beae3941af6e4c74fb",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0072_0083.png",
+          "sha256": "84c428b2b5fe335fff86ba5fdd98685c4d6bf674618b3ce854e00ba1cdb69073",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0084_0095.png",
+          "sha256": "1ed90e075ec544745ac9bd5d68bf5faae862b36ee24d6144173c23c79737a21d",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0096_0107.png",
+          "sha256": "2cc3db0cf3fc31d938a78171e6601698ffca8854e9bfe213df6e35620a44889d",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_neutral_0108_0119.png",
+          "sha256": "428f5e971f8a3040bada1e5fb08c91f4384de9cfa4d6e0fa75d6c4f586c468f0",
+          "source_indices": [
+            108,
+            119
+          ]
+        }
+      ]
+    },
+    "cast_moonlit": {
+      "frames_inspected": 120,
+      "adjacent_pairs": 119,
+      "mean_absolute_rgb_delta": {
+        "median": 0.006451218854635954,
+        "maximum": 0.007238561753183603,
+        "worst_source_index": 53
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.00036458333333333335,
+        "worst_source_index": 36
+      },
+      "ordered_source_frames": [
+        "cast_moonlit/0000.png",
+        "cast_moonlit/0001.png",
+        "cast_moonlit/0002.png",
+        "cast_moonlit/0003.png",
+        "cast_moonlit/0004.png",
+        "cast_moonlit/0005.png",
+        "cast_moonlit/0006.png",
+        "cast_moonlit/0007.png",
+        "cast_moonlit/0008.png",
+        "cast_moonlit/0009.png",
+        "cast_moonlit/0010.png",
+        "cast_moonlit/0011.png",
+        "cast_moonlit/0012.png",
+        "cast_moonlit/0013.png",
+        "cast_moonlit/0014.png",
+        "cast_moonlit/0015.png",
+        "cast_moonlit/0016.png",
+        "cast_moonlit/0017.png",
+        "cast_moonlit/0018.png",
+        "cast_moonlit/0019.png",
+        "cast_moonlit/0020.png",
+        "cast_moonlit/0021.png",
+        "cast_moonlit/0022.png",
+        "cast_moonlit/0023.png",
+        "cast_moonlit/0024.png",
+        "cast_moonlit/0025.png",
+        "cast_moonlit/0026.png",
+        "cast_moonlit/0027.png",
+        "cast_moonlit/0028.png",
+        "cast_moonlit/0029.png",
+        "cast_moonlit/0030.png",
+        "cast_moonlit/0031.png",
+        "cast_moonlit/0032.png",
+        "cast_moonlit/0033.png",
+        "cast_moonlit/0034.png",
+        "cast_moonlit/0035.png",
+        "cast_moonlit/0036.png",
+        "cast_moonlit/0037.png",
+        "cast_moonlit/0038.png",
+        "cast_moonlit/0039.png",
+        "cast_moonlit/0040.png",
+        "cast_moonlit/0041.png",
+        "cast_moonlit/0042.png",
+        "cast_moonlit/0043.png",
+        "cast_moonlit/0044.png",
+        "cast_moonlit/0045.png",
+        "cast_moonlit/0046.png",
+        "cast_moonlit/0047.png",
+        "cast_moonlit/0048.png",
+        "cast_moonlit/0049.png",
+        "cast_moonlit/0050.png",
+        "cast_moonlit/0051.png",
+        "cast_moonlit/0052.png",
+        "cast_moonlit/0053.png",
+        "cast_moonlit/0054.png",
+        "cast_moonlit/0055.png",
+        "cast_moonlit/0056.png",
+        "cast_moonlit/0057.png",
+        "cast_moonlit/0058.png",
+        "cast_moonlit/0059.png",
+        "cast_moonlit/0060.png",
+        "cast_moonlit/0061.png",
+        "cast_moonlit/0062.png",
+        "cast_moonlit/0063.png",
+        "cast_moonlit/0064.png",
+        "cast_moonlit/0065.png",
+        "cast_moonlit/0066.png",
+        "cast_moonlit/0067.png",
+        "cast_moonlit/0068.png",
+        "cast_moonlit/0069.png",
+        "cast_moonlit/0070.png",
+        "cast_moonlit/0071.png",
+        "cast_moonlit/0072.png",
+        "cast_moonlit/0073.png",
+        "cast_moonlit/0074.png",
+        "cast_moonlit/0075.png",
+        "cast_moonlit/0076.png",
+        "cast_moonlit/0077.png",
+        "cast_moonlit/0078.png",
+        "cast_moonlit/0079.png",
+        "cast_moonlit/0080.png",
+        "cast_moonlit/0081.png",
+        "cast_moonlit/0082.png",
+        "cast_moonlit/0083.png",
+        "cast_moonlit/0084.png",
+        "cast_moonlit/0085.png",
+        "cast_moonlit/0086.png",
+        "cast_moonlit/0087.png",
+        "cast_moonlit/0088.png",
+        "cast_moonlit/0089.png",
+        "cast_moonlit/0090.png",
+        "cast_moonlit/0091.png",
+        "cast_moonlit/0092.png",
+        "cast_moonlit/0093.png",
+        "cast_moonlit/0094.png",
+        "cast_moonlit/0095.png",
+        "cast_moonlit/0096.png",
+        "cast_moonlit/0097.png",
+        "cast_moonlit/0098.png",
+        "cast_moonlit/0099.png",
+        "cast_moonlit/0100.png",
+        "cast_moonlit/0101.png",
+        "cast_moonlit/0102.png",
+        "cast_moonlit/0103.png",
+        "cast_moonlit/0104.png",
+        "cast_moonlit/0105.png",
+        "cast_moonlit/0106.png",
+        "cast_moonlit/0107.png",
+        "cast_moonlit/0108.png",
+        "cast_moonlit/0109.png",
+        "cast_moonlit/0110.png",
+        "cast_moonlit/0111.png",
+        "cast_moonlit/0112.png",
+        "cast_moonlit/0113.png",
+        "cast_moonlit/0114.png",
+        "cast_moonlit/0115.png",
+        "cast_moonlit/0116.png",
+        "cast_moonlit/0117.png",
+        "cast_moonlit/0118.png",
+        "cast_moonlit/0119.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0000_0011.png",
+          "sha256": "a6d7af69dbcdf417aff774253483c5c086f0c5c8b87532c1e5b38238a30ffa53",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0012_0023.png",
+          "sha256": "f6d38061674c4713b073527b153ddbc7960b64ca94d49bc679107b1dfeaaace2",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0024_0035.png",
+          "sha256": "3e1a9dea9a50e968badb9c6af826e57d204b58d4eb67bae3dcb9bad81454553e",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0036_0047.png",
+          "sha256": "f46ab7aa2d201eda7dc0ee4aaa5fd125324c70c95118c247bb5bd6c638f7fc97",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0048_0059.png",
+          "sha256": "181863d0bad23f74e7b40d4fcce3194ff2831a988916acd02c5ec5d4b4cc045c",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0060_0071.png",
+          "sha256": "84bb69e1c46151dc1a0f23e46fca433e967237538c88f4c69492041f1bca829f",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0072_0083.png",
+          "sha256": "33d1640e9007e4c9b1f51f03170a9fbccd5345631f0be2151e04c4ffc613532d",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0084_0095.png",
+          "sha256": "6087327ea6fd42155a08e2ce355240a7fdd25e0efe4236fd412dec94b6ade2c6",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0096_0107.png",
+          "sha256": "65627b92f7051b2cabff67b547b9ba2347debb2dea3d2268aaccb5b5e2094d30",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-r24-chronology/cast_moonlit_0108_0119.png",
+          "sha256": "e576c5bdfdeccdabaadf8fa6de724c19c804f7ca42ee5e5c6c16140b98409cbc",
+          "source_indices": [
+            108,
+            119
+          ]
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Pixel differences include expected camera and water motion.",
+    "Flash counts flag candidates for inspection, not automatic art judgments.",
+    "Ordered burst sheets use every consecutive source frame; no interpolated pictures.",
+    "Continuous playback and independent visual assessment remain required."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "pass": true,
+  "candidate_id": "material-study-r24",
+  "blend_sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016",
+  "source_freeze_sha256": "6e4c1efd0c92e5e695dbe474bfee7406954d2149c21bdfb1add56b01e5a781cf",
+  "blender_version": "4.3.2",
+  "cycles_max_samples": 32,
+  "adaptive_min_samples": 16,
+  "seed": 19,
+  "terrace_dimensions_m": [
+    100.0,
+    60.0
+  ],
+  "terrace_z_m": 35,
+  "sea_z_m": 0,
+  "source_moon_azimuth": 119.9999927876594,
+  "source_moon_elevation": 14.999994609680504,
+  "moon_diameter_deg": 0.7999999938029067,
+  "actual_basalt_mesh_count": 140,
+  "outward_grounded_benches": 3,
+  "noncoincident_cap_check": true,
+  "upper_cliff_cap_count": 35,
+  "upper_cliff_caps_separate_from_deck": true,
+  "wet_material_slot_and_transition_check": true,
+  "masked_crest_normal_graph_check": true,
+  "actual_shrub_mesh_count": 56,
+  "decoded_8bit_texture_bytes": 8454144,
+  "upward_contact_foam_faces": 457,
+  "all_images_packed": true,
+  "packed_production_atlas_matches_source": true,
+  "packed_water_albedo_matches_source": true,
+  "packed_basalt_albedo_matches_source": true,
+  "packed_crest_mask_matches_source": true,
+  "quiet_diffuse_normal_lod_check": true,
+  "materials": {
+    "cast_original_Crown soldier": {
+      "pixel_color_sampling": [
+        "Closest"
+      ],
+      "role": "diagnostic cast or light"
+    },
+    "cast_original_Iselin": {
+      "pixel_color_sampling": [
+        "Closest"
+      ],
+      "role": "diagnostic cast or light"
+    },
+    "cast_original_Lucan": {
+      "pixel_color_sampling": [
+        "Closest"
+      ],
+      "role": "diagnostic cast or light"
+    },
+    "crater_ash": {
+      "pixel_color_sampling": [
+        "Closest",
+        "Closest"
+      ],
+      "role": "non_emissive_environment"
+    },
+    "dry_basalt": {
+      "pixel_color_sampling": [
+        "Closest",
+        "Closest"
+      ],
+      "role": "non_emissive_environment"
+    },
+    "dry_grass": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "dry_grass_tip": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "edge_chips": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "edge_rim": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "foam": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "foam_tip": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "leaf_middle": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "leaf_shadow": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "leaf_tip": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "Material": {
+      "pixel_color_sampling": [],
+      "role": "diagnostic cast or light"
+    },
+    "moon_disk_only": {
+      "pixel_color_sampling": [],
+      "role": "diagnostic cast or light"
+    },
+    "red_ash": {
+      "pixel_color_sampling": [
+        "Closest",
+        "Closest"
+      ],
+      "role": "non_emissive_environment"
+    },
+    "salt_wet": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "seawater": {
+      "pixel_color_sampling": [
+        "Closest",
+        "Closest",
+        "Closest",
+        "Closest"
+      ],
+      "role": "non_emissive_environment"
+    },
+    "thin_camera_silhouette": {
+      "pixel_color_sampling": [],
+      "role": "non_emissive_environment"
+    },
+    "wet_basalt": {
+      "pixel_color_sampling": [
+        "Closest",
+        "Closest"
+      ],
+      "role": "non_emissive_environment"
+    }
+  },
+  "actual_cast_cards": [
+    {
+      "name": "cast_ground_shallow_rills",
+      "source": null,
+      "anchor": []
+    },
+    {
+      "name": "cast_Lucan",
+      "source": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+      "anchor": [
+        64,
+        116
+      ]
+    },
+    {
+      "name": "cast_Iselin",
+      "source": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+      "anchor": [
+        512,
+        960
+      ]
+    },
+    {
+      "name": "cast_Crown soldier",
+      "source": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+      "anchor": [
+        384,
+        960
+      ]
+    }
+  ]
+}

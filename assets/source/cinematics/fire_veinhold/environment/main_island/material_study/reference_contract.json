@@ -1,0 +1,102 @@
+{
+  "asset_id": "fire_veinhold_material_study_r1",
+  "scope": "Representative 100 m coastal material bay, six materials, fixed lighting, cast calibration and bounded Gallery study; not complete-island acceptance.",
+  "reference_revision": "a36d8a3c485d059ef8f8421c909b8dd46d8c86a9",
+  "references": [
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/lighting_guide.json",
+      "sha256": "309241988faadc6ee4d3efac664177bd3b543e3ef4ef7dca94ca0ced6c2252f1"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_lighting_guide.json",
+      "sha256": "980842e7a23ce579d2b1f2f6b0d1541af00c8bb096ed2254bfe54f2dc3f3e025"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+      "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+      "sha256": "b6093bad03f91b4333ee5c0c5dbf1f5b149d1a3fcab42cbc336fdf12407790cb"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+      "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
+    },
+    {
+      "path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+      "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2"
+    }
+  ],
+  "signature_features": {
+    "BASALT": "Real fractured prism/shelf/rockfall geometry; charcoal matte pixel texture, dark recesses and controlled clustered highlights.",
+    "WET": "Same geological albedo with dark wet band and restrained selective reflection.",
+    "ASH": "Muted granular red-brown ash, dry dark crater patch and real angular talus; no ground emission.",
+    "SCRUB": "Low sparse olive/yellow-green leaf clusters; individual small leaf surfaces rather than green rocks.",
+    "WATER": "Cold-blue ripples, interrupted shore foam and view-dependent broken highlights.",
+    "LIGHT": "Fixed azimuth120/elevation15/diameter0.8 moon guide, neutral inspection preset, readable blue night shadows.",
+    "CAST": "Unmodified current Lucan/Iselin/soldier files with recorded anchors on diagnostic camera-facing cards; near/middle/far views and real foreground occluder."
+  },
+  "geometry": {
+    "diagnostic_sample_dimensions_m": [
+      100,
+      60,
+      35
+    ],
+    "sea_datum_m": 0,
+    "terrace_datum_m": 35,
+    "tolerance_m": 0.01,
+    "scope_note": "Generic metric sample bay is a diagnostic rig, not a new island fragment placement. Full island geometry/contours/fortress/bridges are not accepted here."
+  },
+  "required_views": [
+    "six materials each under neutral and moonlit light",
+    "matched neutral/moonlit coast",
+    "opposite-direction moonlight studies",
+    "ground/talus/scrub views",
+    "actual cast near/middle/far under both lights",
+    "matched 4-second neutral and moonlit camera paths at60Hz",
+    "4-second fixed-camera water loop with explicit seam",
+    "normal and Reduced Motion Gallery captures",
+    "complete representative basalt outcrop profile under neutral and moonlit light"
+  ],
+  "permitted_surface_techniques": {
+    "pixel_albedo": "Image-generated atlas mapped on actual volumes, Closest sampling and fixed metric UVs.",
+    "water": "Actual horizontal water geometry, non-emissive physical shader and periodic bump normals; fine waves do not require volumetric bodies.",
+    "leaves": "Bent small leaf surface triangles; no flat substitutes for required cliff/rock volume.",
+    "cast": "Existing alpha sprites on camera-facing diagnostic cards, unlit image shader preserves source colors; this is calibration, not final action or lighting authoring."
+  },
+  "non_applicability": [
+    "complete island silhouette/eight whole-island views",
+    "fortress and bridge assembly",
+    "smoke animation",
+    "playable collision",
+    "final scene action/music/audio",
+    "decoded movie-player fidelity: no movie player delivered; compact frame-bank Gallery is production fixture"
+  ],
+  "budgets": {
+    "committed_bytes": 67108864,
+    "decoded_texture_bytes": 67108864,
+    "cache_frames": 16
+  },
+  "review": "Three independent non-creator agents each inspect the same frozen candidate scene and game evidence under docs/REFERENCE_TO_3D_STANDARD.md; every category floor, at least96/100, zero blockers. No GitHub Actions."
+}

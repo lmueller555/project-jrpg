@@ -1,0 +1,409 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "object_count": 2021,
+  "polygon_count": 108369,
+  "units": "METRIC",
+  "unit_scale": 1.0,
+  "cliff_width_m": 100,
+  "terrace_depth_m": 60,
+  "terrace_elevation_m": 35,
+  "logical_size": [
+    480,
+    320
+  ],
+  "coastal_contact_foam_count": 183,
+  "sample_contact_foam_count": 74,
+  "texture_bytes": 8716288,
+  "moon_direction": [
+    0.8365163207054138,
+    -0.4829629063606262,
+    0.258819043636322
+  ],
+  "settings": {
+    "version": 1,
+    "asset_id": "fire_veinhold_material_study_r1",
+    "scope": "Representative 100 m coastal material bay, six materials, fixed lighting, cast calibration and bounded Gallery study; not complete-island acceptance.",
+    "blender_version": "4.3.2",
+    "engine": "CYCLES",
+    "device": "CPU",
+    "units": "METRIC",
+    "unit_scale": 1.0,
+    "axes": "X east, Y north, Z up",
+    "sea_datum_m": 0.0,
+    "terrace_elevation_m": 35.0,
+    "cliff_width_m": 100.0,
+    "terrace_depth_m": 60.0,
+    "dimension_tolerance_m": 0.01,
+    "logical_size": [
+      480,
+      320
+    ],
+    "presentation_size": [
+      960,
+      640
+    ],
+    "fps": 60,
+    "cycles_samples": 32,
+    "seed": 19,
+    "use_animated_seed": false,
+    "denoising": true,
+    "threads": 5,
+    "view_transform": "Standard",
+    "exposure": 0.0,
+    "moon": {
+      "azimuth_degrees": 120.0,
+      "elevation_degrees": 15.0,
+      "diameter_degrees": 0.8
+    },
+    "budgets": {
+      "committed_bytes": 67108864,
+      "decoded_texture_bytes": 67108864,
+      "cache_frames": 16
+    },
+    "texture": {
+      "path": "textures/pixel_atlas.png",
+      "interpolation": "Closest",
+      "rock_tile_m": 6.0,
+      "ash_tile_m": 7.0,
+      "packed_color_atlas_size": [
+        256,
+        256
+      ],
+      "note": "256px source and packed production atlas match byte-for-byte; Closest surface lookup, topology-localized highlights and distance-faded fine marks."
+    },
+    "materials": [
+      "dry_basalt",
+      "wet_basalt",
+      "red_ash",
+      "crater_ash",
+      "hardy_scrub",
+      "seawater"
+    ],
+    "motion": {
+      "neutral": 4.0,
+      "moonlit": 4.0,
+      "water_loop": 4.0
+    },
+    "future_scope": [
+      "complete island",
+      "fortress",
+      "reservoir machinery",
+      "bridges",
+      "smoke animation",
+      "character animation",
+      "opening replacement"
+    ],
+    "texture_provenance": {
+      "tool": "image_gen",
+      "generation": "exec-a8388f50-5ade-4344-a5d2-c4231ff85edd",
+      "note": "Approved-reference-derived selected fine mineral clusters, rust/crater ash and a dedicated neutral micrograin quadrant. New production texture, not a changed reference target.",
+      "authoring_source": "textures/pixel_atlas_source.png",
+      "production_preparation": "Exact 256x256 nearest resample from retained generated source; the actual PNG bytes are loaded and packed without an in-memory size override."
+    },
+    "cast": [
+      {
+        "name": "Lucan",
+        "file": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+        "canvas": [
+          128,
+          128
+        ],
+        "anchor": [
+          64,
+          116
+        ],
+        "body_height_m": 1.8
+      },
+      {
+        "name": "Iselin",
+        "file": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+        "canvas": [
+          1024,
+          1024
+        ],
+        "anchor": [
+          512,
+          960
+        ],
+        "body_height_m": 1.72
+      },
+      {
+        "name": "Crown soldier",
+        "file": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+        "canvas": [
+          768,
+          1024
+        ],
+        "anchor": [
+          384,
+          960
+        ],
+        "body_height_m": 1.78
+      }
+    ],
+    "lighting_presets": {
+      "neutral": {
+        "key_energy": 3.0,
+        "diffuse_fill_strength": 0.55,
+        "exposure": 0
+      },
+      "moonlit": {
+        "key_energy": 2.6,
+        "diffuse_fill_strength": 0.85,
+        "exposure": 0.75
+      }
+    },
+    "presentation_palette": {
+      "colors": 128,
+      "method": "One shared 128-color semantic palette; exact squared RGB nearest-color mapping with a 24-bit lookup cache, no dithering or spatial filtering, independent of frame order",
+      "source": "palette.json",
+      "note": "One fixed128 palette. Within22 water slots,18 protect near surface and4 protect distant sea values (2each light) so quiet far water does not jump to unrelated gray ramp entries. No dithering or per-frame palette.",
+      "water_allocation": {
+        "near": 18,
+        "far_neutral": 2,
+        "far_moonlit": 2,
+        "far_controls": [
+          {
+            "camera": "cast_far",
+            "crop_xyxy": [
+              0,
+              68,
+              480,
+              90
+            ]
+          },
+          {
+            "camera": "coast",
+            "crop_xyxy": [
+              0,
+              24,
+              70,
+              90
+            ]
+          }
+        ]
+      },
+      "quantizer": "exact_rgb_nearest_24bit"
+    },
+    "adaptive_sampling": {
+      "enabled": true,
+      "minimum_samples": 16,
+      "threshold": 0.05,
+      "maximum_samples": 32
+    },
+    "water_loop": {
+      "period_seconds": 4,
+      "phase_radians": 6.283185307179586,
+      "reflection_note": "Pixel albedo with fixed world-space near/far UVs and small periodic drift; physical periodic wave normals and view-dependent white reflections.",
+      "reflective_patch_source": "authored_noncolor_crest_mask",
+      "normal_height_mix": 0.62,
+      "far_roughness_add": 0.18,
+      "normal_noise_scale": 0.65,
+      "normal_noise_detail": 1.0,
+      "normal_gate_range": [
+        0.4,
+        0.64
+      ],
+      "normal_gate_interpolation": "SMOOTHERSTEP",
+      "wave_scale": 0.08,
+      "wave_distortion": 2.5,
+      "reflection_breakup_scale": 0.8,
+      "reflection_breakup_threshold": 0.4,
+      "bump_strength": 0.45,
+      "bump_distance_m": 0.12,
+      "roughness_range": [
+        0.18,
+        0.34
+      ],
+      "diffuse_normal_fade_m": [
+        60,
+        180
+      ]
+    },
+    "foliage": "Dense rounded individual leaf surfaces, olive/yellow-green crown accents, short splayed dry tufts.",
+    "candidate_id": "material-study-r24",
+    "denoiser": "OPENIMAGEDENOISE",
+    "blender_build_hash": "32f5fdce0a0a",
+    "blender_archive_sha256": "4da1c956673c0485e63054e563ee69198cc8f80d8157dd7592dffc8a6a5592e6",
+    "grain_quantiles": [
+      0.046268873968335664,
+      0.05903961037948785,
+      0.06982960928547899
+    ],
+    "surface_finish": "Authored thin broken stepped crest control map, pale non-emissive crest color under neutral/night light, physical view-dependent reflection, fixed world heading and quiet distant diffuse normals. Basalt vertical mineral restraint, moon direction, periodic timing and approved targets unchanged.",
+    "water_texture": {
+      "path": "textures/pixel_water.png",
+      "authoring_source": "textures/pixel_water_source.png",
+      "production_size": [
+        256,
+        256
+      ],
+      "generation": "exec-a5182b41-4c39-4939-a923-c1e9cbd15e51",
+      "tile_metres": [
+        6.0,
+        20.0
+      ],
+      "lod_distance_m": [
+        20,
+        110
+      ],
+      "note": "Short isolated stepped wavelet albedo groups at calibrated near/far metric scales, no painted moon path. Irregular masked periodic normals and view-dependent physical reflection.",
+      "uv_drift_amplitude": [
+        0.014,
+        0.01
+      ],
+      "far_albedo_fade_m": [
+        100,
+        220
+      ],
+      "far_albedo_fade_max": 1.0,
+      "world_uv_warp_scale": 0.18,
+      "world_uv_warp_m": 1.4,
+      "base_detail_weight": 0.55
+    },
+    "camera_calibration": "Material close-ups about32\u201336 degrees down and coast about28 degrees down, matching approved material/shoreline views; retained low full-profile pairs independently expose 3D mass and gaps.",
+    "basalt_texture": {
+      "path": "textures/pixel_basalt.png",
+      "authoring_source": "textures/pixel_basalt_source.png",
+      "production_size": [
+        256,
+        256
+      ],
+      "generation": "exec-ed586b7e-7106-4cff-b0d9-015f99a0112e",
+      "note": "Dedicated clustered charcoal/warm-gray albedo with restrained ochre mineral groups and broken weathering seams; actual geometry supplies fracture depth."
+    },
+    "basalt_surface": {
+      "mark_min_luma": 0.04,
+      "warm_b_to_r": 0.55,
+      "cluster_axes": [
+        3.0,
+        3.0,
+        0.7
+      ],
+      "cluster_threshold": 0.63,
+      "restraint": 0.78,
+      "restrained_color": [
+        0.026,
+        0.032,
+        0.043
+      ],
+      "mineral_fade_m": [
+        12,
+        45
+      ]
+    },
+    "render_order": [
+      "water_loop",
+      "neutral",
+      "moonlit"
+    ],
+    "crest_mask": {
+      "path": "textures/pixel_crest_mask.png",
+      "authoring_source": "textures/pixel_crest_mask_source.png",
+      "generation_record": "textures/crest_mask_generation.json",
+      "production_size": [
+        256,
+        256
+      ],
+      "authoring_size": [
+        1254,
+        1254
+      ],
+      "colorspace": "Non-Color",
+      "tile_metres": [
+        8.0,
+        40.0
+      ],
+      "lod_distance_m": [
+        20,
+        120
+      ],
+      "heading_rotation_degrees": 60.0,
+      "reflection_gate": [
+        0.15,
+        0.7
+      ],
+      "color_gate": [
+        0.2,
+        0.8
+      ],
+      "color_fade_m": [
+        80,
+        180
+      ],
+      "pale_weight": 0.8,
+      "pale_color": [
+        0.32,
+        0.48,
+        0.58
+      ]
+    }
+  },
+  "frame_times_seconds": [
+    6.790697913005715,
+    8.158204050996574,
+    10.186551371007226,
+    10.057548833021428,
+    4.650019421998877,
+    4.974661587999435,
+    6.936153040995123,
+    6.983673290989827,
+    6.114942749001784,
+    6.117952546017477,
+    6.546679638995556,
+    6.555784135009162,
+    7.482522639009403,
+    7.4490718849992845,
+    7.844788828981109,
+    9.688559894973878,
+    6.051893817988457,
+    6.127713280991884,
+    6.06751069999882,
+    7.9246068779903,
+    7.646533681981964,
+    10.081157403998077,
+    7.465033229003893,
+    7.058736895996844,
+    6.294566833996214,
+    7.964994939015014
+  ],
+  "terrace_vertex_elevations_m": [
+    35.0
+  ],
+  "terrace_dimensions_m": [
+    100.0,
+    60.0
+  ],
+  "candidate_id": "material-study-r24",
+  "source_freeze_sha256": "6e4c1efd0c92e5e695dbe474bfee7406954d2149c21bdfb1add56b01e5a781cf",
+  "blend_sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016",
+  "rendered_files": {
+    "basalt_profile_neutral.png": "d1573540477e0cf01dcc4754bcd462451db8da583bfa68996bfe2adf7dc21887",
+    "basalt_profile_moonlit.png": "a786658c72822b9ea68b70b2030db53ce0bcf0c0f346e7f0824dbb2fadeb92b6",
+    "coast_neutral.png": "fcb8553af7dd1902d5401f03208e4d2071d565d2d1cf1deae93ea1b6c52d8854",
+    "coast_moonlit.png": "f97119a12670b44ec874640445b19e64af26d1d79e39a40f2f85da6b50397be9",
+    "merovar_moonlit.png": "a0b5c370b3c245cb74ab7fd21b89e488b229a8c6efc67537a1f7edf4754d547e",
+    "reverse_moonlit.png": "e0b745c11fa6653d52a274f8612631d2fdc8a967fba4e04bf640342b668c1007",
+    "ground_neutral.png": "e10414bfeb2c251c6b754ca0aeac84f8c7c87bdba4af2550455a1f4d63e5cb45",
+    "ground_moonlit.png": "96b0dbbac7d0a445ad06c6093921e2a5d412803a323e79cac04882ce28314e24",
+    "cast_near_neutral.png": "d621b02856cd7ca577472f36c4a138e69c5bf60ae33b85679450935254be8140",
+    "cast_near_moonlit.png": "d9fabe264488d73ada6b7a414fc083d33bb4b91933f1b582690677724102feac",
+    "cast_middle_neutral.png": "f3236ddddcab69c3dfdef2cedcff970f5ff314bc91d6cb8e121025d1a43fda5d",
+    "cast_middle_moonlit.png": "d0a672b6d551796b28d5df8eb33bbf1eb08d933f31e6581ced5278d498363809",
+    "cast_far_neutral.png": "dbaae5be044fd8839591e6d945ac3883e1cef4bf1e1bef4a78c1b4a8cff7dd68",
+    "cast_far_moonlit.png": "166e805c9ac4ce86cbc6ddede83f60546e32dec109bf94e002246d5bc7d22a81",
+    "dry_basalt_neutral.png": "a005452e14c9ec57e47b0dd698f525fb6fb2aa158a6f62ebe051cdbff0e2c39d",
+    "wet_basalt_neutral.png": "79a02a7f9f2eb54e9c4c7e7a0b4220a4c2c0b325b08b731522f85665d3c1210a",
+    "red_ash_neutral.png": "afd2b0f449314df574dcf2b89fd9d739aa2fdcbf207af1ca9877100856a109c7",
+    "crater_ash_neutral.png": "4bb8940d63a3d316a176883e16159a5d490873f071051811fc4eb1f28683de08",
+    "hardy_scrub_neutral.png": "bbe710ff60b2d995b2f96c5caf722ed74530a595fd401396e27f59cbc513add8",
+    "seawater_neutral.png": "10da2249146ed6d7f595edfc4d05a1e90c21fe88b3f9adf5376d84fe8ca536ff",
+    "dry_basalt_moonlit.png": "a5cec735624f12a88e83a9e257d615dab926151752e9e0d45c1053eb123a7ac0",
+    "wet_basalt_moonlit.png": "8dfdbbb130c5bdcaaefd5e168a5f511135be0405ede89a6097e0ede39ea78c2b",
+    "red_ash_moonlit.png": "890c867e83c7e32c5d60229ff7beb85ac16c0c602a797ff3a2b75546498b866d",
+    "crater_ash_moonlit.png": "e26321e281e36a5ad2fecfda9f0218f612b92f87fef91e85bb990e4e7546cfbe",
+    "hardy_scrub_moonlit.png": "1476fb7f9e9ceba169a459c17d91dc0176183e83eb0c774957f6d46f7e02a48c",
+    "seawater_moonlit.png": "026b0271fec2a4896d88494d01e637816fc7e10a82074343b9fcc272eef0c315"
+  }
+}

@@ -125,6 +125,9 @@ environment, including eight approved elevated perspectives and the approved
 Merovar-side and reverse-side nighttime studies, crater/summit and shoreline/foreland
 detail, and the approved materials/lighting pixel-finish sheet.
 
+The isolated [Blender material study](assets/source/cinematics/fire_veinhold/environment/main_island/material_study/README.md)
+provides a local production and Gallery calibration fixture for those references.
+
 The [tool catalogue](tools/README.md) documents retained builders and captures.
 Historical material under `docs/reviews/` preserves its original context;
 old screenshots and commands do not imply that removed quests still run.

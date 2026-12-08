@@ -1,0 +1,82 @@
+{
+  "candidate_id": "material-study-r24",
+  "minimum_component_logical_pixels": 200,
+  "calibration_note": "Original planar artifacts360\u20131164px; corrected legitimate cleft46px excluded; saved-scene geometric separation checked separately.",
+  "limits": "Specific compact jet-black cap detector, supplemented by actual saved-scene plane-separation checks; not a general likeness score.",
+  "views": {
+    "neutral": {
+      "baseline_commit": "a7192a8362f24820e9904edfdf17634b00300363",
+      "baseline_sha256": "cb638003499e2304981a4296e1673f76763c3874072a543f8366b4bb57c23609",
+      "baseline_detected_caps": [
+        {
+          "pixels": 1141,
+          "bbox": [
+            67,
+            223,
+            132,
+            251
+          ]
+        },
+        {
+          "pixels": 1077,
+          "bbox": [
+            371,
+            277,
+            407,
+            320
+          ]
+        },
+        {
+          "pixels": 360,
+          "bbox": [
+            260,
+            267,
+            300,
+            287
+          ]
+        }
+      ],
+      "current_path": "assets/story/fire_veinhold_material_study/cast_middle_neutral.png",
+      "current_sha256": "0c2665a695499f97cc96249d2089112691fb62b7688ad7bc6f0303d4ee848cfa",
+      "current_detected_caps": [],
+      "pass": true
+    },
+    "moonlit": {
+      "baseline_commit": "a7192a8362f24820e9904edfdf17634b00300363",
+      "baseline_sha256": "a21f17c56f33e94d78b02dcc6718d12e4b6a7b2af60f6a8320df26a6820586c5",
+      "baseline_detected_caps": [
+        {
+          "pixels": 1164,
+          "bbox": [
+            67,
+            223,
+            132,
+            251
+          ]
+        },
+        {
+          "pixels": 1088,
+          "bbox": [
+            370,
+            277,
+            407,
+            320
+          ]
+        },
+        {
+          "pixels": 366,
+          "bbox": [
+            260,
+            267,
+            300,
+            287
+          ]
+        }
+      ],
+      "current_path": "assets/story/fire_veinhold_material_study/cast_middle_moonlit.png",
+      "current_sha256": "f76539d1acbdc15d440ba18cd2e74961e633169213937d626c481b156b56b056",
+      "current_detected_caps": [],
+      "pass": true
+    }
+  }
+}

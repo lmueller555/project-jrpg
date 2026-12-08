@@ -1,0 +1,186 @@
+{
+  "reviewer_id": "/root/material_review_2",
+  "candidate_id": "material-study-r3",
+  "asset_id": "fire_veinhold_material_study_r1",
+  "scope": "Representative 100 x 60 m coastal material bay, six materials, fixed lighting, cast calibration and Gallery fixture; no full-island, structure, smoke or final action assessment.",
+  "frozen_manifest_sha256": "5c6321f60f103bda4bfbbb62ab60ba12c9162cedae7b32d094dddc354751e9e1",
+  "frozen_manifest_validation": {
+    "files": 817,
+    "hash_mismatches": 0,
+    "all_contract_reference_hashes_match": true
+  },
+  "candidate_blend_sha256": "72ac170fd154479d5a93fe39bb8a577f5bf02d2bb79d914aed7736327965cf4e",
+  "scores": {
+    "silhouette": 29,
+    "forms": 22,
+    "materials": 16,
+    "lighting": 13,
+    "detail": 8
+  },
+  "total": 88,
+  "decision": "INCOMPLETE",
+  "likeness_assessment": "Visible discrepancies independently fail the 96 total and forms/materials/lighting/detail floors. INCOMPLETE additionally records missing required evidence and temporal inspection limits; this is not an approval.",
+  "blockers": [
+    {
+      "id": "E1",
+      "issue": "No retained Reduced Motion Gallery image/video captures are present in the frozen package. game_validation.json contains uniqueness counts, and capture_fire_veinhold_material_study.py hashes the reduced pictures without saving them. Those checks establish a held frame but do not supply the contract-required normal and Reduced Motion Gallery captures for independent visual inspection."
+    },
+    {
+      "id": "E2",
+      "issue": "The standard requires silhouette overlays. No overlays or declared prior non-applicability are present in the contract or frozen package."
+    },
+    {
+      "id": "E3",
+      "issue": "The standard section 2.1 requires a pinned actual Ice Reaper frame. No Ice Reaper frame/reference path/hash is pinned in the contract/frozen evidence, preventing the required concrete cinematic-finish comparison."
+    },
+    {
+      "id": "E4",
+      "issue": "I could decode the complete review video and inspect sampled and adjacent frames, including its water seam, but could not view real-time continuous 60 Hz playback through the available tools. Thus I cannot independently clear crawling, shimmer, outline pops or loop continuity in motion. This is an inspection limitation, not a claim that the supplied video is absent."
+    }
+  ],
+  "deductions": [
+    {
+      "criterion": "silhouette",
+      "points": 1,
+      "reference": "Approved materials_lighting/painted_materials_lighting_pixel_study_R1.png dry/wet basalt rows; shoreline_foreland/painted_shoreline_foreland_R1.png panel A.",
+      "candidate_evidence": [
+        "game/coast_neutral.png",
+        "game/coast_moonlit.png",
+        "game/cast_far_neutral.png"
+      ],
+      "discrepancy": "The local cliff outline remains highly regular: a straight upper cut and repeated nearly upright tall prism edges. The approved local geology has more varied broken and tilted outcrop silhouettes. This is a local geological-form deduction, not a request for a full-island outline or an unapproved change to diagnostic dimensions.",
+      "required_correction": "Bring the sample cliff contour and exposed block silhouettes closer to the approved fractured geology while retaining the contracted metric bay."
+    },
+    {
+      "criterion": "forms",
+      "points": 2,
+      "reference": "Approved material sheet basalt rows and clustered-shading detail; shoreline sheet panel A; contract BASALT.",
+      "candidate_evidence": [
+        "game/coast_neutral.png",
+        "game/dry_basalt_neutral.png",
+        "gallery_motion.mp4 neutral sweep"
+      ],
+      "discrepancy": "Cliff masses remain a dense array of similarly constructed vertical posts with relatively shallow intermittent ledges. Their repeated flat faces and uniform construction do not yet reproduce the reference hierarchy of deep staggered shelves, irregular fractured blocks and substantial rockfall. Real volumes exist, so this is insufficient form fidelity rather than a flat-image substitution.",
+      "required_correction": "Resolve larger fracture/shelf depth and variation in actual geometry, judged in neutral views and the sweep."
+    },
+    {
+      "criterion": "forms",
+      "points": 1,
+      "reference": "Approved shoreline sheet panel A and central standard requirements for coherent terrain seams and actual recesses.",
+      "candidate_evidence": [
+        "game/ground_neutral.png",
+        "game/cast_middle_neutral.png",
+        "game/cast_far_neutral.png",
+        "saved blend terrace/core/column meshes"
+      ],
+      "discrepancy": "Large featureless black polygonal openings remain across the top cliff/terrace junction, particularly the lower-left foreground of the ground view. They read as unresolved holes between parts instead of the reference narrow fractured creases and readable ledge recesses. I have not asserted a measured dimensional tolerance failure.",
+      "required_correction": "Resolve or visibly articulate the exposed junction recesses so the required views show coherent geological surfaces and depth."
+    },
+    {
+      "criterion": "materials",
+      "points": 2,
+      "reference": "Approved material sheet dry basalt and crater ash rows, clustered-shading detail; standard sections 2.1 and 2.2.",
+      "candidate_evidence": [
+        "game/dry_basalt_neutral.png",
+        "game/dry_basalt_moonlit.png",
+        "game/crater_ash_neutral.png",
+        "game/coast_neutral.png",
+        "game/cast_near_moonlit.png"
+      ],
+      "discrepancy": "Fine low-contrast speckling dominates broad surfaces, while top edges and larger shade groups remain soft and weakly separated. The reference uses deliberate, legible mineral clusters, dark accents and controlled face/highlight ramps. The result is a visibly different finish beside the cast despite correct 480 x 320 rendering and nearest enlargement.",
+      "required_correction": "Establish intentional clustered color/shade groups and crease accents at logical size, with less unstructured fine noise."
+    },
+    {
+      "criterion": "materials",
+      "points": 1,
+      "reference": "Approved material sheet hardy scrub row; contract SCRUB.",
+      "candidate_evidence": [
+        "game/hardy_scrub_neutral.png",
+        "game/hardy_scrub_moonlit.png"
+      ],
+      "discrepancy": "Foliage surfaces have a dusty gray/olive mottled finish and many individual pale leaf plates; they lack the reference distinct olive/yellow-green highlight clusters and readable darker bush groups. Leaf geometry exists, but neutral and night appearance is not yet a close material match.",
+      "required_correction": "Recover the approved foliage hue/value clusters and their readability under both lights."
+    },
+    {
+      "criterion": "materials",
+      "points": 1,
+      "reference": "Approved material sheet seawater row and nighttime panels; standard section 2.4.",
+      "candidate_evidence": [
+        "game/seawater_neutral.png",
+        "game/seawater_moonlit.png",
+        "game/water_loop_motion.png",
+        "gallery_motion.mp4 decoded water frames"
+      ],
+      "discrepancy": "The water now has discrete, direction-dependent highlights, but its underlying shading remains smooth, finely rippled and softly graduated rather than the reference larger authored cold-blue wave clusters and stepped broken crests. The loop overview also forms a dense field of tiny glints. I do not infer flicker from these still observations.",
+      "required_correction": "Match the approved clustered wave/shadow treatment and control the fine glint density, then verify actual temporal stability."
+    },
+    {
+      "criterion": "lighting",
+      "points": 2,
+      "reference": "Approved material sheet moonlit basalt and scrub rows, clustered-shading detail; standard readable shadow/value-group requirement.",
+      "candidate_evidence": [
+        "game/coast_moonlit.png",
+        "game/hardy_scrub_moonlit.png",
+        "game/dry_basalt_moonlit.png",
+        "gallery_motion.mp4 moonlit sweep"
+      ],
+      "discrepancy": "Night landform highlights remain too weak to separate top ledges, side faces and recesses with the reference clarity. Broad parts of the cliff compress into similar dark blue values and scrub loses its highlighted leaf groups. The fixed light coordinates, visible moon and absence of a broad reverse reflection path are correct; those numerical and directional successes do not resolve the value/readability difference.",
+      "required_correction": "Recover the approved moonlit face/highlight hierarchy and readable foliage clusters without flattening shadows."
+    },
+    {
+      "criterion": "detail",
+      "points": 1,
+      "reference": "Approved material sheet basalt detail and shoreline sheet panel A; contract BASALT.",
+      "candidate_evidence": [
+        "game/dry_basalt_neutral.png",
+        "game/wet_basalt_neutral.png",
+        "game/coast_neutral.png"
+      ],
+      "discrepancy": "The principal posts retain large unbroken polygon faces with limited characteristic fracture seams, chips and ledge wear compared with the approved exposed basalt detail. Fine atlas mottling does not provide the same structural detail.",
+      "required_correction": "Retain readable characteristic cracks/chips and wear features at the intended view sizes."
+    },
+    {
+      "criterion": "detail",
+      "points": 1,
+      "reference": "Approved material sheet hardy scrub row, specifically dusty grass tufts.",
+      "candidate_evidence": [
+        "game/hardy_scrub_neutral.png",
+        "game/hardy_scrub_moonlit.png"
+      ],
+      "discrepancy": "The grass details read as long thin isolated straight stakes around the leafy mounds, rather than the reference short splayed dusty tufts. This remains conspicuous in the close-up.",
+      "required_correction": "Match the tuft shape, grouping and apparent detail scale shown in the approved scrub row."
+    }
+  ],
+  "inspected_evidence": {
+    "instructions": [
+      "AGENTS.md",
+      "docs/REFERENCE_TO_3D_STANDARD.md",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/reference_contract.json"
+    ],
+    "references": "Actual approved material/lighting and shoreline PNGs, actual paired nighttime PNGs and guide JSONs; contract reference hashes independently verified. Same approved target as preliminary inspection; prototype candidate findings were not carried forward as final evidence.",
+    "static_views": "All 27 final Gallery captures viewed through the contact sheet at logical picture size, covering all six material pairs, coast pair, ground pair, opposing lighting views, six cast views and three motion case stills. Additional native 960 x 640 inspection of coast pair, ground neutral, dry/wet basalt neutral, scrub pair, seawater moonlit and cast near moonlit.",
+    "motion": "Decoded gallery_motion.mp4 into a 16-frame one-second-step overview across the entire 16 seconds; inspected six adjacent decoded frames 718-723 across the two-water-loop boundary. Neutral and night angle changes and two water repetitions are present. Real-time continuous playback was not available.",
+    "scene": "Opened the frozen .blend read-only in Blender 4.3.2. Verified actual mesh scene, 11 fractured shelf meshes, metric terrace vertices (100 x 60 at Z35), Cycles 16 samples, 480 x 320, 60 FPS, packed images, actual source/anchor metadata for three cast cards. Read relevant geometry/material/lighting source without invoking the builder.",
+    "provenance": "All 817 manifest entries independently rehashed and matched. All contract reference hashes matched. Verified all 27 captured game image regions (outside labels) exactly equal source logical frames enlarged 2 x nearest.",
+    "technical_records": [
+      "scene_inspection.json",
+      "asset_validation.json",
+      "render_validation.json",
+      "game_validation.json",
+      "local_checks.json",
+      "README.md",
+      "capture script"
+    ],
+    "independence": "No peer reports or peer scores inspected; no candidate/source/frozen evidence edits, render launches, Actions, publication or merge."
+  },
+  "technical_findings": {
+    "positive": "Manifest and reference integrity pass my independent checks. Source-to-Gallery 2 x nearest picture regions match in every case. Actual 3D geometry and packed dependencies exist. Dry/wet distinction and dark wet band, real angular talus, low leaf surfaces, fixed moon direction, opposite reflection behavior and real foreground cast occlusion are present.",
+    "reported_not_personally_rerun": "Recorded local regression, cache, state preservation, timing and deterministic rebuild results were read; I did not rerun mutation-capable build/capture operations.",
+    "no_waiver": "Technical success does not clear the visible likeness deductions or missing evidence."
+  },
+  "limitations": [
+    "No real-time continuous motion inspection; no temporal visual pass claimed.",
+    "No retained Reduced Motion visual captures, silhouette overlays or pinned actual Ice Reaper comparison frame in the frozen package.",
+    "No full-island silhouettes, fortress/bridge assembly, smoke, final character action, soundtrack, collision or movie-player assessment; these are explicitly outside scope."
+  ]
+}

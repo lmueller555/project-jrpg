@@ -1,0 +1,200 @@
+{
+  "candidate_id": "material-study-r24",
+  "manifest_sha256": "0b1e7933cf8b97377824f2e4ccd18e40896776a49a71bbbe1026add5b61b5a79",
+  "game_validation_sha256": "a1399f250f8c040f37cc4718c0ae10520d1ada51864736dbfb0739857af8501d",
+  "blend_sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016",
+  "source_freeze_sha256": "6e4c1efd0c92e5e695dbe474bfee7406954d2149c21bdfb1add56b01e5a781cf",
+  "reference_sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3",
+  "comparisons": [
+    {
+      "file": "compare_dry_basalt_neutral.png",
+      "reference_crop_xyxy": [
+        240,
+        134,
+        570,
+        270
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/dry_basalt_neutral.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_dry_basalt_moonlit.png",
+      "reference_crop_xyxy": [
+        581,
+        134,
+        910,
+        270
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/dry_basalt_moonlit.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_wet_basalt_neutral.png",
+      "reference_crop_xyxy": [
+        240,
+        280,
+        570,
+        419
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/wet_basalt_neutral.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_wet_basalt_moonlit.png",
+      "reference_crop_xyxy": [
+        581,
+        280,
+        910,
+        419
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/wet_basalt_moonlit.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_red_ash_neutral.png",
+      "reference_crop_xyxy": [
+        240,
+        429,
+        570,
+        560
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/red_ash_neutral.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_red_ash_moonlit.png",
+      "reference_crop_xyxy": [
+        581,
+        429,
+        910,
+        560
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/red_ash_moonlit.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_crater_ash_neutral.png",
+      "reference_crop_xyxy": [
+        240,
+        570,
+        570,
+        698
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/crater_ash_neutral.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_crater_ash_moonlit.png",
+      "reference_crop_xyxy": [
+        581,
+        570,
+        910,
+        698
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/crater_ash_moonlit.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_hardy_scrub_neutral.png",
+      "reference_crop_xyxy": [
+        240,
+        710,
+        570,
+        825
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/hardy_scrub_neutral.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_hardy_scrub_moonlit.png",
+      "reference_crop_xyxy": [
+        581,
+        710,
+        910,
+        825
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/hardy_scrub_moonlit.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_seawater_neutral.png",
+      "reference_crop_xyxy": [
+        240,
+        839,
+        570,
+        958
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/seawater_neutral.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_seawater_moonlit.png",
+      "reference_crop_xyxy": [
+        581,
+        839,
+        910,
+        958
+      ],
+      "reference_scale": 2,
+      "game_capture": "game/seawater_moonlit.png",
+      "game_scale": 1
+    },
+    {
+      "file": "compare_shoreline_coast.png",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_xyxy": [
+        16,
+        84,
+        744,
+        506
+      ],
+      "reference_scale": 1,
+      "game_capture": "game/coast_neutral.png",
+      "game_scale": 1,
+      "purpose": "Geological/light intent only; pixel materials sheet governs finish."
+    },
+    {
+      "file": "compare_merovar_light.png",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "reference_sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245",
+      "reference_crop_xyxy": null,
+      "reference_scale": 1,
+      "game_capture": "game/merovar_moonlit.png",
+      "game_scale": 1,
+      "purpose": "Geological/light intent only; pixel materials sheet governs finish."
+    },
+    {
+      "file": "compare_reverse_light.png",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "reference_sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2",
+      "reference_crop_xyxy": null,
+      "reference_scale": 1,
+      "game_capture": "game/reverse_moonlit.png",
+      "game_scale": 1,
+      "purpose": "Geological/light intent only; pixel materials sheet governs finish."
+    }
+  ],
+  "notes": [
+    "The reference material panels are geological/finish exemplars, not a measured layout of this diagnostic bay.",
+    "Crops retain their source pixels and use exact 2x nearest enlargement; native Gallery captures remain unretouched.",
+    "The red metric guide in the overlays comes from the pinned 100x60m terrace / Z35m contract, not an invented island contour.",
+    "Cyan shows actual modeled volume, including shore rockfall beyond the deck. Red/cyan differences are retained, not scored as a pixel likeness metric.",
+    "Full-island silhouettes remain outside the original study scope; material morphology still requires art comparison."
+  ],
+  "ice_reaper_frame": {
+    "path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+    "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+  }
+}

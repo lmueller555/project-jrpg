@@ -1,0 +1,8 @@
+{
+  "purpose": "Two-second actual cast camera sweep under each calibrated light, with alpha-edge/density/foreground-occlusion coverage; same frozen source and production settings.",
+  "segments": ["cast_neutral", "cast_moonlit"],
+  "duration_seconds": 2,
+  "fps": 60,
+  "camera": {"position": "(4*cos(pi*t),3,38)", "target": [0,12,36], "lens_mm": 40},
+  "source_save": false
+}
