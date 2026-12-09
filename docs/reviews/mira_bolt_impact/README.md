@@ -22,8 +22,8 @@ volume, without music. GIFs are silent; `slow` is half speed.
 
 | Mode | A: merged PR1 | B: this change | B, half speed |
 | --- | --- | --- | --- |
-| Normal | [MP4](normal_A_bolt_shot.mp4) · [GIF](normal_A_bolt_shot.gif) · [exact-time sheet](normal_A_contact.png) | [MP4 with clack/thock](normal_B_bolt_shot.mp4) · [GIF](normal_B_bolt_shot.gif) · [exact-time sheet](normal_B_contact.png) | [GIF](normal_B_slow.gif) |
-| Reduced Motion | [MP4](reduced_A_bolt_shot.mp4) · [GIF](reduced_A_bolt_shot.gif) · [exact-time sheet](reduced_A_contact.png) | [MP4 with clack/thock](reduced_B_bolt_shot.mp4) · [GIF](reduced_B_bolt_shot.gif) · [exact-time sheet](reduced_B_contact.png) | [GIF](reduced_B_slow.gif) |
+| Normal | [MP4](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/mira_bolt_impact/normal_A_bolt_shot.mp4) · [GIF](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/mira_bolt_impact/normal_A_bolt_shot.gif) · [exact-time sheet](normal_A_contact.png) | [MP4 with clack/thock](normal_B_bolt_shot.mp4) · [GIF](normal_B_bolt_shot.gif) · [exact-time sheet](normal_B_contact.png) | [GIF](normal_B_slow.gif) |
+| Reduced Motion | [MP4](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/mira_bolt_impact/reduced_A_bolt_shot.mp4) · [GIF](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/mira_bolt_impact/reduced_A_bolt_shot.gif) · [exact-time sheet](reduced_A_contact.png) | [MP4 with clack/thock](reduced_B_bolt_shot.mp4) · [GIF](reduced_B_bolt_shot.gif) · [exact-time sheet](reduced_B_contact.png) | [GIF](reduced_B_slow.gif) |
 
 [Comparison checks](comparison.json) and the four `*_verification.json` files
 retain 26 exact-time samples, source hashes, observed Reduced Motion state,

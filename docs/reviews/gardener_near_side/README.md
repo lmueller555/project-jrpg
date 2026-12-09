@@ -7,8 +7,8 @@
 
 Status: superseded by the [short-guide, body-occluded handoff](../gardener_short_guide/README.md). Retained as a historical review record.
 
-- [6× looping well close-up](well_drawing.gif): approach from the near side, lift and hook her pail, release it behind the rim, operate the crank, then catch, unhook and carry it away.
-- [Full watering trip](full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
+- [6× looping well close-up](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/gardener_near_side/well_drawing.gif): approach from the near side, lift and hook her pail, release it behind the rim, operate the crank, then catch, unhook and carry it away.
+- [Full watering trip](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/gardener_near_side/full_routine.gif): native-scale overview at actual game speed, with most of the initial 3–5-minute rest omitted.
 - [6× watering montage](watering.gif): the unchanged four flower patches and two raised window troughs.
 - PNG fallbacks: [well handoff](well_drawing.png), [full route](full_routine.png), and [watering](../gardener_well/watering.png).
 
