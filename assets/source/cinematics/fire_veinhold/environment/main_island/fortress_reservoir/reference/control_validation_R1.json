@@ -1,0 +1,14 @@
+{
+  "pass": true,
+  "scope": "2D numeric controls only; not certification of generated artwork or a Blender asset",
+  "checks": {
+    "fixed_site_matches": true,
+    "reservoir_matches_world_center": true,
+    "reservoir_contained": true,
+    "vessel_above_existing_grade": true,
+    "gatehouse_fits_pad": true,
+    "gatehouse_clearance": true,
+    "buildings_contained": true,
+    "buildings_clear_reservoir": true
+  }
+}

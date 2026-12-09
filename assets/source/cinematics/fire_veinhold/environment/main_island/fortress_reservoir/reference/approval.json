@@ -1,0 +1,27 @@
+{
+  "status": "user_approved_reference_art_and_construction_controls",
+  "approved_date": "2026-12-09",
+  "approval_basis": "User: \"Ok, I approve of this. Merge it into main and then let's discuss next steps\"",
+  "package_id": "fire_veinhold_fortress_reservoir_reference_R1",
+  "approved_base_commit": "3ec643d95b600d76f3cfa044d3d1d377b7a94979",
+  "original_submission_base_commit": "8004dd00023b4f2f831eb03235c51e8cf8550edf",
+  "reference_manifest": {
+    "path": "reference_manifest_R1.json",
+    "sha256": "8d643d1bb56093138324f2cab54e0bbece1778a0e363b22104b939cc015ec33e"
+  },
+  "reviewed_package": {
+    "filename": "fire_veinhold_fortress_reference_R1.zip",
+    "sha256": "91742f026c1d15add04f7ed2f9e494d79cd55cc514b5b2fad1fc776cf485df0c",
+    "bytes": 24834700
+  },
+  "scope": "Seven approved illustrated sheets, measured controls, dimensions, signatures and finish/state intent. No 3D conversion or likeness acceptance.",
+  "authority_note": "Exact numeric controls govern geometry. Submission-time proposed labels remain unchanged inside the frozen images/controls; this approval record supersedes their status for the pinned files only.",
+  "approval_changes": "Approval metadata and README status updated; reviewed artwork, controls and drawing scripts retain their exact submitted bytes.",
+  "pending": [
+    "Fortress/reservoir Blender conversion on accepted island terrain",
+    "Detailed terrain support and offsite road fitting",
+    "Full bridge spans and mainland",
+    "Three independent reviews of the actual frozen 3D candidate and technical checks under docs/REFERENCE_TO_3D_STANDARD.md",
+    "Characters, final cinematography/action and runtime cinematic replacement"
+  ]
+}

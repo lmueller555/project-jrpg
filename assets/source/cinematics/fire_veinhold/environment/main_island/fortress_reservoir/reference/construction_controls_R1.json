@@ -1,0 +1,304 @@
+{
+  "status": "PROPOSED \u2014 awaiting user reference approval",
+  "units": "metres; local U east, V north; all heights above +35 m grade unless labeled absolute",
+  "fixed_site": {
+    "world_xywh": [
+      -1200.0,
+      -1050.0,
+      750.0,
+      650.0
+    ],
+    "grade_z": 35,
+    "reservoir_world_center": [
+      -600.0,
+      -700.0
+    ],
+    "reservoir_reservation_diameter": 220,
+    "intake_world_xy": [
+      -330.0,
+      -230.0
+    ],
+    "intake_terrain_z": 82.0944,
+    "bridge_landings": {
+      "Merovar": {
+        "shore_world_xy": [
+          -1672.306715943968,
+          675.6557708816275
+        ],
+        "corners_world_xy": [
+          [
+            -1670.5456745245642,
+            647.9808953964668
+          ],
+          [
+            -1614.9146432505568,
+            625.5044997915122
+          ],
+          [
+            -1596.1843135797612,
+            671.8636925198516
+          ],
+          [
+            -1651.8153448537687,
+            694.3400881248062
+          ]
+        ],
+        "width": 50,
+        "inland_depth": 60,
+        "deck_elevation": 35,
+        "clear_width": 18,
+        "shore_buffer": 12
+      },
+      "Damar": {
+        "shore_world_xy": [
+          1326.9331452776553,
+          829.1598545166539
+        ],
+        "corners_world_xy": [
+          [
+            1303.508586517948,
+            844.0020257497662
+          ],
+          [
+            1252.6257007485624,
+            812.2068698957738
+          ],
+          [
+            1279.1216639602226,
+            769.8044650879525
+          ],
+          [
+            1330.0045497296082,
+            801.5996209419449
+          ]
+        ],
+        "width": 50,
+        "inland_depth": 60,
+        "deck_elevation": 35,
+        "clear_width": 18,
+        "shore_buffer": 12
+      }
+    }
+  },
+  "proposed": {
+    "buildings": [
+      {
+        "id": "A",
+        "name": "Command keep",
+        "xywh": [
+          280,
+          450,
+          130,
+          120
+        ],
+        "height": 70
+      },
+      {
+        "id": "B1",
+        "name": "North barracks",
+        "xywh": [
+          70,
+          470,
+          160,
+          70
+        ],
+        "height": 22
+      },
+      {
+        "id": "B2",
+        "name": "South barracks",
+        "xywh": [
+          70,
+          360,
+          160,
+          70
+        ],
+        "height": 22
+      },
+      {
+        "id": "C",
+        "name": "Stores",
+        "xywh": [
+          90,
+          110,
+          160,
+          90
+        ],
+        "height": 18
+      },
+      {
+        "id": "D",
+        "name": "Workshop",
+        "xywh": [
+          480,
+          90,
+          170,
+          90
+        ],
+        "height": 18
+      }
+    ],
+    "courtyard_xywh": [
+      280,
+      240,
+      160,
+      150
+    ],
+    "perimeter_wall": {
+      "height": 16,
+      "thickness": 8
+    },
+    "corner_towers": {
+      "height": 32,
+      "footprint_width": 30,
+      "count": 4
+    },
+    "compound_gates": {
+      "west_center_uv": [
+        0,
+        350
+      ],
+      "south_center_uv": [
+        360,
+        0
+      ],
+      "clear_width": 24
+    },
+    "bridge_gatehouse": {
+      "footprint_width": 44,
+      "footprint_depth": 36,
+      "height": 32,
+      "clear_arch_width": 18,
+      "clear_arch_height": 8,
+      "pad_local_across_bounds": [
+        -22,
+        22
+      ],
+      "pad_local_inland_bounds": [
+        12,
+        48
+      ]
+    },
+    "reservoir": {
+      "center_uv": [
+        600,
+        350
+      ],
+      "outer_diameter": 220,
+      "inner_opening_diameter": 160,
+      "rim_z_absolute": 55,
+      "floor_z_absolute": 36,
+      "energy_band_z_absolute": [
+        41,
+        47
+      ],
+      "inlet_z_absolute": 53,
+      "containment_pylons": 8,
+      "pylon_top_z_absolute": 67,
+      "note": "Raised chamber; no excavation; suspended ember-like aether, no liquid lake."
+    },
+    "extraction_head": {
+      "footprint_metres": [
+        96,
+        70
+      ],
+      "frame_height_above_anchor": 30,
+      "note": "Concept envelope, not a flattened foundation; anchors follow existing rock."
+    },
+    "conduits": {
+      "count": 2,
+      "outer_diameter": 8,
+      "center_separation": 12,
+      "centerline_world_xyz": [
+        [
+          -330,
+          -230,
+          102
+        ],
+        [
+          -390,
+          -330,
+          90
+        ],
+        [
+          -470,
+          -450,
+          72
+        ],
+        [
+          -510,
+          -540,
+          61
+        ],
+        [
+          -545,
+          -605,
+          53
+        ]
+      ],
+      "note": "Engineering concept for supported route; exact bend/support geometry awaits Blender assembly."
+    },
+    "internal_access": {
+      "width": 24,
+      "west_centerline_uv": [
+        [
+          0,
+          350
+        ],
+        [
+          40,
+          350
+        ],
+        [
+          70,
+          320
+        ],
+        [
+          260,
+          320
+        ],
+        [
+          300,
+          320
+        ]
+      ],
+      "south_centerline_uv": [
+        [
+          360,
+          0
+        ],
+        [
+          360,
+          220
+        ],
+        [
+          360,
+          280
+        ]
+      ]
+    },
+    "offsite_roads": "Connections indicated only; full island road grades and bridge lengths not established."
+  },
+  "appearance": {
+    "materials": [
+      "charcoal basalt",
+      "blackened steel",
+      "weathered bronze",
+      "charcoal cloth"
+    ],
+    "heraldry": "copper split-ring and vertical-bar mark",
+    "energy": "amber; confined to machinery/chamber",
+    "warning": "red; separate from cloth and steady windows",
+    "moon": {
+      "azimuth": 120,
+      "elevation": 15,
+      "angular_diameter": 0.8
+    },
+    "finish": "clustered pixel art, controlled ramps and thin near-black accents"
+  },
+  "source_bindings": {
+    "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d",
+    "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed"
+  },
+  "authority": "Fixed site controls retain prior approval. All new architecture and heights are proposals. Numeric controls own dimensions; generated artwork is illustrative."
+}
