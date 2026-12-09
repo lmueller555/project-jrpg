@@ -1,0 +1,152 @@
+{
+  "candidate_id": "main-island-r40",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "raw_proof_report_sha256": "bcfc0b019008d72affe95552431d4432b875a0565696b7e33c5c7b978f0256a3",
+  "purpose": "Diagnostic semantic IDs for palette training; temporary shader overrides, not beauty renders or new references.",
+  "role_colors": {
+    "basalt": [
+      255,
+      0,
+      0
+    ],
+    "rust_ash": [
+      0,
+      255,
+      0
+    ],
+    "crater_ash": [
+      0,
+      0,
+      255
+    ],
+    "foreland_tuff": [
+      255,
+      255,
+      0
+    ],
+    "seawater": [
+      0,
+      255,
+      255
+    ],
+    "foliage": [
+      255,
+      0,
+      255
+    ],
+    "cast": [
+      255,
+      255,
+      255
+    ],
+    "sky": [
+      0,
+      0,
+      0
+    ]
+  },
+  "views": {
+    "hero_wnw_neutral": {
+      "file": "hero_wnw_neutral.png",
+      "sha256": "a0f7db1dce2ed69a02eb5977b124893fd58406ba81603b62bf28b36b6b50ae11",
+      "source_rgb_sha256": "99e065c316f0a9cb920880d804fdeb6839b4baf6b787c8b50986815975d9bcb3"
+    },
+    "hero_wnw_moonlit": {
+      "file": "hero_wnw_moonlit.png",
+      "sha256": "3ec6a5138830129ebdff4a99ecaeb7f92a6beda41867ea4b543bc95204f81638",
+      "source_rgb_sha256": "8b47552e8dd1777705a087e515791a3e8383d104d1be1761ca06eced09185e75"
+    },
+    "foreland_neutral": {
+      "file": "foreland_neutral.png",
+      "sha256": "1a9b86e567b9d1f6cb3b8c7a72b44d8ce169a811c35f18f4d4b5c932197b1140",
+      "source_rgb_sha256": "1cc5ae5160e3eb8797c5bca53500270bcbb6951104fd34cf2ea1e92f4db4e640"
+    },
+    "foreland_moonlit": {
+      "file": "foreland_moonlit.png",
+      "sha256": "76603bd5332fcd4291163a093019b3a4066ca5cdbfcc5ea0c7688b0cbf44b975",
+      "source_rgb_sha256": "e1a555cfdcd55febe1db8ea3150166bd48f691eb55cc99287e73e008b286ddeb"
+    },
+    "crater_floor_neutral": {
+      "file": "crater_floor_neutral.png",
+      "sha256": "d065cc0a1214c5d8cb2f802b6d5b69b285a8074aebed7f9488fd62b24606269b",
+      "source_rgb_sha256": "c1bd15e58b358f68989191410fa418539adc8506702c99ba06a25076c8404a6a"
+    },
+    "crater_floor_moonlit": {
+      "file": "crater_floor_moonlit.png",
+      "sha256": "a4ff90b661ab9a3e5183413569ed24cd651c902f9e94eb6d045972583057e0c6",
+      "source_rgb_sha256": "b7850cf50c6ad909aa36ccd04347915f2c9125a520b57521e573a1ad8c94c078"
+    },
+    "shoreline_neutral": {
+      "file": "shoreline_neutral.png",
+      "sha256": "206eb5680130e162e8a42852742ea6017de11de71049309c2734af69f2a744e4",
+      "source_rgb_sha256": "d3501441466ac81717273edb1072b422fa3eb1c3c9757d72380ca8b1db1a4aab"
+    },
+    "shoreline_moonlit": {
+      "file": "shoreline_moonlit.png",
+      "sha256": "3b27065832aef8daf6ef68eec695b29c7be76b5d1314ee6deae1459d20197722",
+      "source_rgb_sha256": "b461917bcd154da167b2d28604b57b86848ef387a449ef9e9665a78a9ed22981"
+    },
+    "cast_clear_neutral": {
+      "file": "cast_clear_neutral.png",
+      "sha256": "d36b794fc70374bd31d061e5595870bbcc94af48e4aefd5cd759cfceaa82e351",
+      "source_rgb_sha256": "4d4df4a8401bd911eca5fcdfd25daf1276214d337cf675f7a79ee8795f716ae8"
+    },
+    "cast_clear_moonlit": {
+      "file": "cast_clear_moonlit.png",
+      "sha256": "979d281dc96bd1660e55cf5edc5781d50fe3c02971e86f8e93d0e8705f2c94db",
+      "source_rgb_sha256": "3167b194c55753d4fbc456f59088deff15a0fac7c7903b742ab7b637ff8df1e8"
+    },
+    "merovar_night": {
+      "file": "merovar_night.png",
+      "sha256": "32e594c6e25525e87d3ff970e183ee1a099dddda114e377230aed31ed58b20b1",
+      "source_rgb_sha256": "ff97d13abfcf9cd6e5d3cc37c9a2d37fd1181ff88fecd68095bfc2a6e59f6dbc"
+    },
+    "reverse_night": {
+      "file": "reverse_night.png",
+      "sha256": "9857ce743a8f1d48a670641c1a6528017773f7906524aa927baad6eceac39103",
+      "source_rgb_sha256": "91a9743836d76b2870868880fb54bcb61ff5a7a722499dd91c7c170891fad404"
+    },
+    "outcrop_neutral": {
+      "file": "outcrop_neutral.png",
+      "sha256": "dd5be048aacfab488fe44e7b8a2aeb352e375b6bfb7da8a1aa27acf2b8bd1f36",
+      "source_rgb_sha256": "96deac4e226b145eb7693c2476fc1ed8811df4b06ff93badd29fee9408e27f97"
+    },
+    "outcrop_moonlit": {
+      "file": "outcrop_moonlit.png",
+      "sha256": "cf8ec73df9751ea16b7d50167560a01ba4ef78f843c823307e96823f43b326a1",
+      "source_rgb_sha256": "482676a62b5d1b6d213a132e27be15744f07289951b43fef243f4c3ffa5a6547"
+    },
+    "crater_oblique_neutral": {
+      "file": "crater_oblique_neutral.png",
+      "sha256": "a592cc524829b03a53d85123eabe1cb3c27bacdd809dabe16d3cb9e2040a7e12",
+      "source_rgb_sha256": "20a7ea66b050f48455d67bfe77c551c3ab28df078a068d408969450e1100f202"
+    },
+    "crater_oblique_moonlit": {
+      "file": "crater_oblique_moonlit.png",
+      "sha256": "ff63d1f455e4976462688f2aa250b7e7a115660e7a9e2cf4bbcf37a8fa356fab",
+      "source_rgb_sha256": "e7e1e253c4448e050d893baf3fee1b9c0ea4ba335138f2a5b4532826d2b7ba37"
+    },
+    "crater_wall_detail_neutral": {
+      "file": "crater_wall_detail_neutral.png",
+      "sha256": "644e54dc40bd5df832eb80074512bea3aea9dba2e8b570c7a8740d0d2cd65f20",
+      "source_rgb_sha256": "cd4e9610570ab335702eca78877e263401b88c8b97a8842da072e32dc7ad0406"
+    },
+    "crater_wall_detail_moonlit": {
+      "file": "crater_wall_detail_moonlit.png",
+      "sha256": "34aaf376e40d90a90158c31ed083815fb6387a58691d6f68af24c2905eb5e6ff",
+      "source_rgb_sha256": "f42bb8cef5c7bdc079f0e8f4aeb69c8867aaa2804927c8e62047d6ee7b12339f"
+    },
+    "cast_foreland_neutral": {
+      "file": "cast_foreland_neutral.png",
+      "sha256": "44b6f01864d874156fcfb59eb46c1e2e4808c4097d03eeb032ea618444a60a85",
+      "source_rgb_sha256": "ae2e018fed2068fe58e57201fa60a24fc03720d1d319dfb67fd9d150469c22a1"
+    },
+    "cast_foreland_moonlit": {
+      "file": "cast_foreland_moonlit.png",
+      "sha256": "ba5ff31a48311f62fc23d77c1f380fbadd3dc3ac806b7db7a584839b94c4eee2",
+      "source_rgb_sha256": "9824600e9d0588a0f17264b129a57fd863cde7570288ee6d1f968fe3773052b9"
+    }
+  },
+  "source_unchanged": true
+}

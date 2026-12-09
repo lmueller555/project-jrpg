@@ -1,0 +1,113 @@
+{
+  "pass": true,
+  "candidate_id": "main-island-r40",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "landmarks_m": {
+    "high_rim": 620.0000610351562,
+    "low_rim": 560.0000610351562,
+    "floor": 500.0,
+    "outcrop": 113.0
+  },
+  "reservations": {
+    "Merovar": {
+      "samples": 121,
+      "min_z": 34.999755859375,
+      "max_z": 35.000244140625,
+      "corners": [
+        [
+          -1670.5456745245642,
+          647.9808953964668
+        ],
+        [
+          -1614.9146432505568,
+          625.5044997915122
+        ],
+        [
+          -1596.1843135797612,
+          671.8636925198516
+        ],
+        [
+          -1651.8153448537687,
+          694.3400881248062
+        ]
+      ],
+      "sides": [
+        60.00000000000016,
+        49.99999999999999,
+        60.00000000000016,
+        49.99999999999999
+      ]
+    },
+    "Damar": {
+      "samples": 121,
+      "min_z": 34.999755859375,
+      "max_z": 35.000244140625,
+      "corners": [
+        [
+          1303.508586517948,
+          844.0020257497662
+        ],
+        [
+          1252.6257007485624,
+          812.2068698957738
+        ],
+        [
+          1279.1216639602226,
+          769.8044650879525
+        ],
+        [
+          1330.0045497296082,
+          801.5996209419449
+        ]
+      ],
+      "sides": [
+        60.00000000000012,
+        49.99999999999998,
+        60.00000000000012,
+        49.99999999999998
+      ]
+    },
+    "fortress": {
+      "samples": 624,
+      "min_z": 34.999755859375,
+      "max_z": 35.000244140625,
+      "reservoir_contained": true
+    },
+    "clearance": {
+      "actual_transformed_bounds_checked": 17896,
+      "obstructions": 0,
+      "above_deck_threshold_m": 35.01
+    },
+    "flat_center": {
+      "actual_core_and_wall_samples": 256,
+      "maximum_z": 500.0001220703125,
+      "wall_intrusions": 0,
+      "floor_talus_excluded": true
+    },
+    "lower_flank_intake": {
+      "xy": [
+        -330.0,
+        -230.0
+      ],
+      "actual_core_and_visible_z": 82.0960693359375,
+      "authoring_guard_m": 8.0,
+      "obstructions": 0,
+      "guard_is_not_a_machinery_footprint": true
+    }
+  },
+  "surface_samples": 2625,
+  "maximum_height_residual_m": 0.7852783203125,
+  "maximum_coast_trace_error_m": 0.0,
+  "maximum_sea_datum_coast_error_m": 0.0,
+  "nonmanifold_edges": 0,
+  "signed_volume_m3": 1007752421.8814595,
+  "visible_triangles": 1970012,
+  "decoded_texture_bytes": 11784192,
+  "all_images_packed": true,
+  "world_moon_direction": [
+    0.8365163037378079,
+    -0.48296291314453393,
+    0.25881904510252074
+  ],
+  "source_unchanged": true
+}

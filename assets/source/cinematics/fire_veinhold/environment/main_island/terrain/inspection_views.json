@@ -1,0 +1,738 @@
+{
+  "view_01_wnw_neutral": {
+    "position": [
+      -6005.216961323364,
+      2487.442310373084,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_01_wnw_moonlit": {
+    "position": [
+      -6005.216961323364,
+      2487.442310373084,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_02_nnw_neutral": {
+    "position": [
+      -2487.4423103730833,
+      6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_02_nnw_moonlit": {
+    "position": [
+      -2487.4423103730833,
+      6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_03_nne_neutral": {
+    "position": [
+      2487.4423103730837,
+      6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_03_nne_moonlit": {
+    "position": [
+      2487.4423103730837,
+      6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_04_ene_neutral": {
+    "position": [
+      6005.216961323364,
+      2487.4423103730837,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_04_ene_moonlit": {
+    "position": [
+      6005.216961323364,
+      2487.4423103730837,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_05_ese_neutral": {
+    "position": [
+      6005.216961323364,
+      -2487.4423103730837,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_05_ese_moonlit": {
+    "position": [
+      6005.216961323364,
+      -2487.4423103730837,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_06_sse_neutral": {
+    "position": [
+      2487.4423103730837,
+      -6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_06_sse_moonlit": {
+    "position": [
+      2487.4423103730837,
+      -6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_07_ssw_neutral": {
+    "position": [
+      -2487.4423103730833,
+      -6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_07_ssw_moonlit": {
+    "position": [
+      -2487.4423103730833,
+      -6005.216961323364,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "view_08_wsw_neutral": {
+    "position": [
+      -6005.216961323364,
+      -2487.442310373084,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "neutral"
+  },
+  "view_08_wsw_moonlit": {
+    "position": [
+      -6005.216961323364,
+      -2487.442310373084,
+      4731.348998363113
+    ],
+    "target": [
+      0.0,
+      0.0,
+      180.0
+    ],
+    "lens": 50,
+    "light": "moonlit"
+  },
+  "plan_neutral": {
+    "position": [
+      0,
+      0,
+      8000
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "ortho": 5400,
+    "light": "neutral"
+  },
+  "elevation_north": {
+    "position": [
+      0,
+      8000,
+      300
+    ],
+    "target": [
+      0,
+      0,
+      300
+    ],
+    "ortho": 5400,
+    "light": "neutral"
+  },
+  "elevation_south": {
+    "position": [
+      0,
+      -8000,
+      300
+    ],
+    "target": [
+      0,
+      0,
+      300
+    ],
+    "ortho": 5400,
+    "light": "neutral"
+  },
+  "elevation_east": {
+    "position": [
+      8000,
+      0,
+      300
+    ],
+    "target": [
+      0,
+      0,
+      300
+    ],
+    "ortho": 5400,
+    "light": "neutral"
+  },
+  "elevation_west": {
+    "position": [
+      -8000,
+      0,
+      300
+    ],
+    "target": [
+      0,
+      0,
+      300
+    ],
+    "ortho": 5400,
+    "light": "neutral"
+  },
+  "merovar_night": {
+    "position": [
+      -4619.3974609375,
+      1913.4171142578125,
+      36.70000076293945
+    ],
+    "target": [
+      0.0,
+      0.0,
+      298.7389221191406
+    ],
+    "lens": 35,
+    "light": "moonlit"
+  },
+  "reverse_night": {
+    "position": [
+      4619.3974609375,
+      -1913.4171142578125,
+      36.70000076293945
+    ],
+    "target": [
+      0.0,
+      0.0,
+      298.7389221191406
+    ],
+    "lens": 35,
+    "light": "moonlit"
+  },
+  "crater_oblique_neutral": {
+    "position": [
+      -250,
+      -420,
+      1100
+    ],
+    "target": [
+      350,
+      280,
+      505
+    ],
+    "lens": 42,
+    "light": "neutral",
+    "cast": false
+  },
+  "crater_floor_neutral": {
+    "position": [
+      275,
+      230,
+      530
+    ],
+    "target": [
+      440,
+      355,
+      530
+    ],
+    "lens": 28,
+    "light": "neutral",
+    "cast": false
+  },
+  "crater_wall_detail_neutral": {
+    "position": [
+      275,
+      230,
+      530
+    ],
+    "target": [
+      440,
+      355,
+      510
+    ],
+    "lens": 38,
+    "light": "neutral",
+    "cast": false
+  },
+  "vent_detail_neutral": {
+    "position": [
+      285,
+      280,
+      509
+    ],
+    "target": [
+      318,
+      324,
+      500
+    ],
+    "lens": 42,
+    "light": "neutral",
+    "cast": false
+  },
+  "foreland_neutral": {
+    "position": [
+      -1500,
+      -1170,
+      110
+    ],
+    "target": [
+      -780,
+      -450,
+      35
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": false
+  },
+  "outcrop_neutral": {
+    "position": [
+      1220,
+      -1510,
+      290
+    ],
+    "target": [
+      1330,
+      -920,
+      105
+    ],
+    "lens": 52,
+    "light": "neutral",
+    "cast": false
+  },
+  "outcrop_ground_neutral": {
+    "position": [
+      1050,
+      -1460,
+      75
+    ],
+    "target": [
+      1330,
+      -920,
+      65
+    ],
+    "lens": 60,
+    "light": "neutral",
+    "cast": false
+  },
+  "cast_foreland_neutral": {
+    "position": [
+      -1346,
+      -797,
+      38
+    ],
+    "target": [
+      -1350,
+      -788,
+      36
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": true
+  },
+  "cast_clear_neutral": {
+    "position": [
+      -1354,
+      -780,
+      38.5
+    ],
+    "target": [
+      -1350,
+      -788,
+      36.1
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": true
+  },
+  "shoreline_front_neutral": {
+    "position": [
+      -1736.097412109375,
+      688.1361083984375,
+      19.0
+    ],
+    "target": [
+      -1664.45556640625,
+      674.1196899414062,
+      22.0
+    ],
+    "lens": 35,
+    "light": "neutral"
+  },
+  "shoreline_neutral": {
+    "position": [
+      -1829.3768310546875,
+      396.2154846191406,
+      65.0
+    ],
+    "target": [
+      -1718.9862060546875,
+      471.36785888671875,
+      19.0
+    ],
+    "lens": 35,
+    "light": "neutral"
+  },
+  "merovar_pad_neutral": {
+    "position": [
+      -1570.5408935546875,
+      727.0728149414062,
+      125.0
+    ],
+    "target": [
+      -1631.0882568359375,
+      667.591552734375,
+      35.0
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "guides": true
+  },
+  "damar_pad_neutral": {
+    "position": [
+      1282.77978515625,
+      724.03857421875,
+      125.0
+    ],
+    "target": [
+      1290.321044921875,
+      808.5792846679688,
+      35.0
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "guides": true
+  },
+  "crater_oblique_moonlit": {
+    "position": [
+      -250,
+      -420,
+      1100
+    ],
+    "target": [
+      350,
+      280,
+      505
+    ],
+    "lens": 42,
+    "light": "moonlit",
+    "cast": false
+  },
+  "crater_floor_moonlit": {
+    "position": [
+      275,
+      230,
+      530
+    ],
+    "target": [
+      440,
+      355,
+      530
+    ],
+    "lens": 28,
+    "light": "moonlit",
+    "cast": false
+  },
+  "crater_wall_detail_moonlit": {
+    "position": [
+      275,
+      230,
+      530
+    ],
+    "target": [
+      440,
+      355,
+      510
+    ],
+    "lens": 38,
+    "light": "moonlit",
+    "cast": false
+  },
+  "vent_detail_moonlit": {
+    "position": [
+      285,
+      280,
+      509
+    ],
+    "target": [
+      318,
+      324,
+      500
+    ],
+    "lens": 42,
+    "light": "moonlit",
+    "cast": false
+  },
+  "foreland_moonlit": {
+    "position": [
+      -1500,
+      -1170,
+      110
+    ],
+    "target": [
+      -780,
+      -450,
+      35
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": false
+  },
+  "outcrop_moonlit": {
+    "position": [
+      1220,
+      -1510,
+      290
+    ],
+    "target": [
+      1330,
+      -920,
+      105
+    ],
+    "lens": 52,
+    "light": "moonlit",
+    "cast": false
+  },
+  "outcrop_ground_moonlit": {
+    "position": [
+      1050,
+      -1460,
+      75
+    ],
+    "target": [
+      1330,
+      -920,
+      65
+    ],
+    "lens": 60,
+    "light": "moonlit",
+    "cast": false
+  },
+  "cast_foreland_moonlit": {
+    "position": [
+      -1346,
+      -797,
+      38
+    ],
+    "target": [
+      -1350,
+      -788,
+      36
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": true
+  },
+  "cast_clear_moonlit": {
+    "position": [
+      -1354,
+      -780,
+      38.5
+    ],
+    "target": [
+      -1350,
+      -788,
+      36.1
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": true
+  },
+  "shoreline_front_moonlit": {
+    "position": [
+      -1736.097412109375,
+      688.1361083984375,
+      19.0
+    ],
+    "target": [
+      -1664.45556640625,
+      674.1196899414062,
+      22.0
+    ],
+    "lens": 35,
+    "light": "moonlit"
+  },
+  "shoreline_moonlit": {
+    "position": [
+      -1829.3768310546875,
+      396.2154846191406,
+      65.0
+    ],
+    "target": [
+      -1718.9862060546875,
+      471.36785888671875,
+      19.0
+    ],
+    "lens": 35,
+    "light": "moonlit"
+  },
+  "merovar_pad_moonlit": {
+    "position": [
+      -1570.5408935546875,
+      727.0728149414062,
+      125.0
+    ],
+    "target": [
+      -1631.0882568359375,
+      667.591552734375,
+      35.0
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "guides": true
+  },
+  "damar_pad_moonlit": {
+    "position": [
+      1282.77978515625,
+      724.03857421875,
+      125.0
+    ],
+    "target": [
+      1290.321044921875,
+      808.5792846679688,
+      35.0
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "guides": true
+  },
+  "hero_wnw_neutral": {
+    "position": [
+      -6005.216961323364,
+      2487.442310373084,
+      4731.348998363113
+    ],
+    "target": [
+      0,
+      0,
+      60
+    ],
+    "lens": 65,
+    "light": "neutral"
+  },
+  "hero_wnw_moonlit": {
+    "position": [
+      -6005.216961323364,
+      2487.442310373084,
+      4731.348998363113
+    ],
+    "target": [
+      0,
+      0,
+      60
+    ],
+    "lens": 65,
+    "light": "moonlit"
+  }
+}

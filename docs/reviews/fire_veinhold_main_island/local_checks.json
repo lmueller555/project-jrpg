@@ -1,0 +1,29 @@
+{
+  "pass": true,
+  "candidate_id": "main-island-r40",
+  "pytest_command": [
+    "/workspace/jrpg-study-venv/bin/python",
+    "-m",
+    "pytest",
+    "tests/test_material_study.py",
+    "tests/test_material_study_gallery.py",
+    "tests/test_material_study_review_gate.py",
+    "tests/test_gallery_session.py",
+    "tests/test_gallery_catalogue.py",
+    "tests/test_gallery_ui.py",
+    "tests/test_main_island_review.py",
+    "-q",
+    "--junitxml=/tmp/jrpg-island-r40-final/tests.xml"
+  ],
+  "pytest_exit_code": 0,
+  "junit_counts": {
+    "tests": 268,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "test_log": "tests.txt",
+  "test_log_sha256": "8041e7e16e29162626938a09b0dc4ec5c051b1879d6683e1090568c72b65eb1d",
+  "git_diff_check": true,
+  "github_actions_used": false
+}

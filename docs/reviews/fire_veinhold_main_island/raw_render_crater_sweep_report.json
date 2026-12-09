@@ -1,0 +1,4110 @@
+{
+  "candidate_id": "main-island-r40",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "rendered_files": {
+    "crater_sweep/0000.png": "26c11895ed8495484ebed94244602abee97a90d3e4342c4cd2bfe5fe1398ce7d",
+    "crater_sweep/0001.png": "9a79bee9856ee01c3b4c5938a91d57da36946db646025458c9656726a32c95d9",
+    "crater_sweep/0002.png": "db4a0e67bdc844f363588a7eee111757ea2206469b054c7a7f19fda9d85298c0",
+    "crater_sweep/0003.png": "b2e972e5a10f1e2a7d46801b980e4e12c1c9e697284f7fbbe88e97f836db9d1e",
+    "crater_sweep/0004.png": "3226a7d750d90c71a17dbb2d7ac6463eb4796e37654d157c89a04db2afcac480",
+    "crater_sweep/0005.png": "38cb5cbc839b06f6f7a9980bf751a162d96a8fa59805498855c88f7f7f56a5f2",
+    "crater_sweep/0006.png": "d3b1f8d62d16a68f547fcc66ed8eb4e5a8cfa6ced400eefd8c2621a6f7f38435",
+    "crater_sweep/0007.png": "169fdf01896419e0960a0fd90ac683f54395c214733798eb505427c9b32f4581",
+    "crater_sweep/0008.png": "a8cb424066f13dfbcf8a0c9be7b8c9403585d7336ba47a19ae1c6570e325f318",
+    "crater_sweep/0009.png": "d9503aeccfe14670341f68d392cceb0ab6b1f2dcc0c7b84d293adb4be8011679",
+    "crater_sweep/0010.png": "bab77ff830ae63b23847691f99b2f6615194796f10ca5a9c15e02b9deb8038d9",
+    "crater_sweep/0011.png": "c9924e973230968e70daa1936f5a8837e5872910f2004b5422c4418b8d63db55",
+    "crater_sweep/0012.png": "60d121168c4d8e740f6bec6d9d905404595af96d876c1a5098204dafa683eacb",
+    "crater_sweep/0013.png": "3dbbdd0a0a0663e9e1fe12ab66383d5972c8c232ac8c6628128514dbb132c86f",
+    "crater_sweep/0014.png": "dd32ee77b39a3aaef4b6be285fc7f823f05a0e1b2fd85573687620495ebd697e",
+    "crater_sweep/0015.png": "40c946fdccca9c2d80e7432df303762d7415522ed7c12d49997490ff423a9ee0",
+    "crater_sweep/0016.png": "828a21f8add4c305e140a8a50c3ccae1e49f9fd11fc59ae0c94c7ba7a6b9a8b2",
+    "crater_sweep/0017.png": "b8f0ae6b61d0b361af970a71bb4ee67bdc7f79b0c6631f366f4d42469777c7af",
+    "crater_sweep/0018.png": "517e7812c8c7b501b3abcd806d9f625e8d149630be597127450567914f2ce617",
+    "crater_sweep/0019.png": "5df7a8c588458e84575169af09c5c45be03128690d6cb71f9103df8d95a01532",
+    "crater_sweep/0020.png": "85d93923e394c0e4d40c458a8353cb647af036ea85629e09e92a2b26390412d6",
+    "crater_sweep/0021.png": "ea32e9ea40d8a242f142904f9bb7373b574ac6cf1d23eea184caf3db522de137",
+    "crater_sweep/0022.png": "3466425e01edabc0febd06e1fb250a6dad4f22776ae8fec1f1a62b264a66484e",
+    "crater_sweep/0023.png": "c583e9b1b0489683617dccb7761f4a0a7d83664024c9f66f51160b06da159e1d",
+    "crater_sweep/0024.png": "60be2c0c1f0e430529744cb5f6e4bce419717048f842cb56ffd00185828b170c",
+    "crater_sweep/0025.png": "e24218ad732ac1902f1c437ea466592e81dad7cf4c3567971c1c43b21caef448",
+    "crater_sweep/0026.png": "b1ad8dace8c234ba12cd53a1a4ad1b1b0dc6734752d62d679a194d2f5d7f8544",
+    "crater_sweep/0027.png": "7dfc0017c3fdce59c9c3e659725dc7e6dd0951ebbbbc78a0f730c0ccbefc6080",
+    "crater_sweep/0028.png": "1354d67d8dc79b72a99d8625f748cfc103cd4f3b9fce7605361d51bb21943ca9",
+    "crater_sweep/0029.png": "919bb80df55339736c2d02baf0b7e8c2e66c1e2854bcc3b99be818c5c4f7f0b3",
+    "crater_sweep/0030.png": "3f8757331ccd0ce34c57135fff434805f1e63b42012e1ab5458744f6c150e1b9",
+    "crater_sweep/0031.png": "aca3d837bd8a81db80d3faedafef386fb2ae76a3ad2a197738264cc2bd93b3ec",
+    "crater_sweep/0032.png": "89a31612ca9343b9ebd7bc2a88a28863c0322dd2c59bc0f7b65e5a74bf2c8ee9",
+    "crater_sweep/0033.png": "84c2cd4d9f3e2224bee7c12b7a1c6ad1e425621f7420f0ef7dccba94aedc0b10",
+    "crater_sweep/0034.png": "af551da20627d6302ebb5d7331ff5ceffa1004c7652da4f1d20c277217e22c2f",
+    "crater_sweep/0035.png": "4f9f8492e4440585d390b0b3d53d3de5f19c4a2255bc3a25d7e80dba1f59a6ef",
+    "crater_sweep/0036.png": "d7f855a432e8e5a2f03f1059329da72dc6d07fab3271aa7b158dbfd1b33bd2a1",
+    "crater_sweep/0037.png": "20564d2a2840adcb4fc5cf37b51968ee7acac0cc1583f61d19b41d377cd1d0a6",
+    "crater_sweep/0038.png": "6d3a4d04a792654944ea9b938b7094e6bfe4d4d4cd00d7276ec80b99e144d110",
+    "crater_sweep/0039.png": "7921ba432452b34b64de4f34f78ca1d4a21aaa7ddac5df2fde251c1b648464f5",
+    "crater_sweep/0040.png": "8c66f6aeea5e6ba789cd433b78608b5e7016f902d5fda963ba6b335e2bbac846",
+    "crater_sweep/0041.png": "0336e82e47c782ed88a6111accecf57fe950917294a6af479d777b1bd2410f8e",
+    "crater_sweep/0042.png": "13c37d76bbad70b334a326b7bf01c222a2f4d2f55465c73945fdc0b213b63d87",
+    "crater_sweep/0043.png": "9556814e678250d6b748b2033743159cfb9ab1f0d88549e7b4b3a1662b3f7a1a",
+    "crater_sweep/0044.png": "3b0875026ef88e2482439328d99f1b9b8ce529744e0560bb744d79c5dbe41250",
+    "crater_sweep/0045.png": "ecd6c5aa911e94c4d91d8c470303e5c27204538d2261d91607ed1645cc474246",
+    "crater_sweep/0046.png": "93fbd7c7e8c0439a4a479f0e0cb5d4dcc922c1e9e55e53b347fc652047eb016b",
+    "crater_sweep/0047.png": "89afd6b7d3f4f37eb71712371e82f44d9ff9c1f180631b38b020d9a78d4b7e73",
+    "crater_sweep/0048.png": "c8f1ed947f1ee83b56082099293a1a906dd0caa27069c8e1284eda5c583ffb1b",
+    "crater_sweep/0049.png": "135d89791ca4687c5f8469318aa893ba8e06f656923b3b420373cea5fceb3535",
+    "crater_sweep/0050.png": "c083c4653a3d063cdbb89213404da3efd1eeba6344e504f625f71bd9cf3fc8ae",
+    "crater_sweep/0051.png": "1e2a9538a868b2febbe3da862fdffb4f637c8b8a5b899e708459e13b4ffaa7e3",
+    "crater_sweep/0052.png": "b43e9ce1462f1abbfa6b92eea10e0d6aad6374c92f072c85f8b970a6ecda9101",
+    "crater_sweep/0053.png": "3f94b4747b316897ccd52ed5f63588bfe48e48d5480ec97da0e5a76246ff37a4",
+    "crater_sweep/0054.png": "112ded7c16b83735c4557b6ec9066a608d966c677460887facf535dfde2112ac",
+    "crater_sweep/0055.png": "431381918cae77bb8209db29336b843ca46697d616d8f5286499b3a6a262efbf",
+    "crater_sweep/0056.png": "8fc3b9b5a6809ce06583de727d0c2bec6325f481cfb2bfab94820fd3cd801c43",
+    "crater_sweep/0057.png": "e4edde9b63bf08977718f48cfba1de0e48d76ea7afef14e759522f91518a0c50",
+    "crater_sweep/0058.png": "c1ef4988c7c8e95832770f7f63d42f8dc965fb47f93b241e5f884c7940d7bcbc",
+    "crater_sweep/0059.png": "98a4dc0605d46bf68cbff8da651512c08f20ccc703ac3c85c4cccc07af69416a",
+    "crater_sweep/0060.png": "d0b9bd7c70a5decd6cf55dd8ce64716c2304d5142c318af09884c86afcec9021",
+    "crater_sweep/0061.png": "400a944f5f56eb410d3ecf083fdf42a6d1b207588f12fcbc6593f7fed9b13fbf",
+    "crater_sweep/0062.png": "551497c3408886f781bdb201189607b7f75e8ec5c65fd7cca65c0dfa34c050ae",
+    "crater_sweep/0063.png": "13d104f0216c7a8a0f9e9e2cb316c2ee72e61370f9b8b4a297a60bc4f512a15a",
+    "crater_sweep/0064.png": "29b1f80f34aa258bcc82985033860291f581de1611144eaf37a440e4ca40dcab",
+    "crater_sweep/0065.png": "e516cd3d881d39b93eb9f664b4226e2562576f66bf8303ff3fe5813b44e40088",
+    "crater_sweep/0066.png": "3c58b30f007bf99ff00c1dfb0640b1f9fc2754569aa0c7bf365ae31f5c810017",
+    "crater_sweep/0067.png": "e304084ef95855c6ea837a5749d4959df73e756adf8da0dac6ac1538895b387f",
+    "crater_sweep/0068.png": "7fef1e3086379bece6e66bf47dde5b9b88fffd2565df0763db2028c246c6c61c",
+    "crater_sweep/0069.png": "0cd8de790e6b415ad555aefa8e2406fc2b31e5f57cc4861d67742da9ce747215",
+    "crater_sweep/0070.png": "5ef1a0770897aeb824356b7356054126d49cab0d8c00554ce7a80387bce9e880",
+    "crater_sweep/0071.png": "4767bf9dd672778af57a32fadc232c30d14d65d6bfb79bac39a63e50f5f3cefb",
+    "crater_sweep/0072.png": "b44ccbd4bb2ba4854d3b82137a936f925afd893a446a3cc0195ce2a35fcf94ad",
+    "crater_sweep/0073.png": "9918fadb74dac8dd1f9693fe7393fffda79a447696012891532fe26653a9e035",
+    "crater_sweep/0074.png": "74fc3ec9b3b744d42dc1bc2da09c9d6f4e5f6ee5e8629c8f5939918de9107766",
+    "crater_sweep/0075.png": "df83d31162110bd212cb879c8c8fed3cf6d388424506ece6cef8aef09e4632d1",
+    "crater_sweep/0076.png": "a343d9770c5302dca5aae873c5b1c7625fac2cfad972471cbfed847b33b21d1d",
+    "crater_sweep/0077.png": "d614eea9a5c44255129a8553195b4239a2c116ccf406595f8c699a516c1b7b3d",
+    "crater_sweep/0078.png": "cabadb8a3bea9204936ca30718f0eced6456f0fec9acfee94582a5b1f2adcef4",
+    "crater_sweep/0079.png": "ff225349e26a027002313f0e5ce3ed250915c5e11ccc06b85c09b4c7b125a000",
+    "crater_sweep/0080.png": "1f4629af2301eb577aafde500852efa73417db493ba91e2039a44dfe75fcfb57",
+    "crater_sweep/0081.png": "8bf6b4907bdfc512c839fbf9e77d7cb9c5215d3e8339e1746d77f4825a02d813",
+    "crater_sweep/0082.png": "3b27143da6bdfbb178635a360a901379b679a188cd00f22cd835b2f278bc31e6",
+    "crater_sweep/0083.png": "0103148f76f2323efec5f2dd2c5f9c7d753a22fed61bb9e5015e271d843bf7dd",
+    "crater_sweep/0084.png": "275b4bc062138d63c3276b8b1dfb7c5c76acf46e3a51216a398ab786c994a922",
+    "crater_sweep/0085.png": "3715b47dd29701d62bedab8f8a9614ac415d5951545bc113f77f998d4829e6b7",
+    "crater_sweep/0086.png": "6a28119991c1b5a8f518f24e7f8e4ae75e1b2bf78a83028c986b1f3c66bb065b",
+    "crater_sweep/0087.png": "3721451b1a274039b31d9529b1cda9ee218b6fcbc03c585a531c296e892884fe",
+    "crater_sweep/0088.png": "220c348b38a5c56632d87a01b9c49a81005f94f3628111b7e5535713182c3659",
+    "crater_sweep/0089.png": "1dd7cc536c2cf72b915b7aa829b9effc8dcad078c86e68805ec381332777ff50",
+    "crater_sweep/0090.png": "aac84686e16218760af0d56ef14207c39d29cc01666fe7c56e3cc128cd84f245",
+    "crater_sweep/0091.png": "ac38d016b615c4a3a794b5fe266ea973da8b0ebc6047468ae7bcf8350fd2ed10",
+    "crater_sweep/0092.png": "84cdcaaceb3d81b5b2998269a833afe824dd235b698acb5208914233f3445e33",
+    "crater_sweep/0093.png": "8c4582ce2445908a42648de8a3fe3931588dabfc3068df6ba2af0e2747577d50",
+    "crater_sweep/0094.png": "7dfd66aa1bf6c77fd362e5ca2c1f163154da6e098178cebe8645ffd9cb325893",
+    "crater_sweep/0095.png": "3ee81d190459ed1c292da4b61ad97e30dd8e0fa8e6f1fc071f76c14f34de7611",
+    "crater_sweep/0096.png": "c918faa5c4c056230cbd2e01b37fdc90f3c1c767217f3fbccabf3ffa8468135f",
+    "crater_sweep/0097.png": "c432fbd744a9f0e8478e43801f82bddfef8686899ad7869d239b3bca4dae303f",
+    "crater_sweep/0098.png": "271e52bbe969ba115d03394a56d84bde2657c2e763309ff7ce550696235df78d",
+    "crater_sweep/0099.png": "440b1f047a637ea8994e9566b32640c2f4b37cf42b0495455d55f3204d70b896",
+    "crater_sweep/0100.png": "a9f3f6bfb659c769de74bd88383ad7a8877573e52e9ff01296868cf3752419e7",
+    "crater_sweep/0101.png": "22e9a309796a76cd4cc37fd67a40ca9cb840a9c5ffda724fc11920844bae9052",
+    "crater_sweep/0102.png": "283cac2e3c5f555c88eb8844af5c7d506356cfe5ccbfdbe1cd4653143605ae0d",
+    "crater_sweep/0103.png": "0fae0a59f75818d28f4ec8c0a9c6d087fc1ca78260fdd6b1744393287dd7e8a8",
+    "crater_sweep/0104.png": "dfb706282781a72040e507800365e013ddc6b431cff78ce57946b06c2ac5ac47",
+    "crater_sweep/0105.png": "3418862b821768ea3bd92d69c208bd098ca32917716edb5afd34265abd3af7dd",
+    "crater_sweep/0106.png": "a4313c32df4257b00907aa2b93675950c87c6ab5bf2045a76f820b4d0718b626",
+    "crater_sweep/0107.png": "3db1b905e38e6816f894e81f356835ab7237c432228b7e3730c41dfd66530516",
+    "crater_sweep/0108.png": "8a060e32d5ba848f5ee4afb3fd7d0fc1c145fcce63f30c0b18a0d1c9d3c0aa13",
+    "crater_sweep/0109.png": "dc8cd8dbd7a28ed3ca23d53d26456d7b296a1bd56a16213f8806905a9c54e5d3",
+    "crater_sweep/0110.png": "f17e7287b2415f80be05afdd5d7a5205b3c9d5fc2f5d60430b52986b74aa9c82",
+    "crater_sweep/0111.png": "9cbb27124f6320fb8fa52ac45aecd21149e9f8690ad9c745e0b0d5279f5901d3",
+    "crater_sweep/0112.png": "3be69b0f8df4c080c084a5a6a7b983d3a5b899f16d85a2a226fbd3cf22bfc687",
+    "crater_sweep/0113.png": "e2e56e4f31fea17634a964d39816611647100e27ab3001fa9a64029e432b7e98",
+    "crater_sweep/0114.png": "ea03d6df3317db5a69739e09832759432e37e1cce03e6974371e455976e4231a",
+    "crater_sweep/0115.png": "f39129dc1908799a98a3c100d7fc2493998cf9458149917480f744b581f727e7",
+    "crater_sweep/0116.png": "4e1918da6a9c2608ba676f595e377b9b0014e5716ff899d63f136e2b5d80b4da",
+    "crater_sweep/0117.png": "3f1234502975952ceab61531e9ff758cc45ce3d4fbe91f558e420fd9150572b8",
+    "crater_sweep/0118.png": "1df63381bde583b410de4f4213ee2934dc06eae9bf904137d4fb6c1138bb6c41",
+    "crater_sweep/0119.png": "2d42db37259ee108a65c878dc4d48df532f636693693145dd0c54eb92d612f79",
+    "crater_sweep/0120.png": "e521d8ce7c1f1ac820081baae9f855010c669f3bffc6d68bfcd1a3a77fec53bc",
+    "crater_sweep/0121.png": "4b7c23d8ad98a54118980b0bfb59fe8a19776944716555e6f4b23fed3093f548",
+    "crater_sweep/0122.png": "befcecdfce7cb15c9a8961eee983b04e919e0a4d4cdb6b758bd4eae8f938eb85",
+    "crater_sweep/0123.png": "cf1dbbdc3e72edb0d872109485bdf9c6ff9f14b345ceb557ee59194fd2e6d23a",
+    "crater_sweep/0124.png": "f423f3737b11a325847b9d2154b207549eca04ff4ee9fd684c0d76474f135f9a",
+    "crater_sweep/0125.png": "37538f144d106484431fbf40a5631119265b1cf7ee17c5b63be3492ad2ac20bb",
+    "crater_sweep/0126.png": "b8c458cfd78a8527c34df7d69d18b17c053dc1604187e84bf426abde0d899afd",
+    "crater_sweep/0127.png": "0c0c7ac21b1e8cf29846ef817a4c7a75530d5cda104883701882c2fba5cc8db4",
+    "crater_sweep/0128.png": "01ace0e995190f332a13032ca9238aea38009aceba74a6dd108cf4ed8ff6e0e1",
+    "crater_sweep/0129.png": "b6622cc635ff4eb864fd4881d40229b29e75957ce4e832c36b88e6dae10e970e",
+    "crater_sweep/0130.png": "e50636157f4358862f926a424a1b65a02e0ed04b207f2c3135fc0b35d285343b",
+    "crater_sweep/0131.png": "e2e13c2ede9cd7b32686352216ac8b8f56802f64a439916d6e6be09c395d523f",
+    "crater_sweep/0132.png": "5ad6ac3de77e7a85216a3d5885fc1c2a27b15d219a6399987c63e68e786384b6",
+    "crater_sweep/0133.png": "25611a92de603d292d3be2ad9bd709ec99566a848db85dde76c91af798ed0790",
+    "crater_sweep/0134.png": "4ffed1a95236fc5d813e7ced4f908b0bf4039aacd5b40b2ebe67a57b55dffe0e",
+    "crater_sweep/0135.png": "ffd7e4d27885d45dad2f998e1415210aa3598132d7683d57a903a1006852b1ef",
+    "crater_sweep/0136.png": "b6be5b037aafcb5a70b6b5ae89d30e1cb01d8be4da0d5cb56a78a97b5e8e6f63",
+    "crater_sweep/0137.png": "fca18cd8b04e54d1549ec8ded1dab0008847f4d5f2df80dd93a5b58ee3e9c9f4",
+    "crater_sweep/0138.png": "1881b7c7eb2cf5012e5a4ccc60fd9e15f38634c660cc933fede0a9b0d9050d83",
+    "crater_sweep/0139.png": "334200b982a674f58d2426928057459f8a0e1a9d1fd21fc98130df9a309749f9",
+    "crater_sweep/0140.png": "13f38eabd76c39e5e1019cb36077c46927e5a998b4b928a560d8a1dbac796ef5",
+    "crater_sweep/0141.png": "ef404f389a81e16237b190c3f4dd6bf08bf635c256142b36c8ffc43a2b01a8b6",
+    "crater_sweep/0142.png": "e8a295c33ecd0d0a438bb9f29903bfc88ad139ebac45daf5d56bec988ec2fc6f",
+    "crater_sweep/0143.png": "2daf5cfb118d4ba87bb96ee04646b0d4d95cbed7d067c03027cd5d17ba4fab4d",
+    "crater_sweep/0144.png": "9a9a9ab0635e2ac82ae87ae9b8cb08073a7eda04ae8eb02171d0edcfa1efb2e6",
+    "crater_sweep/0145.png": "e2b4744b82430e8d0cda014096dadcab48c5a0e2c8498b9e824695b93737a5ec",
+    "crater_sweep/0146.png": "807bdf2aea9a4fc43a36faf3e33e177b879ffe2d18ceee737a1446cd1d54f842",
+    "crater_sweep/0147.png": "ec2565896cdd8cc64366fc525cbe992c3bd91283d0ac70891f0e1ca0bc62cfd9",
+    "crater_sweep/0148.png": "5ff8525349d72dbc16a81b8729ba5ea37ee977de9f3259bd80116382b8506746",
+    "crater_sweep/0149.png": "c2bd380e6e5a5272615db3ee674cad8ca7965b9aae4e3bf3ade753450103eb5f",
+    "crater_sweep/0150.png": "17f1c451708eef8d023b29f86f25c0de00279587a251ac31f4c97f68ff35425a",
+    "crater_sweep/0151.png": "b37b91a0eb47915a51c7be3516f146d07d21c41a2b6a9c26c615fccd42c5b9db",
+    "crater_sweep/0152.png": "ea483eb28b0f38a78c192f53ed21feeeb7ad1c1e10e680fcf92d0a1dd0d746f4",
+    "crater_sweep/0153.png": "8242705f71702dd0df369231e2be4ef55615bde779d6b17df0deb9fe52186a60",
+    "crater_sweep/0154.png": "4cbb64449648410d25fa07d0c77a500e7ddac681875bb6cbe6cfe56079f62f0d",
+    "crater_sweep/0155.png": "a8a9fa1ff70247064ab81e82c20b5b9f34394e6731bc49c96e29327f657d5930",
+    "crater_sweep/0156.png": "b8c0a3ad97f9ea4ab44d8ce9fbbeedf3aa4eb6fa088f7f9bb26a0b3579c28620",
+    "crater_sweep/0157.png": "0e318eb5545799cb0bcfda844f04ac346344330f8bb09da21966cb6da9fcab86",
+    "crater_sweep/0158.png": "887f760969ffa022c972bf39bcecc615491ea592b67b510459d92e1015a748a2",
+    "crater_sweep/0159.png": "a9b271abc43f210325182d961cc7c5e1e899edb4027d2265c5a9fb441dc79041",
+    "crater_sweep/0160.png": "3649356c43a00f76e370c7b5d65b802bd93ee5c71d64e53e0379a2f2887fe874",
+    "crater_sweep/0161.png": "fe1a243deb29d9f7c2e29ae3e1646b4d0fc55f28847f57454e9826f4e80cc45c",
+    "crater_sweep/0162.png": "d3f491665d3e02fc5b563d7d0a790f55c8687fee4d5746fa3d8733f4f7a15a46",
+    "crater_sweep/0163.png": "52e8218e624b76075659c0181d7c05dda3a55ed57680852a41004cbdb307115f",
+    "crater_sweep/0164.png": "2771c36c63d1eb3acd772c191e0f9167a6604787d5c33d57e109f7e7c7df2445",
+    "crater_sweep/0165.png": "cf28185dfd9fbdd924939a23dc10bf311088fb93be4a9b7a0539f5bbab3a0f4b",
+    "crater_sweep/0166.png": "142e4da6624d9b328c6118fb5feb8c735678cc3b7122b0954d9d03c1636b2bad",
+    "crater_sweep/0167.png": "c10d3f7c9e8662d09dde309d4faceccafe45ba1a5f5aa0b6e954fb3638021b69",
+    "crater_sweep/0168.png": "50ba981aac116532dbdbdafdc4e0dd3951c2ad2f2fe310f0247fc6e6858aa40d",
+    "crater_sweep/0169.png": "6dc127bde316bcf20d703b716cbc1998ccc178aaf0f90bbaba387d3afd5432a2",
+    "crater_sweep/0170.png": "ce71336b07bcfd4830bf76e2c7bd6e534db53ecca9dfc9a016a54e628ea12b0f",
+    "crater_sweep/0171.png": "b9c573bf1006f72e2b35d3e29f0497db3b836943a73a979b38a78deabc6e1bcf",
+    "crater_sweep/0172.png": "02ae5c27f0fa61260fd41ed06a2fc27cf6b3b7454241119127f0f6cf034b4d7d",
+    "crater_sweep/0173.png": "2504cde06c51dc1f9e96bd00ca7db40bc4f82aca9fa343529e653ed8d4d6dcef",
+    "crater_sweep/0174.png": "bc86191491b3408f5df02c9530038613a066f1789b7f342d5fe4bc4846dcb69d",
+    "crater_sweep/0175.png": "00c7131ac7c1ff57c219cec210854f7765715adef930cb0131c8fa1d8912aa83",
+    "crater_sweep/0176.png": "6f38a8ab0e2314f293487dc9210d4546486f69071659d5a2ba63d58438129a21",
+    "crater_sweep/0177.png": "cb31c92fd91099bc24e369de8ee013971548112434013916d219d442e8c81a42",
+    "crater_sweep/0178.png": "99f4026aba9fecd5f6a100743911f1e1b25d32a57d432ad55d2d8d16b911fa6e",
+    "crater_sweep/0179.png": "5ed6a8d95b8f92bb5eff263d378c5ca8cddd40d96e57154961c9fba14e29f7f7",
+    "crater_sweep/0180.png": "e3d152d1f9034da083f597ff17dc24efc2ef9d7c06750740b9f02c3bc8143647",
+    "crater_sweep/0181.png": "004b2e2effc7cfa63a8c4bfa22a8a21e40032f398ff62df1a56b7d2573c9a139",
+    "crater_sweep/0182.png": "a03cbfc9aa4904544e60f800d05d99173442d6bfb40e2c19068fb4f4e501133c",
+    "crater_sweep/0183.png": "4ee61c9406d0798e2a3afac8bd3c545e1ab1873ae783287e3309da88ca67b11a",
+    "crater_sweep/0184.png": "070b098d5379ac8cfa03733d002bc5d00b14718e0a703551f208de107cb1a808",
+    "crater_sweep/0185.png": "3f027195bfa294544ead6ead76100b2624e3bebcc79707a6501bba2b56fc8d45",
+    "crater_sweep/0186.png": "aff361ab0dcac4a5d9a6d119d9f349233a050713f04d271235021ac12ee7877c",
+    "crater_sweep/0187.png": "0e78ec8d0936f2eab7a75436104090aeadfb5d04256a729d88790cb15a0f49f0",
+    "crater_sweep/0188.png": "e875bc8909e13433abdd0658030ec7283468f0c6606c19260f0d5f05873e1411",
+    "crater_sweep/0189.png": "7eac34de248666ab1f830340e45107b15bb96a49d39e038b1d41393c21d78690",
+    "crater_sweep/0190.png": "6212158bd8de0db35b437a1d9cf17470667908d8a46563a3208720f4c70d49ff",
+    "crater_sweep/0191.png": "4759c236885bf74ccfc71eea32f55e5d3300f0a8477d672c5de25e53aaea183d",
+    "crater_sweep/0192.png": "65883f7567c316884872f34f3370e1887584ee16250e3df711e386cc3e8dc596",
+    "crater_sweep/0193.png": "a2b79d4f8b3f234c6c74e3ac6518c1ebb93462d2b29b7311bf48776b5ab23b43",
+    "crater_sweep/0194.png": "94f9655fd81542e66823c510e018119c2b4e96e245766eacf05016996f0cd3ca",
+    "crater_sweep/0195.png": "fac75d6769715756c72e52ea2e3721a20058885ecabe5620a06d392d10d1d18d",
+    "crater_sweep/0196.png": "d796037f450827994cf33489c881d9e4bee7870e0c0193ff13240acc90fb29e0",
+    "crater_sweep/0197.png": "d49b07e825bfdbfe9498e9579a84a53c0e9ea04ac3d68f5902c928517aee74b3",
+    "crater_sweep/0198.png": "c4d19ed739195b7e467b787beffe915fca869f6a077adf0347769595073cc6a7",
+    "crater_sweep/0199.png": "ac034e7fcf428b38f3cd3dcdbf98730a959875a09c7fd430b902367c7737f280",
+    "crater_sweep/0200.png": "9e653411b917a5f6c51f0d883cef52b1b2f02e51ea93c4a20c816dd1c837a6da",
+    "crater_sweep/0201.png": "359366985f95f2313f80cd8fce771e0b69c70e5b58713ff554dbd1a42ebcee23",
+    "crater_sweep/0202.png": "26836690544ef9031af2d098995b6a7a60abeb8ab615f73769b40f297c654b01",
+    "crater_sweep/0203.png": "eecacd0fa8585c7f8d996147bb746042b4b2f7080ce58c105ee95cade473a30d",
+    "crater_sweep/0204.png": "6a5ea116f57eea259ae9b6cd53872855e2e6ef54cef6f045011237788060ea3e",
+    "crater_sweep/0205.png": "b10aaf587badba49a9a95654299004a1ad8d1ae33e45276f2ee81bd54fcb9b70",
+    "crater_sweep/0206.png": "274dda3d74647b0fc014d2cba44d3a6f25e084bc9cbe5920038344ab26407af3",
+    "crater_sweep/0207.png": "04d4efd4dd555a4ba0a0dd7838454f7046685b6d30643caecddb7ef4957fcc67",
+    "crater_sweep/0208.png": "cd869e105d39204c555fe200cf8514508448a3c2d5ee8d6cc9c004416de223fb",
+    "crater_sweep/0209.png": "5c410639141c644f3b1f3c1916d204f1a82f4d4ee086f37347bc24edeaa1ede5",
+    "crater_sweep/0210.png": "2a4f2163b4edde9873552e86fe35278abc6f0d7f15fc207df35df836d063283e",
+    "crater_sweep/0211.png": "fa55c1773fd3288cd82bbb420820fc9b9c6dc950146146f6d04fe168d23c94f3",
+    "crater_sweep/0212.png": "ceec2007b4b044d53bdf3fd5f0faa01cf179c6e0ecf6e91dcfb6d8cf22351cd6",
+    "crater_sweep/0213.png": "df84e970aeaf7f99e85017a6d502b7a511b049562c6ba580c55264218f7f48c5",
+    "crater_sweep/0214.png": "a4bd804cd45f2da95536f6103f065183ab5ae3ab16758eb6ad6727f7a805213f",
+    "crater_sweep/0215.png": "f4ef1a5d302dc4b2168d60bfbbc2d17be8e61b267c405ba0cd3bf4ce258afdcd",
+    "crater_sweep/0216.png": "c14ca175ec096d408204890c593da1beebf5f376cb3331e19b4e6355ca286be5",
+    "crater_sweep/0217.png": "655415a32d2566e7488af0d2862cc433bf1f99e48f60a90f1e4d2fb82aca5f5e",
+    "crater_sweep/0218.png": "d5482e436cec13f4b3b635906b169965bfc90ae66344d766891bd5c3f02c9083",
+    "crater_sweep/0219.png": "26c88b1b2eaf994aacb8600bc277b38d243a5fd9c927c54e9bda4a0b497c4fdf",
+    "crater_sweep/0220.png": "4dc3cba2767682ec1d41727b0c663e5b846422ec47b7fb2b5ee2dd47ad484586",
+    "crater_sweep/0221.png": "3b470e503d8cba25084a5a10dc8cd805492f9148644cb175df8e9382b1453466",
+    "crater_sweep/0222.png": "3acf6b9489c6602f511dc43780906f6fdc7833a2b57e71c1928505c8bdcb8d90",
+    "crater_sweep/0223.png": "de12e20c6c5077bafa77bb6fc5063ae896bccf1ef599d361ac088ee0b0c7558a",
+    "crater_sweep/0224.png": "f6baf3268f5858c5d1a32928fcf55952ae29728fe103be079937374438765399",
+    "crater_sweep/0225.png": "798c5f10e74d13e16be9698a8052f24bef5d36494ab6161e29fbb14135ae4b52",
+    "crater_sweep/0226.png": "9461392a801d61caa03388b1307c0b72aa576eee9e3570ae41aa43e6894712c3",
+    "crater_sweep/0227.png": "77259fcb286245369ea9d06d4f19d1ddd599fb86decea4845494cc0a710e9792",
+    "crater_sweep/0228.png": "194ffe161480ca85c827b7eb9f0a8de0951344ac1ba1f556d3040278d01cb577",
+    "crater_sweep/0229.png": "79d83eefb61cc05cc4dbc25017f2bd577962ff0845f08b818f8a04f52a122594",
+    "crater_sweep/0230.png": "25ef11d69cdd75362157df98291fc7e9b44d636c2e561a54c7b38fcb05ff8fa2",
+    "crater_sweep/0231.png": "499a36495c2aa12794fc2d76f6f9065d109a410a7042930477a00bb4c3d2f592",
+    "crater_sweep/0232.png": "7073a50ae4aa908ae0a83dc881eba2813829d56749d6390afdf695f7b408ec40",
+    "crater_sweep/0233.png": "94400fcc465e7dbe468f1399119fd1408591cb03d20fde8cdc75d6e855ba047b",
+    "crater_sweep/0234.png": "4dada462a071ad528bf3266a47482c3cb5b2523e988c89a16c2882562f5c9635",
+    "crater_sweep/0235.png": "8cb9990d43790751691c50c640eba1f6afb4da4f739505c7ac69e86db9e816b2",
+    "crater_sweep/0236.png": "f9fb7379f9c1f771a0af689a8bca545e253b0182ae7518c79657114ecf38d37d",
+    "crater_sweep/0237.png": "dec9f22b2f05c54d3e10e23dac6c004e96ec294760ccff887d747b2bce3a0881",
+    "crater_sweep/0238.png": "8cb462f7a070e3089fb96f75688da9c44fbd1ee771e99e5ba6b70eefbc08be83",
+    "crater_sweep/0239.png": "9f39027210773a3e07a450432465415d275faf5514f00d38d4b677191acbf3db",
+    "crater_sweep/0240.png": "242f7f8ebf10c108c81d55e9770cd495bff847a588d250d4910f49750d189160"
+  },
+  "cameras": {
+    "crater_sweep/0000": {
+      "position": [
+        -247.51466369628906,
+        -221.37432861328125,
+        1080.0
+      ],
+      "rotation_euler": [
+        0.9314104914665222,
+        4.598440739300713e-08,
+        -0.8726648092269897
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0001": {
+      "position": [
+        -246.23660278320312,
+        -222.8935546875,
+        1079.6666259765625
+      ],
+      "rotation_euler": [
+        0.9316856861114502,
+        -4.140802900565177e-08,
+        -0.8701192736625671
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0002": {
+      "position": [
+        -244.9546661376953,
+        -224.4095001220703,
+        1079.3333740234375
+      ],
+      "rotation_euler": [
+        0.9319612979888916,
+        -4.496660110930861e-08,
+        -0.8675743937492371
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0003": {
+      "position": [
+        -243.66888427734375,
+        -225.92218017578125,
+        1079.0
+      ],
+      "rotation_euler": [
+        0.9322366118431091,
+        -5.951973847118097e-08,
+        -0.8650287985801697
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0004": {
+      "position": [
+        -242.37925720214844,
+        -227.4315948486328,
+        1078.6666259765625
+      ],
+      "rotation_euler": [
+        0.9325123429298401,
+        -6.222509796316444e-08,
+        -0.8624836802482605
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0005": {
+      "position": [
+        -241.08578491210938,
+        -228.93771362304688,
+        1078.3333740234375
+      ],
+      "rotation_euler": [
+        0.9327878952026367,
+        1.1251135134671131e-07,
+        -0.859938383102417
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0006": {
+      "position": [
+        -239.78848266601562,
+        -230.44053649902344,
+        1078.0
+      ],
+      "rotation_euler": [
+        0.9330637454986572,
+        5.9027765786368036e-08,
+        -0.8573929667472839
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0007": {
+      "position": [
+        -238.48736572265625,
+        -231.9400634765625,
+        1077.6666259765625
+      ],
+      "rotation_euler": [
+        0.9333397746086121,
+        -1.1300800295543922e-08,
+        -0.8548478484153748
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0008": {
+      "position": [
+        -237.18243408203125,
+        -233.43626403808594,
+        1077.3333740234375
+      ],
+      "rotation_euler": [
+        0.9336155652999878,
+        -1.6825612902948706e-08,
+        -0.8523024320602417
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0009": {
+      "position": [
+        -235.8737030029297,
+        -234.92913818359375,
+        1077.0
+      ],
+      "rotation_euler": [
+        0.933891773223877,
+        -1.1400067734257391e-07,
+        -0.8497571349143982
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0010": {
+      "position": [
+        -234.56117248535156,
+        -236.41867065429688,
+        1076.6666259765625
+      ],
+      "rotation_euler": [
+        0.9341681599617004,
+        1.0172552578069372e-08,
+        -0.847212016582489
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0011": {
+      "position": [
+        -233.24484252929688,
+        -237.9048614501953,
+        1076.3333740234375
+      ],
+      "rotation_euler": [
+        0.9344443082809448,
+        5.586103313248714e-08,
+        -0.8446667194366455
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0012": {
+      "position": [
+        -231.9247589111328,
+        -239.3876953125,
+        1076.0
+      ],
+      "rotation_euler": [
+        0.9347209334373474,
+        -4.349624660449081e-08,
+        -0.842121422290802
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0013": {
+      "position": [
+        -230.60089111328125,
+        -240.86717224121094,
+        1075.6666259765625
+      ],
+      "rotation_euler": [
+        0.9349974989891052,
+        1.0771280756216584e-08,
+        -0.839576005935669
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0014": {
+      "position": [
+        -229.27325439453125,
+        -242.34327697753906,
+        1075.3333740234375
+      ],
+      "rotation_euler": [
+        0.9352741837501526,
+        -4.0088750097311276e-08,
+        -0.8370309472084045
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0015": {
+      "position": [
+        -227.94187927246094,
+        -243.81597900390625,
+        1075.0
+      ],
+      "rotation_euler": [
+        0.9355511665344238,
+        -2.1706929587139712e-08,
+        -0.8344857096672058
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0016": {
+      "position": [
+        -226.60675048828125,
+        -245.28530883789062,
+        1074.6666259765625
+      ],
+      "rotation_euler": [
+        0.9358280897140503,
+        6.607146829651356e-09,
+        -0.8319405317306519
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0017": {
+      "position": [
+        -225.2678985595703,
+        -246.751220703125,
+        1074.3333740234375
+      ],
+      "rotation_euler": [
+        0.9361050724983215,
+        -7.832372261873388e-08,
+        -0.829395055770874
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0018": {
+      "position": [
+        -223.92530822753906,
+        -248.21372985839844,
+        1074.0
+      ],
+      "rotation_euler": [
+        0.9363822340965271,
+        -1.0804524208651856e-07,
+        -0.8268497586250305
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0019": {
+      "position": [
+        -222.57899475097656,
+        -249.6728057861328,
+        1073.6666259765625
+      ],
+      "rotation_euler": [
+        0.936659574508667,
+        -1.1033080227207392e-07,
+        -0.824304461479187
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0020": {
+      "position": [
+        -221.22898864746094,
+        -251.1284637451172,
+        1073.3333740234375
+      ],
+      "rotation_euler": [
+        0.9369368553161621,
+        -5.227312982469812e-08,
+        -0.8217591643333435
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0021": {
+      "position": [
+        -219.87527465820312,
+        -252.58067321777344,
+        1073.0
+      ],
+      "rotation_euler": [
+        0.9372143745422363,
+        -2.2740978877777707e-08,
+        -0.8192139863967896
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0022": {
+      "position": [
+        -218.5178680419922,
+        -254.02943420410156,
+        1072.6666259765625
+      ],
+      "rotation_euler": [
+        0.9374921321868896,
+        1.3877182070132221e-08,
+        -0.8166687488555908
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0023": {
+      "position": [
+        -217.15676879882812,
+        -255.4747314453125,
+        1072.3333740234375
+      ],
+      "rotation_euler": [
+        0.9377697110176086,
+        -5.4742621102832345e-08,
+        -0.8141233921051025
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0024": {
+      "position": [
+        -215.79200744628906,
+        -256.91656494140625,
+        1072.0
+      ],
+      "rotation_euler": [
+        0.938047468662262,
+        -6.174255418045504e-08,
+        -0.8115781545639038
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0025": {
+      "position": [
+        -214.423583984375,
+        -258.35491943359375,
+        1071.6666259765625
+      ],
+      "rotation_euler": [
+        0.9383256435394287,
+        -6.636088301092968e-08,
+        -0.8090329170227051
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0026": {
+      "position": [
+        -213.05149841308594,
+        -259.789794921875,
+        1071.3333740234375
+      ],
+      "rotation_euler": [
+        0.9386036396026611,
+        -1.1445651537655976e-08,
+        -0.8064876794815063
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0027": {
+      "position": [
+        -211.67576599121094,
+        -261.2211608886719,
+        1071.0
+      ],
+      "rotation_euler": [
+        0.9388817548751831,
+        2.6040609668598336e-09,
+        -0.8039422631263733
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0028": {
+      "position": [
+        -210.29638671875,
+        -262.6490173339844,
+        1070.6666259765625
+      ],
+      "rotation_euler": [
+        0.9391601085662842,
+        -6.453188916566432e-08,
+        -0.8013970255851746
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0029": {
+      "position": [
+        -208.9133758544922,
+        -264.0733642578125,
+        1070.3333740234375
+      ],
+      "rotation_euler": [
+        0.9394382834434509,
+        -5.960916382719006e-08,
+        -0.7988517880439758
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0030": {
+      "position": [
+        -207.52676391601562,
+        -265.49420166015625,
+        1070.0
+      ],
+      "rotation_euler": [
+        0.9397169351577759,
+        6.517271344819164e-08,
+        -0.7963065505027771
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0031": {
+      "position": [
+        -206.1365203857422,
+        -266.9114685058594,
+        1069.6666259765625
+      ],
+      "rotation_euler": [
+        0.9399955868721008,
+        8.235323889493884e-08,
+        -0.7937613129615784
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0032": {
+      "position": [
+        -204.74269104003906,
+        -268.3252258300781,
+        1069.3333740234375
+      ],
+      "rotation_euler": [
+        0.9402743577957153,
+        3.338517373663308e-08,
+        -0.7912159562110901
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0033": {
+      "position": [
+        -203.3452606201172,
+        -269.73541259765625,
+        1069.0
+      ],
+      "rotation_euler": [
+        0.9405534267425537,
+        1.8327313000554568e-08,
+        -0.7886708378791809
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0034": {
+      "position": [
+        -201.94424438476562,
+        -271.1420593261719,
+        1068.6666259765625
+      ],
+      "rotation_euler": [
+        0.9408324956893921,
+        -3.952457916511776e-08,
+        -0.7861254215240479
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0035": {
+      "position": [
+        -200.53964233398438,
+        -272.54510498046875,
+        1068.3333740234375
+      ],
+      "rotation_euler": [
+        0.9411115050315857,
+        3.481878607658473e-08,
+        -0.7835803031921387
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0036": {
+      "position": [
+        -199.13148498535156,
+        -273.944580078125,
+        1068.0
+      ],
+      "rotation_euler": [
+        0.9413906335830688,
+        -3.6679356441027267e-08,
+        -0.7810350060462952
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0037": {
+      "position": [
+        -197.7197723388672,
+        -275.3404846191406,
+        1067.6666259765625
+      ],
+      "rotation_euler": [
+        0.9416699409484863,
+        4.5793052683151814e-10,
+        -0.7784895896911621
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0038": {
+      "position": [
+        -196.30450439453125,
+        -276.7327880859375,
+        1067.3333740234375
+      ],
+      "rotation_euler": [
+        0.9419493079185486,
+        5.2720309895448736e-08,
+        -0.7759442925453186
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0039": {
+      "position": [
+        -194.8856964111328,
+        -278.1214599609375,
+        1067.0
+      ],
+      "rotation_euler": [
+        0.9422289133071899,
+        2.0437039213727637e-11,
+        -0.7733991742134094
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0040": {
+      "position": [
+        -193.46336364746094,
+        -279.50653076171875,
+        1066.6666259765625
+      ],
+      "rotation_euler": [
+        0.9425085186958313,
+        3.3905394047906157e-08,
+        -0.7708538174629211
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0041": {
+      "position": [
+        -192.03750610351562,
+        -280.88800048828125,
+        1066.3333740234375
+      ],
+      "rotation_euler": [
+        0.9427881836891174,
+        -3.299965101177804e-08,
+        -0.7683085203170776
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0042": {
+      "position": [
+        -190.60813903808594,
+        -282.26580810546875,
+        1066.0
+      ],
+      "rotation_euler": [
+        0.9430680274963379,
+        -2.707324320283533e-08,
+        -0.7657631039619446
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0043": {
+      "position": [
+        -189.17527770996094,
+        -283.6399841308594,
+        1065.6666259765625
+      ],
+      "rotation_euler": [
+        0.943348228931427,
+        5.784986711887541e-08,
+        -0.7632179856300354
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0044": {
+      "position": [
+        -187.73890686035156,
+        -285.010498046875,
+        1065.3333740234375
+      ],
+      "rotation_euler": [
+        0.9436280727386475,
+        5.4177981212433224e-08,
+        -0.7606727480888367
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0045": {
+      "position": [
+        -186.299072265625,
+        -286.3773498535156,
+        1065.0
+      ],
+      "rotation_euler": [
+        0.9439085125923157,
+        -2.4191715297661176e-08,
+        -0.7581275105476379
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0046": {
+      "position": [
+        -184.85574340820312,
+        -287.74053955078125,
+        1064.6666259765625
+      ],
+      "rotation_euler": [
+        0.9441888928413391,
+        -5.0101402138125195e-08,
+        -0.7555821537971497
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0047": {
+      "position": [
+        -183.40896606445312,
+        -289.1000671386719,
+        1064.3333740234375
+      ],
+      "rotation_euler": [
+        0.9444694519042969,
+        -4.608781978276966e-08,
+        -0.7530370354652405
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0048": {
+      "position": [
+        -181.95872497558594,
+        -290.4559020996094,
+        1064.0
+      ],
+      "rotation_euler": [
+        0.9447498321533203,
+        1.013011186046242e-08,
+        -0.7504915595054626
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0049": {
+      "position": [
+        -180.50503540039062,
+        -291.8080139160156,
+        1063.6666259765625
+      ],
+      "rotation_euler": [
+        0.945030689239502,
+        2.6486553394988732e-08,
+        -0.747946560382843
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0050": {
+      "position": [
+        -179.04791259765625,
+        -293.15643310546875,
+        1063.3333740234375
+      ],
+      "rotation_euler": [
+        0.945311427116394,
+        -3.087050615135922e-08,
+        -0.7454012036323547
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0051": {
+      "position": [
+        -177.5873565673828,
+        -294.50115966796875,
+        1063.0
+      ],
+      "rotation_euler": [
+        0.9455922245979309,
+        -4.5319968222656826e-08,
+        -0.7428557276725769
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0052": {
+      "position": [
+        -176.12339782714844,
+        -295.8421325683594,
+        1062.6666259765625
+      ],
+      "rotation_euler": [
+        0.9458734393119812,
+        5.011989401282335e-08,
+        -0.7403106093406677
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0053": {
+      "position": [
+        -174.656005859375,
+        -297.1794128417969,
+        1062.3333740234375
+      ],
+      "rotation_euler": [
+        0.9461545348167419,
+        5.357300736363868e-08,
+        -0.7377652525901794
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0054": {
+      "position": [
+        -173.18524169921875,
+        -298.512939453125,
+        1062.0
+      ],
+      "rotation_euler": [
+        0.9464357495307922,
+        -3.080780786035575e-08,
+        -0.7352200150489807
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0055": {
+      "position": [
+        -171.71107482910156,
+        -299.84271240234375,
+        1061.6666259765625
+      ],
+      "rotation_euler": [
+        0.9467171430587769,
+        2.8525349193841976e-08,
+        -0.7326746582984924
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0056": {
+      "position": [
+        -170.2335205078125,
+        -301.1687316894531,
+        1061.3333740234375
+      ],
+      "rotation_euler": [
+        0.9469984173774719,
+        -1.7219695891412812e-08,
+        -0.7301294207572937
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0057": {
+      "position": [
+        -168.7526092529297,
+        -302.490966796875,
+        1061.0
+      ],
+      "rotation_euler": [
+        0.9472802877426147,
+        -8.701613651851403e-09,
+        -0.7275843024253845
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0058": {
+      "position": [
+        -167.26832580566406,
+        -303.8094482421875,
+        1060.6666259765625
+      ],
+      "rotation_euler": [
+        0.9475620985031128,
+        1.0377590342613985e-07,
+        -0.7250389456748962
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0059": {
+      "position": [
+        -165.78070068359375,
+        -305.1241455078125,
+        1060.3333740234375
+      ],
+      "rotation_euler": [
+        0.9478437304496765,
+        -4.331189273898417e-08,
+        -0.7224936485290527
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0060": {
+      "position": [
+        -164.28973388671875,
+        -306.43505859375,
+        1060.0
+      ],
+      "rotation_euler": [
+        0.9481254816055298,
+        4.724007851564238e-08,
+        -0.7199482917785645
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0061": {
+      "position": [
+        -162.79544067382812,
+        -307.7421569824219,
+        1059.6666259765625
+      ],
+      "rotation_euler": [
+        0.9484078884124756,
+        6.1525273764573285e-09,
+        -0.7174031734466553
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0062": {
+      "position": [
+        -161.2978057861328,
+        -309.0454406738281,
+        1059.3333740234375
+      ],
+      "rotation_euler": [
+        0.9486898183822632,
+        4.1526842409211895e-08,
+        -0.7148579955101013
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0063": {
+      "position": [
+        -159.796875,
+        -310.3449401855469,
+        1059.0
+      ],
+      "rotation_euler": [
+        0.9489721655845642,
+        1.5508257789065283e-08,
+        -0.7123125195503235
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0064": {
+      "position": [
+        -158.29263305664062,
+        -311.6405944824219,
+        1058.6666259765625
+      ],
+      "rotation_euler": [
+        0.9492545127868652,
+        3.508502643967404e-08,
+        -0.70976722240448
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0065": {
+      "position": [
+        -156.7851104736328,
+        -312.93243408203125,
+        1058.3333740234375
+      ],
+      "rotation_euler": [
+        0.949536919593811,
+        4.028829891922214e-08,
+        -0.7072219252586365
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0066": {
+      "position": [
+        -155.2742919921875,
+        -314.22039794921875,
+        1058.0
+      ],
+      "rotation_euler": [
+        0.9498197436332703,
+        6.886782699666583e-08,
+        -0.7046768665313721
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0067": {
+      "position": [
+        -153.7602081298828,
+        -315.5045471191406,
+        1057.6666259765625
+      ],
+      "rotation_euler": [
+        0.9501024484634399,
+        -5.382963408351316e-09,
+        -0.7021315693855286
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0068": {
+      "position": [
+        -152.24285888671875,
+        -316.7848205566406,
+        1057.3333740234375
+      ],
+      "rotation_euler": [
+        0.9503850936889648,
+        -6.923011142134783e-08,
+        -0.6995862126350403
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0069": {
+      "position": [
+        -150.7222442626953,
+        -318.06121826171875,
+        1057.0
+      ],
+      "rotation_euler": [
+        0.950668215751648,
+        4.921718499417693e-08,
+        -0.6970410346984863
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0070": {
+      "position": [
+        -149.19839477539062,
+        -319.3337707519531,
+        1056.6666259765625
+      ],
+      "rotation_euler": [
+        0.9509513974189758,
+        2.0708583292616822e-08,
+        -0.694495677947998
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0071": {
+      "position": [
+        -147.67132568359375,
+        -320.6024169921875,
+        1056.3333740234375
+      ],
+      "rotation_euler": [
+        0.9512345790863037,
+        -1.635774893316011e-08,
+        -0.6919504404067993
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0072": {
+      "position": [
+        -146.14100646972656,
+        -321.8671875,
+        1056.0
+      ],
+      "rotation_euler": [
+        0.9515178799629211,
+        -3.455657804352086e-08,
+        -0.6894050240516663
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0073": {
+      "position": [
+        -144.6074981689453,
+        -323.1280517578125,
+        1055.6666259765625
+      ],
+      "rotation_euler": [
+        0.9518013000488281,
+        -1.2052575604215576e-10,
+        -0.6868598461151123
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0074": {
+      "position": [
+        -143.07077026367188,
+        -324.3849792480469,
+        1055.3333740234375
+      ],
+      "rotation_euler": [
+        0.9520846605300903,
+        -4.96167800179137e-08,
+        -0.684314489364624
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0075": {
+      "position": [
+        -141.53085327148438,
+        -325.6380310058594,
+        1055.0
+      ],
+      "rotation_euler": [
+        0.9523684978485107,
+        3.636600709455706e-08,
+        -0.6817693710327148
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0076": {
+      "position": [
+        -139.9877471923828,
+        -326.88714599609375,
+        1054.6666259765625
+      ],
+      "rotation_euler": [
+        0.9526522159576416,
+        -7.701387261249693e-08,
+        -0.6792240142822266
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0077": {
+      "position": [
+        -138.44146728515625,
+        -328.13232421875,
+        1054.3333740234375
+      ],
+      "rotation_euler": [
+        0.9529359936714172,
+        3.0879004242478914e-08,
+        -0.6766787171363831
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0078": {
+      "position": [
+        -136.8920135498047,
+        -329.3735656738281,
+        1054.0
+      ],
+      "rotation_euler": [
+        0.9532199501991272,
+        1.1050005355173198e-09,
+        -0.6741335391998291
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0079": {
+      "position": [
+        -135.3394317626953,
+        -330.6108703613281,
+        1053.6666259765625
+      ],
+      "rotation_euler": [
+        0.9535041451454163,
+        -7.699738091559993e-08,
+        -0.6715881824493408
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0080": {
+      "position": [
+        -133.78367614746094,
+        -331.8442077636719,
+        1053.3333740234375
+      ],
+      "rotation_euler": [
+        0.9537883996963501,
+        -3.338205800673677e-08,
+        -0.6690429449081421
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0081": {
+      "position": [
+        -132.2248077392578,
+        -333.0736083984375,
+        1053.0
+      ],
+      "rotation_euler": [
+        0.9540727138519287,
+        4.518486207416572e-08,
+        -0.6664976477622986
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0082": {
+      "position": [
+        -130.66281127929688,
+        -334.29901123046875,
+        1052.6666259765625
+      ],
+      "rotation_euler": [
+        0.9543571472167969,
+        5.23546965780497e-08,
+        -0.6639524102210999
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0083": {
+      "position": [
+        -129.0977020263672,
+        -335.5204162597656,
+        1052.3333740234375
+      ],
+      "rotation_euler": [
+        0.9546416997909546,
+        -8.26979429380259e-10,
+        -0.6614072322845459
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0084": {
+      "position": [
+        -127.52947998046875,
+        -336.73785400390625,
+        1052.0
+      ],
+      "rotation_euler": [
+        0.9549264311790466,
+        1.7083378267557237e-08,
+        -0.6588618755340576
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0085": {
+      "position": [
+        -125.95816802978516,
+        -337.9513244628906,
+        1051.6666259765625
+      ],
+      "rotation_euler": [
+        0.9552112221717834,
+        -6.903002258695778e-08,
+        -0.6563165187835693
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0086": {
+      "position": [
+        -124.38377380371094,
+        -339.1607360839844,
+        1051.3333740234375
+      ],
+      "rotation_euler": [
+        0.9554962515830994,
+        1.6823326731696397e-08,
+        -0.6537713408470154
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0087": {
+      "position": [
+        -122.80630493164062,
+        -340.3661804199219,
+        1051.0
+      ],
+      "rotation_euler": [
+        0.9557813405990601,
+        -3.261160230749738e-10,
+        -0.6512260437011719
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0088": {
+      "position": [
+        -121.22577667236328,
+        -341.5675964355469,
+        1050.6666259765625
+      ],
+      "rotation_euler": [
+        0.9560665488243103,
+        1.7229913051863832e-09,
+        -0.6486808061599731
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0089": {
+      "position": [
+        -119.6421890258789,
+        -342.7649841308594,
+        1050.3333740234375
+      ],
+      "rotation_euler": [
+        0.9563515782356262,
+        1.7362125959152763e-08,
+        -0.6461353898048401
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0090": {
+      "position": [
+        -118.0555648803711,
+        -343.95831298828125,
+        1050.0
+      ],
+      "rotation_euler": [
+        0.9566370248794556,
+        -8.389847039325105e-08,
+        -0.6435901522636414
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0091": {
+      "position": [
+        -116.46591186523438,
+        -345.1476135253906,
+        1049.6666259765625
+      ],
+      "rotation_euler": [
+        0.9569225311279297,
+        -6.027381260764741e-08,
+        -0.6410450339317322
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0092": {
+      "position": [
+        -114.87322998046875,
+        -346.3328857421875,
+        1049.3333740234375
+      ],
+      "rotation_euler": [
+        0.957207977771759,
+        -1.692233553285405e-08,
+        -0.6384995579719543
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0093": {
+      "position": [
+        -113.27753448486328,
+        -347.5140686035156,
+        1049.0
+      ],
+      "rotation_euler": [
+        0.957493782043457,
+        -5.250292645087029e-09,
+        -0.6359544396400452
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0094": {
+      "position": [
+        -111.67884826660156,
+        -348.69122314453125,
+        1048.6666259765625
+      ],
+      "rotation_euler": [
+        0.9577797651290894,
+        -4.980517331887313e-08,
+        -0.6334091424942017
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0095": {
+      "position": [
+        -110.07716369628906,
+        -349.8642883300781,
+        1048.3333740234375
+      ],
+      "rotation_euler": [
+        0.9580655097961426,
+        -4.385914209592556e-08,
+        -0.6308638453483582
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0096": {
+      "position": [
+        -108.47249603271484,
+        -351.03326416015625,
+        1048.0
+      ],
+      "rotation_euler": [
+        0.9583516120910645,
+        9.235515108230175e-08,
+        -0.6283186674118042
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0097": {
+      "position": [
+        -106.86486053466797,
+        -352.1981506347656,
+        1047.6666259765625
+      ],
+      "rotation_euler": [
+        0.9586378335952759,
+        -4.642816264777139e-08,
+        -0.6257733702659607
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0098": {
+      "position": [
+        -105.25426483154297,
+        -353.35894775390625,
+        1047.3333740234375
+      ],
+      "rotation_euler": [
+        0.9589241743087769,
+        4.886323168307172e-08,
+        -0.623228132724762
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0099": {
+      "position": [
+        -103.6407241821289,
+        -354.515625,
+        1047.0
+      ],
+      "rotation_euler": [
+        0.9592104554176331,
+        -3.125117586932902e-08,
+        -0.6206826567649841
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0100": {
+      "position": [
+        -102.02423858642578,
+        -355.668212890625,
+        1046.6666259765625
+      ],
+      "rotation_euler": [
+        0.9594971537590027,
+        -3.0662654637581e-08,
+        -0.618137538433075
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0101": {
+      "position": [
+        -100.40483093261719,
+        -356.8166809082031,
+        1046.3333740234375
+      ],
+      "rotation_euler": [
+        0.959783673286438,
+        -4.328825298216543e-08,
+        -0.6155921816825867
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0102": {
+      "position": [
+        -98.78250122070312,
+        -357.9610290527344,
+        1046.0
+      ],
+      "rotation_euler": [
+        0.9600704312324524,
+        5.730424135208523e-09,
+        -0.6130469441413879
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0103": {
+      "position": [
+        -97.15726470947266,
+        -359.1012268066406,
+        1045.6666259765625
+      ],
+      "rotation_euler": [
+        0.9603574872016907,
+        -3.644944257530369e-08,
+        -0.6105017066001892
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0104": {
+      "position": [
+        -95.52913665771484,
+        -360.2373046875,
+        1045.3333740234375
+      ],
+      "rotation_euler": [
+        0.9606442451477051,
+        -2.1730583554813165e-08,
+        -0.6079564094543457
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0105": {
+      "position": [
+        -93.89811706542969,
+        -361.36920166015625,
+        1045.0
+      ],
+      "rotation_euler": [
+        0.9609313607215881,
+        -6.307312006015309e-09,
+        -0.6054112315177917
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0106": {
+      "position": [
+        -92.26422119140625,
+        -362.4969787597656,
+        1044.6666259765625
+      ],
+      "rotation_euler": [
+        0.9612185955047607,
+        -5.3782724052098274e-08,
+        -0.6028658151626587
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0107": {
+      "position": [
+        -90.62745666503906,
+        -363.6205749511719,
+        1044.3333740234375
+      ],
+      "rotation_euler": [
+        0.9615059494972229,
+        6.483762859943454e-09,
+        -0.6003205180168152
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0108": {
+      "position": [
+        -88.98784637451172,
+        -364.739990234375,
+        1044.0
+      ],
+      "rotation_euler": [
+        0.9617934226989746,
+        -2.0389606447679398e-08,
+        -0.5977752804756165
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0109": {
+      "position": [
+        -87.34538269042969,
+        -365.8552551269531,
+        1043.6666259765625
+      ],
+      "rotation_euler": [
+        0.9620806574821472,
+        1.2028458229451644e-09,
+        -0.5952298641204834
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0110": {
+      "position": [
+        -85.7000961303711,
+        -366.9663391113281,
+        1043.3333740234375
+      ],
+      "rotation_euler": [
+        0.9623687863349915,
+        6.142452235735618e-08,
+        -0.5926849246025085
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0111": {
+      "position": [
+        -84.0519790649414,
+        -368.0732116699219,
+        1043.0
+      ],
+      "rotation_euler": [
+        0.9626564979553223,
+        -5.8697050775435855e-08,
+        -0.5901394486427307
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0112": {
+      "position": [
+        -82.40105438232422,
+        -369.1758728027344,
+        1042.6666259765625
+      ],
+      "rotation_euler": [
+        0.9629442691802979,
+        5.442387873699772e-08,
+        -0.5875942707061768
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0113": {
+      "position": [
+        -80.74732208251953,
+        -370.27435302734375,
+        1042.3333740234375
+      ],
+      "rotation_euler": [
+        0.9632325172424316,
+        2.9814721358434326e-08,
+        -0.5850491523742676
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0114": {
+      "position": [
+        -79.09080505371094,
+        -371.3686218261719,
+        1042.0
+      ],
+      "rotation_euler": [
+        0.9635206460952759,
+        4.3303668983973864e-10,
+        -0.5825037956237793
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0115": {
+      "position": [
+        -77.43150329589844,
+        -372.4586486816406,
+        1041.6666259765625
+      ],
+      "rotation_euler": [
+        0.9638087749481201,
+        -9.609752993355869e-09,
+        -0.5799584984779358
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0116": {
+      "position": [
+        -75.76943969726562,
+        -373.5444641113281,
+        1041.3333740234375
+      ],
+      "rotation_euler": [
+        0.9640970230102539,
+        -4.506021156203133e-08,
+        -0.5774131417274475
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0117": {
+      "position": [
+        -74.1046142578125,
+        -374.6260681152344,
+        1041.0
+      ],
+      "rotation_euler": [
+        0.964385449886322,
+        3.219786393060531e-08,
+        -0.5748677849769592
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0118": {
+      "position": [
+        -72.43704223632812,
+        -375.7033996582031,
+        1040.6666259765625
+      ],
+      "rotation_euler": [
+        0.964674174785614,
+        -1.9568423326177253e-08,
+        -0.57232266664505
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0119": {
+      "position": [
+        -70.76673126220703,
+        -376.7764892578125,
+        1040.3333740234375
+      ],
+      "rotation_euler": [
+        0.9649630188941956,
+        2.7125679480377585e-09,
+        -0.5697773694992065
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0120": {
+      "position": [
+        -69.09369659423828,
+        -377.8453369140625,
+        1040.0
+      ],
+      "rotation_euler": [
+        0.965251624584198,
+        -8.896435588212626e-09,
+        -0.5672320127487183
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0121": {
+      "position": [
+        -67.4179458618164,
+        -378.909912109375,
+        1039.6666259765625
+      ],
+      "rotation_euler": [
+        0.9655408263206482,
+        3.032212703146797e-08,
+        -0.5646868944168091
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0122": {
+      "position": [
+        -65.73948669433594,
+        -379.97021484375,
+        1039.3333740234375
+      ],
+      "rotation_euler": [
+        0.9658297896385193,
+        -4.72586769717509e-08,
+        -0.5621415376663208
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0123": {
+      "position": [
+        -64.05834197998047,
+        -381.0262451171875,
+        1039.0
+      ],
+      "rotation_euler": [
+        0.9661190509796143,
+        -2.7871287500147446e-08,
+        -0.5595963001251221
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0124": {
+      "position": [
+        -62.374507904052734,
+        -382.0780029296875,
+        1038.6666259765625
+      ],
+      "rotation_euler": [
+        0.9664081931114197,
+        -3.4108165181123695e-08,
+        -0.557050883769989
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0125": {
+      "position": [
+        -60.68800735473633,
+        -383.1254577636719,
+        1038.3333740234375
+      ],
+      "rotation_euler": [
+        0.9666975140571594,
+        -1.4929030456301007e-08,
+        -0.5545056462287903
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0126": {
+      "position": [
+        -58.998844146728516,
+        -384.1686096191406,
+        1038.0
+      ],
+      "rotation_euler": [
+        0.966987133026123,
+        -2.1121032034443488e-08,
+        -0.5519604682922363
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0127": {
+      "position": [
+        -57.307029724121094,
+        -385.20745849609375,
+        1037.6666259765625
+      ],
+      "rotation_euler": [
+        0.967276930809021,
+        -7.789950018377567e-09,
+        -0.5494152307510376
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0128": {
+      "position": [
+        -55.612579345703125,
+        -386.2420349121094,
+        1037.3333740234375
+      ],
+      "rotation_euler": [
+        0.9675664901733398,
+        -7.501384402530675e-08,
+        -0.5468697547912598
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0129": {
+      "position": [
+        -53.91550064086914,
+        -387.2722473144531,
+        1037.0
+      ],
+      "rotation_euler": [
+        0.9678563475608826,
+        8.746989976771147e-08,
+        -0.5443246364593506
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0130": {
+      "position": [
+        -52.21580505371094,
+        -388.29815673828125,
+        1036.6666259765625
+      ],
+      "rotation_euler": [
+        0.9681464433670044,
+        2.8457634471124038e-08,
+        -0.5417793393135071
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0131": {
+      "position": [
+        -50.51350402832031,
+        -389.31976318359375,
+        1036.3333740234375
+      ],
+      "rotation_euler": [
+        0.9684363603591919,
+        1.9107551096908537e-08,
+        -0.5392340421676636
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0132": {
+      "position": [
+        -48.80860900878906,
+        -390.3370056152344,
+        1036.0
+      ],
+      "rotation_euler": [
+        0.9687268733978271,
+        1.4636636791465207e-08,
+        -0.5366888642311096
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0133": {
+      "position": [
+        -47.10112762451172,
+        -391.34991455078125,
+        1035.6666259765625
+      ],
+      "rotation_euler": [
+        0.9690170884132385,
+        8.393907080517238e-08,
+        -0.5341435670852661
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0134": {
+      "position": [
+        -45.391075134277344,
+        -392.35845947265625,
+        1035.3333740234375
+      ],
+      "rotation_euler": [
+        0.9693074226379395,
+        -4.384088470033021e-08,
+        -0.5315982103347778
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0135": {
+      "position": [
+        -43.67845916748047,
+        -393.3626708984375,
+        1035.0
+      ],
+      "rotation_euler": [
+        0.9695980548858643,
+        3.864061426384069e-08,
+        -0.5290530323982239
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0136": {
+      "position": [
+        -41.963294982910156,
+        -394.36248779296875,
+        1034.6666259765625
+      ],
+      "rotation_euler": [
+        0.9698888063430786,
+        5.5585111624623096e-08,
+        -0.5265076756477356
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0137": {
+      "position": [
+        -40.2455940246582,
+        -395.35797119140625,
+        1034.3333740234375
+      ],
+      "rotation_euler": [
+        0.9701794981956482,
+        2.495354145537476e-09,
+        -0.5239624381065369
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0138": {
+      "position": [
+        -38.525360107421875,
+        -396.34906005859375,
+        1034.0
+      ],
+      "rotation_euler": [
+        0.9704704284667969,
+        -2.651037611656193e-08,
+        -0.5214171409606934
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0139": {
+      "position": [
+        -36.8026123046875,
+        -397.33575439453125,
+        1033.6666259765625
+      ],
+      "rotation_euler": [
+        0.9707614779472351,
+        -4.3547665029564087e-08,
+        -0.5188718438148499
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0140": {
+      "position": [
+        -35.07735824584961,
+        -398.3180847167969,
+        1033.3333740234375
+      ],
+      "rotation_euler": [
+        0.9710526466369629,
+        -4.17093914961697e-08,
+        -0.5163266062736511
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0141": {
+      "position": [
+        -33.349609375,
+        -399.2960205078125,
+        1033.0
+      ],
+      "rotation_euler": [
+        0.9713438749313354,
+        1.2986921760216319e-08,
+        -0.5137813687324524
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0142": {
+      "position": [
+        -31.619375228881836,
+        -400.26953125,
+        1032.6666259765625
+      ],
+      "rotation_euler": [
+        0.9716352820396423,
+        2.5636433420572757e-08,
+        -0.5112360715866089
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0143": {
+      "position": [
+        -29.886669158935547,
+        -401.2386779785156,
+        1032.3333740234375
+      ],
+      "rotation_euler": [
+        0.971926748752594,
+        -3.3091577478217005e-08,
+        -0.5086907744407654
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0144": {
+      "position": [
+        -28.151504516601562,
+        -402.203369140625,
+        1032.0
+      ],
+      "rotation_euler": [
+        0.9722183346748352,
+        -6.893598225587994e-08,
+        -0.5061454772949219
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0145": {
+      "position": [
+        -26.41388702392578,
+        -403.1636657714844,
+        1031.6666259765625
+      ],
+      "rotation_euler": [
+        0.9725100994110107,
+        -7.750422525987233e-09,
+        -0.5036001801490784
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0146": {
+      "position": [
+        -24.6738338470459,
+        -404.1195068359375,
+        1031.3333740234375
+      ],
+      "rotation_euler": [
+        0.9728018641471863,
+        1.2424888673479018e-08,
+        -0.5010550022125244
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0147": {
+      "position": [
+        -22.931350708007812,
+        -405.0709533691406,
+        1031.0
+      ],
+      "rotation_euler": [
+        0.9730938673019409,
+        -1.20761560751248e-08,
+        -0.4985097050666809
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0148": {
+      "position": [
+        -21.186452865600586,
+        -406.0179443359375,
+        1030.6666259765625
+      ],
+      "rotation_euler": [
+        0.9733858704566956,
+        6.168567878717113e-09,
+        -0.4959644079208374
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0149": {
+      "position": [
+        -19.439149856567383,
+        -406.9604797363281,
+        1030.3333740234375
+      ],
+      "rotation_euler": [
+        0.9736782908439636,
+        -3.160459627338241e-08,
+        -0.49341917037963867
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0150": {
+      "position": [
+        -17.689455032348633,
+        -407.8985900878906,
+        1030.0
+      ],
+      "rotation_euler": [
+        0.9739704132080078,
+        2.6915971673702188e-08,
+        -0.4908738434314728
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0151": {
+      "position": [
+        -15.937376976013184,
+        -408.83221435546875,
+        1029.6666259765625
+      ],
+      "rotation_euler": [
+        0.9742629528045654,
+        -6.333937818681079e-08,
+        -0.48832860589027405
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0152": {
+      "position": [
+        -14.182928085327148,
+        -409.76141357421875,
+        1029.3333740234375
+      ],
+      "rotation_euler": [
+        0.9745553731918335,
+        -5.20106446799673e-09,
+        -0.48578333854675293
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0153": {
+      "position": [
+        -12.426119804382324,
+        -410.6861267089844,
+        1029.0
+      ],
+      "rotation_euler": [
+        0.9748481512069702,
+        4.4482781902388524e-08,
+        -0.4832381308078766
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0154": {
+      "position": [
+        -10.666963577270508,
+        -411.6063537597656,
+        1028.6666259765625
+      ],
+      "rotation_euler": [
+        0.9751409292221069,
+        4.792983077095414e-08,
+        -0.4806927740573883
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0155": {
+      "position": [
+        -8.905471801757812,
+        -412.5220947265625,
+        1028.3333740234375
+      ],
+      "rotation_euler": [
+        0.9754337072372437,
+        5.663925151111471e-08,
+        -0.4781475067138672
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0156": {
+      "position": [
+        -7.141654014587402,
+        -413.4333801269531,
+        1028.0
+      ],
+      "rotation_euler": [
+        0.9757267832756042,
+        -1.1292140555951846e-08,
+        -0.4756021797657013
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0157": {
+      "position": [
+        -5.375522613525391,
+        -414.34014892578125,
+        1027.6666259765625
+      ],
+      "rotation_euler": [
+        0.9760198593139648,
+        5.8130691371616194e-08,
+        -0.4730569124221802
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0158": {
+      "position": [
+        -3.607088804244995,
+        -415.242431640625,
+        1027.3333740234375
+      ],
+      "rotation_euler": [
+        0.9763129949569702,
+        -5.0544674223829134e-08,
+        -0.47051170468330383
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0159": {
+      "position": [
+        -1.8363643884658813,
+        -416.14019775390625,
+        1027.0
+      ],
+      "rotation_euler": [
+        0.9766064882278442,
+        -1.554454698293739e-08,
+        -0.4679664075374603
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0160": {
+      "position": [
+        -0.0633605569601059,
+        -417.033447265625,
+        1026.6666259765625
+      ],
+      "rotation_euler": [
+        0.9769001603126526,
+        1.1597206750479927e-08,
+        -0.46542125940322876
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0161": {
+      "position": [
+        1.7119110822677612,
+        -417.9222106933594,
+        1026.3333740234375
+      ],
+      "rotation_euler": [
+        0.9771934747695923,
+        -2.4842757184728725e-08,
+        -0.4628758728504181
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0162": {
+      "position": [
+        3.489439010620117,
+        -418.8064270019531,
+        1026.0
+      ],
+      "rotation_euler": [
+        0.9774872064590454,
+        -1.7641685445823896e-08,
+        -0.46033063530921936
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0163": {
+      "position": [
+        5.269211769104004,
+        -419.6861267089844,
+        1025.6666259765625
+      ],
+      "rotation_euler": [
+        0.9777811169624329,
+        -1.3312105195950608e-08,
+        -0.45778530836105347
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0164": {
+      "position": [
+        7.051218032836914,
+        -420.5613098144531,
+        1025.3333740234375
+      ],
+      "rotation_euler": [
+        0.9780749082565308,
+        -1.1229985830141231e-08,
+        -0.4552401900291443
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0165": {
+      "position": [
+        8.83544635772705,
+        -421.4319152832031,
+        1025.0
+      ],
+      "rotation_euler": [
+        0.9783689975738525,
+        -1.5211421455774143e-08,
+        -0.4526948630809784
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0166": {
+      "position": [
+        10.6218843460083,
+        -422.2980041503906,
+        1024.6666259765625
+      ],
+      "rotation_euler": [
+        0.9786633253097534,
+        2.2118680220728493e-08,
+        -0.45014965534210205
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0167": {
+      "position": [
+        12.410520553588867,
+        -423.1595458984375,
+        1024.3333740234375
+      ],
+      "rotation_euler": [
+        0.9789574146270752,
+        -1.7950043229575385e-08,
+        -0.447604238986969
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0168": {
+      "position": [
+        14.20134449005127,
+        -424.0165100097656,
+        1024.0
+      ],
+      "rotation_euler": [
+        0.9792518019676208,
+        2.10191632987744e-08,
+        -0.4450589716434479
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0169": {
+      "position": [
+        15.994343757629395,
+        -424.8689270019531,
+        1023.6666870117188
+      ],
+      "rotation_euler": [
+        0.9795464277267456,
+        -3.759760502930476e-09,
+        -0.44251376390457153
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0170": {
+      "position": [
+        17.789506912231445,
+        -425.716796875,
+        1023.3333129882812
+      ],
+      "rotation_euler": [
+        0.9798411130905151,
+        2.0251647470104217e-08,
+        -0.43996840715408325
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0171": {
+      "position": [
+        19.586822509765625,
+        -426.56005859375,
+        1023.0
+      ],
+      "rotation_euler": [
+        0.9801357984542847,
+        -1.7576830657617393e-08,
+        -0.43742313981056213
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0172": {
+      "position": [
+        21.38627815246582,
+        -427.3987731933594,
+        1022.6666870117188
+      ],
+      "rotation_euler": [
+        0.9804306030273438,
+        2.20020819341471e-08,
+        -0.4348779022693634
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0173": {
+      "position": [
+        23.187862396240234,
+        -428.2328796386719,
+        1022.3333129882812
+      ],
+      "rotation_euler": [
+        0.9807258248329163,
+        -4.6757229199556605e-08,
+        -0.4323326647281647
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0174": {
+      "position": [
+        24.99156379699707,
+        -429.0624084472656,
+        1022.0
+      ],
+      "rotation_euler": [
+        0.9810211062431335,
+        -4.150547283643391e-08,
+        -0.4297874867916107
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0175": {
+      "position": [
+        26.79737091064453,
+        -429.8873596191406,
+        1021.6666870117188
+      ],
+      "rotation_euler": [
+        0.9813158512115479,
+        1.582464825844454e-09,
+        -0.42724213004112244
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0176": {
+      "position": [
+        28.60527229309082,
+        -430.70770263671875,
+        1021.3333129882812
+      ],
+      "rotation_euler": [
+        0.9816112518310547,
+        5.990293594493323e-09,
+        -0.42469683289527893
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0177": {
+      "position": [
+        30.41525650024414,
+        -431.5234375,
+        1021.0
+      ],
+      "rotation_euler": [
+        0.9819067120552063,
+        3.611914323187193e-08,
+        -0.42215150594711304
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0178": {
+      "position": [
+        32.22731018066406,
+        -432.3345642089844,
+        1020.6666870117188
+      ],
+      "rotation_euler": [
+        0.9822023510932922,
+        1.1682219636099944e-08,
+        -0.4196062684059143
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0179": {
+      "position": [
+        34.04142379760742,
+        -433.14105224609375,
+        1020.3333129882812
+      ],
+      "rotation_euler": [
+        0.9824979305267334,
+        1.207002497949361e-09,
+        -0.4170610010623932
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0180": {
+      "position": [
+        35.857582092285156,
+        -433.9429626464844,
+        1020.0
+      ],
+      "rotation_euler": [
+        0.9827938079833984,
+        2.029144141602046e-08,
+        -0.41451573371887207
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0181": {
+      "position": [
+        37.675777435302734,
+        -434.7402038574219,
+        1019.6666870117188
+      ],
+      "rotation_euler": [
+        0.9830896258354187,
+        3.174267959593635e-09,
+        -0.41197043657302856
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0182": {
+      "position": [
+        39.495994567871094,
+        -435.5328369140625,
+        1019.3333129882812
+      ],
+      "rotation_euler": [
+        0.9833857417106628,
+        -3.803990011874703e-08,
+        -0.40942513942718506
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0183": {
+      "position": [
+        41.31822204589844,
+        -436.32086181640625,
+        1019.0
+      ],
+      "rotation_euler": [
+        0.9836819767951965,
+        -1.1963112278579047e-08,
+        -0.4068799316883087
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0184": {
+      "position": [
+        43.142452239990234,
+        -437.1042175292969,
+        1018.6666870117188
+      ],
+      "rotation_euler": [
+        0.9839781522750854,
+        -1.7508483551864629e-10,
+        -0.4043346643447876
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0185": {
+      "position": [
+        44.96866989135742,
+        -437.8829345703125,
+        1018.3333129882812
+      ],
+      "rotation_euler": [
+        0.9842745065689087,
+        1.3200887494235758e-08,
+        -0.4017893671989441
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0186": {
+      "position": [
+        46.7968635559082,
+        -438.656982421875,
+        1018.0
+      ],
+      "rotation_euler": [
+        0.9845710396766663,
+        -2.2548114486653503e-09,
+        -0.399244099855423
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0187": {
+      "position": [
+        48.62702178955078,
+        -439.4263916015625,
+        1017.6666870117188
+      ],
+      "rotation_euler": [
+        0.9848676323890686,
+        -4.86977107527764e-08,
+        -0.3966987729072571
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0188": {
+      "position": [
+        50.459129333496094,
+        -440.1911315917969,
+        1017.3333129882812
+      ],
+      "rotation_euler": [
+        0.9851645231246948,
+        1.7336882152108046e-08,
+        -0.39415356516838074
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0189": {
+      "position": [
+        52.293182373046875,
+        -440.9512023925781,
+        1017.0
+      ],
+      "rotation_euler": [
+        0.9854612350463867,
+        -3.4378135893575745e-08,
+        -0.3916082978248596
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0190": {
+      "position": [
+        54.1291618347168,
+        -441.7066345214844,
+        1016.6666870117188
+      ],
+      "rotation_euler": [
+        0.9857583045959473,
+        3.497316214406965e-08,
+        -0.3890630900859833
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0191": {
+      "position": [
+        55.96705627441406,
+        -442.4573669433594,
+        1016.3333129882812
+      ],
+      "rotation_euler": [
+        0.986055314540863,
+        -6.018007425723226e-09,
+        -0.3865177035331726
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0192": {
+      "position": [
+        57.80685806274414,
+        -443.2033996582031,
+        1016.0
+      ],
+      "rotation_euler": [
+        0.9863526225090027,
+        2.5307022255560696e-08,
+        -0.3839725852012634
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0193": {
+      "position": [
+        59.64855194091797,
+        -443.94476318359375,
+        1015.6666870117188
+      ],
+      "rotation_euler": [
+        0.986649751663208,
+        3.8361360310545933e-08,
+        -0.38142719864845276
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0194": {
+      "position": [
+        61.49212646484375,
+        -444.68145751953125,
+        1015.3333129882812
+      ],
+      "rotation_euler": [
+        0.9869472980499268,
+        -1.4155857819275752e-08,
+        -0.37888190150260925
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0195": {
+      "position": [
+        63.33757019042969,
+        -445.4134216308594,
+        1015.0
+      ],
+      "rotation_euler": [
+        0.9872449636459351,
+        3.799622660949353e-08,
+        -0.3763366937637329
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0196": {
+      "position": [
+        65.18486785888672,
+        -446.1407165527344,
+        1014.6666870117188
+      ],
+      "rotation_euler": [
+        0.9875425100326538,
+        -6.301272392761348e-09,
+        -0.3737913966178894
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0197": {
+      "position": [
+        67.03401947021484,
+        -446.8633117675781,
+        1014.3333129882812
+      ],
+      "rotation_euler": [
+        0.9878402948379517,
+        1.3829563272338419e-08,
+        -0.3712460994720459
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0198": {
+      "position": [
+        68.88499450683594,
+        -447.5811767578125,
+        1014.0
+      ],
+      "rotation_euler": [
+        0.9881383180618286,
+        -3.7747486913985995e-08,
+        -0.3687008321285248
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0199": {
+      "position": [
+        70.73779296875,
+        -448.2943115234375,
+        1013.6666870117188
+      ],
+      "rotation_euler": [
+        0.9884362816810608,
+        -3.674062298841818e-08,
+        -0.36615556478500366
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0200": {
+      "position": [
+        72.5924072265625,
+        -449.00274658203125,
+        1013.3333129882812
+      ],
+      "rotation_euler": [
+        0.9887344837188721,
+        -5.6417297500388486e-09,
+        -0.3636104166507721
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0201": {
+      "position": [
+        74.44881439208984,
+        -449.70648193359375,
+        1013.0
+      ],
+      "rotation_euler": [
+        0.9890325665473938,
+        2.3728745190965128e-08,
+        -0.36106500029563904
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0202": {
+      "position": [
+        76.3070068359375,
+        -450.40545654296875,
+        1012.6666870117188
+      ],
+      "rotation_euler": [
+        0.9893308877944946,
+        8.497458736655972e-09,
+        -0.35851967334747314
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0203": {
+      "position": [
+        78.1669692993164,
+        -451.0997314453125,
+        1012.3333129882812
+      ],
+      "rotation_euler": [
+        0.9896295070648193,
+        -3.4232625623076274e-09,
+        -0.35597455501556396
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0204": {
+      "position": [
+        80.02869415283203,
+        -451.78924560546875,
+        1012.0
+      ],
+      "rotation_euler": [
+        0.9899279475212097,
+        -3.2104360836449075e-10,
+        -0.3534291684627533
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0205": {
+      "position": [
+        81.89217376708984,
+        -452.4740295410156,
+        1011.6666870117188
+      ],
+      "rotation_euler": [
+        0.990226686000824,
+        -4.21172927644875e-08,
+        -0.3508838713169098
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0206": {
+      "position": [
+        83.75738525390625,
+        -453.154052734375,
+        1011.3333129882812
+      ],
+      "rotation_euler": [
+        0.9905255436897278,
+        -4.92312679511997e-09,
+        -0.34833866357803345
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0207": {
+      "position": [
+        85.62432098388672,
+        -453.829345703125,
+        1011.0
+      ],
+      "rotation_euler": [
+        0.9908245801925659,
+        -3.886743371595003e-09,
+        -0.34579339623451233
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0208": {
+      "position": [
+        87.49296569824219,
+        -454.4998779296875,
+        1010.6666870117188
+      ],
+      "rotation_euler": [
+        0.991123616695404,
+        -3.6865749564185535e-08,
+        -0.34324803948402405
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0209": {
+      "position": [
+        89.36331939697266,
+        -455.1656494140625,
+        1010.3333129882812
+      ],
+      "rotation_euler": [
+        0.9914227724075317,
+        -4.398453157250515e-09,
+        -0.34070277214050293
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0210": {
+      "position": [
+        91.23535919189453,
+        -455.82666015625,
+        1010.0
+      ],
+      "rotation_euler": [
+        0.9917221069335938,
+        7.782915645293542e-09,
+        -0.3381575644016266
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0211": {
+      "position": [
+        93.10906982421875,
+        -456.4828796386719,
+        1009.6666870117188
+      ],
+      "rotation_euler": [
+        0.9920215010643005,
+        -3.1029845359853425e-09,
+        -0.3356122672557831
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0212": {
+      "position": [
+        94.98445129394531,
+        -457.1343688964844,
+        1009.3333129882812
+      ],
+      "rotation_euler": [
+        0.9923211932182312,
+        -2.6971431310585103e-08,
+        -0.33306705951690674
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0213": {
+      "position": [
+        96.86148071289062,
+        -457.78106689453125,
+        1009.0
+      ],
+      "rotation_euler": [
+        0.9926208853721619,
+        1.6070236696918982e-08,
+        -0.33052176237106323
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0214": {
+      "position": [
+        98.74015808105469,
+        -458.4229736328125,
+        1008.6666870117188
+      ],
+      "rotation_euler": [
+        0.9929205179214478,
+        -1.5191840674333434e-08,
+        -0.32797640562057495
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0215": {
+      "position": [
+        100.62045288085938,
+        -459.06011962890625,
+        1008.3333129882812
+      ],
+      "rotation_euler": [
+        0.9932203888893127,
+        7.673337520941459e-09,
+        -0.3254311680793762
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0216": {
+      "position": [
+        102.50236511230469,
+        -459.69244384765625,
+        1008.0
+      ],
+      "rotation_euler": [
+        0.9935206174850464,
+        4.251237939456587e-08,
+        -0.32288599014282227
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0217": {
+      "position": [
+        104.3858871459961,
+        -460.32000732421875,
+        1007.6666870117188
+      ],
+      "rotation_euler": [
+        0.9938207864761353,
+        2.537098353627698e-08,
+        -0.32034069299697876
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0218": {
+      "position": [
+        106.27099609375,
+        -460.9427490234375,
+        1007.3333129882812
+      ],
+      "rotation_euler": [
+        0.9941208958625793,
+        -1.609118172041235e-08,
+        -0.31779539585113525
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0219": {
+      "position": [
+        108.15768432617188,
+        -461.56072998046875,
+        1007.0
+      ],
+      "rotation_euler": [
+        0.994421124458313,
+        4.1421163388122295e-08,
+        -0.31525006890296936
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0220": {
+      "position": [
+        110.04593658447266,
+        -462.1738586425781,
+        1006.6666870117188
+      ],
+      "rotation_euler": [
+        0.9947217106819153,
+        -1.1823491519180607e-08,
+        -0.3127048909664154
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0221": {
+      "position": [
+        111.93574523925781,
+        -462.7821960449219,
+        1006.3333129882812
+      ],
+      "rotation_euler": [
+        0.9950222969055176,
+        2.621099071120625e-08,
+        -0.3101595640182495
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0222": {
+      "position": [
+        113.82710266113281,
+        -463.3857421875,
+        1006.0
+      ],
+      "rotation_euler": [
+        0.9953228235244751,
+        -1.4133190617826585e-08,
+        -0.307614266872406
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0223": {
+      "position": [
+        115.71997833251953,
+        -463.9844665527344,
+        1005.6666870117188
+      ],
+      "rotation_euler": [
+        0.9956237077713013,
+        -2.520660657978624e-08,
+        -0.3050689697265625
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0224": {
+      "position": [
+        117.6143798828125,
+        -464.5783386230469,
+        1005.3333129882812
+      ],
+      "rotation_euler": [
+        0.9959248304367065,
+        7.1169026227835275e-09,
+        -0.30252376198768616
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0225": {
+      "position": [
+        119.51028442382812,
+        -465.16741943359375,
+        1005.0
+      ],
+      "rotation_euler": [
+        0.9962260127067566,
+        1.3303012025289718e-09,
+        -0.2999785244464874
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0226": {
+      "position": [
+        121.40768432617188,
+        -465.7516784667969,
+        1004.6666870117188
+      ],
+      "rotation_euler": [
+        0.996526837348938,
+        -2.632321027817852e-09,
+        -0.29743319749832153
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0227": {
+      "position": [
+        123.30656433105469,
+        -466.3310852050781,
+        1004.3333129882812
+      ],
+      "rotation_euler": [
+        0.9968282580375671,
+        9.02946872827215e-09,
+        -0.294887900352478
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0228": {
+      "position": [
+        125.2069091796875,
+        -466.9056701660156,
+        1004.0
+      ],
+      "rotation_euler": [
+        0.9971296787261963,
+        2.118434316855655e-09,
+        -0.2923426926136017
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0229": {
+      "position": [
+        127.10871124267578,
+        -467.47540283203125,
+        1003.6666870117188
+      ],
+      "rotation_euler": [
+        0.997431218624115,
+        -2.0152349122781743e-08,
+        -0.2897973954677582
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0230": {
+      "position": [
+        129.011962890625,
+        -468.040283203125,
+        1003.3333129882812
+      ],
+      "rotation_euler": [
+        0.9977331161499023,
+        5.7077373938341225e-09,
+        -0.2872522175312042
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0231": {
+      "position": [
+        130.91664123535156,
+        -468.600341796875,
+        1003.0
+      ],
+      "rotation_euler": [
+        0.9980345964431763,
+        3.0500100223207482e-09,
+        -0.28470686078071594
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0232": {
+      "position": [
+        132.82273864746094,
+        -469.1555480957031,
+        1002.6666870117188
+      ],
+      "rotation_euler": [
+        0.9983366131782532,
+        8.754200031546588e-09,
+        -0.2821615934371948
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0233": {
+      "position": [
+        134.73023986816406,
+        -469.7059020996094,
+        1002.3333129882812
+      ],
+      "rotation_euler": [
+        0.9986385107040405,
+        -2.4149336752543604e-08,
+        -0.27961626648902893
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0234": {
+      "position": [
+        136.63914489746094,
+        -470.25140380859375,
+        1002.0
+      ],
+      "rotation_euler": [
+        0.9989407658576965,
+        3.90434529151662e-09,
+        -0.2770710587501526
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0235": {
+      "position": [
+        138.54942321777344,
+        -470.7920227050781,
+        1001.6666870117188
+      ],
+      "rotation_euler": [
+        0.9992430210113525,
+        -2.756881301024805e-08,
+        -0.27452582120895386
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0236": {
+      "position": [
+        140.46109008789062,
+        -471.3277893066406,
+        1001.3333129882812
+      ],
+      "rotation_euler": [
+        0.9995452761650085,
+        1.7887956005324668e-08,
+        -0.27198049426078796
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0237": {
+      "position": [
+        142.3740997314453,
+        -471.8586730957031,
+        1001.0
+      ],
+      "rotation_euler": [
+        0.9998478889465332,
+        -4.0057450689801044e-08,
+        -0.2694352865219116
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0238": {
+      "position": [
+        144.2884521484375,
+        -472.38470458984375,
+        1000.6666870117188
+      ],
+      "rotation_euler": [
+        1.0001503229141235,
+        -1.1610713279708307e-08,
+        -0.2668899595737457
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0239": {
+      "position": [
+        146.20413208007812,
+        -472.9058532714844,
+        1000.3333129882812
+      ],
+      "rotation_euler": [
+        1.000452995300293,
+        2.01700700586116e-08,
+        -0.2643446624279022
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "crater_sweep/0240": {
+      "position": [
+        148.1211395263672,
+        -473.4221496582031,
+        1000.0
+      ],
+      "rotation_euler": [
+        1.0007561445236206,
+        -1.7610716440685792e-08,
+        -0.2617994546890259
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    }
+  },
+  "frame_times_seconds": [
+    19.859909650986083,
+    20.509590983972885,
+    20.88961052603554,
+    18.574145549966488,
+    17.94988386996556,
+    17.516051669023,
+    17.933676512970123,
+    17.587726402969565,
+    18.652620729990304,
+    17.3379939669976,
+    18.237330085015856,
+    18.39499733602861,
+    18.354187409975566,
+    18.178711126965936,
+    18.008825120981783,
+    18.325804337044246,
+    17.3942061419948,
+    17.353359596978407,
+    17.29783283895813,
+    17.736298086994793,
+    18.255620749027003,
+    17.883115388976876,
+    17.952891724009532,
+    17.840706319955643,
+    17.702387105033267,
+    17.339034261007328,
+    18.092728902993258,
+    18.007392401981633,
+    17.620330612000544,
+    17.700187724025454,
+    19.841188011982013,
+    19.098975642002188,
+    17.947264088026714,
+    19.821613934007473,
+    20.487165129976347,
+    20.266809425025713,
+    21.537284682970494,
+    20.047806566988584,
+    18.289472792006563,
+    18.54652314505074,
+    18.289370187034365,
+    18.340627861965913,
+    19.404293614963535,
+    18.470905007969122,
+    20.016806945030112,
+    18.107853741035797,
+    17.529011692968197,
+    17.862870603974443,
+    20.824349752045237,
+    21.172589174006134,
+    19.471418750006706,
+    21.173964751011226,
+    23.720073517994024,
+    21.20517110999208,
+    19.48087571101496,
+    19.714174170978367,
+    19.89221899001859,
+    20.652663203014527,
+    18.45492673298577,
+    22.701683355960995,
+    23.442681424028706,
+    19.974960368010215,
+    17.99437647702871,
+    18.764027314959094,
+    18.009390942985192,
+    17.585102679033298,
+    18.75412612501532,
+    19.69271655997727,
+    18.248349341971334,
+    17.64188412600197,
+    18.115813979005907,
+    18.45802633103449,
+    21.809870345983654,
+    20.19729624199681,
+    19.652190661989152,
+    21.127746343961917,
+    19.107682058995124,
+    18.18944574694615,
+    17.412687839008868,
+    19.019527081982233,
+    17.504285413015168,
+    17.931001780030783,
+    21.75339956698008,
+    18.348745265975595,
+    17.964821434987243,
+    18.457674682955258,
+    18.213598375965375,
+    19.36643986601848,
+    18.6011735110078,
+    18.684451968001667,
+    18.211044696974568,
+    18.01570848398842,
+    17.656594138999935,
+    17.574504724994767,
+    17.727094558998942,
+    19.45757017302094,
+    19.40256964805303,
+    18.912823477003258,
+    18.294739726989064,
+    18.10919676098274,
+    18.155924979015253,
+    17.703029038966633,
+    17.66126230196096,
+    17.49221115198452,
+    17.908604346972425,
+    18.031553016975522,
+    18.193353294045664,
+    18.40833039098652,
+    18.670271692040842,
+    18.34408142004395,
+    18.301683055993635,
+    18.481487618992105,
+    17.876775668002665,
+    18.58227585698478,
+    17.720114983036183,
+    17.771023705019616,
+    18.61719727702439,
+    19.710829810006544,
+    18.638312218012288,
+    18.31966244400246,
+    18.739023508969694,
+    19.955874688981567,
+    18.575656282017007,
+    18.107739394996315,
+    17.742891968984623,
+    17.647354868997354,
+    18.47501450701384,
+    18.785170732007828,
+    19.274109875957947,
+    18.87999227497494,
+    18.9463915519882,
+    18.43290029000491,
+    18.527033340011258,
+    18.09473617200274,
+    18.378202610008884,
+    17.87501723197056,
+    18.91516471200157,
+    19.351479658973403,
+    18.59400543803349,
+    19.427609121019486,
+    19.533979077008553,
+    18.692034146981314,
+    18.823236268013716,
+    20.21763859404018,
+    18.679347085009795,
+    18.000925813044887,
+    18.109363145020325,
+    18.193137354042847,
+    20.45539475401165,
+    20.303971758985426,
+    19.813538291025907,
+    19.230726320005488,
+    19.089256791980006,
+    20.517765629978385,
+    22.429183683998417,
+    18.704498126986437,
+    21.12830463296268,
+    18.18114779004827,
+    18.052979333966505,
+    18.010283796000294,
+    18.823425739014056,
+    23.102751177037135,
+    19.653086267993785,
+    19.293386978970375,
+    20.252685584011488,
+    21.110156669048592,
+    20.401529781986028,
+    19.26871715800371,
+    19.777536446054,
+    19.55175013601547,
+    18.27304225304397,
+    18.366484495985787,
+    18.964821131026838,
+    18.539313542016316,
+    18.28263600799255,
+    17.53306856198469,
+    18.25334284902783,
+    17.830611387034878,
+    17.74123178696027,
+    17.809359235980082,
+    18.62368327000877,
+    18.731130747997668,
+    18.524951306986623,
+    18.598111340019386,
+    18.497049705008976,
+    17.968989068991505,
+    17.82257517700782,
+    17.242977489018813,
+    17.594574642018415,
+    17.662176724988967,
+    18.000451248022728,
+    19.551502593967598,
+    19.16511313599767,
+    18.927456983015873,
+    18.501524159975816,
+    18.67634873901261,
+    18.144500160007738,
+    17.433127862983383,
+    17.683132348989602,
+    18.103118839033414,
+    18.245272348984145,
+    19.583887954999227,
+    18.66458193201106,
+    18.47071436996339,
+    19.200616572983563,
+    18.911300770996604,
+    18.486504219996277,
+    17.763156642962713,
+    18.366912856989074,
+    17.980287585000042,
+    18.521758380986284,
+    18.210429516038857,
+    18.348326798994094,
+    18.958988358965144,
+    19.045001041027717,
+    20.235676683019847,
+    19.86865870701149,
+    18.33073162601795,
+    17.856600113969762,
+    17.869624893006403,
+    19.73595663200831,
+    18.242003255989403,
+    18.132065335987136,
+    18.382718130014837,
+    19.97244689904619,
+    19.716517004999332,
+    18.968889426032547,
+    19.20066006295383,
+    18.76375696499599,
+    18.536556293955073,
+    20.03935412003193,
+    24.14121506398078,
+    20.711671916011255,
+    19.15131146198837,
+    18.650277863023803,
+    20.030141672992613,
+    19.241017544001807,
+    19.424318926990964,
+    19.163712682959158,
+    18.188273556006607,
+    18.814665029000025
+  ],
+  "blender_version": "4.3.2",
+  "source_unchanged": true
+}

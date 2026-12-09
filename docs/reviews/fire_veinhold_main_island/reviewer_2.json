@@ -1,0 +1,628 @@
+{
+  "candidate_id": "main-island-r40",
+  "reviewer_id": "/root/main_island_final_b",
+  "creator_id": "/root",
+  "frozen_manifest_sha256": "2c215e4d2edd5cc8503aec3d2d092167afdf51d0bfd0605ac13f0f979516319e",
+  "decision": "PASS",
+  "blockers": [],
+  "scores": {
+    "silhouette": 30,
+    "forms": 24,
+    "materials": 18,
+    "lighting": 14,
+    "detail": 9
+  },
+  "total": 95,
+  "score_status": "Final independent assessment of the frozen scenery candidate. Every category floor is met and no actual evidence/feature inspection blocker is identified. This one reviewer result does not itself authorize merge.",
+  "independence": {
+    "canonical_reviewer": "/root/main_island_final_b",
+    "noncreator": true,
+    "peer_reports_scores_or_notes_read": false,
+    "historical_own_preflights_are_approvals": false,
+    "fresh_final_inspection": true,
+    "writes_limited_to": "This assigned reviewer_2.json and own /tmp inspection outputs. No source, media, tool, candidate metadata or peer-report edits; no bank rebuilds, Actions, or timing reruns."
+  },
+  "bindings": {
+    "common_freeze_sha256": "2c215e4d2edd5cc8503aec3d2d092167afdf51d0bfd0605ac13f0f979516319e",
+    "frozen_files_verified": 1641,
+    "hash_size_executable_mode_symlink_mode_and_target_verified": true,
+    "source_entries_verified": 78,
+    "approved_reference_entries_verified": 50,
+    "reference_revision": "fbf966e254eaf6f0acbcb89e53dc90df6cd22c32",
+    "reference_contract_sha256": "a083f7e455ab63ba176c7aa39fa553e1a1f7ac7d050ab93ab0015f145acb2855",
+    "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+    "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+    "manifest_sha256": "0a6515cdf641554f09f5f67b548319a930967f252616af72a2bf0a37704a8afb",
+    "palette_sha256": "b2776998647326238e5209addb38dc33fac54f43232757ddca57baf91f0da6c7",
+    "palette_calibration_sha256": "9ee734e56a27f55cce2986b9eb16c2ac2ff1ec235756092bca257023ebb76f63",
+    "approved_reference_bindings": [
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/material_study.blend",
+        "sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/palette.json",
+        "sha256": "a668b9dd211852c4db17e5bac91f7d04eb08d6967bfb1dd7967c26049abb7ad5"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/README.md",
+        "sha256": "a1d62f2d57f7f4fd4519dee2cd6859e342fe7e8e0de3bf9db9628c6d2a3e5381"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/approval.json",
+        "sha256": "55fe5259d45edb2b2c7b0a8d840e71752e8142c4421325ffa5c21c74f5c798d8"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/build_sheets.py",
+        "sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/README.md",
+        "sha256": "6a7e4cb83c5c9161291b8e6b7bdcbd2fb1039bed293a7bca9baf4d370a377cb5"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/approval.json",
+        "sha256": "1ece14e9baba31c2f57c9c1905d378a5ff901f0430003c673f1608fd99696b2e"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/build_crater_guide.py",
+        "sha256": "bd1b643b5380b73195f3e1bb21c2378f772ba04e585a565a52acc3a3bf65feb7"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/construction_controls.json",
+        "sha256": "6db97e31039f0e00c2de89ed38b7b6b35ef3a8b0b812c2239c347742123ad79f"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/crater_summit_construction_guide.png",
+        "sha256": "a56a3d27cdf45cd100491e0882c6caf4b12996a87c9cffdfa0af43c45dcacb42"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+        "sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+        "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/main_island_elevations_sections_R2.svg",
+        "sha256": "8b94a3d9eec581edfad5eb7f34b23e36865ad865b848082fa6aefb08ecd380e4"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/main_island_master_site_plan_R3.svg",
+        "sha256": "e320ade54c88174037758e85c45f08bfe3f482e8f4277afca663b5d21d60afc8"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/README.md",
+        "sha256": "4d14219651f0bd99e6dc81ce5c20f0450149a11391f2acac045cd3a8852e7555"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/approval.json",
+        "sha256": "a862e0f4a33ad92d3c34a5a9d20303fc9737e65364725db3b92fdc01ea8222b7"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+        "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/README.md",
+        "sha256": "4fc31b83ce5a01dc06e8b527ef8023f948b9f8a930f0d02c594ca250ed7d7cbc"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/approval.json",
+        "sha256": "61f530ad0e442249f4e079bd039ce07767ae043b19bd1c1d14eb1774cc884cc3"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+        "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/lighting_guide.json",
+        "sha256": "309241988faadc6ee4d3efac664177bd3b543e3ef4ef7dca94ca0ced6c2252f1"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+        "sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_approval.json",
+        "sha256": "ef54b3e96ac1f2b547e1dd918bfb729bb1d406dca7e8bf647af3f1827a4f6946"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_lighting_guide.json",
+        "sha256": "980842e7a23ce579d2b1f2f6b0d1541af00c8bb096ed2254bfe54f2dc3f3e025"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/painted_elevations_sections_R4.png",
+        "sha256": "3804f65d8786ae8e6b8b32a009ed1adb4d203c6f7abb74e370c6d1e2db8c8dc0"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/painted_master_site_plan_R5.png",
+        "sha256": "b3d2baa605863edc7c89e3835bb016245a0279f37c2d1b280d4de7ed969b7d6d"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/README.md",
+        "sha256": "2f0e31134b24f338e1437cb1cd162d7b2e981fbcc2c0fc4c19a6a40e094b278d"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/approval.json",
+        "sha256": "21ee50fc3694889a378aefdb08d2096b81fd6a7b6e826a432eb2387b4dc63cd2"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/camera_manifest.json",
+        "sha256": "9e1419e46e38756453b24c49875c2290a032f8e0f0d4cf1164d6b6f465894124"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_01_wnw.png",
+        "sha256": "ed9934e6ba026f796cd61bbd3e3d64de947183737827cede241841b0666b09af"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_02_nnw.png",
+        "sha256": "5ea2d0ee48fca1cae120c1d4fb7c3ac48da2462cf377fc9cc4ae64111eb9a37a"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_03_nne.png",
+        "sha256": "91f11137807a05c1053b2f0b15494968643a5c518cd4f8e381f5419deed5749a"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_04_ene.png",
+        "sha256": "33279933dc1c579df595cf23a3d1ec6b81467bc450652e95128fa5a62c8d9780"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_05_ese.png",
+        "sha256": "bef62833f64522e1055ea2e299bac7b251dc8892958565393d1963d1205af023"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_06_sse.png",
+        "sha256": "d545941f89672470e176e904b7c53f85cef641c42147999af3cd6be84d93d0ac"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_07_ssw.png",
+        "sha256": "ba1dba1967da407567fd7921973a61df1dceb7114b23a8af6ec3f64b356a8d2d"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_08_wsw.png",
+        "sha256": "eb23c5147db153e51608882fbc43af381f40e56fbd5fb00cfdfce93844a5fbf8"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/README.md",
+        "sha256": "99e5fcdc431d9f0e5280e6855ffbccd47a4b8fbd203b0f6e506595b4dcfc8779"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/approval.json",
+        "sha256": "54fd43c85827d405312f967fa1a79333b305e45f58ad3b92718f248b32ec033e"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/build_shoreline_guide.py",
+        "sha256": "645287c7c14320847871a67a3b53679bbea9bd610b93c1681100423b78b6674f"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/construction_controls.json",
+        "sha256": "89086ff3583d1ec21e13b0976d89566475c030adc319ae39cf03dbdb0ce0779b"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+        "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/shoreline_foreland_construction_guide.png",
+        "sha256": "f256117e2fe6bd20d3577cc935f1c469ebd8737e72c7dd856e056e1d4194438b"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/validation.json",
+        "sha256": "2cc89f611a9eebaae43ce7c18c4938248e20d1e4a8789885e526b648b92992c4"
+      },
+      {
+        "path": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+        "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
+      },
+      {
+        "path": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+        "sha256": "b6093bad03f91b4333ee5c0c5dbf1f5b149d1a3fcab42cbc336fdf12407790cb"
+      },
+      {
+        "path": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+        "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479"
+      },
+      {
+        "path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+        "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/build_scene.py",
+        "sha256": "215dc79812d5260313133377656f3bec4185b19ba084d01a1b6482701d5bb2d1"
+      },
+      {
+        "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/scene_config.json",
+        "sha256": "a0f5423b53772d3cdd3d174c6e2949b7c7e261919cc53cef00859b858f9da2f7"
+      }
+    ],
+    "changed_paths_match_frozen_manifest": true,
+    "deleted_paths_absent": true,
+    "verified_raw_still_hashes": 51,
+    "native_first_frame_rgb_bindings_verified": 57,
+    "chronology_tiles_exact_bank_RGB": 1260
+  },
+  "authority_used": {
+    "geometry": "Approved measured geometry and validated controls own dimensions and silhouettes; painterly perspective projections are approximate. Genuine remaining form differences are assessed as form differences.",
+    "finish": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+    "scope": "Terrain/island/inactive volcano with reserved interfaces. Future fortress/machinery, full bridges/mainland/neighboring islands/active volcano, steam/weather, character action/audio and opening integration excluded. Original cast remains a static style/occlusion diagnostic."
+  },
+  "coverage": {
+    "raw_stills": {
+      "directory": "/tmp/jrpg-island-r40-final",
+      "individual_logical_size": [
+        480,
+        320
+      ],
+      "count": 51,
+      "files": [
+        "cast_clear_moonlit.png",
+        "cast_clear_neutral.png",
+        "cast_foreland_moonlit.png",
+        "cast_foreland_neutral.png",
+        "crater_floor_moonlit.png",
+        "crater_floor_neutral.png",
+        "crater_oblique_moonlit.png",
+        "crater_oblique_neutral.png",
+        "crater_wall_detail_moonlit.png",
+        "crater_wall_detail_neutral.png",
+        "damar_pad_moonlit.png",
+        "damar_pad_neutral.png",
+        "elevation_east.png",
+        "elevation_north.png",
+        "elevation_south.png",
+        "elevation_west.png",
+        "foreland_moonlit.png",
+        "foreland_neutral.png",
+        "hero_wnw_moonlit.png",
+        "hero_wnw_neutral.png",
+        "merovar_night.png",
+        "merovar_pad_moonlit.png",
+        "merovar_pad_neutral.png",
+        "outcrop_ground_moonlit.png",
+        "outcrop_ground_neutral.png",
+        "outcrop_moonlit.png",
+        "outcrop_neutral.png",
+        "plan_neutral.png",
+        "reverse_night.png",
+        "shoreline_front_moonlit.png",
+        "shoreline_front_neutral.png",
+        "shoreline_moonlit.png",
+        "shoreline_neutral.png",
+        "vent_detail_moonlit.png",
+        "vent_detail_neutral.png",
+        "view_01_wnw_moonlit.png",
+        "view_01_wnw_neutral.png",
+        "view_02_nnw_moonlit.png",
+        "view_02_nnw_neutral.png",
+        "view_03_nne_moonlit.png",
+        "view_03_nne_neutral.png",
+        "view_04_ene_moonlit.png",
+        "view_04_ene_neutral.png",
+        "view_05_ese_moonlit.png",
+        "view_05_ese_neutral.png",
+        "view_06_sse_moonlit.png",
+        "view_06_sse_neutral.png",
+        "view_07_ssw_moonlit.png",
+        "view_07_ssw_neutral.png",
+        "view_08_wsw_moonlit.png",
+        "view_08_wsw_neutral.png"
+      ],
+      "method": "Every individual raw beauty still freshly viewed, not only contacts."
+    },
+    "native_gallery": {
+      "directory": "docs/reviews/fire_veinhold_main_island/game",
+      "size": [
+        960,
+        640
+      ],
+      "case_ids": [
+        "view_01_wnw_neutral",
+        "view_01_wnw_moonlit",
+        "view_02_nnw_neutral",
+        "view_02_nnw_moonlit",
+        "view_03_nne_neutral",
+        "view_03_nne_moonlit",
+        "view_04_ene_neutral",
+        "view_04_ene_moonlit",
+        "view_05_ese_neutral",
+        "view_05_ese_moonlit",
+        "view_06_sse_neutral",
+        "view_06_sse_moonlit",
+        "view_07_ssw_neutral",
+        "view_07_ssw_moonlit",
+        "view_08_wsw_neutral",
+        "view_08_wsw_moonlit",
+        "plan_neutral",
+        "elevation_north",
+        "elevation_south",
+        "elevation_east",
+        "elevation_west",
+        "merovar_night",
+        "reverse_night",
+        "crater_oblique_neutral",
+        "crater_floor_neutral",
+        "crater_wall_detail_neutral",
+        "vent_detail_neutral",
+        "foreland_neutral",
+        "outcrop_neutral",
+        "outcrop_ground_neutral",
+        "cast_foreland_neutral",
+        "cast_clear_neutral",
+        "shoreline_front_neutral",
+        "shoreline_neutral",
+        "merovar_pad_neutral",
+        "damar_pad_neutral",
+        "crater_oblique_moonlit",
+        "crater_floor_moonlit",
+        "crater_wall_detail_moonlit",
+        "vent_detail_moonlit",
+        "foreland_moonlit",
+        "outcrop_moonlit",
+        "outcrop_ground_moonlit",
+        "cast_foreland_moonlit",
+        "cast_clear_moonlit",
+        "shoreline_front_moonlit",
+        "shoreline_moonlit",
+        "merovar_pad_moonlit",
+        "damar_pad_moonlit",
+        "hero_wnw_neutral",
+        "hero_wnw_moonlit",
+        "section_a",
+        "section_b",
+        "elevated_orbit_motion",
+        "low_orbit_motion",
+        "crater_sweep_motion",
+        "shore_sweep_motion"
+      ],
+      "count": 57,
+      "method": "All native cases viewed through reference/native boards and individual full-size images; 51 beauty cases, two actual sections, four motion-case native starts. Every native binding separately checked against the bank."
+    },
+    "reference_art": "Actual pinned master plan R5, elevations/sections R4, eight perspective paintings, both nighttime paintings, entire crater summit R2 and construction guide, entire shoreline/foreland R1 and construction guide, latest pixel materials/lighting sheet, original three cast images and Ice Reaper final inspected. Contract JSON and controls read; all 50 bindings verified.",
+    "comparison_boards": [
+      "docs/reviews/fire_veinhold_main_island/compare_crater_floor_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_crater_floor_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_crater_oblique_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_crater_oblique_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_damar_pad_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_damar_pad_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_foreland_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_foreland_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_merovar_night.png",
+      "docs/reviews/fire_veinhold_main_island/compare_merovar_pad_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_merovar_pad_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_outcrop_ground_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_outcrop_ground_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_reverse_night.png",
+      "docs/reviews/fire_veinhold_main_island/compare_shoreline_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_shoreline_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_vent_detail_moonlit.png",
+      "docs/reviews/fire_veinhold_main_island/compare_vent_detail_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_01_wnw_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_02_nnw_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_03_nne_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_04_ene_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_05_ese_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_06_sse_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_07_ssw_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/compare_view_08_wsw_neutral.png"
+    ],
+    "silhouette_overlays": [
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_elevation_east.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_elevation_north.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_elevation_south.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_elevation_west.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_plan_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_01_wnw_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_02_nnw_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_03_nne_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_04_ene_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_05_ese_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_06_sse_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_07_ssw_neutral.png",
+      "docs/reviews/fire_veinhold_main_island/silhouette_overlay_view_08_wsw_neutral.png"
+    ],
+    "calibration": [
+      "docs/reviews/fire_veinhold_main_island/ice_reaper_style_comparison.png",
+      "docs/reviews/fire_veinhold_main_island/ordinary_window_960x640.png",
+      "docs/reviews/fire_veinhold_main_island/atlas_edge_sampler.png",
+      "docs/reviews/fire_veinhold_main_island/saved_scene_view_01_wnw_moonlit.png"
+    ],
+    "motions": [
+      {
+        "path": "elevated_orbit",
+        "played_frames": 480,
+        "ordered_range": "0000..0479",
+        "inclusive_endpoint": "0480",
+        "chronology_pages": 40,
+        "normal_frames_inspected": 480,
+        "reduced_motion_first_middle_last_inspected": true
+      },
+      {
+        "path": "low_orbit",
+        "played_frames": 300,
+        "ordered_range": "0000..0299",
+        "inclusive_endpoint": "0300",
+        "chronology_pages": 25,
+        "normal_frames_inspected": 300,
+        "reduced_motion_first_middle_last_inspected": true
+      },
+      {
+        "path": "crater_sweep",
+        "played_frames": 240,
+        "ordered_range": "0000..0239",
+        "inclusive_endpoint": "0240",
+        "chronology_pages": 20,
+        "normal_frames_inspected": 240,
+        "reduced_motion_first_middle_last_inspected": true
+      },
+      {
+        "path": "shore_sweep",
+        "played_frames": 240,
+        "ordered_range": "0000..0239",
+        "inclusive_endpoint": "0240",
+        "chronology_pages": 20,
+        "normal_frames_inspected": 240,
+        "reduced_motion_first_middle_last_inspected": true
+      }
+    ],
+    "motion_method": "All 105 ordered chronology pages were viewed; each tile is an exact 480x320 lossless bank image, independently verified. All 1260 played frames and all four inclusive endpoints were inspected, plus 13 temporal focus pages covering worst deltas, flashes, endpoints and elevated played seam 0479 to 0000. Viewed 20 native decoded movie samples: each path first, adjacent second, midpoint, penultimate and last. Fully decoded all 1260 encoded frames at 960x640 and compared their non-HUD RGB to the manifest-ordered bank. This is ordered-frame inspection, not continuous real-time playback.",
+    "movie_decode_audit": "/tmp/reviewer-b-r40-movie/audit.json",
+    "reduced_motion": "All 12 native first/middle/last captures viewed; per-path first-frame hold is identical. Retained runtime samples: 480/300/240/240, each one unique production/source frame.",
+    "ordinary_window": "960x640 window, 878x585 embedded surface, integer 1x 480x320 picture. Native screenshot viewed; exact source RGB preservation checked in retained evidence."
+  },
+  "actual_scene_inspection": {
+    "method": "Existing read-only builder inspect mode on the actual saved .blend using pinned Blender 4.3.2 / 32f5fdce0a0a; no scene edits or rendering/bank regeneration. Independent JSON exactly equals retained scene_inspection.json; source unchanged.",
+    "own_report": "/tmp/reviewer-b-r40-scene-inspection.json",
+    "own_log": "/tmp/reviewer-b-r40-scene-inspection.log",
+    "landmarks_m": {
+      "high_rim": 620.000061,
+      "low_rim": 560.000061,
+      "crater_floor": 500.0,
+      "connected_SE_knoll_crest": 113.0
+    },
+    "core_samples": 2625,
+    "max_height_residual_m": 0.7852783,
+    "coast_and_sea_forward_trace_error_m": 0.0,
+    "nonmanifold_edges": 0,
+    "signed_core_volume_m3": 1007752421.88,
+    "flat_floor_wall_raycast_max_m": 500.000122,
+    "reservations": "35m foreland pads within 0.000244m; actual fortress/reservoir/pad surfaces sampled. 17,896 transformed bounds checked without obstruction. Two 50x60m bridge pads retained. Intake sampled 82.096069m versus analytic 82.0944m; 8m guard clear.",
+    "visual_geometry": "True crater negative volume, shelves, flat inner floor and talus; two shallow NW fissures; connected 113m knoll with buried feet; 35m foreland, irregular coast and reserved interfaces all inspected in required states."
+  },
+  "technical_findings": {
+    "independently_run": [
+      "Complete frozen hash/byte/mode/link verification; 50 reference and 78 source hashes",
+      "Read-only saved-scene inspector",
+      "validate_technical_packet() read-only, successful",
+      "All 51 raw hashes, all 57 native first-frame RGB bindings, all 1260 chronology tile bank RGB bindings",
+      "Full encoded movie decode and manifest ordering/RGB comparison",
+      "Frozen changed-path equality and deleted-path absence"
+    ],
+    "budgets": {
+      "visible_triangles": 1970012,
+      "triangle_limit": 2000000,
+      "decoded_texture_bytes": 11784192,
+      "texture_limit_bytes": 67108864,
+      "source_and_playback_bytes": 93632204,
+      "source_and_playback_limit_bytes": 100663296,
+      "all_images_packed": true,
+      "unique_indexed_frames": 1317,
+      "gallery_cases": 57,
+      "maximum_cache_frames": 16
+    },
+    "geometry_audits_read_not_rerun": "Retained dressing audit checks all 8722 rock meshes / 379212 vertices; maximum 0.7503045m outside analytic core is inside 1m allowance. Sea reverse audit: 2603 vertices / 5206 vertex-and-edge-midpoint samples, max 0.000947985m. Six actual negative controls reject filled crater, unsupported landing, moved sea boundary, sea spike, coastal rock and generic rock defects. Not represented as independent reruns.",
+    "atlas": "Retained saved-shader orientation probe passes and reversed-UV negative rejects; actual atlas image inspected. No former bright outline around dark vertical joints observed in candidate native views.",
+    "saved_reproduction": "Retained default saved-scene render exactly matches raw RGB, source/blend bound; actual reproduction image inspected. Other poses follow frozen camera/light definitions. I did not rerender the bank.",
+    "runtime": "Retained actual Gallery runtime evidence covers normal and Reduced Motion, 60Hz wall clock, natural return, restored parent progress and unchanged save/settings bytes. No timing rerun during review.",
+    "timing": {
+      "recording_draw_p95_ms": 17.947104992344975,
+      "recording_p95_within_16_667ms": false,
+      "separate_encoding_free_wall_clock_draw_p95_ms": 7.2644620086066425,
+      "encoding_free_sample_count": 1264,
+      "encoding_during_measurement": false,
+      "encoding_free_p95_within_16_667ms": true,
+      "encoding_free_draw_max_ms": 62.99081799807027,
+      "wall_seconds": [
+        8.002835419028997,
+        5.004541,
+        4.003213,
+        4.002511
+      ],
+      "maximum_clock_error_seconds_less_than": 0.0001,
+      "interpretation": "Recording measurement exceeds the target. Separately retained encoding-free runtime measurement meets the specified p95 target; it does not establish zero individual late frames."
+    },
+    "movie": "Frozen H.264 yuv444p movie: 960x640, 60fps, 1260 frames /21 seconds. Full decoded per-path mean non-HUD RGB absolute error approximately 1.60, 1.00, 1.53, 1.42 per 255 versus nearest2x bank; decoded samples show modest compression softening, no major new artifact. This numerical result is not a continuous-playback visual verdict.",
+    "tests": "Retained seven-suite local pytest result: 268 tests, zero failures/errors/skips; whitespace passes, no GitHub Actions. Test evidence read and bound, not rerun."
+  },
+  "category_findings": {
+    "silhouette": "30/30: measured island/cone/crater/knoll/foreland proportions and contours hold across plan, elevations, eight direction pairs, sections and silhouettes. No concrete contour deduction found.",
+    "forms": "24/25: true shelves, floor depth, talus, connected bedrock feet and foreland grouping read. One localized upper-wall simplification deduction below; no missing major mass or filled cavity.",
+    "materials": "18/20: basalt, ash/tuff, scrub and cold water remain distinct; connected edge treatment and face clusters follow the accepted pixel finish. Two localized texture/value-variety deductions below.",
+    "lighting": "14/15: fixed world moon, Merovar broken reflection path and reverse absence of a broad path behave coherently. Neutral/night forms and static cast remain readable, with localized night internal-plane compression.",
+    "detail": "9/10: characteristic fissures, gullies, rock exposures and talus present. Local scrub construction remains simpler than the governing sheet."
+  },
+  "deductions": [
+    {
+      "category": "forms",
+      "points": 1,
+      "severity": "localized",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_feature": "Panels C/D: irregular upper-wall fracture lengths, interrupted ledges and uneven shelf widths.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_main_island/game/crater_oblique_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/crater_floor_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/crater_wall_detail_neutral.png",
+        "assets/story/fire_veinhold_main_island_study/crater_sweep/0120.png"
+      ],
+      "visible_effect": "The upper wall retains comparatively continuous large strips and similarly directed vertical shafts; local ledge/erosion variation is generalized even though the real crater depth and benches are present.",
+      "correction": "Locally vary short fracture termination and ledge width/erosion on wall dressing while preserving measured rim, opening, flat floor and protected controls."
+    },
+    {
+      "category": "materials",
+      "points": 1,
+      "severity": "localized",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "reference_feature": "Dry/wet basalt rows: selective clustered pigment and mineral chips with quiet intervening faces.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_main_island/game/shoreline_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/shoreline_front_neutral.png",
+        "assets/story/fire_veinhold_main_island_study/shore_sweep/0120.png"
+      ],
+      "visible_effect": "Several nearby front-facing blocks carry similarly directed face pigment/seam motifs; the distribution feels more repeated than the selectively grouped reference accents. The previous bright edge-outline artifact is not present.",
+      "correction": "Vary and concentrate a few face pigment groups near selected breaks, retaining quiet intervals and protected cap values."
+    },
+    {
+      "category": "materials",
+      "points": 1,
+      "severity": "localized",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "reference_feature": "Basalt/ash rows: restrained dusty hue and value shifts on exposed cap corners.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_main_island/game/outcrop_ground_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/shoreline_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/hero_wnw_neutral.png"
+      ],
+      "visible_effect": "Some broad knoll and shore cap patches remain flatter and more uniformly gray than the reference dusty corners, although ash interruptions now break their extent.",
+      "correction": "Add restrained, irregular corner hue/dust changes without restoring the former broad pale cap or outlining every edge."
+    },
+    {
+      "category": "lighting",
+      "points": 1,
+      "severity": "localized",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "additional_reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_feature": "Moonlit material ramp and crater panel D retain separation between dark wall planes, ledges and floor.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_main_island/game/crater_floor_moonlit.png",
+        "docs/reviews/fire_veinhold_main_island/game/shoreline_moonlit.png",
+        "docs/reviews/fire_veinhold_main_island/game/outcrop_ground_moonlit.png"
+      ],
+      "visible_effect": "Some broad blue/lavender wall faces merge internally and narrow recesses approach black; overall masses remain readable but small plane changes are less distinct. This deduction concerns lit value separation, not the repeated pigment motif counted under materials.",
+      "correction": "Slightly separate the darkest face/ledge/floor values locally while preserving the fixed moon direction and night mood."
+    },
+    {
+      "category": "detail",
+      "points": 1,
+      "severity": "localized",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "reference_feature": "Hardy scrub row: rounded irregular crown clusters and sparse dry tuft ends.",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_main_island/game/foreland_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/outcrop_ground_neutral.png",
+        "docs/reviews/fire_veinhold_main_island/game/shoreline_neutral.png"
+      ],
+      "visible_effect": "Close scrub reads more as layered flattened leaf clumps, with simpler crowns and fewer dry tuft tips than the accepted characteristic treatment.",
+      "correction": "Refine a limited set of crown/tuft clusters at close-view placements; broad terrain or coast remodeling is not supported by this observation."
+    }
+  ],
+  "motion_observations": "In the ordered lossless frames and native adjacent samples, I found no obvious geometry pop, atlas sliding, palette-wide flash, persistent comb-shaped reflection, or cast halo artifact. The moon reflection enters and leaves views gradually as broken highlights. Elevated played seam and all endpoints were inspected. These observations use the stated frame-based method. The complete continuous production movie and separate actual wall-clock run are present, bound and inspected through full decode/ordered-frame and runtime evidence; no real-time viewing is claimed.",
+  "limitations": [
+    "I did not watch continuous real-time playback. I inspected every played frame in order, native adjacent/end samples, the fully decoded production movie against its bank, and actual wall-clock playback evidence. Water direction/evolution, reflection entry/exit, transitions, endpoints and seam were assessed through that method. No specific required visual behavior remains uninspected; the task permits movie/decoded-sequence inspection. This is a method limitation, not a claim of live viewing.",
+    "Runtime timing, retained source-render reproduction, negative-control executions and test runs are bound existing evidence, not independent reruns. The saved-scene inspection and packet/binding/decode checks were independently run.",
+    "This is the scenery asset review, not opening-sequence integration, character action/audio, steam/weather, fortress machinery or full bridge approval.",
+    "No peer report or score was read. PASS is this independent reviewer result for the frozen scenery only; three same-freeze passing reviews and the remaining merge gate are still required."
+  ],
+  "final_verification": "Common freeze bytes, every frozen entry, all source/reference bindings, native/raw/chronology bindings and frozen changed paths rechecked. This report itself is outside the frozen input files."
+}

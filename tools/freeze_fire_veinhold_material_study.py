@@ -12,6 +12,7 @@ REVIEW = ROOT / 'docs/reviews/fire_veinhold_material_study'
 BASE = '6c1d46533504ed3876b64d682ecce8875e27a629'
 sys.path.insert(0, str(ROOT))
 from tools.verify_fire_veinhold_saved_scene import check_reproduction_evidence
+from tools.check_frozen_material_study import MIN_TOTAL
 
 
 def freeze():
@@ -68,7 +69,7 @@ def freeze():
                       'bytes': path.stat().st_size})
     data = {'candidate_id': cfg['candidate_id'], 'creator_id': '/root', 'base_commit': BASE,
             'scope': cfg['scope'],
-            'review_protocol': 'Three independent non-creator reviewers; each >=96, all category floors, zero blockers. Peer reports withheld until all complete. No GitHub Actions.',
+            'review_protocol': f'Three independent non-creator reviewers; each >={MIN_TOTAL}, all category floors, zero blockers. Peer reports withheld until all complete. No GitHub Actions.',
             'source_freeze_sha256': hashlib.sha256((SOURCE / 'source_freeze.json').read_bytes()).hexdigest(),
             'files': files}
     path = REVIEW / 'freeze.json'

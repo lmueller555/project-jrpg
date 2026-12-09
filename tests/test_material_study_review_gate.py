@@ -51,6 +51,31 @@ class MaterialStudyReviewGateTests(unittest.TestCase):
     def test_three_valid_independent_reports_pass(self):
         self.run_gate()
 
+    def test_all_category_minimums_pass_the_reduced_total_threshold(self):
+        for report in self.reports:
+            report['scores'] = {'silhouette': 29, 'forms': 24, 'materials': 18,
+                                'lighting': 14, 'detail': 9}
+            report['total'] = 94
+        self.run_gate()
+
+    def test_95_point_review_can_pass_with_two_perfect_reviews(self):
+        self.reports[0]['scores']['silhouette'] = 29
+        self.reports[0]['total'] = 95
+        for report in self.reports[1:]:
+            report['scores'].update(materials=20, lighting=15, detail=10)
+            report['total'] = 100
+        self.run_gate()
+
+    def test_frozen_historical_threshold_is_not_retroactively_lowered(self):
+        self.freeze['review_protocol'] = 'Three independent reviewers; each >=96, all floors.'
+        self.reports[0]['scores']['silhouette'] = 29
+        self.reports[0]['total'] = 95
+        self.refreeze_changed_fixture()
+        with self.assertRaises(AssertionError):self.run_gate()
+        self.freeze['review_protocol'] = {'overall_minimum': 93}
+        self.refreeze_changed_fixture()
+        self.run_gate()
+
     def refreeze_changed_fixture(self):
         for item in self.freeze['files']:
             item['sha256'] = hashlib.sha256((self.root/item['path']).read_bytes()).hexdigest()
@@ -74,8 +99,9 @@ class MaterialStudyReviewGateTests(unittest.TestCase):
             self.run_gate()
 
     def test_high_scores_cannot_average_away_one_failure(self):
-        self.reports[0]['scores']['silhouette'] = 29
-        self.reports[0]['total'] = 95
+        self.reports[0]['scores'] = {'silhouette': 29, 'forms': 24, 'materials': 18,
+                                    'lighting': 13, 'detail': 8}
+        self.reports[0]['total'] = 92
         for report in self.reports[1:]:
             report['scores'].update(materials=20, lighting=15, detail=10)
             report['total'] = 100

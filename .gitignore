@@ -2,6 +2,9 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+# Blender's editable source is retained; rotating local backups are disposable.
+*.blend1
+*.blend2
 /screenshots/
 /saves/
 

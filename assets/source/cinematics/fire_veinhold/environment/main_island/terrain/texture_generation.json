@@ -1,0 +1,13 @@
+{
+  "kind": "production_albedo_not_approved_reference",
+  "tool": "image_gen.imagegen",
+  "prompt": "Create a PRODUCTION BASE-COLOR TERRAIN TEXTURE, not a scene illustration. Adapt the FIRST image (existing texture) to the pixel material language in SECOND approved reference sheet. Critical correction: the first image wrongly contains a perspective crater and long densely striped baked hillside shading. REMOVE all perspective, all painted shadows, all raised rock illusions, all height shading, all fine radial streaks. Draw a truly FLAT orthographic top-down neutral unlit albedo atlas, rectangular ground filling the whole image, aspect ratio 3600:2800. No water, sky, horizon, coast silhouette, buildings, words, diagrams or legend. The actual 3D mesh supplies all heights and shadows. Use quieter wide fields of muted deep rust-red and burnt umber ash, with substantial low-frequency irregular charcoal mineral patches, short discontinuous chunky erosion exposure marks (NOT stripes), and occasional sparse olive/mustard groundcover color groups mostly around the outside. Keep the center about 60 percent across and 40 percent down a small flat charcoal-gray ash PATCH of diameter only 13 percent image width, not a crater drawing or ring, no shading gradient around it. Around this patch, rust ash extends out to roughly 28 percent of image width as patchy muted ground, NOT a circular gradient. A few broad interrupted charcoal mineral tongues extend outward in irregular directions, separated by quiet clean rust ash fields. Outside this area, retain flatter muted rust/ochre ground with sparse olive groups, not bright yellow carpet. Pixel art style: clustered 8-to-24 pixel-sized marks and controlled flat color ramps at about1024-image scale, intentional blocky discrete shapes, very few tiny specks, NO photographic noise, no painterly slurry. Preserve the approved material identities of rust ash, charcoal mineral rock, gray floor ash and sparse olive scrub. Moderate saturated burnt red, not orange neon and not pale salmon/tan. No directional illumination or fake geometry. This is UV-registered color input for real 3D terrain, not reference art for approval.",
+  "note": "Flat neutral color groups replace the perspective-painted R3 production texture. Approved reference art/control files remain unchanged. Source image retained untouched; production grid is a nearest resize only.",
+  "generation_id": "exec-6aff4bc1-b6c5-4057-a643-cc328d085bb3",
+  "source": "textures/island_diffuse_source.png",
+  "production": "textures/island_diffuse.png",
+  "production_grid": [
+    1024,
+    796
+  ]
+}
