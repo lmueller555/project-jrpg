@@ -5,7 +5,7 @@
 > filenames, exact hashes and their retained owners. Capture JSON records
 > retain their historical paths and separate mode-specific results.
 
-[Watch the five-second preview](preview.mp4) or inspect [keyframes](keyframes.png).
+[Watch the five-second preview](https://raw.githubusercontent.com/lmueller555/project-jrpg/8004dd00023b4f2f831eb03235c51e8cf8550edf/docs/reviews/ice_reaper_full_combat_cast/preview.mp4) or inspect [keyframes](keyframes.png).
 
 All four party members now use approved combat art copied unchanged from assets/combat. Caelan, Mira and Lucan cycle their ready stances; frozen Rhea remains motionless. The renderer uses integer 2x display scaling and the combat manifests' foot anchors. Caelan starts already standing in the clearing because his combat set does not include a walking animation; the old cinematic walk frames and movement track have been removed from this scene. His original cinematic assets remain available to the opening cinematic.
 
