@@ -5,7 +5,9 @@ The user approved the base sheets, all eight elevated perspectives and the
 paired nighttime paintings, crater/summit and shoreline/foreland detail, and the
 materials/lighting pixel-finish sheet. This package contains their approved
 artwork and construction metadata. The compact [Blender material study](../material_study/README.md) provides the first
-production calibration. The full island and cinematic replacement remain later work.
+production calibration. The [main-island terrain conversion](../terrain/README.md)
+is accepted. The separate [fortress and reservoir reference package](../fortress_reservoir/reference/README.md)
+is now user-approved; its Blender structures and the cinematic replacement remain later work.
 
 Follow the repository's [reference-to-3D standard](../../../../../../../docs/REFERENCE_TO_3D_STANDARD.md).
 It owns the workflow and acceptance rubric; this folder owns the asset-specific

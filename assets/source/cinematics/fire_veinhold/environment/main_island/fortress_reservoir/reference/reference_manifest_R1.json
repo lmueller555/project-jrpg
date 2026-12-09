@@ -1,0 +1,172 @@
+{
+  "package_id": "fire_veinhold_fortress_reservoir_reference_R1",
+  "status": "user_approved_reference_art_and_construction_controls",
+  "base_commit": "8004dd00023b4f2f831eb03235c51e8cf8550edf",
+  "art_sheets": [
+    "01_compound_layout_R3.png",
+    "02_elevations_sections_R2.png",
+    "03A_exterior_cardinal_R1.png",
+    "03B_exterior_diagonal_R2.png",
+    "04_ground_approaches_R1.png",
+    "05_reservoir_extraction_R2.png",
+    "06_materials_operating_states_R2.png"
+  ],
+  "geometric_authority": "construction_controls_R1.json and measured SVG companions; illustrative views do not certify exact pixel geometry or external terrain",
+  "files": [
+    {
+      "path": "01_compound_layout_R3.png",
+      "bytes": 3242923,
+      "sha256": "03415cefa8316614128e0e85b92e93ba4434cdc8efe984d806b915419851cc23",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "02_elevations_sections_R2.png",
+      "bytes": 3053866,
+      "sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "03A_exterior_cardinal_R1.png",
+      "bytes": 3972305,
+      "sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "03B_exterior_diagonal_R2.png",
+      "bytes": 4093888,
+      "sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "04_ground_approaches_R1.png",
+      "bytes": 3582875,
+      "sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "05_reservoir_extraction_R2.png",
+      "bytes": 3107460,
+      "sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "06_materials_operating_states_R2.png",
+      "bytes": 3043675,
+      "sha256": "4136bec85dd2fd3f41bb690e6ba780fa1caee743067ac32f0cbae7aaa5bbbe08",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10194,
+      "sha256": "ec5635379d5264d4a5f9fda48250ac9716d59e6b8f19cfec6b858c30be834a20"
+    },
+    {
+      "path": "authoring/build_direction_guide.py",
+      "bytes": 2808,
+      "sha256": "9af9ee82fa9a351ed04c30741279815455ed0e00f9679209f0f0262a991edb0e"
+    },
+    {
+      "path": "authoring/direction_layout_guide_R1.png",
+      "bytes": 734763,
+      "sha256": "96b8d2c010e265ffa1a0903298a9c37af598e435b3111938aa2abaee4e588a50",
+      "width": 1920,
+      "height": 1440,
+      "mode": "RGBA"
+    },
+    {
+      "path": "build_reference_controls.py",
+      "bytes": 12379,
+      "sha256": "802e866b0c12beaa698d2b8b09d5fb582aaa8a721ef77336346a16636ba9f65b"
+    },
+    {
+      "path": "construction_controls_R1.json",
+      "bytes": 6378,
+      "sha256": "0be796f25d33b4df693ae7af64f1577c310b6d678363d2829d11b1f70cf7c1b9"
+    },
+    {
+      "path": "control_validation_R1.json",
+      "bytes": 422,
+      "sha256": "79cc4fbe21be99cf1973b623025ec1ad5b1b0da9204ed4fcfaaee2d306a05878"
+    },
+    {
+      "path": "generation_prompts_R1.json",
+      "bytes": 15962,
+      "sha256": "292f2cf53bae4aa7eed7166a4146fd18d36a0c4da811b597c8b591cafb2e7b85"
+    },
+    {
+      "path": "measured_compound_plan_R1.png",
+      "bytes": 211934,
+      "sha256": "e386c96697d48eace0ba50066a09ac6748f280da2436a20593df409e23d89f65",
+      "width": 1760,
+      "height": 1664,
+      "mode": "RGBA"
+    },
+    {
+      "path": "measured_compound_plan_R1.svg",
+      "bytes": 25131,
+      "sha256": "9bda42d93145c252f68c20c254badc0aaebdfe938d0c287bfaac2c91e70b311e"
+    },
+    {
+      "path": "measured_elevations_sections_R1.png",
+      "bytes": 229262,
+      "sha256": "d09f29704598305d23f4e6d477848b0b85f827d98b5e8448c512f39024028e97",
+      "width": 2240,
+      "height": 1440,
+      "mode": "RGBA"
+    },
+    {
+      "path": "measured_elevations_sections_R1.svg",
+      "bytes": 45500,
+      "sha256": "572b99992d6a367acc5e7b9cc1a501701e2373835f6909e2a860d315a1bc267f"
+    }
+  ],
+  "accepted_source_bindings": [
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d",
+      "matches_base_commit": true
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend",
+      "sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+      "matches_base_commit": true
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/shot01/environment/veinhold_faction_final.png",
+      "sha256": "b79436d595ac1e2756b528972eea0183f603902664c1a43cd46b3939689f8b86"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+    }
+  ],
+  "checks": {
+    "numeric_controls": "8/8 pass; only stated 2D controls",
+    "art_pngs": "all seven decode and have metadata pinned",
+    "author_visual_inspection": "view identity, major-building placement, principal datums, nonliquid reservoir and operating-state separation checked; illustrative limitations in README",
+    "independent_likeness_review": "not performed; no 3D candidate exists",
+    "blender_or_game_changes": false,
+    "user_reference_approval": true
+  },
+  "scope_limits": [
+    "No Blender modeling, runtime integration or source island changes.",
+    "Offsite road grades, bridge spans, detailed terrain supports and foundation fitting remain future work.",
+    "New architectural controls are approved for conversion; detailed support fitting and full bridge spans remain future work.",
+    "Three independent likeness reviews apply later to the frozen 3D candidate under the central standard."
+  ],
+  "approval_record": "approval.json"
+}
