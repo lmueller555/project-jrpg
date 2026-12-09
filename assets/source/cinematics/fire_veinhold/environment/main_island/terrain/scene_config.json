@@ -1,0 +1,115 @@
+{
+  "candidate_id": "main-island-r40",
+  "asset_id": "fire_veinhold_main_island",
+  "blender_version": "4.3.2",
+  "blender_build_hash": "32f5fdce0a0a",
+  "units": "METRIC",
+  "axes": "X east, Y north, Z up",
+  "sea_z": 0,
+  "logical_size": [
+    480,
+    320
+  ],
+  "presentation_size": [
+    960,
+    640
+  ],
+  "fps": 60,
+  "samples": 32,
+  "min_samples": 16,
+  "adaptive_threshold": 0.05,
+  "seed": 19,
+  "threads": 5,
+  "material_library": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/material_study.blend",
+  "palette": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/palette.json",
+  "budgets": {
+    "source_and_playback_bytes": 100663296,
+    "decoded_texture_bytes": 67108864,
+    "cache_frames": 16,
+    "playback_p95_ms": 16.666666666666668,
+    "evaluated_triangles": 2000000
+  },
+  "moon": {
+    "azimuth": 120,
+    "elevation": 15,
+    "diameter": 0.8
+  },
+  "motion": {
+    "elevated_orbit": 8.0,
+    "low_orbit": 5.0,
+    "crater_sweep": 4.0,
+    "shore_sweep": 4.0
+  },
+  "geometry": {
+    "outer_cone_intervals": 100,
+    "foreland_intervals": 50,
+    "seed": 37
+  },
+  "tolerances": {
+    "landmarks_m": 0.01,
+    "coast_trace_m": 1.0,
+    "terrain_height_m": 1.5
+  },
+  "future_scope": [
+    "fortress/reservoir/extraction machinery",
+    "complete bridges and mainland distances",
+    "neighboring landmasses and active volcano",
+    "steam/smoke/weather animation",
+    "character animation",
+    "opening cinematic replacement/audio/movie player"
+  ],
+  "surface_texture": {
+    "source": "textures/island_diffuse_source.png",
+    "path": "textures/island_diffuse.png",
+    "production_size": [
+      1024,
+      796
+    ],
+    "world_bounds": [
+      -1800,
+      -1400,
+      1800,
+      1400
+    ],
+    "near_far_fade_m": [
+      35,
+      180
+    ],
+    "crater_radial_registration": {
+      "near_magnification": 1.0,
+      "falloff_radius_m": 500
+    },
+    "note": "Authored top-down material colors; actual terrain, cliffs, crater walls/floor and fissures remain geometry. No reference artwork is changed."
+  },
+  "palette_training_views": [
+    "hero_wnw_neutral",
+    "hero_wnw_moonlit",
+    "foreland_neutral",
+    "foreland_moonlit",
+    "crater_floor_neutral",
+    "crater_floor_moonlit",
+    "shoreline_neutral",
+    "shoreline_moonlit",
+    "cast_clear_neutral",
+    "cast_clear_moonlit",
+    "merovar_night",
+    "reverse_night",
+    "outcrop_neutral",
+    "outcrop_moonlit",
+    "crater_oblique_neutral",
+    "crater_oblique_moonlit",
+    "crater_wall_detail_neutral",
+    "crater_wall_detail_moonlit",
+    "cast_foreland_neutral",
+    "cast_foreland_moonlit"
+  ],
+  "intake_authoring_guard_m": 8.0,
+  "far_glint_mask": {
+    "path": "textures/far_glint_groups.png",
+    "provenance": "textures/far_glint_groups.json"
+  },
+  "mineral_chips": {
+    "path": "textures/mineral_chips.png",
+    "provenance": "textures/mineral_chips.json"
+  }
+}

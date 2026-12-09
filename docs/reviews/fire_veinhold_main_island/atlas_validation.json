@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "candidate_id": "main-island-r40",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "audit_tool_sha256": "22c24153de53b4b4ef89a67f0cbf55fe732f860b221d89cf7915db9cf928d51b",
+  "source_unchanged": true,
+  "reversed_uv_rejected": true,
+  "image": "atlas_edge_sampler.png",
+  "image_sha256": "54239bd2cccaefb79e7325cefd81717eea9094a4e8358d69d012ca46598b71fd",
+  "log": "atlas_edge_sampler.txt",
+  "log_sha256": "717b83b0e1a08b1dd669440e08654b560dafbe81d78a9ad6545621894588b3c4",
+  "negative_log": "atlas_reversed_negative.txt",
+  "negative_log_sha256": "894bbebdfab2eca3d0f62d83a7ed296ceaefffe43279fd5dc19ed5bfb1bdaca4",
+  "limits": "Unlit diagnostic of actual saved shader registration, not a beauty render, likeness score or reference replacement."
+}

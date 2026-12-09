@@ -13,13 +13,19 @@ from main import Game
 
 class MaterialStudyGalleryTests(unittest.TestCase):
     def test_actual_gallery_controls_completion_and_parent_restoration(self):
+        self.exercise_gallery('fire_veinhold_material_study')
+
+    def test_main_island_gallery_controls_completion_and_parent_restoration(self):
+        self.exercise_gallery('fire_veinhold_main_island_study')
+
+    def exercise_gallery(self, entry_id):
         with tempfile.TemporaryDirectory() as folder, patch('pygame.mixer.music',MagicMock()):
             folder=Path(folder);save=folder/'journey.json';settings=folder/'settings.json'
             game=Game(window_size=(960,720),fullscreen=False,save_path=save,settings_path=settings)
             try:
                 pygame.event.clear();signature=game._progress_signature();world=id(game.world)
                 saved={p.name:p.read_bytes() for p in folder.iterdir() if p.is_file()}
-                self.assertTrue(game.open_gallery());self.assertTrue(game.launch_gallery_scene('fire_veinhold_material_study'),game.gallery.error)
+                self.assertTrue(game.open_gallery());self.assertTrue(game.launch_gallery_scene(entry_id),game.gallery.error)
                 session=game.gallery_session;scene=session.game.cinematic
                 self.assertFalse(session.game.save_store.enabled);self.assertFalse(session.game.save_progress())
                 game.draw()

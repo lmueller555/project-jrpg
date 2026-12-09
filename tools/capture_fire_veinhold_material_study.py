@@ -19,19 +19,21 @@ from main import Game
 
 OUT=ROOT/'docs/reviews/fire_veinhold_material_study'
 def sha(data):return hashlib.sha256(data).hexdigest()
-def capture(output=OUT,video=True):
+def capture(output=OUT,video=True,*,entry_id='fire_veinhold_material_study'):
     output.mkdir(parents=True,exist_ok=True);native=output/'game';native.mkdir(exist_ok=True)
-    report={'route':'Title → Gallery → Fire Veinhold — Materials & Lighting Study','candidate_id':None,'logical_size':[480,320],'picture_size':[960,640],'fps':60,'normal':{},'reduced_motion':{},'draw_seconds':[]}
+    report={'route':'Title → Gallery → '+entry_id,'candidate_id':None,'logical_size':[480,320],'picture_size':[960,640],'fps':60,'normal':{},'reduced_motion':{},'draw_seconds':[]}
     with tempfile.TemporaryDirectory(prefix='jrpg-material-gallery-') as temp:
         temp=Path(temp);parent=Game(window_size=(960,720),fullscreen=False,save_path=temp/'journey.json',settings_path=temp/'settings.json')
         parent.audio.music_volume=0;parent.audio.effects_volume=0;parent._music_focused=True
         signature=parent._progress_signature();initial={p.name:p.read_bytes() for p in temp.iterdir() if p.is_file()}
-        assert parent.open_gallery();assert parent.launch_gallery_scene('fire_veinhold_material_study'),parent.gallery.error
+        assert parent.open_gallery();assert parent.launch_gallery_scene(entry_id),parent.gallery.error
         session=parent.gallery_session;top=session.viewport_rect.top
         parent.window=pygame.display.set_mode((960,640+top));session._layout()
         scene=session.game.cinematic;scene.focused=True;session.game._music_focused=True
+        report['ui_text_scale']=float(getattr(session.game.audio,'text_scale',1.))
+        assert report['ui_text_scale']==1.,'Evidence capture uses canonical UI text scale'
         assert session.game.ui_surface.get_size()==(960,640)
-        report['candidate_id']=scene.data['candidate_id'];report['manifest_sha256']=sha(scene.path.read_bytes());assert not report['candidate_id'].startswith('PROVISIONAL')
+        report['candidate_id']=scene.data['candidate_id'];report['manifest_sha256']=sha(scene.path.read_bytes());assert 'PROVISIONAL' not in report['candidate_id']
         original=scene.render_frame;picture={}
         def tapped(*a,**kw):
             value=original(*a,**kw);picture['frame']=value;picture['calls']=picture.get('calls',0)+1;return value
@@ -57,6 +59,8 @@ def capture(output=OUT,video=True):
                     if index+1<round(case['duration']*60):parent.update(1/60,(0,0),False)
             if encoder:
                 encoder.stdin.close();assert encoder.wait()==0
+                report['motion_video']={'file':'gallery_motion.mp4','sha256':sha((output/'gallery_motion.mp4').read_bytes()),
+                    'frames':sum(round(case['duration']*60) for case in scene.cases if len(case['frames'])>1)}
             report['peak_cache_frames']=scene.peak_cache_frames
             assert report['peak_cache_frames']<=16
             session.game.audio.reduced_motion=True
@@ -74,7 +78,7 @@ def capture(output=OUT,video=True):
                         pygame.image.save(session.game.ui_surface,str(path));captures.append(str(path.relative_to(output)))
                     if index+1<round(case['duration']*60):parent.update(1/60,(0,0),False)
                 assert len(hashes)==len(frame_names)==1
-                report['reduced_motion'][case['id']]={'unique_production_pictures':1,'unique_source_frames':1,'samples':round(case['duration']*60),'captures':captures,'capture_sha256':{name:sha((output/name).read_bytes()) for name in captures}}
+                report['reduced_motion'][case['id']]={'unique_production_pictures':1,'unique_source_frames':1,'source_frame':next(iter(frame_names)),'production_picture_sha256':next(iter(hashes)),'samples':round(case['duration']*60),'captures':captures,'capture_sha256':{name:sha((output/name).read_bytes()) for name in captures}}
             # Also inspect the ordinary outer window, where its Gallery toolbar
             # leaves a fractional embedded viewport. Artwork must letterbox at1x.
             session.game.audio.reduced_motion=False
@@ -86,9 +90,14 @@ def capture(output=OUT,video=True):
             expected=pygame.transform.scale(picture['frame'],(480,320))
             assert pygame.image.tobytes(actual,'RGB')==pygame.image.tobytes(expected,'RGB')
             pygame.image.save(parent.window,str(output/'ordinary_window_960x640.png'))
+            unused,size,origin=session.game._ensure_ui_surface()
+            outer=rect.move(origin[0]+session.viewport_rect.x,origin[1]+session.viewport_rect.y)
+            source_name=scene.state_at(0.)['frame']
             report['ordinary_window']={'window_size':[960,640],'embedded_surface_size':list(session.game.ui_surface.get_size()),
-                'picture_rect':list(rect),'integer_picture_scale':1,'exact_source_rgb_preserved':True,
-                'capture':'ordinary_window_960x640.png'}
+                'viewport_rect':list(session.viewport_rect),'picture_rect':list(rect),'window_picture_rect':list(outer),
+                'source_frame':source_name,'source_file_sha256':scene.data['files'][source_name]['sha256'],
+                'integer_picture_scale':1,'exact_source_rgb_preserved':True,
+                'capture':'ordinary_window_960x640.png','capture_sha256':sha((output/'ordinary_window_960x640.png').read_bytes())}
             # Exercise the authored natural completion and real Gallery restoration.
             scene.elapsed=scene.duration-.001;parent.update(.01,(0,0),False);parent.update(.01,(0,0),False)
             assert parent.gallery_session is None and parent.on_gallery

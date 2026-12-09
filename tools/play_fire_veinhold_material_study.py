@@ -22,8 +22,8 @@ import pygame
 from main import Game
 
 
-def play(output):
-    result = {'route': 'Title → Gallery → Fire Veinhold — Materials & Lighting Study',
+def play(output, *, entry_id='fire_veinhold_material_study'):
+    result = {'route': 'Title → Gallery → '+entry_id,
               'wall_clock_playback': True, 'sequences': [],
               'limit': 'Timing and liveness check; independent visual review remains required.'}
     draw_times=[]
@@ -35,7 +35,7 @@ def play(output):
         before_files = {p.name: p.read_bytes() for p in temp.iterdir() if p.is_file()}
         try:
             assert parent.open_gallery()
-            assert parent.launch_gallery_scene('fire_veinhold_material_study'), parent.gallery.error
+            assert parent.launch_gallery_scene(entry_id), parent.gallery.error
             session = parent.gallery_session
             parent.window = pygame.display.set_mode((960, 640 + session.viewport_rect.top))
             session._layout()

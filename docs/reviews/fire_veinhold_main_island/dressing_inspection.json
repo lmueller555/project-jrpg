@@ -1,0 +1,64 @@
+{
+  "pass": true,
+  "candidate_id": "main-island-r40",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "audit_tool_sha256": "33998a20b60c594d5d4192f720074fc0d1aec9001514e22528f910e4af8cd992",
+  "source_unchanged": true,
+  "coastal_families": {
+    "accepted_coast_": 3500,
+    "coastal_toe_talus_": 247,
+    "coastal_lip_stone_": 438,
+    "coastal_crown_group_": 139
+  },
+  "sea_datum_boundary_vertices": 2603,
+  "sea_datum_vertex_and_edge_midpoint_samples": 5206,
+  "maximum_sea_datum_coast_error_m": 0.0,
+  "maximum_sea_datum_reverse_error_m": 0.0009479845886536664,
+  "coast_materials": [
+    "dry_basalt",
+    "thin_camera_silhouette",
+    "wet_basalt"
+  ],
+  "rock_meshes_including_outlines": 8722,
+  "coast_vertices_checked": 379212,
+  "outside_vertices": 17051,
+  "maximum_rock_trace_outside_m": 0.750304535552999,
+  "declared_trace_tolerance_m": 1.0,
+  "closed_positive_volume_counts": {
+    "crater_wall_pieces": 74,
+    "knoll_bedrock_cells": 272,
+    "midscale_masses": 694
+  },
+  "limits": "Seafoam excluded: it is ocean surface detail, not land rock. Sea-datum trace is checked in both directions, including actual edge midpoints; all visible rock meshes are inspected regardless of naming family.",
+  "negative_controls": [
+    {
+      "defect": "moved_sea_boundary",
+      "rejected": true,
+      "source_unchanged": true,
+      "log": "dressing_negative_moved_sea_boundary.txt",
+      "log_sha256": "3fc8451871c816974bea170635a2cac2d7f8136848cce94d0c3c714eb8e3e9e1"
+    },
+    {
+      "defect": "sea_boundary_spike",
+      "rejected": true,
+      "source_unchanged": true,
+      "log": "dressing_negative_sea_boundary_spike.txt",
+      "log_sha256": "cef16c374174b3f9f501638dafcc5db3fb6967da1262e5bb2236dfdb2908e6a5"
+    },
+    {
+      "defect": "secondary_coastal_rock_outside",
+      "rejected": true,
+      "source_unchanged": true,
+      "log": "dressing_negative_secondary_coastal_rock_outside.txt",
+      "log_sha256": "f79db303af1e219c949d75dfa210be0ee31cad4f91436e01a668e193c113b49b"
+    },
+    {
+      "defect": "generic_rock_outside",
+      "rejected": true,
+      "source_unchanged": true,
+      "log": "dressing_negative_generic_rock_outside.txt",
+      "log_sha256": "0262fc9f6c842b3b4d43cbcc6900e5a50da4a635a78c75caba4f0c242fc8d1fc"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "candidate_id": "main-island-r40",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "rendered_files": {
+    "saved_scene_view_01_wnw_moonlit.png": "66b45e5f660221ec197052a9c6d5757101a69df2802a90e3b10e7995cb2f6519"
+  },
+  "cameras": {
+    "saved_scene_view_01_wnw_moonlit": {
+      "position": [
+        -6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599310755729675,
+        1.0312786713484456e-07,
+        -1.9634954929351807
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    }
+  },
+  "frame_times_seconds": [
+    16.656878591980785
+  ],
+  "blender_version": "4.3.2",
+  "source_unchanged": true
+}

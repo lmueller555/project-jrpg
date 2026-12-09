@@ -1,0 +1,4110 @@
+{
+  "candidate_id": "main-island-r40",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "rendered_files": {
+    "shore_sweep/0000.png": "c55cefa2727de8a9d4aa0e2a1325166eb181f9e9bce571b91f7f6f609005b276",
+    "shore_sweep/0001.png": "51ae3915d50d7965ae8dee93c45db20d78db8fa5acf6ed9fa52ce4c5a68c11df",
+    "shore_sweep/0002.png": "e8eb03ef6b66141d25cf699753e449e04b3c3a1684b76e475abc67fd9f2979fb",
+    "shore_sweep/0003.png": "41ad0386095a0bfdf8903725d9e101e2eacdcbc39e87e058922f37313165c973",
+    "shore_sweep/0004.png": "f1de27d9ab6903a74c518eb9e16e19cf2fbd6ed9be507af5cd1d1d0c99f4e97c",
+    "shore_sweep/0005.png": "fe871ee69e6da4564adb975a1acf1d341fb0e2b58e9242aa8ca92b750a95d1d0",
+    "shore_sweep/0006.png": "224bf281e435162ce220384f1d6d9540a1969d0782bc22dd1371b10bbcdd9673",
+    "shore_sweep/0007.png": "f32b13163ef75b484b56c5b59af1bfa454e99abb5764aa1f2d52711057dcaca5",
+    "shore_sweep/0008.png": "3c98d6351376eefe031a29beb415eeb680c1d4f3eff70798d0daf7bf7f217fb3",
+    "shore_sweep/0009.png": "b750b480a0999e753098841679cf66b279f7388ae0883fc7d7953d4caed34402",
+    "shore_sweep/0010.png": "bc70b0542b2ff7cc2586dbf24a199a380c062d797ae111fa3cba6d2deb3043e7",
+    "shore_sweep/0011.png": "fcd2b5d620a272137e8a8b87617622af37d68baa4c5e67c7ae06e173160d409c",
+    "shore_sweep/0012.png": "39f77d1a3f463eb062a4c17008670236dbd4cb2ca3ac29264fc1f1b00eb158e8",
+    "shore_sweep/0013.png": "f0a41ad78eccdbdc599290145094c2f1f122f18adedb44f8407cb06f34be393c",
+    "shore_sweep/0014.png": "824f954f27e1a5b726d4a4c04c0cbe37eb0c13f1f1553b1e590570f5ba24e11d",
+    "shore_sweep/0015.png": "cb3dee720f0892eb8864d1c654a920720d47f1652bd3e1431f4ab4880a0cd4b8",
+    "shore_sweep/0016.png": "c8fc94b5daa090899086d69556c296a8d13a3d6eabf644d06d266e90e52263ef",
+    "shore_sweep/0017.png": "b50d7b6288b59b44aead2205e7825a369cb7c14101588024b770a6a9fd108411",
+    "shore_sweep/0018.png": "34103528dea0eb11178f72e7ffef8b0a3bacedee395fd62200a3a5546da7d13d",
+    "shore_sweep/0019.png": "0cfbc410d6b5bbc68bdf798fa7c006800a857cfc7c5611607eb837cf9aa91b92",
+    "shore_sweep/0020.png": "0c973785e9e0331069cbf7d9e1c38fdf9ab5dac19223de1ec0d2e8ea7c5b6f95",
+    "shore_sweep/0021.png": "79181c3bebf8426d8db521e273928faa8187fefbe57bfb709cc0ba8997893bae",
+    "shore_sweep/0022.png": "1799f58e34a1ab9b2319c6d4d27cd455f3dfa75bf2ef4d81ba1921c9912b6242",
+    "shore_sweep/0023.png": "a814d21bdd6f30a7211c573d1ae07fe6dec668833caade069388099e2daedef7",
+    "shore_sweep/0024.png": "6c44bfd8ca26b0b7dd2e5379af0f49e80a60ae1ccec077afad98d70904413a6a",
+    "shore_sweep/0025.png": "5cf9bdeed3d231a182577cd6792b0486285fce68ae6b639566b123395c6d9e77",
+    "shore_sweep/0026.png": "63408f82cb1854fb8c84c6e3f96f33a17c6cba87f97bba9557d2f8930caa0270",
+    "shore_sweep/0027.png": "09ad76d8bd75a9ae62bc37cf27b923c3a8957c1049a9cc9e96740a8c2318d028",
+    "shore_sweep/0028.png": "727a15e8238b40e8c48b818c01eb66dd7bfd5f7571d8cc95ec274a0a23b57362",
+    "shore_sweep/0029.png": "7e8ebf28a8af81ab34fe1d752e3f5b9d28e83bd5f4db32a9012168cfd61131b8",
+    "shore_sweep/0030.png": "6d5947400c630617f96796cca20a1fd0409e871f31e43a4cc33aa782b3a2e860",
+    "shore_sweep/0031.png": "f9a8ecfa4b54c360d0840f605e3762e2f1701a088a9aef6e6dda787218902c29",
+    "shore_sweep/0032.png": "4bd554a4003afc71ab6e554f91447ff67deea6f755e2a61173adf5380c1d17dc",
+    "shore_sweep/0033.png": "87ed7b2241981ae5f4db15b29f28a00f0bceb45a7219de5679de92bf6c1fcc8b",
+    "shore_sweep/0034.png": "793b0fc9c73e435f1131e7b45f2432d9fcfa0e228cc40ac612eaf34546483661",
+    "shore_sweep/0035.png": "4dac9480cd3740654b8d513257dd907a8281e8521948925c8a4b0f9288e92922",
+    "shore_sweep/0036.png": "4c3f4469eef2608e29511679c03c03b9f5b2efe95f246e05085ded36923fef23",
+    "shore_sweep/0037.png": "7f33205b31130001b9117f87b3a0eb44b6d566f6b76957647ea519d4333ff75a",
+    "shore_sweep/0038.png": "c01fd5ef7c294fd2702c09597f8ddf0640bb5d7fcf8065a36d3cbfb10ce23678",
+    "shore_sweep/0039.png": "709ef9e15ec9fc7a58472ac03e16b1c3a6ac3e1cdccd7308e0fbbf0a24b54aef",
+    "shore_sweep/0040.png": "2436f83d29ab2f582cb59a0ad1585c86838d25c7c96ab29166c026c574ac3996",
+    "shore_sweep/0041.png": "bbf45e60e746dd4764ef231a1078825c2e204377be4022a5a70903d0f2b80736",
+    "shore_sweep/0042.png": "618ae272a340ab82b2e9f4aa3cbb3edb0edb199949c85fbedd019b51bf377622",
+    "shore_sweep/0043.png": "da7ff17cf0308febb61479a5fa51c7b63a9f0855c7b38b30e5784445f08559e2",
+    "shore_sweep/0044.png": "c207d0a7aca37fa1558f2df73cf602933d875c8c19141445155b87f0e18d7046",
+    "shore_sweep/0045.png": "857223e777335aaad2d78783d7c7d184660e0a258f862d2626d82aecbeeac13c",
+    "shore_sweep/0046.png": "e4fcc6c368af3797f6e14d61a04e01fa22e0a0f6181986afed788624f8ac4aad",
+    "shore_sweep/0047.png": "a47ba70320ff93bff34aeca67eb9c7d86dd4983e78f9d286e36eadf70dae1471",
+    "shore_sweep/0048.png": "374910ea7a738f7e440ad727ea7b948202716f392f40ec51b3056ef0010e6bd9",
+    "shore_sweep/0049.png": "4a10b4a0c3e421bd8fae4186d649b56a52cfb303e0798cc5d9f02e4ffa0945e0",
+    "shore_sweep/0050.png": "036ada3c18c92c8c267557ff31bfe9092790d2ce862d11a4c16531dfa08eb4ef",
+    "shore_sweep/0051.png": "83d3831b607b818a6d84bc5f9fe8bde0a2f34fd176d62f2e11fb36729c80b424",
+    "shore_sweep/0052.png": "1a805ab5acb4b3c518977270f510a007247cbf281dfcb9031b9afdbeaad79b4d",
+    "shore_sweep/0053.png": "6c9a116366d3f9c781dcdec7d88e9d9e1447baf7f1cbc83324938db77046faa3",
+    "shore_sweep/0054.png": "db9d96811bbe863947a3daebdc39f7a06744af2edd6a15b514a55de71e25dded",
+    "shore_sweep/0055.png": "4e81bf1bea3203ad2b5e226223853412cf1d574526a529b8eab42e19d22c0c5b",
+    "shore_sweep/0056.png": "85d13483924c5724c9cbefdd4d148ce79126a084c45013692d56949a15ed3e9e",
+    "shore_sweep/0057.png": "71b49f279c7f48389d190d7a999004bc4f541d5260be22dbfd347d61e358c949",
+    "shore_sweep/0058.png": "afad66a9f25286ce923cc78cf47f44486229136c70a757eae39283565d0eef15",
+    "shore_sweep/0059.png": "61737854a46ea07b6218e85c1dc5b9f6682c9a41d32d9c31e68934ce7683e7e0",
+    "shore_sweep/0060.png": "006e0acf110dda62854db026c67abcd090aaabed17882278a594c3cf92bdfc40",
+    "shore_sweep/0061.png": "795c2b15c128361ba283f800422bb711ac2e2be00da70250b9e0d21fbc6dce26",
+    "shore_sweep/0062.png": "d603873c57502f6ce2b9729221ab9c846ee013851246574bcad989b0d6eaeae5",
+    "shore_sweep/0063.png": "7df185e2be587255648adbaf527ae3beeaea0bca8e71114bf0431e5d46ce27f1",
+    "shore_sweep/0064.png": "e7bfbd0d22a16af19a1a8ad95fa5619650334f642f840400e75bfcca6f5ccf8c",
+    "shore_sweep/0065.png": "7cef3e9a248825f798f7794153de316045ba30a5a91fe95e395f8c495a1e0da5",
+    "shore_sweep/0066.png": "96d8c20d863877cf074cb390cf9cd9caa554f2e36fcafade5cebb53a28967daa",
+    "shore_sweep/0067.png": "20165980de929a019e8dcb9d98dbbe8154b97f23ad44ca2f345b339f542c8a5d",
+    "shore_sweep/0068.png": "c0df7542230d6b8a246f9bad0239077726405d45a51c9e2e1375ce803056592b",
+    "shore_sweep/0069.png": "68b88ed15d19e41a031eb346bb671c0b9501996678986a79b6fcc92e98c0a6af",
+    "shore_sweep/0070.png": "454af4f68da07eafaf7eb60951b20c9675ed7eeeae916c7ddf1a42d57152acb0",
+    "shore_sweep/0071.png": "f125b71095f4b768f349438e28f8d9e5c6badae58e02124ac2958d7c75ae5378",
+    "shore_sweep/0072.png": "d9ffb469a0f5231349b170c319f347e694e6dadd848e6d3f4ce3a686744e27bd",
+    "shore_sweep/0073.png": "892df7039a3cc71337b236094db9179e756a18a72b298c942679a7d509d44a29",
+    "shore_sweep/0074.png": "bf5b0cc33fb7148f430af701865fd9b107180368d388b411abc0522a006f25d5",
+    "shore_sweep/0075.png": "05bb6f4c852cad6ec36d5ecde4f22deea2454bfac3c9ab2d6f8fb2149bb24494",
+    "shore_sweep/0076.png": "d6930acb250d5bb1ca19da363c10deb4ad82fc10e2242c27290dc9e5e03fecf5",
+    "shore_sweep/0077.png": "920c20fe9e576fe4f2303d1949f54c045adbb1a6aec63a6ba70bb055a510029a",
+    "shore_sweep/0078.png": "beb993f8193b4d18c1456651460ab730c14de1c0d648b567e2e9545600644b77",
+    "shore_sweep/0079.png": "0d5a75277af46889d2ec0869843e6c843e90b48253adc26a6000510c5424a240",
+    "shore_sweep/0080.png": "dbe212aaa1af00c249bf628082edab2394c3f0785585656ab051f21d426cadba",
+    "shore_sweep/0081.png": "f7b265e2fd8ed418fe376632e682a2c4aa6c4893e870a49262bf844aa2496446",
+    "shore_sweep/0082.png": "96718f8a77a10476644bd8f98fc6dff98b8f1db9524bc9c87ff6aab19ce57caf",
+    "shore_sweep/0083.png": "eb8df7988dd440c69b073f71f5a34c5d8fc51a4674732ea7d02caa74e80ad4db",
+    "shore_sweep/0084.png": "1b466da9fcc7117fab1363f6dcecd2eb0d757bc01a8cd8b1dfe13622a99cefd5",
+    "shore_sweep/0085.png": "1aa9191f67f8057f790b0f39abcdbcaaedce320e7a3d4d397b10a66b0fd24329",
+    "shore_sweep/0086.png": "a881e507be1c314024af33fb4381385b72770dbab6c0a8e1b386e7e08f7ec203",
+    "shore_sweep/0087.png": "55bd5e637c34eae59d526c239a67ca38b65ac8fd79287b844a30bc009a1640c7",
+    "shore_sweep/0088.png": "6ab3154e4ba367a38cf09b710166d9eb5b3bf61eb8e5a556fcd3a45ae5798e20",
+    "shore_sweep/0089.png": "122b0dcbd50afa6f7522148fbfe1ec417c7aae411998b574bb68d6acf89a050d",
+    "shore_sweep/0090.png": "099cd6e2efa46d32e2f69beaf30e2501ce6793a78df2bf4a0901f7f2391a5bb8",
+    "shore_sweep/0091.png": "0f5c23d5cdaf29553f95f358aa3b427a2f55251a6bfe9ca2a9890dd105803942",
+    "shore_sweep/0092.png": "27c3db2f759535490611f06ece2825a84aee82fbbe2f05c6ee93d5e377b8de1e",
+    "shore_sweep/0093.png": "d9768e3837b7154afce209cc6a77d9573d16ecbc48e692da2bf64ef7aa9775e1",
+    "shore_sweep/0094.png": "ec8ddf29f3f1e337cf5c59800c8cddaa9335fa1547f4c11e44b2ecdd151e2e8a",
+    "shore_sweep/0095.png": "d95171cd665b2f331687cd8c3bf743e3b1b0639afbc15530229716d4f800e288",
+    "shore_sweep/0096.png": "1bb8dd557a35adcf90611163603fabb77e9e54ac6495def72a95cf1086a92d6f",
+    "shore_sweep/0097.png": "55e9022f25b78376173290a2856a06c7a7a5a2cb68e5ecede346ec1dcb6f6197",
+    "shore_sweep/0098.png": "1c37ab989ed580ba86c53153bbac106b1cb2cd75bf69111c3dc8966c54434c2c",
+    "shore_sweep/0099.png": "1338dfad71195c46d3ca503dad8a03cd7628d36562b49c5cee164001b067b211",
+    "shore_sweep/0100.png": "5b2237470208c0cc623fe8c42f7c653a0c6796080894606e81e5bfa8d1e168c5",
+    "shore_sweep/0101.png": "8c24c4de71cad3427e6a6d79623ccab78bfb197889a78dc11fc4255e48aeacc4",
+    "shore_sweep/0102.png": "e1a550daa2ece2d8a9d1aa4cff829d141111a0664325c2c15bba7d4f7c5676ee",
+    "shore_sweep/0103.png": "058cbf3165c01c7289d1104dbd6e6462dff22d013f3c3b196b61f61136f069fe",
+    "shore_sweep/0104.png": "ed7dfcb6b4b735430a5062a27ac6412d272aaf9057fe559c09ac00f294df34af",
+    "shore_sweep/0105.png": "e16ec056660a677020d75d2556489b6c0893ee744889148f29a0cdcddc89fbc7",
+    "shore_sweep/0106.png": "b394fae26f3c301c535d40367b0eb44c9e81d47a5d9a388b7ba7c5e3b83528df",
+    "shore_sweep/0107.png": "6b86ad0b28d8b825349a08357289ddb67876a464dcb93ec84614878acec39a39",
+    "shore_sweep/0108.png": "7cb90dd2451691d1611c1396ed35d162cde48ba898a43e0bb4795f890c73ea74",
+    "shore_sweep/0109.png": "4829b96aa9f02287b8e1d3c67d3a4ae838e7213f422efed050f8f40e0da8e477",
+    "shore_sweep/0110.png": "54b3e7ca5dcb8afac537e1295f62c33c042aad8d9264079eff83da980f379d07",
+    "shore_sweep/0111.png": "92fd1713c6144e49001c67cca3725906505b6f49f97f6172d87cf6d5a503a4a1",
+    "shore_sweep/0112.png": "3338e64edad48cc1f377c08ea7e2c1dbd2f5aa1a615322d21ec373acfdda2617",
+    "shore_sweep/0113.png": "3fb9d11d53e38172c7016efac8c5785644f76594dd1dd1fed4c76de9fe223627",
+    "shore_sweep/0114.png": "f59145e952510c46c06e1686184c9d75637983c253e5e583ec5b848577985fe7",
+    "shore_sweep/0115.png": "59797b22210e6572942d09ee2d5b370f2547f5d3fb8142b76be188b27cc3d0c5",
+    "shore_sweep/0116.png": "cb2db905857a1e0334633c6f879d574f477435c40c24a4db0e6a9c09b50e849d",
+    "shore_sweep/0117.png": "b21b26b8a6baa0ac844c47bd6a11d3a19869bd96b4bb96ecacea4576275ad92e",
+    "shore_sweep/0118.png": "1ac200433de5c33345bab87fd016a06d385c1677aec84a96cade2d67b82caa8c",
+    "shore_sweep/0119.png": "3e7190d365baca5a7eeab276fdd4adfd6f4fdb9cdf571ce4088d2e166eed1cef",
+    "shore_sweep/0120.png": "66e36fd8fa8c9d6d61a936c6e1b323718cdb8a8adaa675ea8152d9a069af5c9c",
+    "shore_sweep/0121.png": "948de927047ed8efa4010c04aff86bd262eb19900dbe4306ebb607b300014e51",
+    "shore_sweep/0122.png": "182afe659c741a6af2c61e67fa8ef88ccbbe65da7303c221e74510a18d0d823a",
+    "shore_sweep/0123.png": "b1878e120d6f9137d8b518dc2edd72bca7e4af8be7eb2822a6d30f9bbb0546ae",
+    "shore_sweep/0124.png": "2dde3840d020fc40ea97cfe4c8f3553dcc879a469d84caa9d255635de54a035d",
+    "shore_sweep/0125.png": "2d13bf941435b8671667811494b53e9829520da300ade5b43ec764b8b7282a32",
+    "shore_sweep/0126.png": "8bc08c19507381bcd1ebe6900eda9022a1795d2e8de631d0dff904c611df3b15",
+    "shore_sweep/0127.png": "e7c99289cfd25c5fcda53a8e062dabb02e51463663bbbee8f313acdbccf0de08",
+    "shore_sweep/0128.png": "11177b91db42946b51e19da803c8b541b463e3410236eed83336ad51ab1c4ad7",
+    "shore_sweep/0129.png": "79be3d288faa1052116f8182ce5f08f670881e4d0c69c04ca2172a31276b6ff1",
+    "shore_sweep/0130.png": "a9a939201a88465ffdc7101298ebde44165b81cafbda23be3da303de8200790e",
+    "shore_sweep/0131.png": "e0f95cb489676d1064627651a97b264209d0f454b6d7e6a14339fa11b847dbce",
+    "shore_sweep/0132.png": "da55321941981202cd038245dfe5e68f68b01c34a7cc29efe54ef893d9c1bbaf",
+    "shore_sweep/0133.png": "8fca44a5e0741edbe323ce8afe0d0541448a32c07bcbc5245f9b51e32e51ac9d",
+    "shore_sweep/0134.png": "225f24706e161e98a49c8a641d60bafb72822f6f7073e4e44d3b815b5b634266",
+    "shore_sweep/0135.png": "2ac17c0ed447c495f618f29411c2a2f149df5daf9f8c7e0fa7d2b2e62efe52e7",
+    "shore_sweep/0136.png": "9d93937142d417bac1a395a7b58796a7dd17867b048a21ff2cb3a70a23eae8d9",
+    "shore_sweep/0137.png": "a40c2524358ec1391a9a008ad90066da13e6d3182ef097c3c1a537be975a2d83",
+    "shore_sweep/0138.png": "59cb65ece1c6221998229f2ffd8d13ecbe737634d96786eb18d2e856c076ad39",
+    "shore_sweep/0139.png": "f6fd3af12fb537895e234bef8cf78a04aafd5f76ff9112369fb1bc648b29e76e",
+    "shore_sweep/0140.png": "52bad88fb910e1eb4b1ef744419f8f1ac06f42ca42f04eeb3818650370329660",
+    "shore_sweep/0141.png": "0db5121978edc591c07e948d5e4c8e286ad5d35246d75a465899c8f6d5cc4c0e",
+    "shore_sweep/0142.png": "228347c5798ebe1eac1e6bccc3d02f8e84f21283f8601010e5c7ab017ca81956",
+    "shore_sweep/0143.png": "bf95b9aecbd8ffdc55b9b3813af0ae9bdb9ff012e9541061ac664c17eae1c0a1",
+    "shore_sweep/0144.png": "ed1422e14ced1ebcd67fbb6f76c51a4406db43ec8c14042effb23905d72f3290",
+    "shore_sweep/0145.png": "30c4ffc1dcb2088ca7e22be82b171864a102e2edf3eb72c888ce64f18a0c5d2a",
+    "shore_sweep/0146.png": "0b80060cb340ed511c55511afcf6ca7f9d8b3b65bc45466828552fd07fb4b19d",
+    "shore_sweep/0147.png": "c9e792ca6227e7b00fb35e7941e47ae2871d39b3056b5d26915f5709d310dbdf",
+    "shore_sweep/0148.png": "4cddef19c52aadea0b4ec4a01e61724e1d2cd18ea398683e0d324cea658a354a",
+    "shore_sweep/0149.png": "06fa7a5f90e339d36efcd79deb7dbeb0783c89a319854e9eddffda84b38155f4",
+    "shore_sweep/0150.png": "fdc5ee40a9b088233ed9aac2d031a1ef639dd72e1b6a77361277ff34b753e2f1",
+    "shore_sweep/0151.png": "375f2028438f936595c1733dfbd988af89b08dbbe0796a58c6ac665c55d640d1",
+    "shore_sweep/0152.png": "7b473fb2e713162f51a16c43dc73cd378c3715f5b15fce6280c66e07d5dba536",
+    "shore_sweep/0153.png": "997192baa1ec6f31cfbfeddcf0fe5565ae20451def807c1dfe77e4dec1a6c275",
+    "shore_sweep/0154.png": "b3797a9b519e677a772564870ac5d91725178bc808964f2a6e77c3d402b1ae5b",
+    "shore_sweep/0155.png": "de849d8808d12cca0efe041ae642b7117aac8944b5000f30bc66f04effea4149",
+    "shore_sweep/0156.png": "815b3444416648b0d1d81f993a326711ff14e088a5fb1f54f96673d720034304",
+    "shore_sweep/0157.png": "e43deac912b9ddab233fba0daa923e62d5a6de1e91d15d2f953325a15e9e724d",
+    "shore_sweep/0158.png": "c23a7a7d7532ae738c370b515e163e04d568f13e879b53f1937b32d1d7a216f2",
+    "shore_sweep/0159.png": "f351dc0cb78ec32c96084e805a621e206118a043c8bea237ed39e29cf06cd141",
+    "shore_sweep/0160.png": "d42d39e5f3e054a58633604572d36ec4d6be430e2f5876279b6f823d361bc923",
+    "shore_sweep/0161.png": "a716b59a55e98a5ebec8097660df03a7a0ab75bb9851c96f9f888cca5c2aa233",
+    "shore_sweep/0162.png": "015e29806e97edd3ecf731823f0d335892b69badad0902d30817ecfc8325c8bb",
+    "shore_sweep/0163.png": "52e80bbd3afbd40e097aededb6ceb356b62bb0b604b7131f34ff19fc2335da90",
+    "shore_sweep/0164.png": "25d6833c466fed842edc146b2fba0525f81348dafb5eb4fc69bac0dcb7853a63",
+    "shore_sweep/0165.png": "de45f6e850926846a93aed9a0dcc751fdfbd91d76f91a8f814dde6526ea63a0c",
+    "shore_sweep/0166.png": "b08ee8004e0184a36ac9ad31e74e37048d30fcba343271ef1589836e60f5c00b",
+    "shore_sweep/0167.png": "15c5655ce9fbf5480132f502cda14a04a7a38a67291d4f2d626ad0c956a4a40f",
+    "shore_sweep/0168.png": "2ed57a7885ee6f6c8492b4493ecba5700e7720e9d15b441d0b39025af4b98dc9",
+    "shore_sweep/0169.png": "cffa8c30a107d3123ccd5e8d36e903ea458f822049d657322e759c8770eb242c",
+    "shore_sweep/0170.png": "24cce3855d8428eb521249f6348c55e679c4ce15ddea5a66ff7543351102bdff",
+    "shore_sweep/0171.png": "66628abe41467ebc6efcb34237e7554fae4d74bf3348c9914a071d6bc7a187b0",
+    "shore_sweep/0172.png": "50285e676ff4bb2d587d091e4a7a20b36aa9bab94730524b8ae3fa124a1daf98",
+    "shore_sweep/0173.png": "779ac5f75aeb38eae8d5a1b82a92a67c26b29db255c71c09cef56bc8f9645cf5",
+    "shore_sweep/0174.png": "86d93d27b6f3012e47561daadcb394425f61b6d5a0494038cab5c7f76deb30f3",
+    "shore_sweep/0175.png": "be58f99ec24dc57a36f6dced9e5b6028645e2a4c364c323ae82f0b56a6c37cda",
+    "shore_sweep/0176.png": "2668723e500c2cf7c5df27a4b387667c153aede348e8521a2e7321fb8f822d3d",
+    "shore_sweep/0177.png": "66b2594e6afea6adb12b8aec737ed790c7b203d59c1c4a2be02322fb19d37ad5",
+    "shore_sweep/0178.png": "ae7e85172c62d8335fabf46494db6a40ec7fad020c87d051fccb9a3f9a5f553f",
+    "shore_sweep/0179.png": "91492ff666a55632ce73925cedb1fb1846a6a94530208220f3f681bc4a6c9bd5",
+    "shore_sweep/0180.png": "2bc510b32364af6332dc816a5a998a4a6ba4d5c286b440dfbde7e2c10b4d03f7",
+    "shore_sweep/0181.png": "d30ecf7294f866e7039cdd0287e9c5be341c13edc21af0259efff6c301613d2e",
+    "shore_sweep/0182.png": "f50d9d01faddb7b8acd7965cf6a5bed00996d786c3b0087393723a0b4c7462ef",
+    "shore_sweep/0183.png": "8f160344327bcfefe68540d67aeecd8fe15024e5f10b99e3973491f85c752c78",
+    "shore_sweep/0184.png": "ac5d6d8cfa860c60884f4e6e59e711b5b7be722eccf3b7b913a8bb6bb2bd2a10",
+    "shore_sweep/0185.png": "de9c00ca1c2b2ac82fdbb97ba2806cd1f8eb1b5dc5dd0841ae85311cd7fd44b1",
+    "shore_sweep/0186.png": "eb7707ebde1fbe6c39cf61439498be67d8a74e763eb1de2964e6799a8bce9b8a",
+    "shore_sweep/0187.png": "88465faa9447521624f18e3fdbd067fb5f2176a94ac6deec444de175db9dd08d",
+    "shore_sweep/0188.png": "c249f75e312fa1847bfc56f7f79b00da529fb6639dc5a04161ef1d9f1590c998",
+    "shore_sweep/0189.png": "4f56fb3121b709cc11952cd7f16909980dc57e22b39d06765ccd7f4f8b4ae995",
+    "shore_sweep/0190.png": "1a4f90911335f6e6b85e16ec2257ba028673bfa344f1d19492e5eda8d7699f57",
+    "shore_sweep/0191.png": "84b58f753ce886a238de0a170892c0c3e044f8c723adc11b5b1c517458121cd7",
+    "shore_sweep/0192.png": "511181ed57ff4441c01e00db98d1c5699b9810df0e48370cb87d8c09b31e3140",
+    "shore_sweep/0193.png": "c3a71c87271bf21af970e5fade76a433286935358810be3b807febad63bb36b6",
+    "shore_sweep/0194.png": "9f76703d1175ebe427ab968448a48d504261856e8f1cf00db7f4a5b34f7edcc0",
+    "shore_sweep/0195.png": "c1827dc982fc2710034da2f3c86e4cd60f36cb5d704de75af1bd4c13b69393be",
+    "shore_sweep/0196.png": "64b3ddb1c42e30ad3071a508807d594d33cb6dd51761756b498b4bb31925a88a",
+    "shore_sweep/0197.png": "e5c629462a5d0954ca57a1e234d03186ce7db9d89af224053a375532092f06e7",
+    "shore_sweep/0198.png": "582c0ea747d9a7e8f86ca4a8cf26c87d8396d8f3a55a9ecbc08c985eeb5ee541",
+    "shore_sweep/0199.png": "96ff314a3e066c0d04b389a7e0c2ef81d535669b8656dcded426a1e0961bb870",
+    "shore_sweep/0200.png": "2cde39cf73910bc2a5c74ae8a43929d9dd2e0add2994a8e8a577d7c299e1eaaf",
+    "shore_sweep/0201.png": "405b0d6fa76d1cbdedc42ee8d0fdcf6584be585c0d7ec07710390a3ecfa0e4b0",
+    "shore_sweep/0202.png": "f38a0e224847b37af84f29fa2fd67b8cea955c22c1783250ba8e4226d55cae0c",
+    "shore_sweep/0203.png": "5b0109754a5e5e502dcb9e0999cfd0a515ddedb36c75860c12d600c2c22dd878",
+    "shore_sweep/0204.png": "08f15d07ab1a20db0618649af7dbde0cab72d2eda72e24c371dc44ece3be89bb",
+    "shore_sweep/0205.png": "394d950ccb05e088db376568711f56a03ebcaa2074fba7085230aa4ad5aac2d3",
+    "shore_sweep/0206.png": "58439f88d4b4e3cadf714c028c99e56f433e0f49c2fb22b2025c968c1811428d",
+    "shore_sweep/0207.png": "ead155a7120d23b49a0326a7419281ceda91d912154fcfb5b862b72dc67e75de",
+    "shore_sweep/0208.png": "0f8913164f3f14824fdf2666367e428e81ec1146ed84b6e05632b8e478a1a480",
+    "shore_sweep/0209.png": "e7b50e2aa4a3f43dca254d914d441e5160b5998bd8a1379ffe5136c384cb5881",
+    "shore_sweep/0210.png": "0975c32745146a4b0501256b24cac755117709eebe76e6213d2df5f0345f3915",
+    "shore_sweep/0211.png": "2d438d38a916829a454fe90ab6700daf6d4ce182a513267b82d1e346e60679f2",
+    "shore_sweep/0212.png": "c0f26699bf34fac6a0c9e3802b3deb1b600c77f62de0e49ed024cc119739140f",
+    "shore_sweep/0213.png": "2aac1661869f62bd3c26490f618edbc9aa3353ac48da7f6c948684b01591036b",
+    "shore_sweep/0214.png": "647e59ae297c8699e872b8faf4618f7640e8a67746ad970091687b323d991f73",
+    "shore_sweep/0215.png": "8e014f09f99bbfe385e2a69a898b84f63f65ad5eaf3ea56f4b990684f889027b",
+    "shore_sweep/0216.png": "58a83c1e1a81728b6d51ec561d75d85f19acc6c5a67bbd97a06caeaab2f76f0a",
+    "shore_sweep/0217.png": "714c3242556595dc62580663ee6727fdc3a46dde55a87d86e8de33ec8bce143f",
+    "shore_sweep/0218.png": "4dd08e0c5c3b05ca0c5b4aca7121db3d4a8b6772cb9990ff0730850f24c67e7b",
+    "shore_sweep/0219.png": "f80ef3bb19f81d19012b15409d41fce5014a8173152cd2509964e6d839a8d59d",
+    "shore_sweep/0220.png": "3de10cd65e681e6a4371e795c8275b9519666a190b604615303256fb3054c927",
+    "shore_sweep/0221.png": "8fe83761a1140e5b5a3fe6f6f21dc5a81e56f15c12aaef4b9c0515c6ec48c57a",
+    "shore_sweep/0222.png": "bae9067af32b82777d678efdb914543d6e48dc94b90cbef69f4069f1ab822f55",
+    "shore_sweep/0223.png": "c4d4b24987f854a8ece39fb61ecf82c8eecf36b12a6cdc38f0e057f8bc8421c4",
+    "shore_sweep/0224.png": "e093e9438fbb4a97b4954d26b98a9fc9413cde85d5288a143415a0f288866aca",
+    "shore_sweep/0225.png": "49e41e9760b63bf10f0c1ce4443ac62cc36955b2719b7ce0fed51cd841eca013",
+    "shore_sweep/0226.png": "97ac641c71a5ca12a8d5df8d44fe540803b21f10615e8f84f745c1e5b0c48b2c",
+    "shore_sweep/0227.png": "e68730728f8ff7dcd598e9f4629d38aaae9ffb422ec9f83fc24c44979f8393f1",
+    "shore_sweep/0228.png": "223b787c51784cc345fac032c6f776c6f85dfec3e56cdfaa09b1bf115fba57ac",
+    "shore_sweep/0229.png": "a4f5e27e7de59022a17531256efbaf93cf50c58cfcbbe0c52e5de084faefbf9f",
+    "shore_sweep/0230.png": "56ffaccc1693a77184e08a7810d5aaf848330403db4829f9e2e310a279205627",
+    "shore_sweep/0231.png": "6dea5ae135420106c17c9372361f5c4ee2460359ea5da172251557c9b9c27df2",
+    "shore_sweep/0232.png": "5556b66410f9ce00a559a09145993a33a1aa53bca0d2384ad58a11264c440cd1",
+    "shore_sweep/0233.png": "01fe402da79c1f5b8435a1244966550e8b3391fde71a698d370afb323c3288d5",
+    "shore_sweep/0234.png": "2b8f264878063a1ade334aad191bd73e881ccb090e0e013ef6431192bfab5711",
+    "shore_sweep/0235.png": "d9ae464ce8cedbad37fa5792d2c12309971b669510b1770cf7c3e5ac985d345e",
+    "shore_sweep/0236.png": "7af5b300322b507752bfc2fa37d0c7281a280d42cc8d6a2c0a84bec96dcefdfc",
+    "shore_sweep/0237.png": "931e30d6e82c40f79e022b2ace1ec80d0f8b3c4b885e741d23a63e493f152248",
+    "shore_sweep/0238.png": "cec7f0d412937ff4f4617030200daae4d52995ca95ef5f71247d09a18a230e3e",
+    "shore_sweep/0239.png": "40553bac68d37b28ea7ec6f0fa3d89a865a68e27692ebb4f5896bbe05219025e",
+    "shore_sweep/0240.png": "ae94b260707252405f35ce8868a870d3179d511f5885e2feed0fd1990a21bdf9"
+  },
+  "cameras": {
+    "shore_sweep/0000": {
+      "position": [
+        -1794.3521728515625,
+        503.4454345703125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591318607330322,
+        1.7578966549081088e-07,
+        -1.9589531421661377
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0001": {
+      "position": [
+        -1794.371337890625,
+        503.2380065917969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591237545013428,
+        -9.729794925306123e-08,
+        -1.9566272497177124
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0002": {
+      "position": [
+        -1794.3905029296875,
+        503.0305480957031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591155290603638,
+        -1.43869399948926e-07,
+        -1.9542977809906006
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0003": {
+      "position": [
+        -1794.40966796875,
+        502.8230895996094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591073036193848,
+        -7.075622932006809e-08,
+        -1.9519652128219604
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0004": {
+      "position": [
+        -1794.428955078125,
+        502.61566162109375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590993165969849,
+        1.8450762695465528e-08,
+        -1.9496288299560547
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0005": {
+      "position": [
+        -1794.4481201171875,
+        502.408203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590910911560059,
+        1.4064092113130755e-08,
+        -1.9472893476486206
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0006": {
+      "position": [
+        -1794.46728515625,
+        502.20074462890625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.559083342552185,
+        3.2324944498896e-08,
+        -1.9449472427368164
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0007": {
+      "position": [
+        -1794.4864501953125,
+        501.9933166503906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590753555297852,
+        -8.505648452228343e-08,
+        -1.9426017999649048
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0008": {
+      "position": [
+        -1794.505615234375,
+        501.7858581542969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590674877166748,
+        -3.7645982331468986e-08,
+        -1.9402529001235962
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0009": {
+      "position": [
+        -1794.5247802734375,
+        501.5783996582031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.559059500694275,
+        4.518394902675027e-08,
+        -1.9379010200500488
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0010": {
+      "position": [
+        -1794.5440673828125,
+        501.3709716796875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590519905090332,
+        2.3804135551586114e-08,
+        -1.935545802116394
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0011": {
+      "position": [
+        -1794.563232421875,
+        501.16351318359375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590440034866333,
+        -6.819611542141502e-08,
+        -1.93318772315979
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0012": {
+      "position": [
+        -1794.5823974609375,
+        500.9560546875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590364933013916,
+        4.39287006770428e-09,
+        -1.9308263063430786
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0013": {
+      "position": [
+        -1794.6015625,
+        500.7486267089844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590287446975708,
+        7.456821293772009e-08,
+        -1.9284623861312866
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0014": {
+      "position": [
+        -1794.6207275390625,
+        500.5411682128906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590213537216187,
+        -9.959179436691556e-08,
+        -1.9260951280593872
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0015": {
+      "position": [
+        -1794.6400146484375,
+        500.3337097167969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.559013843536377,
+        -1.4275753912329492e-08,
+        -1.9237242937088013
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0016": {
+      "position": [
+        -1794.6591796875,
+        500.12628173828125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590064525604248,
+        5.427856830664268e-09,
+        -1.9213511943817139
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0017": {
+      "position": [
+        -1794.6783447265625,
+        499.9188232421875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589990615844727,
+        9.693842883962134e-08,
+        -1.918974757194519
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0018": {
+      "position": [
+        -1794.697509765625,
+        499.71136474609375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.55899178981781,
+        7.730150031193261e-08,
+        -1.916595458984375
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0019": {
+      "position": [
+        -1794.7166748046875,
+        499.5039367675781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589845180511475,
+        -3.342169563325115e-08,
+        -1.9142136573791504
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0020": {
+      "position": [
+        -1794.7359619140625,
+        499.2964782714844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589773654937744,
+        -7.832834825194368e-08,
+        -1.9118280410766602
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0021": {
+      "position": [
+        -1794.755126953125,
+        499.08905029296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589702129364014,
+        7.376674915349213e-08,
+        -1.909440040588379
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0022": {
+      "position": [
+        -1794.7742919921875,
+        498.881591796875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589630603790283,
+        -7.208436869632351e-08,
+        -1.9070490598678589
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0023": {
+      "position": [
+        -1794.79345703125,
+        498.67413330078125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558956265449524,
+        -3.235761525388625e-08,
+        -1.9046555757522583
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0024": {
+      "position": [
+        -1794.8126220703125,
+        498.4667053222656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589491128921509,
+        1.0757393198446152e-07,
+        -1.9022592306137085
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0025": {
+      "position": [
+        -1794.831787109375,
+        498.2592468261719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558942198753357,
+        6.734531154961587e-08,
+        -1.8998597860336304
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0026": {
+      "position": [
+        -1794.85107421875,
+        498.0517883300781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558935523033142,
+        -3.397788006509472e-08,
+        -1.8974570035934448
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0027": {
+      "position": [
+        -1794.8702392578125,
+        497.8443603515625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589287281036377,
+        5.740781006124962e-08,
+        -1.895052433013916
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0028": {
+      "position": [
+        -1794.889404296875,
+        497.63690185546875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589219331741333,
+        8.679641183562126e-08,
+        -1.8926445245742798
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0029": {
+      "position": [
+        -1794.9085693359375,
+        497.429443359375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558915138244629,
+        -2.053209513519505e-08,
+        -1.890234351158142
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0030": {
+      "position": [
+        -1794.927734375,
+        497.2220153808594,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589085817337036,
+        8.94355309810635e-08,
+        -1.8878215551376343
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0031": {
+      "position": [
+        -1794.947021484375,
+        497.0145568847656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589022636413574,
+        -1.1301483482384356e-07,
+        -1.88540518283844
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0032": {
+      "position": [
+        -1794.9661865234375,
+        496.8070983886719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588955879211426,
+        -3.8071359398372806e-08,
+        -1.8829867839813232
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0033": {
+      "position": [
+        -1794.9853515625,
+        496.59967041015625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558889389038086,
+        2.070592053371456e-08,
+        -1.880566120147705
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0034": {
+      "position": [
+        -1795.0045166015625,
+        496.3922119140625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558882713317871,
+        2.5984663309941425e-08,
+        -1.8781423568725586
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0035": {
+      "position": [
+        -1795.023681640625,
+        496.18475341796875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558876633644104,
+        9.766771569275079e-08,
+        -1.8757164478302002
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0036": {
+      "position": [
+        -1795.0428466796875,
+        495.9773254394531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588701963424683,
+        4.570891221078455e-08,
+        -1.8732879161834717
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0037": {
+      "position": [
+        -1795.0621337890625,
+        495.7698669433594,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588641166687012,
+        1.833914922144686e-07,
+        -1.8708561658859253
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0038": {
+      "position": [
+        -1795.081298828125,
+        495.5624084472656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588582754135132,
+        7.754267983273166e-08,
+        -1.8684226274490356
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0039": {
+      "position": [
+        -1795.1004638671875,
+        495.35498046875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588520765304565,
+        1.3592737957424106e-07,
+        -1.8659864664077759
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0040": {
+      "position": [
+        -1795.11962890625,
+        495.14752197265625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558846354484558,
+        5.678019476818008e-08,
+        -1.863547921180725
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0041": {
+      "position": [
+        -1795.1387939453125,
+        494.9400634765625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558840274810791,
+        9.020691038585937e-08,
+        -1.8611068725585938
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0042": {
+      "position": [
+        -1795.1580810546875,
+        494.7326354980469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588345527648926,
+        -1.6525659418675787e-07,
+        -1.8586630821228027
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0043": {
+      "position": [
+        -1795.17724609375,
+        494.5251770019531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588288307189941,
+        -1.2389786263611313e-07,
+        -1.8562171459197998
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0044": {
+      "position": [
+        -1795.1964111328125,
+        494.3177490234375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588229894638062,
+        1.0055952515131139e-08,
+        -1.853769302368164
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0045": {
+      "position": [
+        -1795.215576171875,
+        494.11029052734375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588172674179077,
+        -6.147049447235986e-08,
+        -1.8513187170028687
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0046": {
+      "position": [
+        -1795.2347412109375,
+        493.90283203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558811902999878,
+        -3.9754482372700295e-08,
+        -1.8488662242889404
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0047": {
+      "position": [
+        -1795.2540283203125,
+        493.6954040527344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588064193725586,
+        1.039113950440651e-08,
+        -1.8464109897613525
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0048": {
+      "position": [
+        -1795.273193359375,
+        493.4879455566406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588009357452393,
+        3.6804351566388505e-08,
+        -1.8439534902572632
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0049": {
+      "position": [
+        -1795.2923583984375,
+        493.2804870605469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.55879545211792,
+        1.0739294253880871e-07,
+        -1.8414939641952515
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0050": {
+      "position": [
+        -1795.3115234375,
+        493.07305908203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587903261184692,
+        -8.744056145815193e-08,
+        -1.839032769203186
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0051": {
+      "position": [
+        -1795.3306884765625,
+        492.8656005859375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558785080909729,
+        -3.6086841959104277e-08,
+        -1.8365689516067505
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0052": {
+      "position": [
+        -1795.349853515625,
+        492.65814208984375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587797164916992,
+        -1.2757635658999789e-07,
+        -1.834102749824524
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0053": {
+      "position": [
+        -1795.369140625,
+        492.4507141113281,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587745904922485,
+        9.160346081671378e-08,
+        -1.831634521484375
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0054": {
+      "position": [
+        -1795.3883056640625,
+        492.2432556152344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558769702911377,
+        1.837138228211188e-07,
+        -1.8291645050048828
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0055": {
+      "position": [
+        -1795.407470703125,
+        492.0357971191406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587648153305054,
+        2.8244269145716316e-08,
+        -1.8266923427581787
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0056": {
+      "position": [
+        -1795.4266357421875,
+        491.828369140625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587599277496338,
+        -4.741473436098431e-09,
+        -1.8242181539535522
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0057": {
+      "position": [
+        -1795.44580078125,
+        491.62091064453125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587549209594727,
+        2.0879954831798386e-07,
+        -1.821742057800293
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0058": {
+      "position": [
+        -1795.465087890625,
+        491.4134521484375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587503910064697,
+        2.0278760004543983e-08,
+        -1.8192636966705322
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0059": {
+      "position": [
+        -1795.4842529296875,
+        491.2060241699219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587456226348877,
+        5.542957737247889e-08,
+        -1.8167835474014282
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0060": {
+      "position": [
+        -1795.50341796875,
+        490.9985656738281,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587412118911743,
+        -5.53516983359259e-08,
+        -1.814301609992981
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0061": {
+      "position": [
+        -1795.5225830078125,
+        490.7911071777344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587366819381714,
+        -7.800264967272597e-08,
+        -1.8118177652359009
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0062": {
+      "position": [
+        -1795.541748046875,
+        490.58367919921875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558732271194458,
+        -5.0538513818310093e-08,
+        -1.809332251548767
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0063": {
+      "position": [
+        -1795.5609130859375,
+        490.376220703125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587279796600342,
+        -6.644243200071287e-08,
+        -1.8068448305130005
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0064": {
+      "position": [
+        -1795.5802001953125,
+        490.16876220703125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587235689163208,
+        -4.3831771989744084e-08,
+        -1.8043550252914429
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0065": {
+      "position": [
+        -1795.599365234375,
+        489.9613342285156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587191581726074,
+        -1.2379535974105238e-07,
+        -1.8018642663955688
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0066": {
+      "position": [
+        -1795.6185302734375,
+        489.7538757324219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587149858474731,
+        -8.458144407086365e-08,
+        -1.7993711233139038
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0067": {
+      "position": [
+        -1795.6376953125,
+        489.54644775390625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558711051940918,
+        -9.336393702596979e-08,
+        -1.7968767881393433
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0068": {
+      "position": [
+        -1795.6568603515625,
+        489.3389892578125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587068796157837,
+        1.3491850836544472e-07,
+        -1.7943806648254395
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0069": {
+      "position": [
+        -1795.6761474609375,
+        489.13153076171875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558703064918518,
+        4.5113232260973746e-08,
+        -1.7918823957443237
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0070": {
+      "position": [
+        -1795.6953125,
+        488.9241027832031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586992502212524,
+        -1.3338528503936686e-07,
+        -1.789383053779602
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0071": {
+      "position": [
+        -1795.7144775390625,
+        488.7166442871094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586951971054077,
+        -8.887853653050115e-08,
+        -1.786881923675537
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0072": {
+      "position": [
+        -1795.733642578125,
+        488.5091857910156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586917400360107,
+        -3.858277608514982e-08,
+        -1.784379243850708
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0073": {
+      "position": [
+        -1795.7528076171875,
+        488.3017578125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586878061294556,
+        8.827447572912206e-08,
+        -1.7818752527236938
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0074": {
+      "position": [
+        -1795.7720947265625,
+        488.09429931640625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586843490600586,
+        5.8223360355214027e-08,
+        -1.7793691158294678
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0075": {
+      "position": [
+        -1795.791259765625,
+        487.8868408203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586808919906616,
+        -1.0811397288534863e-07,
+        -1.7768620252609253
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0076": {
+      "position": [
+        -1795.8104248046875,
+        487.6794128417969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558677315711975,
+        7.737806839713812e-08,
+        -1.7743536233901978
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0077": {
+      "position": [
+        -1795.82958984375,
+        487.4719543457031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586739778518677,
+        8.858597766447929e-08,
+        -1.7718437910079956
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0078": {
+      "position": [
+        -1795.8487548828125,
+        487.2644958496094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586706399917603,
+        3.1363640573545126e-08,
+        -1.7693321704864502
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0079": {
+      "position": [
+        -1795.867919921875,
+        487.05706787109375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586674213409424,
+        4.4410157329366484e-08,
+        -1.766819715499878
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0080": {
+      "position": [
+        -1795.88720703125,
+        486.849609375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558664321899414,
+        7.574920601882695e-08,
+        -1.764305591583252
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0081": {
+      "position": [
+        -1795.9063720703125,
+        486.64215087890625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586614608764648,
+        1.6467152974541932e-08,
+        -1.761790156364441
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0082": {
+      "position": [
+        -1795.925537109375,
+        486.4347229003906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558658242225647,
+        2.2024698509426344e-08,
+        -1.759273886680603
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0083": {
+      "position": [
+        -1795.9447021484375,
+        486.2272644042969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586553812026978,
+        3.5970795231321517e-09,
+        -1.7567559480667114
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0084": {
+      "position": [
+        -1795.9638671875,
+        486.0198059082031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558652639389038,
+        7.48850297327408e-08,
+        -1.7542369365692139
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0085": {
+      "position": [
+        -1795.983154296875,
+        485.8123779296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586497783660889,
+        4.094959038525303e-08,
+        -1.7517166137695312
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0086": {
+      "position": [
+        -1796.0023193359375,
+        485.60491943359375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586471557617188,
+        -7.601479978802672e-08,
+        -1.7491952180862427
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0087": {
+      "position": [
+        -1796.021484375,
+        485.3974914550781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586445331573486,
+        -4.123600660932425e-08,
+        -1.7466732263565063
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0088": {
+      "position": [
+        -1796.0406494140625,
+        485.1900329589844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558642029762268,
+        8.330864886829659e-08,
+        -1.7441498041152954
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0089": {
+      "position": [
+        -1796.059814453125,
+        484.9825744628906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558639645576477,
+        1.617387468400011e-08,
+        -1.741625189781189
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0090": {
+      "position": [
+        -1796.0789794921875,
+        484.775146484375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586371421813965,
+        -9.235484377256853e-09,
+        -1.7390999794006348
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0091": {
+      "position": [
+        -1796.0982666015625,
+        484.56768798828125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586349964141846,
+        1.1315035131076456e-08,
+        -1.7365732192993164
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0092": {
+      "position": [
+        -1796.117431640625,
+        484.3602294921875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586326122283936,
+        -1.0964307506355908e-07,
+        -1.7340456247329712
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0093": {
+      "position": [
+        -1796.1365966796875,
+        484.1528015136719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558630347251892,
+        -1.6884794007410164e-08,
+        -1.7315176725387573
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0094": {
+      "position": [
+        -1796.15576171875,
+        483.9453430175781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586283206939697,
+        -4.2648697018421444e-08,
+        -1.728988528251648
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0095": {
+      "position": [
+        -1796.1749267578125,
+        483.7378845214844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586265325546265,
+        1.0394985849870864e-07,
+        -1.7264583110809326
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0096": {
+      "position": [
+        -1796.1942138671875,
+        483.53045654296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586243867874146,
+        1.068615489430158e-07,
+        -1.7239274978637695
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0097": {
+      "position": [
+        -1796.21337890625,
+        483.322998046875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586225986480713,
+        -4.459179336890884e-08,
+        -1.7213959693908691
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0098": {
+      "position": [
+        -1796.2325439453125,
+        483.11553955078125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586210489273071,
+        -2.581700542236831e-08,
+        -1.7188633680343628
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0099": {
+      "position": [
+        -1796.251708984375,
+        482.9081115722656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586192607879639,
+        -1.5266282105130813e-07,
+        -1.716330647468567
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0100": {
+      "position": [
+        -1796.2708740234375,
+        482.7006530761719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586175918579102,
+        1.290877520432332e-07,
+        -1.7137967348098755
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0101": {
+      "position": [
+        -1796.2900390625,
+        482.4931945800781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558616042137146,
+        -5.690166560157195e-08,
+        -1.7112622261047363
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0102": {
+      "position": [
+        -1796.309326171875,
+        482.2857666015625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586146116256714,
+        -4.6289971855628664e-09,
+        -1.7087271213531494
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0103": {
+      "position": [
+        -1796.3284912109375,
+        482.07830810546875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586131811141968,
+        1.018123541030036e-07,
+        -1.7061914205551147
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0104": {
+      "position": [
+        -1796.34765625,
+        481.870849609375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586117506027222,
+        1.761384709197955e-07,
+        -1.7036551237106323
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0105": {
+      "position": [
+        -1796.3668212890625,
+        481.6634216308594,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586107969284058,
+        -9.411751022980752e-08,
+        -1.7011187076568604
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0106": {
+      "position": [
+        -1796.385986328125,
+        481.4559631347656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586098432540894,
+        -8.651220184674457e-08,
+        -1.6985814571380615
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0107": {
+      "position": [
+        -1796.4052734375,
+        481.2485046386719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586084127426147,
+        -7.230492116150344e-08,
+        -1.6960432529449463
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0108": {
+      "position": [
+        -1796.4244384765625,
+        481.04107666015625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558607578277588,
+        1.0140597339614033e-07,
+        -1.6935056447982788
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0109": {
+      "position": [
+        -1796.443603515625,
+        480.8336181640625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558606743812561,
+        -4.070876080675134e-09,
+        -1.6909672021865845
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0110": {
+      "position": [
+        -1796.4627685546875,
+        480.6261901855469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558605670928955,
+        1.286334310179882e-07,
+        -1.6884287595748901
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0111": {
+      "position": [
+        -1796.48193359375,
+        480.4187316894531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586049556732178,
+        -4.800982367214601e-08,
+        -1.6858893632888794
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0112": {
+      "position": [
+        -1796.501220703125,
+        480.2112731933594,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586045980453491,
+        8.630145487131813e-08,
+        -1.683349847793579
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0113": {
+      "position": [
+        -1796.5203857421875,
+        480.00384521484375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586038827896118,
+        -1.7316723699423164e-07,
+        -1.6808102130889893
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0114": {
+      "position": [
+        -1796.53955078125,
+        479.79638671875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558603286743164,
+        3.5947437027061824e-08,
+        -1.6782699823379517
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0115": {
+      "position": [
+        -1796.5587158203125,
+        479.58892822265625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586029291152954,
+        -1.6647031486627384e-07,
+        -1.6757298707962036
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0116": {
+      "position": [
+        -1796.577880859375,
+        479.3815002441406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586026906967163,
+        -9.284007518317594e-08,
+        -1.6731898784637451
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0117": {
+      "position": [
+        -1796.5970458984375,
+        479.1740417480469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586020946502686,
+        3.3907088692330944e-08,
+        -1.6706491708755493
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0118": {
+      "position": [
+        -1796.6163330078125,
+        478.9665832519531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586020946502686,
+        6.877365166246818e-08,
+        -1.6681084632873535
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0119": {
+      "position": [
+        -1796.635498046875,
+        478.7591552734375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586018562316895,
+        8.85109656678651e-08,
+        -1.665568232536316
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0120": {
+      "position": [
+        -1796.6546630859375,
+        478.55169677734375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586018562316895,
+        -1.3916806551605987e-07,
+        -1.6630271673202515
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0121": {
+      "position": [
+        -1796.673828125,
+        478.34423828125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558602213859558,
+        -6.285367337710568e-09,
+        -1.6604866981506348
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0122": {
+      "position": [
+        -1796.6929931640625,
+        478.1368103027344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558601975440979,
+        1.506513740423543e-07,
+        -1.6579461097717285
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0123": {
+      "position": [
+        -1796.7122802734375,
+        477.9293518066406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558602213859558,
+        -2.1982386044783198e-07,
+        -1.6554055213928223
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0124": {
+      "position": [
+        -1796.7314453125,
+        477.7218933105469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586023330688477,
+        3.579603458092606e-08,
+        -1.6528648138046265
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0125": {
+      "position": [
+        -1796.7506103515625,
+        477.51446533203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586028099060059,
+        2.7761341669929607e-08,
+        -1.6503249406814575
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0126": {
+      "position": [
+        -1796.769775390625,
+        477.3070068359375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558603048324585,
+        -6.754675752063122e-08,
+        -1.6477843523025513
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0127": {
+      "position": [
+        -1796.7889404296875,
+        477.09954833984375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586037635803223,
+        -1.3010854615913559e-07,
+        -1.6452444791793823
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0128": {
+      "position": [
+        -1796.80810546875,
+        476.8921203613281,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586044788360596,
+        -1.7542166830253336e-08,
+        -1.6427052021026611
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0129": {
+      "position": [
+        -1796.827392578125,
+        476.6846618652344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586050748825073,
+        7.375697919087543e-08,
+        -1.6401652097702026
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0130": {
+      "position": [
+        -1796.8465576171875,
+        476.4772033691406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586059093475342,
+        -7.862103501565798e-08,
+        -1.6376261711120605
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0131": {
+      "position": [
+        -1796.86572265625,
+        476.269775390625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586066246032715,
+        -1.1388686260715986e-07,
+        -1.6350873708724976
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0132": {
+      "position": [
+        -1796.8848876953125,
+        476.06231689453125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586073398590088,
+        2.9435524240284394e-08,
+        -1.6325488090515137
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0133": {
+      "position": [
+        -1796.904052734375,
+        475.8548889160156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586082935333252,
+        5.1084850127836035e-08,
+        -1.6300108432769775
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0134": {
+      "position": [
+        -1796.92333984375,
+        475.6474304199219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586096048355103,
+        -1.6556677451262658e-07,
+        -1.62747323513031
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0135": {
+      "position": [
+        -1796.9425048828125,
+        475.4399719238281,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586105585098267,
+        -2.388627251548314e-07,
+        -1.6249358654022217
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0136": {
+      "position": [
+        -1796.961669921875,
+        475.2325439453125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586119890213013,
+        -1.62965520189573e-07,
+        -1.6223994493484497
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0137": {
+      "position": [
+        -1796.9808349609375,
+        475.02508544921875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586133003234863,
+        8.34441564734334e-08,
+        -1.6198630332946777
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0138": {
+      "position": [
+        -1797.0,
+        474.817626953125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586146116256714,
+        6.218520098855151e-08,
+        -1.617327332496643
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0139": {
+      "position": [
+        -1797.019287109375,
+        474.6101989746094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558616042137146,
+        -8.554192731935473e-08,
+        -1.6147924661636353
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0140": {
+      "position": [
+        -1797.0384521484375,
+        474.4027404785156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586177110671997,
+        -1.1945890321385377e-07,
+        -1.6122580766677856
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0141": {
+      "position": [
+        -1797.0576171875,
+        474.1952819824219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586191415786743,
+        -9.944201906364469e-08,
+        -1.6097239255905151
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0142": {
+      "position": [
+        -1797.0767822265625,
+        473.98785400390625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586206912994385,
+        3.000769410732573e-08,
+        -1.6071912050247192
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0143": {
+      "position": [
+        -1797.095947265625,
+        473.7803955078125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586224794387817,
+        -1.4238565881896648e-07,
+        -1.6046587228775024
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0144": {
+      "position": [
+        -1797.1151123046875,
+        473.57293701171875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586243867874146,
+        -1.722587654739982e-07,
+        -1.6021268367767334
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0145": {
+      "position": [
+        -1797.1343994140625,
+        473.3655090332031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586262941360474,
+        -3.221148148213615e-08,
+        -1.5995961427688599
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0146": {
+      "position": [
+        -1797.153564453125,
+        473.1580505371094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586284399032593,
+        6.975491118055288e-08,
+        -1.5970662832260132
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0147": {
+      "position": [
+        -1797.1727294921875,
+        472.9505920410156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586305856704712,
+        -1.3985507862912527e-08,
+        -1.5945366621017456
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0148": {
+      "position": [
+        -1797.19189453125,
+        472.7431640625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558632731437683,
+        -1.1230645213800017e-07,
+        -1.5920087099075317
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0149": {
+      "position": [
+        -1797.2110595703125,
+        472.53570556640625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558634877204895,
+        -9.97474245423291e-08,
+        -1.5894813537597656
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0150": {
+      "position": [
+        -1797.2303466796875,
+        472.3282470703125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558637261390686,
+        -6.469411317766571e-08,
+        -1.5869545936584473
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0151": {
+      "position": [
+        -1797.24951171875,
+        472.1208190917969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586395263671875,
+        7.379267685792001e-08,
+        -1.584429383277893
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0152": {
+      "position": [
+        -1797.2686767578125,
+        471.9133605957031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558642029762268,
+        -9.464801564718073e-08,
+        -1.5819048881530762
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0153": {
+      "position": [
+        -1797.287841796875,
+        471.7059020996094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558644413948059,
+        -6.41867403672336e-09,
+        -1.5793811082839966
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0154": {
+      "position": [
+        -1797.3070068359375,
+        471.49847412109375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586472749710083,
+        1.5620716453668138e-07,
+        -1.5768592357635498
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0155": {
+      "position": [
+        -1797.326171875,
+        471.291015625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586498975753784,
+        -1.6952630232935917e-07,
+        -1.5743378400802612
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0156": {
+      "position": [
+        -1797.345458984375,
+        471.0835876464844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586525201797485,
+        -3.294346484494781e-08,
+        -1.5718177556991577
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0157": {
+      "position": [
+        -1797.3646240234375,
+        470.8761291503906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586553812026978,
+        -8.765593406678818e-08,
+        -1.5692987442016602
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0158": {
+      "position": [
+        -1797.3837890625,
+        470.6686706542969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558658480644226,
+        -6.692593501611555e-08,
+        -1.566780924797058
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0159": {
+      "position": [
+        -1797.4029541015625,
+        470.46124267578125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586613416671753,
+        1.4438563766816515e-07,
+        -1.5642645359039307
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0160": {
+      "position": [
+        -1797.422119140625,
+        470.2537841796875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558664321899414,
+        -1.5511826489955638e-08,
+        -1.5617491006851196
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0161": {
+      "position": [
+        -1797.44140625,
+        470.04632568359375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586676597595215,
+        -1.1049801962315087e-08,
+        -1.559234857559204
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0162": {
+      "position": [
+        -1797.4605712890625,
+        469.8388977050781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586705207824707,
+        -1.4548571414252365e-07,
+        -1.5567222833633423
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0163": {
+      "position": [
+        -1797.479736328125,
+        469.6314392089844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586738586425781,
+        -5.6162136274906516e-08,
+        -1.5542107820510864
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0164": {
+      "position": [
+        -1797.4989013671875,
+        469.4239807128906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586774349212646,
+        4.511366924475624e-08,
+        -1.5517008304595947
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0165": {
+      "position": [
+        -1797.51806640625,
+        469.216552734375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586808919906616,
+        -2.222078698821406e-08,
+        -1.5491925477981567
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0166": {
+      "position": [
+        -1797.5372314453125,
+        469.00909423828125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586843490600586,
+        -1.5825794008605953e-08,
+        -1.5466852188110352
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0167": {
+      "position": [
+        -1797.5565185546875,
+        468.8016357421875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586878061294556,
+        8.79359802752333e-08,
+        -1.544179081916809
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0168": {
+      "position": [
+        -1797.57568359375,
+        468.5942077636719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586915016174316,
+        -6.534938279401104e-08,
+        -1.5416755676269531
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0169": {
+      "position": [
+        -1797.5948486328125,
+        468.3867492675781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586951971054077,
+        3.1096963226673324e-08,
+        -1.539172649383545
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0170": {
+      "position": [
+        -1797.614013671875,
+        468.1792907714844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5586992502212524,
+        -1.0588505183761754e-08,
+        -1.53667151927948
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0171": {
+      "position": [
+        -1797.6331787109375,
+        467.97186279296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558702826499939,
+        4.126740904553117e-08,
+        -1.5341721773147583
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0172": {
+      "position": [
+        -1797.6524658203125,
+        467.764404296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587069988250732,
+        -1.6726545482015354e-08,
+        -1.5316742658615112
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0173": {
+      "position": [
+        -1797.671630859375,
+        467.55694580078125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558711051940918,
+        -2.432724022227717e-09,
+        -1.5291780233383179
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0174": {
+      "position": [
+        -1797.6907958984375,
+        467.3495178222656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587152242660522,
+        4.581233170597443e-08,
+        -1.5266834497451782
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0175": {
+      "position": [
+        -1797.7099609375,
+        467.1420593261719,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558719277381897,
+        1.0131670080681943e-07,
+        -1.5241905450820923
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0176": {
+      "position": [
+        -1797.7291259765625,
+        466.93463134765625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587233304977417,
+        -1.0301877750862332e-07,
+        -1.5216995477676392
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0177": {
+      "position": [
+        -1797.7484130859375,
+        466.7271728515625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587276220321655,
+        1.1588458903588617e-07,
+        -1.5192101001739502
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0178": {
+      "position": [
+        -1797.767578125,
+        466.51971435546875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587321519851685,
+        4.215592497303078e-08,
+        -1.516722321510315
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0179": {
+      "position": [
+        -1797.7867431640625,
+        466.3122863769531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587366819381714,
+        -2.7100050203898718e-08,
+        -1.5142371654510498
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0180": {
+      "position": [
+        -1797.805908203125,
+        466.1048278808594,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587410926818848,
+        8.625087843938672e-08,
+        -1.5117528438568115
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0181": {
+      "position": [
+        -1797.8250732421875,
+        465.8973693847656,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587457418441772,
+        3.10774268541536e-08,
+        -1.5092706680297852
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0182": {
+      "position": [
+        -1797.84423828125,
+        465.68994140625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587505102157593,
+        -8.454686195591421e-08,
+        -1.5067908763885498
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0183": {
+      "position": [
+        -1797.863525390625,
+        465.48248291015625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587550401687622,
+        -1.3724488212574215e-07,
+        -1.504312515258789
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0184": {
+      "position": [
+        -1797.8826904296875,
+        465.2750244140625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587600469589233,
+        -9.431717273855611e-08,
+        -1.5018364191055298
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0185": {
+      "position": [
+        -1797.90185546875,
+        465.0675964355469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587648153305054,
+        7.009290037274241e-09,
+        -1.4993623495101929
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0186": {
+      "position": [
+        -1797.9210205078125,
+        464.8601379394531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558769702911377,
+        -3.266965364900898e-08,
+        -1.4968899488449097
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0187": {
+      "position": [
+        -1797.940185546875,
+        464.6526794433594,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558774709701538,
+        4.411821663552473e-08,
+        -1.4944196939468384
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0188": {
+      "position": [
+        -1797.95947265625,
+        464.44525146484375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587799549102783,
+        5.282763115843636e-09,
+        -1.4919520616531372
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0189": {
+      "position": [
+        -1797.9786376953125,
+        464.23779296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587849617004395,
+        -1.230772710414385e-07,
+        -1.4894858598709106
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0190": {
+      "position": [
+        -1797.997802734375,
+        464.03033447265625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587904453277588,
+        -1.0028092134461986e-07,
+        -1.4870219230651855
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0191": {
+      "position": [
+        -1798.0169677734375,
+        463.8229064941406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5587955713272095,
+        -8.06019002652647e-08,
+        -1.484560489654541
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0192": {
+      "position": [
+        -1798.0361328125,
+        463.6154479980469,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588009357452393,
+        -2.778410390646968e-08,
+        -1.4821009635925293
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0193": {
+      "position": [
+        -1798.0552978515625,
+        463.4079895019531,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558806300163269,
+        1.4483092058981129e-07,
+        -1.4796432256698608
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0194": {
+      "position": [
+        -1798.0745849609375,
+        463.2005615234375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588117837905884,
+        1.7527710838294297e-08,
+        -1.4771885871887207
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0195": {
+      "position": [
+        -1798.09375,
+        462.99310302734375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588172674179077,
+        -1.1443392367027627e-07,
+        -1.4747356176376343
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0196": {
+      "position": [
+        -1798.1129150390625,
+        462.78564453125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588229894638062,
+        -6.000526298066688e-08,
+        -1.4722850322723389
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0197": {
+      "position": [
+        -1798.132080078125,
+        462.5782165527344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558828592300415,
+        -7.944183977315333e-08,
+        -1.4698370695114136
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0198": {
+      "position": [
+        -1798.1512451171875,
+        462.3707580566406,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588345527648926,
+        5.04780643950653e-08,
+        -1.4673912525177002
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0199": {
+      "position": [
+        -1798.1705322265625,
+        462.163330078125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558840274810791,
+        5.4202473620534874e-09,
+        -1.464948058128357
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0200": {
+      "position": [
+        -1798.189697265625,
+        461.95587158203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588462352752686,
+        1.0869054101192432e-08,
+        -1.4625067710876465
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0201": {
+      "position": [
+        -1798.2088623046875,
+        461.7484130859375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588523149490356,
+        4.256808949776314e-08,
+        -1.4600681066513062
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0202": {
+      "position": [
+        -1798.22802734375,
+        461.5409851074219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588582754135132,
+        1.755714151840948e-08,
+        -1.457632303237915
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0203": {
+      "position": [
+        -1798.2471923828125,
+        461.3335266113281,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588642358779907,
+        -1.6025063942493034e-08,
+        -1.4551981687545776
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0204": {
+      "position": [
+        -1798.2664794921875,
+        461.1260681152344,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588703155517578,
+        3.2179773512552856e-08,
+        -1.4527668952941895
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0205": {
+      "position": [
+        -1798.28564453125,
+        460.91864013671875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588765144348145,
+        -1.4894109945373657e-08,
+        -1.4503384828567505
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0206": {
+      "position": [
+        -1798.3048095703125,
+        460.711181640625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588829517364502,
+        2.0492281294082204e-07,
+        -1.4479120969772339
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0207": {
+      "position": [
+        -1798.323974609375,
+        460.50372314453125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588891506195068,
+        -2.6572708478056484e-08,
+        -1.4454882144927979
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0208": {
+      "position": [
+        -1798.3431396484375,
+        460.2962951660156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5588957071304321,
+        8.920460459194146e-08,
+        -1.4430676698684692
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0209": {
+      "position": [
+        -1798.3623046875,
+        460.0888366699219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589022636413574,
+        5.112639556159593e-08,
+        -1.4406489133834839
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0210": {
+      "position": [
+        -1798.381591796875,
+        459.8813781738281,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589087009429932,
+        6.639741201297511e-08,
+        -1.4382332563400269
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0211": {
+      "position": [
+        -1798.4007568359375,
+        459.6739501953125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558915376663208,
+        4.125904595753127e-08,
+        -1.435820460319519
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0212": {
+      "position": [
+        -1798.419921875,
+        459.46649169921875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589218139648438,
+        -1.347831446452119e-08,
+        -1.4334096908569336
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0213": {
+      "position": [
+        -1798.4390869140625,
+        459.259033203125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589284896850586,
+        1.0471114819665672e-07,
+        -1.431002140045166
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0214": {
+      "position": [
+        -1798.458251953125,
+        459.0516052246094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.558935284614563,
+        8.631306513962045e-08,
+        -1.4285972118377686
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0215": {
+      "position": [
+        -1798.4775390625,
+        458.8441467285156,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589423179626465,
+        2.0938639977430284e-07,
+        -1.4261951446533203
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0216": {
+      "position": [
+        -1798.4967041015625,
+        458.6366882324219,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589492321014404,
+        -8.851849031543679e-08,
+        -1.4237958192825317
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0217": {
+      "position": [
+        -1798.515869140625,
+        458.42926025390625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589561462402344,
+        -4.118945184927725e-08,
+        -1.4213993549346924
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0218": {
+      "position": [
+        -1798.5350341796875,
+        458.2218017578125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589629411697388,
+        8.509949367407899e-08,
+        -1.4190051555633545
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0219": {
+      "position": [
+        -1798.55419921875,
+        458.01434326171875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589700937271118,
+        9.09471111754101e-08,
+        -1.416614055633545
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0220": {
+      "position": [
+        -1798.5733642578125,
+        457.8069152832031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589773654937744,
+        4.9754063979889906e-08,
+        -1.4142265319824219
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0221": {
+      "position": [
+        -1798.5926513671875,
+        457.5994567871094,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589847564697266,
+        2.1167897656937384e-08,
+        -1.411841630935669
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0222": {
+      "position": [
+        -1798.61181640625,
+        457.39202880859375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589916706085205,
+        -8.992221189885186e-09,
+        -1.4094592332839966
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0223": {
+      "position": [
+        -1798.6309814453125,
+        457.1845703125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5589991807937622,
+        -1.797351423249438e-08,
+        -1.407079815864563
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0224": {
+      "position": [
+        -1798.650146484375,
+        456.97711181640625,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590064525604248,
+        7.978159999311174e-08,
+        -1.404703140258789
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0225": {
+      "position": [
+        -1798.6693115234375,
+        456.7696838378906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.559013843536377,
+        -4.432860478686962e-08,
+        -1.4023300409317017
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0226": {
+      "position": [
+        -1798.6885986328125,
+        456.5622253417969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590214729309082,
+        -1.2540752436507319e-07,
+        -1.399959921836853
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0227": {
+      "position": [
+        -1798.707763671875,
+        456.3547668457031,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590287446975708,
+        -5.7077254922432985e-08,
+        -1.3975921869277954
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0228": {
+      "position": [
+        -1798.7269287109375,
+        456.1473388671875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590366125106812,
+        1.6386783485700107e-08,
+        -1.3952282667160034
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0229": {
+      "position": [
+        -1798.74609375,
+        455.93988037109375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590442419052124,
+        -9.555810009942434e-08,
+        -1.392867088317871
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0230": {
+      "position": [
+        -1798.7652587890625,
+        455.732421875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.559051752090454,
+        -6.98341082738807e-08,
+        -1.3905084133148193
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0231": {
+      "position": [
+        -1798.7845458984375,
+        455.5249938964844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590596199035645,
+        5.560843163721074e-08,
+        -1.3881539106369019
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0232": {
+      "position": [
+        -1798.8037109375,
+        455.3175354003906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590672492980957,
+        6.165422661297271e-08,
+        -1.3858017921447754
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0233": {
+      "position": [
+        -1798.8228759765625,
+        455.1100769042969,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590752363204956,
+        2.0878022866099855e-08,
+        -1.3834527730941772
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0234": {
+      "position": [
+        -1798.842041015625,
+        454.90264892578125,
+        22.0
+      ],
+      "rotation_euler": [
+        1.559083342552185,
+        6.846413924677108e-08,
+        -1.3811075687408447
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0235": {
+      "position": [
+        -1798.8612060546875,
+        454.6951904296875,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590912103652954,
+        9.372607934210464e-08,
+        -1.3787648677825928
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0236": {
+      "position": [
+        -1798.88037109375,
+        454.48773193359375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5590991973876953,
+        -2.0154922708570666e-07,
+        -1.3764255046844482
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0237": {
+      "position": [
+        -1798.899658203125,
+        454.2803039550781,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591073036193848,
+        1.0869952404846117e-07,
+        -1.3740900754928589
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0238": {
+      "position": [
+        -1798.9188232421875,
+        454.0728454589844,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591154098510742,
+        -3.514090352041421e-08,
+        -1.371756911277771
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0239": {
+      "position": [
+        -1798.93798828125,
+        453.8653869628906,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591237545013428,
+        -7.87507090649342e-08,
+        -1.3694275617599487
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "shore_sweep/0240": {
+      "position": [
+        -1798.9571533203125,
+        453.657958984375,
+        22.0
+      ],
+      "rotation_euler": [
+        1.5591320991516113,
+        -4.2555690527024126e-08,
+        -1.3671014308929443
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    }
+  },
+  "frame_times_seconds": [
+    20.52396984200459,
+    19.999241498007905,
+    21.12738448701566,
+    21.062303759041242,
+    20.0394136380055,
+    22.12297064298764,
+    20.587750918988604,
+    21.080357972998172,
+    19.627108599001076,
+    19.680658532015514,
+    20.11801621998893,
+    21.076612772012595,
+    21.25155387603445,
+    21.04562964400975,
+    21.099715547985397,
+    22.082804655015934,
+    19.939522321976256,
+    19.631610650976654,
+    20.918838250043336,
+    21.241723887971602,
+    23.264999378006905,
+    20.786107321968302,
+    21.46297124098055,
+    20.282584270986263,
+    20.043031233013608,
+    20.37702206900576,
+    19.985192466992885,
+    19.94167181197554,
+    20.080746788997203,
+    21.121424655953888,
+    20.106518140004482,
+    21.30238853796618,
+    20.245654148049653,
+    19.89447708998341,
+    19.444718148966786,
+    19.286880619009025,
+    19.51146097300807,
+    19.464958750002552,
+    19.598198226012755,
+    20.51265346998116,
+    23.901043081015814,
+    21.2601397059625,
+    25.933434811013285,
+    21.344643174030352,
+    22.582810752966907,
+    22.08051764103584,
+    20.475764583970886,
+    19.99176315299701,
+    19.962307291978505,
+    19.797222444030922,
+    20.295465736999176,
+    20.58893349498976,
+    20.39605280396063,
+    20.31087948498316,
+    20.996211938967463,
+    22.178039090009406,
+    21.411964914994314,
+    20.68770264997147,
+    23.79910630598897,
+    20.167873358004726,
+    21.500372044043615,
+    26.763605000975076,
+    25.925818204996176,
+    21.09803410602035,
+    20.87075136200292,
+    20.109882029995788,
+    20.555479525995906,
+    22.30040268303128,
+    21.144824685994536,
+    21.326266232004855,
+    20.761826129979454,
+    21.206084570963867,
+    21.294959925988223,
+    21.200208023947198,
+    21.060860294965096,
+    20.599234667024575,
+    21.193913757044356,
+    21.81302569701802,
+    22.644018256978597,
+    22.253921283991076,
+    21.47727158095222,
+    20.936436143994797,
+    20.62991570995655,
+    20.738492021977436,
+    20.171894020983018,
+    20.96039652399486,
+    21.600610305031296,
+    21.67614733701339,
+    21.692129435017705,
+    22.624686509021558,
+    21.24891221994767,
+    21.18622807401698,
+    20.49739300296642,
+    20.999693660996854,
+    21.878927608951926,
+    20.94137849303661,
+    21.18364834296517,
+    21.763639445998706,
+    21.640394880028907,
+    21.556412642996293,
+    21.517959593969863,
+    20.488112170016393,
+    20.54451534798136,
+    20.62279072299134,
+    20.52908634999767,
+    21.492415599001106,
+    21.137458043987863,
+    22.39746514201397,
+    21.67989877500804,
+    21.833312644972466,
+    22.13085586298257,
+    21.30893732997356,
+    29.26819026499288,
+    24.58797512599267,
+    20.983035223966,
+    21.1903822630411,
+    21.098123706993647,
+    23.154218780982774,
+    29.85076812899206,
+    25.331399302987847,
+    21.742680945957545,
+    21.097427211003378,
+    24.84671866998542,
+    21.714356140990276,
+    21.124778801982757,
+    21.18897980201291,
+    20.897417284955736,
+    20.83883041603258,
+    20.98118165699998,
+    20.789602918957826,
+    20.280801475979388,
+    20.44615613098722,
+    20.71847922896268,
+    21.8945138049894,
+    21.816521008033305,
+    21.683220393024385,
+    21.503920527000446,
+    21.689941579999868,
+    20.764819425996393,
+    20.438539174036123,
+    19.9595511709922,
+    20.517277940001804,
+    20.332921285997145,
+    20.970373166026548,
+    20.85691776400199,
+    20.648317787970882,
+    21.26447863597423,
+    20.941043367958628,
+    20.978054300998338,
+    20.56107608298771,
+    21.793665429984685,
+    21.862679002981167,
+    21.99800816300558,
+    21.170155966945458,
+    21.808808194007725,
+    21.342667475983035,
+    22.435276974982116,
+    20.885601877991576,
+    20.201247537974268,
+    20.407093171030283,
+    20.28629025898408,
+    20.14892261294881,
+    21.51516085898038,
+    21.047239356965292,
+    21.327875605027657,
+    21.332400544022676,
+    22.567693978955504,
+    23.959983273991384,
+    20.40684924600646,
+    20.27679585001897,
+    19.752485108969267,
+    19.972186711034738,
+    20.056555598042905,
+    20.816860382037703,
+    20.75881682895124,
+    27.479842758039013,
+    23.211620589951053,
+    20.864371493982617,
+    20.35357237997232,
+    20.386833376949653,
+    20.289713983016554,
+    21.608246318995953,
+    22.806519983976614,
+    21.304009508981835,
+    23.52982624602737,
+    22.212500153982546,
+    21.015336682030465,
+    20.14287967502605,
+    20.416982479044236,
+    21.235341268999036,
+    24.004759421979543,
+    22.006235434033442,
+    21.05616524204379,
+    21.69787225802429,
+    22.974711803952232,
+    21.616645342030097,
+    21.313018700049724,
+    21.600898440985475,
+    22.323809964000247,
+    20.879808052035514,
+    21.9867019400117,
+    20.743581644026563,
+    21.8421026020078,
+    20.414444866008125,
+    21.583876730001066,
+    21.35704742895905,
+    22.00148681900464,
+    21.40834750898648,
+    20.971984245989006,
+    20.98295507399598,
+    24.393251219007652,
+    23.38974650099408,
+    20.84266448300332,
+    21.795778446015902,
+    22.468263036047574,
+    21.82758300297428,
+    21.28033288597362,
+    21.1236985430005,
+    21.294688276946545,
+    20.913687045045663,
+    20.714697072980925,
+    20.544107989990152,
+    20.562231828051154,
+    19.99813693104079,
+    20.985333611955866,
+    20.955394490039907,
+    20.635733573988546,
+    20.343083829036914,
+    20.722128954017535,
+    20.36190307495417,
+    20.10878666600911,
+    20.3277381240041,
+    20.19922549597686,
+    20.438111754017882,
+    21.4233294200385,
+    20.827793859993108,
+    20.556755494966637,
+    20.77301590499701,
+    20.46710059000179,
+    21.855484015017282,
+    20.315104657958727
+  ],
+  "blender_version": "4.3.2",
+  "source_unchanged": true
+}

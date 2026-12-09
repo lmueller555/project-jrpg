@@ -1,0 +1,11 @@
+Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)
+Read blend: "/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend"
+
+Blender quit
+Traceback (most recent call last):
+  File "/tmp/jrpg-island-dressing-0yeaawn8/inspect.py", line 37, in <module>
+    assert sea_error<=1.,('Actual sea-datum coastline moved',sea_error)
+           ^^^^^^^^^^^^^
+AssertionError: ('Actual sea-datum coastline moved', 10.0)
+
+Error: script failed, file: '/tmp/jrpg-island-dressing-0yeaawn8/inspect.py', exiting.

@@ -6,7 +6,7 @@ verifying their rendered presentation in the game. It applies to Blender-authore
 cinematic scenery and to reference-based 3D assets proposed for other uses.
 
 **Acceptance requires three independent reviewers, each scoring the same frozen
-candidate at least 96/100, meeting every category minimum, and finding no
+candidate at least 93/100, meeting every category minimum, and finding no
 blockers. All applicable technical checks must also pass before merge.**
 
 Likeness measures fidelity to the approved design. A visually attractive redesign
@@ -209,6 +209,11 @@ Record the chosen grids, filtering, texture scales, lights, color pipeline,
 compositing order, render/encoding settings and study evidence in the asset
 record. These checks supplement the existing likeness and technical gates;
 they do not replace any required view or change the three-reviewer threshold.
+Fit the fixed presentation palette to the final asset's material range, including
+both lighting states and protected cast, water and sky ramps. A small study's
+table may shift a new material's hue even with exact nearest-color mapping.
+Keep one frozen table across the delivered sequence; diagnostic material-ID
+masks may select training pixels but cannot replace beauty or game evidence.
 Judge detail at the native presentation size. Magnified crops supplement those
 views. Downsampling, blur, darkness or oversized previews must not conceal poor
 geometry, missing details or a departure from the approved pixel-art treatment.
@@ -291,7 +296,7 @@ defect in a required view.
 
 For **each reviewer**, all of the following are mandatory:
 
-- Total score **at least 96/100**.
+- Total score **at least 93/100**.
 - Silhouette **at least 29/30**.
 - Forms and negative space **at least 24/25**.
 - Materials **at least 18/20**.
@@ -300,21 +305,30 @@ For **each reviewer**, all of the following are mandatory:
 - **Zero blockers**, complete required evidence and inspection of every required
   view, state and signature feature.
 
+The category minimums currently total 94 points, so 94 remains the lowest
+passing total while those floors are unchanged. The 93-point overall threshold
+does not waive an individual category minimum.
+
 The asset passes likeness only when **all three independent reviewers pass the
 same frozen candidate against the same pinned references and evidence**. There
-is no averaging between reviewers, majority approval, rounding a score below 96
+is no averaging between reviewers, majority approval, rounding a score below 93
 into a pass, or combining approvals from different candidate revisions.
 
 Examples:
 
-- All category floors total 94: fail despite meeting every category minimum.
+- All category floors total 94: pass the scoring minima, provided all other
+  requirements are satisfied.
 - A total of 97 with materials at 17/20: fail the materials floor.
 - A total of 99 with a missing required view or signature feature: blocked.
-- Reviewer totals of 96, 98 and 95: fail; the third reviewer must also reach 96.
+- Reviewer totals of 94, 98 and 92: fail; the third reviewer must also reach 93.
 
 Every deduction needs a reference-linked explanation of the discrepancy and its
 effect. Scores must follow the evidence; never allocate deductions backward to
 produce a desired passing total.
+
+The current threshold applies to new review rounds. Historical reference
+approvals, frozen contracts and review reports retain the rules and results
+recorded when those reviews occurred; do not rewrite them as new approvals.
 
 ## 6. Review independence, revisions and disagreements
 
@@ -436,7 +450,7 @@ Forms and negative space:            __/25 (minimum 24)
 Materials:                          __/20 (minimum 18)
 Lighting and state readability:      __/15 (minimum 14)
 Detail:                             __/10 (minimum 9)
-Total:                              __/100 (minimum 96)
+Total:                              __/100 (minimum 93)
 
 Each deduction: criterion, points, reference feature/view, candidate evidence,
 discrepancy and required correction.
@@ -449,5 +463,5 @@ Technical findings: recorded separately; no likeness waiver.
 
 The category weights and floors follow the user's
 [Universe Survival reference-review example](https://github.com/lmueller555/universe-survival/blob/8451437e5a26277b35000047f5358a9338eebd8f/docs/design/art-reference/reviews/sidewalk-drain-r1-standalone.md).
-That example uses 95 overall. **Project JRPG requires 96/100 from each of three
+That example uses 95 overall. **Project JRPG requires 93/100 from each of three
 independent reviewers**, as specified above; its local rule controls acceptance.

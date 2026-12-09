@@ -1,0 +1,880 @@
+{
+  "candidate_id": "main-island-r40",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "rendered_files": {
+    "view_01_wnw_neutral.png": "bb30db22514c5a5d6df2bfd1ced506865651ef473b00e8c4deaddab5b36ef724",
+    "view_01_wnw_moonlit.png": "5e8b84dd4e0702d09ac537315fb4fb832e560eb0107209d4464ad1a9703142b4",
+    "view_02_nnw_neutral.png": "711ec76417047c5a8d4cbcaf594edd5f18ef36126979ba3028035de2a25c534c",
+    "view_02_nnw_moonlit.png": "dc17874fb34addff7fb0260736bc9eb8ec5a70ac7efa7ec93b813475bc0c627a",
+    "view_03_nne_neutral.png": "02ee4e9c14ca49b374c4629f93e729a9615eef7252774282356b3bb1d054cef6",
+    "view_03_nne_moonlit.png": "6a56e94e29cf15f6b7508d4acd361ad3fe6db45ac8b52f05a1a3ff50b11193ba",
+    "view_04_ene_neutral.png": "1a5be01f1ca17c3aad208d995502c2ff0ab8ee3537d7bab833b82d11f74c3a81",
+    "view_04_ene_moonlit.png": "c2eb9817daf65b23760a41cdf869e3a3c5c90f64d516072005b4614cc02e4b7b",
+    "view_05_ese_neutral.png": "01fb0b1bb6b4035abad2b959f4d323a4a1641d124865d31c5781a52ba9cdda79",
+    "view_05_ese_moonlit.png": "807de1acd660281b13bc7a831082ab7bfda01582bf2bdfd0440c1cb485503866",
+    "view_06_sse_neutral.png": "29d1cc2fbb58d8b2b4c6c4d114cd2d811fcdd5b298295fea95140e7ff08e044f",
+    "view_06_sse_moonlit.png": "8584cb818344ee8d16a9c60aeb3807efe01410af4ed8323c4208a8fcc47ad9ff",
+    "view_07_ssw_neutral.png": "81e7b02ebc81e4934cdd304ad57d886ff3b490c0b545954c88f1f983717b2f09",
+    "view_07_ssw_moonlit.png": "079c4335599f61159e02043d68c82d0c069155a84061d1ce58a87d492155e79b",
+    "view_08_wsw_neutral.png": "248e92078ba5fc668aa868888e41ddd3c9dabd5457a41dd65a2b939c3d571306",
+    "view_08_wsw_moonlit.png": "cd5ae5ff4dc8ee3f6660aee6192fd8886928c79b9d1d3d03d299c0be53c62285",
+    "plan_neutral.png": "756559d4847fd8257834c60b872e1b8b21a40d57f6ca89ff204b2c1b21d0c580",
+    "elevation_north.png": "c04f98417e1703175de4c6285b51942cb6a6a80002da3952e78b531b00cfdecf",
+    "elevation_south.png": "6f6c29b10151c4f71ce43863a8d7a152dc57b6e89c38145be5ae047c0dfc508d",
+    "elevation_east.png": "7b2e1dd90c76361fad3ba7dba0b419508fbdb646b022edfd824ae649a3dd4db0",
+    "elevation_west.png": "4d0a3cdf43ec2d9e44c9d1699fef53aa9d118c2e7c719c1316428a1c80691181",
+    "merovar_night.png": "ff97d13abfcf9cd6e5d3cc37c9a2d37fd1181ff88fecd68095bfc2a6e59f6dbc",
+    "reverse_night.png": "91a9743836d76b2870868880fb54bcb61ff5a7a722499dd91c7c170891fad404",
+    "crater_oblique_neutral.png": "20a7ea66b050f48455d67bfe77c551c3ab28df078a068d408969450e1100f202",
+    "crater_floor_neutral.png": "c1bd15e58b358f68989191410fa418539adc8506702c99ba06a25076c8404a6a",
+    "crater_wall_detail_neutral.png": "cd4e9610570ab335702eca78877e263401b88c8b97a8842da072e32dc7ad0406",
+    "vent_detail_neutral.png": "8eff1f16417428cab2cc1f622bfc1dd0f450d5db0cce3973663f093a139ed8a2",
+    "foreland_neutral.png": "1cc5ae5160e3eb8797c5bca53500270bcbb6951104fd34cf2ea1e92f4db4e640",
+    "outcrop_neutral.png": "96deac4e226b145eb7693c2476fc1ed8811df4b06ff93badd29fee9408e27f97",
+    "outcrop_ground_neutral.png": "9de68d7f2520a04207d3050fa449d7e63c8b78cdd58822b4289ba15ca271afea",
+    "cast_foreland_neutral.png": "ae2e018fed2068fe58e57201fa60a24fc03720d1d319dfb67fd9d150469c22a1",
+    "cast_clear_neutral.png": "4d4df4a8401bd911eca5fcdfd25daf1276214d337cf675f7a79ee8795f716ae8",
+    "shoreline_front_neutral.png": "49605c69b13cd74d0f35bac5ac56752f2f74405a33c90bd1463ed922fde33e7d",
+    "shoreline_neutral.png": "d3501441466ac81717273edb1072b422fa3eb1c3c9757d72380ca8b1db1a4aab",
+    "merovar_pad_neutral.png": "daa97d7c200052ff20329bf309f5bfa66ebafb683989f39b962e986483bbe007",
+    "damar_pad_neutral.png": "f5404ac118bc5399412a5740446236bffd4ba9837198d51d8fac57138d711384",
+    "crater_oblique_moonlit.png": "e7e1e253c4448e050d893baf3fee1b9c0ea4ba335138f2a5b4532826d2b7ba37",
+    "crater_floor_moonlit.png": "b7850cf50c6ad909aa36ccd04347915f2c9125a520b57521e573a1ad8c94c078",
+    "crater_wall_detail_moonlit.png": "f42bb8cef5c7bdc079f0e8f4aeb69c8867aaa2804927c8e62047d6ee7b12339f",
+    "vent_detail_moonlit.png": "1a61479b4eb9abd73e7e3987be097e478984594b6ed91a47b9ddd46ffa0a3e5e",
+    "foreland_moonlit.png": "e1a555cfdcd55febe1db8ea3150166bd48f691eb55cc99287e73e008b286ddeb",
+    "outcrop_moonlit.png": "482676a62b5d1b6d213a132e27be15744f07289951b43fef243f4c3ffa5a6547",
+    "outcrop_ground_moonlit.png": "e6a214935534e51ab219e19206b58986d05bb92d641829db018f7314f80a094a",
+    "cast_foreland_moonlit.png": "9824600e9d0588a0f17264b129a57fd863cde7570288ee6d1f968fe3773052b9",
+    "cast_clear_moonlit.png": "3167b194c55753d4fbc456f59088deff15a0fac7c7903b742ab7b637ff8df1e8",
+    "shoreline_front_moonlit.png": "a71083b5459d9904fa0b5bd7248157f6f0a52f4e70aeadac39daaec6ccdeb18d",
+    "shoreline_moonlit.png": "b461917bcd154da167b2d28604b57b86848ef387a449ef9e9665a78a9ed22981",
+    "merovar_pad_moonlit.png": "29044e0e8caae6f35cea3d8a85dbe3842d6ee1889e745d889716e18dad409e5f",
+    "damar_pad_moonlit.png": "9e04015aa07649fed21ba8fb0cc3b9e18928d4d52a1c1909b1ca4b27397a875c",
+    "hero_wnw_neutral.png": "99e065c316f0a9cb920880d804fdeb6839b4baf6b787c8b50986815975d9bcb3",
+    "hero_wnw_moonlit.png": "8b47552e8dd1777705a087e515791a3e8383d104d1be1761ca06eced09185e75"
+  },
+  "cameras": {
+    "view_01_wnw_neutral": {
+      "position": [
+        -6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599310755729675,
+        1.0312786713484456e-07,
+        -1.9634954929351807
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_01_wnw_moonlit": {
+      "position": [
+        -6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599310755729675,
+        1.0312786713484456e-07,
+        -1.9634954929351807
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_02_nnw_neutral": {
+      "position": [
+        -2487.4423828125,
+        6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599312543869019,
+        -8.203932821970739e-08,
+        -2.7488934993743896
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_02_nnw_moonlit": {
+      "position": [
+        -2487.4423828125,
+        6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599312543869019,
+        -8.203932821970739e-08,
+        -2.7488934993743896
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_03_nne_neutral": {
+      "position": [
+        2487.4423828125,
+        6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599312543869019,
+        8.203932821970739e-08,
+        2.7488934993743896
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_03_nne_moonlit": {
+      "position": [
+        2487.4423828125,
+        6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599312543869019,
+        8.203932821970739e-08,
+        2.7488934993743896
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_04_ene_neutral": {
+      "position": [
+        6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599310755729675,
+        -1.0312786713484456e-07,
+        1.9634954929351807
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_04_ene_moonlit": {
+      "position": [
+        6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599310755729675,
+        -1.0312786713484456e-07,
+        1.9634954929351807
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_05_ese_neutral": {
+      "position": [
+        6005.216796875,
+        -2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599313139915466,
+        -4.715412416089748e-08,
+        1.1780973672866821
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_05_ese_moonlit": {
+      "position": [
+        6005.216796875,
+        -2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599313139915466,
+        -4.715412416089748e-08,
+        1.1780973672866821
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_06_sse_neutral": {
+      "position": [
+        2487.4423828125,
+        -6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599311947822571,
+        -1.9337596413038227e-08,
+        0.3926991820335388
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_06_sse_moonlit": {
+      "position": [
+        2487.4423828125,
+        -6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599311947822571,
+        -1.9337596413038227e-08,
+        0.3926991820335388
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_07_ssw_neutral": {
+      "position": [
+        -2487.4423828125,
+        -6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599311947822571,
+        1.9337596413038227e-08,
+        -0.3926991820335388
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_07_ssw_moonlit": {
+      "position": [
+        -2487.4423828125,
+        -6005.216796875,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599311947822571,
+        1.9337596413038227e-08,
+        -0.3926991820335388
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_08_wsw_neutral": {
+      "position": [
+        -6005.216796875,
+        -2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599313139915466,
+        4.715412416089748e-08,
+        -1.1780973672866821
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "view_08_wsw_moonlit": {
+      "position": [
+        -6005.216796875,
+        -2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9599313139915466,
+        4.715412416089748e-08,
+        -1.1780973672866821
+      ],
+      "lens": 50.0,
+      "type": "PERSP",
+      "ortho_scale": 6.0
+    },
+    "plan_neutral": {
+      "position": [
+        0.0,
+        0.0,
+        8000.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 5400.0
+    },
+    "elevation_north": {
+      "position": [
+        0.0,
+        8000.0,
+        300.0
+      ],
+      "rotation_euler": [
+        -1.570796251296997,
+        3.141592502593994,
+        -0.0
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 5400.0
+    },
+    "elevation_south": {
+      "position": [
+        0.0,
+        -8000.0,
+        300.0
+      ],
+      "rotation_euler": [
+        1.5707964897155762,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 5400.0
+    },
+    "elevation_east": {
+      "position": [
+        8000.0,
+        0.0,
+        300.0
+      ],
+      "rotation_euler": [
+        1.5707963705062866,
+        -0.0,
+        1.5707963705062866
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 5400.0
+    },
+    "elevation_west": {
+      "position": [
+        -8000.0,
+        0.0,
+        300.0
+      ],
+      "rotation_euler": [
+        1.5707963705062866,
+        -0.0,
+        -1.5707963705062866
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 5400.0
+    },
+    "merovar_night": {
+      "position": [
+        -4619.3974609375,
+        1913.4171142578125,
+        36.70000076293945
+      ],
+      "rotation_euler": [
+        1.6231560707092285,
+        1.3125496423072036e-07,
+        -1.9634953737258911
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "reverse_night": {
+      "position": [
+        4619.3974609375,
+        -1913.4171142578125,
+        36.70000076293945
+      ],
+      "rotation_euler": [
+        1.6231563091278076,
+        -5.813079440031288e-08,
+        1.1780973672866821
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "crater_oblique_neutral": {
+      "position": [
+        -250.0,
+        -420.0,
+        1100.0
+      ],
+      "rotation_euler": [
+        0.9976841807365417,
+        -9.084273244752694e-08,
+        -0.7086262702941895
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "crater_floor_neutral": {
+      "position": [
+        275.0,
+        230.0,
+        530.0
+      ],
+      "rotation_euler": [
+        1.570796251296997,
+        3.774270496137433e-08,
+        -0.9224643111228943
+      ],
+      "lens": 28.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "crater_wall_detail_neutral": {
+      "position": [
+        275.0,
+        230.0,
+        530.0
+      ],
+      "rotation_euler": [
+        1.4744781255722046,
+        -2.8574227428634913e-08,
+        -0.9224643707275391
+      ],
+      "lens": 38.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "vent_detail_neutral": {
+      "position": [
+        285.0,
+        280.0,
+        509.0
+      ],
+      "rotation_euler": [
+        1.4085973501205444,
+        -5.492019639063983e-08,
+        -0.6435011029243469
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "foreland_neutral": {
+      "position": [
+        -1500.0,
+        -1170.0,
+        110.0
+      ],
+      "rotation_euler": [
+        1.497272253036499,
+        2.044136948597952e-08,
+        -0.7853983044624329
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "outcrop_neutral": {
+      "position": [
+        1220.0,
+        -1510.0,
+        290.0
+      ],
+      "rotation_euler": [
+        1.2717902660369873,
+        -2.773203888750686e-09,
+        -0.1843244582414627
+      ],
+      "lens": 52.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "outcrop_ground_neutral": {
+      "position": [
+        1050.0,
+        -1460.0,
+        75.0
+      ],
+      "rotation_euler": [
+        1.5543581247329712,
+        -3.294047346003026e-08,
+        -0.47835251688957214
+      ],
+      "lens": 60.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "cast_foreland_neutral": {
+      "position": [
+        -1346.0,
+        -797.0,
+        38.0
+      ],
+      "rotation_euler": [
+        1.3704514503479004,
+        -2.808689814060017e-08,
+        0.4182243347167969
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "cast_clear_neutral": {
+      "position": [
+        -1354.0,
+        -780.0,
+        38.5
+      ],
+      "rotation_euler": [
+        1.3086434602737427,
+        1.1492880958030582e-07,
+        -2.677945137023926
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "shoreline_front_neutral": {
+      "position": [
+        -1736.097412109375,
+        688.1361083984375,
+        19.0
+      ],
+      "rotation_euler": [
+        1.6118690967559814,
+        5.124773849729536e-08,
+        -1.764001488685608
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "shoreline_neutral": {
+      "position": [
+        -1829.3768310546875,
+        396.2154846191406,
+        65.0
+      ],
+      "rotation_euler": [
+        1.2390689849853516,
+        2.8627773929201794e-08,
+        -0.973082423210144
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "merovar_pad_neutral": {
+      "position": [
+        -1570.5408935546875,
+        727.0728149414062,
+        125.0
+      ],
+      "rotation_euler": [
+        0.7561083436012268,
+        -6.169120325694166e-08,
+        2.3473129272460938
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "damar_pad_neutral": {
+      "position": [
+        1282.77978515625,
+        724.03857421875,
+        125.0
+      ],
+      "rotation_euler": [
+        0.7561079859733582,
+        6.0832441306502005e-09,
+        -0.0889672264456749
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "crater_oblique_moonlit": {
+      "position": [
+        -250.0,
+        -420.0,
+        1100.0
+      ],
+      "rotation_euler": [
+        0.9976841807365417,
+        -9.084273244752694e-08,
+        -0.7086262702941895
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "crater_floor_moonlit": {
+      "position": [
+        275.0,
+        230.0,
+        530.0
+      ],
+      "rotation_euler": [
+        1.570796251296997,
+        3.774270496137433e-08,
+        -0.9224643111228943
+      ],
+      "lens": 28.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "crater_wall_detail_moonlit": {
+      "position": [
+        275.0,
+        230.0,
+        530.0
+      ],
+      "rotation_euler": [
+        1.4744781255722046,
+        -2.8574227428634913e-08,
+        -0.9224643707275391
+      ],
+      "lens": 38.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "vent_detail_moonlit": {
+      "position": [
+        285.0,
+        280.0,
+        509.0
+      ],
+      "rotation_euler": [
+        1.4085973501205444,
+        -5.492019639063983e-08,
+        -0.6435011029243469
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "foreland_moonlit": {
+      "position": [
+        -1500.0,
+        -1170.0,
+        110.0
+      ],
+      "rotation_euler": [
+        1.497272253036499,
+        2.044136948597952e-08,
+        -0.7853983044624329
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "outcrop_moonlit": {
+      "position": [
+        1220.0,
+        -1510.0,
+        290.0
+      ],
+      "rotation_euler": [
+        1.2717902660369873,
+        -2.773203888750686e-09,
+        -0.1843244582414627
+      ],
+      "lens": 52.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "outcrop_ground_moonlit": {
+      "position": [
+        1050.0,
+        -1460.0,
+        75.0
+      ],
+      "rotation_euler": [
+        1.5543581247329712,
+        -3.294047346003026e-08,
+        -0.47835251688957214
+      ],
+      "lens": 60.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "cast_foreland_moonlit": {
+      "position": [
+        -1346.0,
+        -797.0,
+        38.0
+      ],
+      "rotation_euler": [
+        1.3704514503479004,
+        -2.808689814060017e-08,
+        0.4182243347167969
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "cast_clear_moonlit": {
+      "position": [
+        -1354.0,
+        -780.0,
+        38.5
+      ],
+      "rotation_euler": [
+        1.3086434602737427,
+        1.1492880958030582e-07,
+        -2.677945137023926
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "shoreline_front_moonlit": {
+      "position": [
+        -1736.097412109375,
+        688.1361083984375,
+        19.0
+      ],
+      "rotation_euler": [
+        1.6118690967559814,
+        5.124773849729536e-08,
+        -1.764001488685608
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "shoreline_moonlit": {
+      "position": [
+        -1829.3768310546875,
+        396.2154846191406,
+        65.0
+      ],
+      "rotation_euler": [
+        1.2390689849853516,
+        2.8627773929201794e-08,
+        -0.973082423210144
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "merovar_pad_moonlit": {
+      "position": [
+        -1570.5408935546875,
+        727.0728149414062,
+        125.0
+      ],
+      "rotation_euler": [
+        0.7561083436012268,
+        -6.169120325694166e-08,
+        2.3473129272460938
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "damar_pad_moonlit": {
+      "position": [
+        1282.77978515625,
+        724.03857421875,
+        125.0
+      ],
+      "rotation_euler": [
+        0.7561079859733582,
+        6.0832441306502005e-09,
+        -0.0889672264456749
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "hero_wnw_neutral": {
+      "position": [
+        -6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9476504325866699,
+        1.1065991456504776e-09,
+        -1.9634956121444702
+      ],
+      "lens": 65.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    },
+    "hero_wnw_moonlit": {
+      "position": [
+        -6005.216796875,
+        2487.4423828125,
+        4731.34912109375
+      ],
+      "rotation_euler": [
+        0.9476504325866699,
+        1.1065991456504776e-09,
+        -1.9634956121444702
+      ],
+      "lens": 65.0,
+      "type": "PERSP",
+      "ortho_scale": 5400.0
+    }
+  },
+  "frame_times_seconds": [
+    20.04123090597568,
+    18.650425759959035,
+    15.928372051974293,
+    17.636966987978667,
+    15.470240310009103,
+    19.110065901011694,
+    21.55442746100016,
+    17.968537643027958,
+    16.55745483399369,
+    18.69905129901599,
+    16.320029464026447,
+    17.758740880002733,
+    16.384021705016494,
+    19.07892952003749,
+    17.290077323967125,
+    25.124844240024686,
+    22.906523324956652,
+    10.510106908972375,
+    10.131850922014564,
+    9.798427957983222,
+    10.482198493962642,
+    19.430174632987473,
+    18.8498822679976,
+    23.43419235595502,
+    26.731517266016454,
+    31.440973345015664,
+    32.150371594005264,
+    18.96939740900416,
+    22.60021233500447,
+    17.9368960490101,
+    21.42337003699504,
+    21.23329206102062,
+    23.857089781959075,
+    23.32381069799885,
+    19.20177591301035,
+    22.566401564050466,
+    24.84597824094817,
+    29.894505082978867,
+    32.18926015897887,
+    30.895095471001696,
+    20.21032886602916,
+    25.198054147011135,
+    19.74260778503958,
+    25.25274869200075,
+    23.14627898298204,
+    25.93347053899197,
+    26.49329516501166,
+    21.69064145797165,
+    25.02762846997939,
+    19.730997728998773,
+    21.336026730015874
+  ],
+  "blender_version": "4.3.2",
+  "source_unchanged": true
+}

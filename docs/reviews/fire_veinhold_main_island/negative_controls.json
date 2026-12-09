@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "candidate_id": "main-island-r40",
+  "blend_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "controls": [
+    {
+      "defect": "filled_crater",
+      "rejected": true,
+      "exit_code": 1,
+      "assertion_mentions": "'floor'",
+      "assertion": "AssertionError: ('floor', 590.0, 500)",
+      "source_unchanged": true
+    },
+    {
+      "defect": "unsupported_landing",
+      "rejected": true,
+      "exit_code": 1,
+      "assertion_mentions": "'Merovar'",
+      "assertion": "AssertionError: ('Merovar', 14.999755859375, 15.000244140625)",
+      "source_unchanged": true
+    }
+  ]
+}

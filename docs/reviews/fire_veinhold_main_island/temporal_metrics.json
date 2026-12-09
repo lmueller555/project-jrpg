@@ -1,0 +1,2221 @@
+{
+  "candidate_id": "main-island-r40",
+  "manifest_sha256": "0a6515cdf641554f09f5f67b548319a930967f252616af72a2bf0a37704a8afb",
+  "source_freeze_sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc",
+  "fps": 60,
+  "sequences": {
+    "elevated_orbit": {
+      "frames_inspected": 480,
+      "adjacent_pairs": 479,
+      "mean_absolute_rgb_delta": {
+        "median": 0.007897109724581242,
+        "maximum": 0.011172445490956306,
+        "worst_source_index": 467
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.0016471354166666668,
+        "worst_source_index": 466
+      },
+      "inclusive_endpoint": {
+        "source_frame": "elevated_orbit/0480.png",
+        "sha256": "93d1c07e18563b86cf3156eacf71620623afe279d3238b8049c959b1e41698d8",
+        "mean_delta_from_start": 0.0,
+        "mean_delta_from_last_played": 0.010084039531648159
+      },
+      "loop_boundary_delta": 0.010084039531648159,
+      "wrapped_seam_triplets": [
+        {
+          "source_index": 479,
+          "isolated_flash_fraction": 0.0008919270833333333,
+          "maximum_middle_excursion": 0.48235294222831726
+        },
+        {
+          "source_index": 0,
+          "isolated_flash_fraction": 0.0009505208333333334,
+          "maximum_middle_excursion": 0.48235294222831726
+        }
+      ],
+      "loop_to_median_delta_ratio": 1.2769278740372172,
+      "all_frames_static": false,
+      "ordered_source_frames": [
+        "elevated_orbit/0000.png",
+        "elevated_orbit/0001.png",
+        "elevated_orbit/0002.png",
+        "elevated_orbit/0003.png",
+        "elevated_orbit/0004.png",
+        "elevated_orbit/0005.png",
+        "elevated_orbit/0006.png",
+        "elevated_orbit/0007.png",
+        "elevated_orbit/0008.png",
+        "elevated_orbit/0009.png",
+        "elevated_orbit/0010.png",
+        "elevated_orbit/0011.png",
+        "elevated_orbit/0012.png",
+        "elevated_orbit/0013.png",
+        "elevated_orbit/0014.png",
+        "elevated_orbit/0015.png",
+        "elevated_orbit/0016.png",
+        "elevated_orbit/0017.png",
+        "elevated_orbit/0018.png",
+        "elevated_orbit/0019.png",
+        "elevated_orbit/0020.png",
+        "elevated_orbit/0021.png",
+        "elevated_orbit/0022.png",
+        "elevated_orbit/0023.png",
+        "elevated_orbit/0024.png",
+        "elevated_orbit/0025.png",
+        "elevated_orbit/0026.png",
+        "elevated_orbit/0027.png",
+        "elevated_orbit/0028.png",
+        "elevated_orbit/0029.png",
+        "elevated_orbit/0030.png",
+        "elevated_orbit/0031.png",
+        "elevated_orbit/0032.png",
+        "elevated_orbit/0033.png",
+        "elevated_orbit/0034.png",
+        "elevated_orbit/0035.png",
+        "elevated_orbit/0036.png",
+        "elevated_orbit/0037.png",
+        "elevated_orbit/0038.png",
+        "elevated_orbit/0039.png",
+        "elevated_orbit/0040.png",
+        "elevated_orbit/0041.png",
+        "elevated_orbit/0042.png",
+        "elevated_orbit/0043.png",
+        "elevated_orbit/0044.png",
+        "elevated_orbit/0045.png",
+        "elevated_orbit/0046.png",
+        "elevated_orbit/0047.png",
+        "elevated_orbit/0048.png",
+        "elevated_orbit/0049.png",
+        "elevated_orbit/0050.png",
+        "elevated_orbit/0051.png",
+        "elevated_orbit/0052.png",
+        "elevated_orbit/0053.png",
+        "elevated_orbit/0054.png",
+        "elevated_orbit/0055.png",
+        "elevated_orbit/0056.png",
+        "elevated_orbit/0057.png",
+        "elevated_orbit/0058.png",
+        "elevated_orbit/0059.png",
+        "elevated_orbit/0060.png",
+        "elevated_orbit/0061.png",
+        "elevated_orbit/0062.png",
+        "elevated_orbit/0063.png",
+        "elevated_orbit/0064.png",
+        "elevated_orbit/0065.png",
+        "elevated_orbit/0066.png",
+        "elevated_orbit/0067.png",
+        "elevated_orbit/0068.png",
+        "elevated_orbit/0069.png",
+        "elevated_orbit/0070.png",
+        "elevated_orbit/0071.png",
+        "elevated_orbit/0072.png",
+        "elevated_orbit/0073.png",
+        "elevated_orbit/0074.png",
+        "elevated_orbit/0075.png",
+        "elevated_orbit/0076.png",
+        "elevated_orbit/0077.png",
+        "elevated_orbit/0078.png",
+        "elevated_orbit/0079.png",
+        "elevated_orbit/0080.png",
+        "elevated_orbit/0081.png",
+        "elevated_orbit/0082.png",
+        "elevated_orbit/0083.png",
+        "elevated_orbit/0084.png",
+        "elevated_orbit/0085.png",
+        "elevated_orbit/0086.png",
+        "elevated_orbit/0087.png",
+        "elevated_orbit/0088.png",
+        "elevated_orbit/0089.png",
+        "elevated_orbit/0090.png",
+        "elevated_orbit/0091.png",
+        "elevated_orbit/0092.png",
+        "elevated_orbit/0093.png",
+        "elevated_orbit/0094.png",
+        "elevated_orbit/0095.png",
+        "elevated_orbit/0096.png",
+        "elevated_orbit/0097.png",
+        "elevated_orbit/0098.png",
+        "elevated_orbit/0099.png",
+        "elevated_orbit/0100.png",
+        "elevated_orbit/0101.png",
+        "elevated_orbit/0102.png",
+        "elevated_orbit/0103.png",
+        "elevated_orbit/0104.png",
+        "elevated_orbit/0105.png",
+        "elevated_orbit/0106.png",
+        "elevated_orbit/0107.png",
+        "elevated_orbit/0108.png",
+        "elevated_orbit/0109.png",
+        "elevated_orbit/0110.png",
+        "elevated_orbit/0111.png",
+        "elevated_orbit/0112.png",
+        "elevated_orbit/0113.png",
+        "elevated_orbit/0114.png",
+        "elevated_orbit/0115.png",
+        "elevated_orbit/0116.png",
+        "elevated_orbit/0117.png",
+        "elevated_orbit/0118.png",
+        "elevated_orbit/0119.png",
+        "elevated_orbit/0120.png",
+        "elevated_orbit/0121.png",
+        "elevated_orbit/0122.png",
+        "elevated_orbit/0123.png",
+        "elevated_orbit/0124.png",
+        "elevated_orbit/0125.png",
+        "elevated_orbit/0126.png",
+        "elevated_orbit/0127.png",
+        "elevated_orbit/0128.png",
+        "elevated_orbit/0129.png",
+        "elevated_orbit/0130.png",
+        "elevated_orbit/0131.png",
+        "elevated_orbit/0132.png",
+        "elevated_orbit/0133.png",
+        "elevated_orbit/0134.png",
+        "elevated_orbit/0135.png",
+        "elevated_orbit/0136.png",
+        "elevated_orbit/0137.png",
+        "elevated_orbit/0138.png",
+        "elevated_orbit/0139.png",
+        "elevated_orbit/0140.png",
+        "elevated_orbit/0141.png",
+        "elevated_orbit/0142.png",
+        "elevated_orbit/0143.png",
+        "elevated_orbit/0144.png",
+        "elevated_orbit/0145.png",
+        "elevated_orbit/0146.png",
+        "elevated_orbit/0147.png",
+        "elevated_orbit/0148.png",
+        "elevated_orbit/0149.png",
+        "elevated_orbit/0150.png",
+        "elevated_orbit/0151.png",
+        "elevated_orbit/0152.png",
+        "elevated_orbit/0153.png",
+        "elevated_orbit/0154.png",
+        "elevated_orbit/0155.png",
+        "elevated_orbit/0156.png",
+        "elevated_orbit/0157.png",
+        "elevated_orbit/0158.png",
+        "elevated_orbit/0159.png",
+        "elevated_orbit/0160.png",
+        "elevated_orbit/0161.png",
+        "elevated_orbit/0162.png",
+        "elevated_orbit/0163.png",
+        "elevated_orbit/0164.png",
+        "elevated_orbit/0165.png",
+        "elevated_orbit/0166.png",
+        "elevated_orbit/0167.png",
+        "elevated_orbit/0168.png",
+        "elevated_orbit/0169.png",
+        "elevated_orbit/0170.png",
+        "elevated_orbit/0171.png",
+        "elevated_orbit/0172.png",
+        "elevated_orbit/0173.png",
+        "elevated_orbit/0174.png",
+        "elevated_orbit/0175.png",
+        "elevated_orbit/0176.png",
+        "elevated_orbit/0177.png",
+        "elevated_orbit/0178.png",
+        "elevated_orbit/0179.png",
+        "elevated_orbit/0180.png",
+        "elevated_orbit/0181.png",
+        "elevated_orbit/0182.png",
+        "elevated_orbit/0183.png",
+        "elevated_orbit/0184.png",
+        "elevated_orbit/0185.png",
+        "elevated_orbit/0186.png",
+        "elevated_orbit/0187.png",
+        "elevated_orbit/0188.png",
+        "elevated_orbit/0189.png",
+        "elevated_orbit/0190.png",
+        "elevated_orbit/0191.png",
+        "elevated_orbit/0192.png",
+        "elevated_orbit/0193.png",
+        "elevated_orbit/0194.png",
+        "elevated_orbit/0195.png",
+        "elevated_orbit/0196.png",
+        "elevated_orbit/0197.png",
+        "elevated_orbit/0198.png",
+        "elevated_orbit/0199.png",
+        "elevated_orbit/0200.png",
+        "elevated_orbit/0201.png",
+        "elevated_orbit/0202.png",
+        "elevated_orbit/0203.png",
+        "elevated_orbit/0204.png",
+        "elevated_orbit/0205.png",
+        "elevated_orbit/0206.png",
+        "elevated_orbit/0207.png",
+        "elevated_orbit/0208.png",
+        "elevated_orbit/0209.png",
+        "elevated_orbit/0210.png",
+        "elevated_orbit/0211.png",
+        "elevated_orbit/0212.png",
+        "elevated_orbit/0213.png",
+        "elevated_orbit/0214.png",
+        "elevated_orbit/0215.png",
+        "elevated_orbit/0216.png",
+        "elevated_orbit/0217.png",
+        "elevated_orbit/0218.png",
+        "elevated_orbit/0219.png",
+        "elevated_orbit/0220.png",
+        "elevated_orbit/0221.png",
+        "elevated_orbit/0222.png",
+        "elevated_orbit/0223.png",
+        "elevated_orbit/0224.png",
+        "elevated_orbit/0225.png",
+        "elevated_orbit/0226.png",
+        "elevated_orbit/0227.png",
+        "elevated_orbit/0228.png",
+        "elevated_orbit/0229.png",
+        "elevated_orbit/0230.png",
+        "elevated_orbit/0231.png",
+        "elevated_orbit/0232.png",
+        "elevated_orbit/0233.png",
+        "elevated_orbit/0234.png",
+        "elevated_orbit/0235.png",
+        "elevated_orbit/0236.png",
+        "elevated_orbit/0237.png",
+        "elevated_orbit/0238.png",
+        "elevated_orbit/0239.png",
+        "elevated_orbit/0240.png",
+        "elevated_orbit/0241.png",
+        "elevated_orbit/0242.png",
+        "elevated_orbit/0243.png",
+        "elevated_orbit/0244.png",
+        "elevated_orbit/0245.png",
+        "elevated_orbit/0246.png",
+        "elevated_orbit/0247.png",
+        "elevated_orbit/0248.png",
+        "elevated_orbit/0249.png",
+        "elevated_orbit/0250.png",
+        "elevated_orbit/0251.png",
+        "elevated_orbit/0252.png",
+        "elevated_orbit/0253.png",
+        "elevated_orbit/0254.png",
+        "elevated_orbit/0255.png",
+        "elevated_orbit/0256.png",
+        "elevated_orbit/0257.png",
+        "elevated_orbit/0258.png",
+        "elevated_orbit/0259.png",
+        "elevated_orbit/0260.png",
+        "elevated_orbit/0261.png",
+        "elevated_orbit/0262.png",
+        "elevated_orbit/0263.png",
+        "elevated_orbit/0264.png",
+        "elevated_orbit/0265.png",
+        "elevated_orbit/0266.png",
+        "elevated_orbit/0267.png",
+        "elevated_orbit/0268.png",
+        "elevated_orbit/0269.png",
+        "elevated_orbit/0270.png",
+        "elevated_orbit/0271.png",
+        "elevated_orbit/0272.png",
+        "elevated_orbit/0273.png",
+        "elevated_orbit/0274.png",
+        "elevated_orbit/0275.png",
+        "elevated_orbit/0276.png",
+        "elevated_orbit/0277.png",
+        "elevated_orbit/0278.png",
+        "elevated_orbit/0279.png",
+        "elevated_orbit/0280.png",
+        "elevated_orbit/0281.png",
+        "elevated_orbit/0282.png",
+        "elevated_orbit/0283.png",
+        "elevated_orbit/0284.png",
+        "elevated_orbit/0285.png",
+        "elevated_orbit/0286.png",
+        "elevated_orbit/0287.png",
+        "elevated_orbit/0288.png",
+        "elevated_orbit/0289.png",
+        "elevated_orbit/0290.png",
+        "elevated_orbit/0291.png",
+        "elevated_orbit/0292.png",
+        "elevated_orbit/0293.png",
+        "elevated_orbit/0294.png",
+        "elevated_orbit/0295.png",
+        "elevated_orbit/0296.png",
+        "elevated_orbit/0297.png",
+        "elevated_orbit/0298.png",
+        "elevated_orbit/0299.png",
+        "elevated_orbit/0300.png",
+        "elevated_orbit/0301.png",
+        "elevated_orbit/0302.png",
+        "elevated_orbit/0303.png",
+        "elevated_orbit/0304.png",
+        "elevated_orbit/0305.png",
+        "elevated_orbit/0306.png",
+        "elevated_orbit/0307.png",
+        "elevated_orbit/0308.png",
+        "elevated_orbit/0309.png",
+        "elevated_orbit/0310.png",
+        "elevated_orbit/0311.png",
+        "elevated_orbit/0312.png",
+        "elevated_orbit/0313.png",
+        "elevated_orbit/0314.png",
+        "elevated_orbit/0315.png",
+        "elevated_orbit/0316.png",
+        "elevated_orbit/0317.png",
+        "elevated_orbit/0318.png",
+        "elevated_orbit/0319.png",
+        "elevated_orbit/0320.png",
+        "elevated_orbit/0321.png",
+        "elevated_orbit/0322.png",
+        "elevated_orbit/0323.png",
+        "elevated_orbit/0324.png",
+        "elevated_orbit/0325.png",
+        "elevated_orbit/0326.png",
+        "elevated_orbit/0327.png",
+        "elevated_orbit/0328.png",
+        "elevated_orbit/0329.png",
+        "elevated_orbit/0330.png",
+        "elevated_orbit/0331.png",
+        "elevated_orbit/0332.png",
+        "elevated_orbit/0333.png",
+        "elevated_orbit/0334.png",
+        "elevated_orbit/0335.png",
+        "elevated_orbit/0336.png",
+        "elevated_orbit/0337.png",
+        "elevated_orbit/0338.png",
+        "elevated_orbit/0339.png",
+        "elevated_orbit/0340.png",
+        "elevated_orbit/0341.png",
+        "elevated_orbit/0342.png",
+        "elevated_orbit/0343.png",
+        "elevated_orbit/0344.png",
+        "elevated_orbit/0345.png",
+        "elevated_orbit/0346.png",
+        "elevated_orbit/0347.png",
+        "elevated_orbit/0348.png",
+        "elevated_orbit/0349.png",
+        "elevated_orbit/0350.png",
+        "elevated_orbit/0351.png",
+        "elevated_orbit/0352.png",
+        "elevated_orbit/0353.png",
+        "elevated_orbit/0354.png",
+        "elevated_orbit/0355.png",
+        "elevated_orbit/0356.png",
+        "elevated_orbit/0357.png",
+        "elevated_orbit/0358.png",
+        "elevated_orbit/0359.png",
+        "elevated_orbit/0360.png",
+        "elevated_orbit/0361.png",
+        "elevated_orbit/0362.png",
+        "elevated_orbit/0363.png",
+        "elevated_orbit/0364.png",
+        "elevated_orbit/0365.png",
+        "elevated_orbit/0366.png",
+        "elevated_orbit/0367.png",
+        "elevated_orbit/0368.png",
+        "elevated_orbit/0369.png",
+        "elevated_orbit/0370.png",
+        "elevated_orbit/0371.png",
+        "elevated_orbit/0372.png",
+        "elevated_orbit/0373.png",
+        "elevated_orbit/0374.png",
+        "elevated_orbit/0375.png",
+        "elevated_orbit/0376.png",
+        "elevated_orbit/0377.png",
+        "elevated_orbit/0378.png",
+        "elevated_orbit/0379.png",
+        "elevated_orbit/0380.png",
+        "elevated_orbit/0381.png",
+        "elevated_orbit/0382.png",
+        "elevated_orbit/0383.png",
+        "elevated_orbit/0384.png",
+        "elevated_orbit/0385.png",
+        "elevated_orbit/0386.png",
+        "elevated_orbit/0387.png",
+        "elevated_orbit/0388.png",
+        "elevated_orbit/0389.png",
+        "elevated_orbit/0390.png",
+        "elevated_orbit/0391.png",
+        "elevated_orbit/0392.png",
+        "elevated_orbit/0393.png",
+        "elevated_orbit/0394.png",
+        "elevated_orbit/0395.png",
+        "elevated_orbit/0396.png",
+        "elevated_orbit/0397.png",
+        "elevated_orbit/0398.png",
+        "elevated_orbit/0399.png",
+        "elevated_orbit/0400.png",
+        "elevated_orbit/0401.png",
+        "elevated_orbit/0402.png",
+        "elevated_orbit/0403.png",
+        "elevated_orbit/0404.png",
+        "elevated_orbit/0405.png",
+        "elevated_orbit/0406.png",
+        "elevated_orbit/0407.png",
+        "elevated_orbit/0408.png",
+        "elevated_orbit/0409.png",
+        "elevated_orbit/0410.png",
+        "elevated_orbit/0411.png",
+        "elevated_orbit/0412.png",
+        "elevated_orbit/0413.png",
+        "elevated_orbit/0414.png",
+        "elevated_orbit/0415.png",
+        "elevated_orbit/0416.png",
+        "elevated_orbit/0417.png",
+        "elevated_orbit/0418.png",
+        "elevated_orbit/0419.png",
+        "elevated_orbit/0420.png",
+        "elevated_orbit/0421.png",
+        "elevated_orbit/0422.png",
+        "elevated_orbit/0423.png",
+        "elevated_orbit/0424.png",
+        "elevated_orbit/0425.png",
+        "elevated_orbit/0426.png",
+        "elevated_orbit/0427.png",
+        "elevated_orbit/0428.png",
+        "elevated_orbit/0429.png",
+        "elevated_orbit/0430.png",
+        "elevated_orbit/0431.png",
+        "elevated_orbit/0432.png",
+        "elevated_orbit/0433.png",
+        "elevated_orbit/0434.png",
+        "elevated_orbit/0435.png",
+        "elevated_orbit/0436.png",
+        "elevated_orbit/0437.png",
+        "elevated_orbit/0438.png",
+        "elevated_orbit/0439.png",
+        "elevated_orbit/0440.png",
+        "elevated_orbit/0441.png",
+        "elevated_orbit/0442.png",
+        "elevated_orbit/0443.png",
+        "elevated_orbit/0444.png",
+        "elevated_orbit/0445.png",
+        "elevated_orbit/0446.png",
+        "elevated_orbit/0447.png",
+        "elevated_orbit/0448.png",
+        "elevated_orbit/0449.png",
+        "elevated_orbit/0450.png",
+        "elevated_orbit/0451.png",
+        "elevated_orbit/0452.png",
+        "elevated_orbit/0453.png",
+        "elevated_orbit/0454.png",
+        "elevated_orbit/0455.png",
+        "elevated_orbit/0456.png",
+        "elevated_orbit/0457.png",
+        "elevated_orbit/0458.png",
+        "elevated_orbit/0459.png",
+        "elevated_orbit/0460.png",
+        "elevated_orbit/0461.png",
+        "elevated_orbit/0462.png",
+        "elevated_orbit/0463.png",
+        "elevated_orbit/0464.png",
+        "elevated_orbit/0465.png",
+        "elevated_orbit/0466.png",
+        "elevated_orbit/0467.png",
+        "elevated_orbit/0468.png",
+        "elevated_orbit/0469.png",
+        "elevated_orbit/0470.png",
+        "elevated_orbit/0471.png",
+        "elevated_orbit/0472.png",
+        "elevated_orbit/0473.png",
+        "elevated_orbit/0474.png",
+        "elevated_orbit/0475.png",
+        "elevated_orbit/0476.png",
+        "elevated_orbit/0477.png",
+        "elevated_orbit/0478.png",
+        "elevated_orbit/0479.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0000_0011.png",
+          "sha256": "54977658b52212a5028768e91c26ddade4465d103dc279b01310902a83848d02",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0012_0023.png",
+          "sha256": "28f34a34236e8153fe8ff05119f7c98fff4983e80919bfeaa7dc06a25f6c5bf6",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0024_0035.png",
+          "sha256": "2c09860c696c71bb4d59c23b219b494d85420e69746a89eabcd1679784815250",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0036_0047.png",
+          "sha256": "190a09878c48443e4f49c9c7062f4db114e53a9fb495fe8d0d543fcecc7491e9",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0048_0059.png",
+          "sha256": "d8fa773143fb3c26af44207b62d42899821edc34fa93e83e5c7eb3871e8d57c9",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0060_0071.png",
+          "sha256": "4b19a81574001229d1e04833b55eac01d609eef0a068e57399a6e8b1841cdc77",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0072_0083.png",
+          "sha256": "a602a0e311fa00f468b0936b01712ccf0b86f72ba395234b2a0edbd08f1fb4f7",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0084_0095.png",
+          "sha256": "5bcb00f204092979ad678514df8760af1372c3e2ce66918569ce99f32fbacae4",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0096_0107.png",
+          "sha256": "1c37c0bdd9d68bd1a9c1d4821e61326f030c5ef89a4b04ee2429a4cdb052f647",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0108_0119.png",
+          "sha256": "527aa1498957a8189410b5aa524850682497850845d80de03667eb79372a0829",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0120_0131.png",
+          "sha256": "532bb896e6d8ae0ae92226d92d434b35598cdecc0ed06a8421ac2eb5bc70d23f",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0132_0143.png",
+          "sha256": "d48b3822b2220793c237391b3b2104462683ce7d6f6b96746f04d3878bc5d1d9",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0144_0155.png",
+          "sha256": "0986e3ec2994b605bf07080b206eabb1fdc27d592b3ab8bddb4b94d5706aac2f",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0156_0167.png",
+          "sha256": "a57c0e3daf9d338141fe7f36ac4927893e0f708677fafaed9fcdcea0eb461e4b",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0168_0179.png",
+          "sha256": "9a1847dc585e78d570c03af496e5577ca56a3f9404d08ba6913003570bc318bb",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0180_0191.png",
+          "sha256": "351575c4481316e24febc041fa3b141765dc4d2a713f59dbe36d6d155ffbd65b",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0192_0203.png",
+          "sha256": "101c289b5334a27daf6a7ef3a97fc065f52a5528523b04f8609c6301456bc8d4",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0204_0215.png",
+          "sha256": "a3a412296b1e3e9aa6e8b0b95c739a457099f3a9f1dfa8d7109c5dfaab9225c7",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0216_0227.png",
+          "sha256": "1c08c7a360acb7295ad30812da81740c3a2404bdd19e9087c694248f6b039e7e",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0228_0239.png",
+          "sha256": "18c46de33a551561ddcf50a57a0110b9404c07cb394f1ddb179c26dc16ea01c9",
+          "source_indices": [
+            228,
+            239
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0240_0251.png",
+          "sha256": "2e5f6b54df554ee51a9c70d60af8d691d6a3b6f9dfcc67e7d8d026d15a0a0e94",
+          "source_indices": [
+            240,
+            251
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0252_0263.png",
+          "sha256": "18d5d88a51a6bc830a67793ef5c56d8e442a8a7a60357c88024365eba389f15a",
+          "source_indices": [
+            252,
+            263
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0264_0275.png",
+          "sha256": "d3e6fa6c043ff3f5fbfae048979166afa60896414dd3cb0f3eb16e9a86653bb4",
+          "source_indices": [
+            264,
+            275
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0276_0287.png",
+          "sha256": "c423862301191de447d25f3c0e9a14e90274adc10d927982dd42557351db2c73",
+          "source_indices": [
+            276,
+            287
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0288_0299.png",
+          "sha256": "bff299173fd2c0a169a217952c5bdb61015f56a362c916f23841a8d23396488c",
+          "source_indices": [
+            288,
+            299
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0300_0311.png",
+          "sha256": "b388545afc5c57f7c40f4c585faea521afe2120ff3b4bbcfaa966872f241c394",
+          "source_indices": [
+            300,
+            311
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0312_0323.png",
+          "sha256": "bdd71a15028ef90c23d2bc98b4c83d567e714fdd93c0ebe9dd13fb3cedc5ad34",
+          "source_indices": [
+            312,
+            323
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0324_0335.png",
+          "sha256": "4cd2456b0949c39d2d52441c38cfdb82fe869282ea8676eb4e7740e8ee1e3839",
+          "source_indices": [
+            324,
+            335
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0336_0347.png",
+          "sha256": "ac530f80035bf993c1282fd31ea224332e4a5bec899212c6a8ee959356e745da",
+          "source_indices": [
+            336,
+            347
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0348_0359.png",
+          "sha256": "ed461faf9d74d0854e8d8fc4097dd9876b0f4c1965325c452e7736fa68e901e4",
+          "source_indices": [
+            348,
+            359
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0360_0371.png",
+          "sha256": "43973a1cc852d1aac6166599500b8497594551b11f80a8971ecd5f157770a4ef",
+          "source_indices": [
+            360,
+            371
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0372_0383.png",
+          "sha256": "19b05b08c960dde85817b976584ed83c97d0ecda023a819a926bb94fa5d354b9",
+          "source_indices": [
+            372,
+            383
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0384_0395.png",
+          "sha256": "ac50d6a2b65f199e2385cde6229b1660d7301e0991e6659cf2b2b1b9ac13aa13",
+          "source_indices": [
+            384,
+            395
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0396_0407.png",
+          "sha256": "1b15025672c3224605f8103e34b0a815cf22bdc8c79dff124cf98d855253320b",
+          "source_indices": [
+            396,
+            407
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0408_0419.png",
+          "sha256": "f8120a79901121620ac3c7644f8b1b639b91238bc2ac6e5ee298b15e2e4e6c14",
+          "source_indices": [
+            408,
+            419
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0420_0431.png",
+          "sha256": "cd0dc977e6d5e1faeb5496d52aaaf89acab5ad3a1aedd670f993ecfdc41bb7b2",
+          "source_indices": [
+            420,
+            431
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0432_0443.png",
+          "sha256": "dc6f252e06552bfa7db2232588d40402710f3c1408325125c42545d03c2b8b55",
+          "source_indices": [
+            432,
+            443
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0444_0455.png",
+          "sha256": "31e172c2e7a78cbbcc7b9731d70dbefdab2d4148877f45369a756647b993c60b",
+          "source_indices": [
+            444,
+            455
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0456_0467.png",
+          "sha256": "884e0c06bcfc11e01cc7ee09293e192956b2022905fb4edc0ab62de5878741a6",
+          "source_indices": [
+            456,
+            467
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/elevated_orbit_0468_0479.png",
+          "sha256": "aaf3b753661585e5374fc0c5a40f3e9f4a42d96d4b585f22fe0be5f9c05bbe4d",
+          "source_indices": [
+            468,
+            479
+          ]
+        }
+      ]
+    },
+    "low_orbit": {
+      "frames_inspected": 300,
+      "adjacent_pairs": 299,
+      "mean_absolute_rgb_delta": {
+        "median": 0.00238545099273324,
+        "maximum": 0.010135884396731853,
+        "worst_source_index": 15
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.0033984375,
+        "worst_source_index": 10
+      },
+      "inclusive_endpoint": {
+        "source_frame": "low_orbit/0300.png",
+        "sha256": "888fd1b65b920efa193c8b3fb9c400daced89202e91a53cf3d70cbf8e02d8612",
+        "mean_delta_from_start": 0.016531847417354584,
+        "mean_delta_from_last_played": 0.0023393589071929455
+      },
+      "ordered_source_frames": [
+        "low_orbit/0000.png",
+        "low_orbit/0001.png",
+        "low_orbit/0002.png",
+        "low_orbit/0003.png",
+        "low_orbit/0004.png",
+        "low_orbit/0005.png",
+        "low_orbit/0006.png",
+        "low_orbit/0007.png",
+        "low_orbit/0008.png",
+        "low_orbit/0009.png",
+        "low_orbit/0010.png",
+        "low_orbit/0011.png",
+        "low_orbit/0012.png",
+        "low_orbit/0013.png",
+        "low_orbit/0014.png",
+        "low_orbit/0015.png",
+        "low_orbit/0016.png",
+        "low_orbit/0017.png",
+        "low_orbit/0018.png",
+        "low_orbit/0019.png",
+        "low_orbit/0020.png",
+        "low_orbit/0021.png",
+        "low_orbit/0022.png",
+        "low_orbit/0023.png",
+        "low_orbit/0024.png",
+        "low_orbit/0025.png",
+        "low_orbit/0026.png",
+        "low_orbit/0027.png",
+        "low_orbit/0028.png",
+        "low_orbit/0029.png",
+        "low_orbit/0030.png",
+        "low_orbit/0031.png",
+        "low_orbit/0032.png",
+        "low_orbit/0033.png",
+        "low_orbit/0034.png",
+        "low_orbit/0035.png",
+        "low_orbit/0036.png",
+        "low_orbit/0037.png",
+        "low_orbit/0038.png",
+        "low_orbit/0039.png",
+        "low_orbit/0040.png",
+        "low_orbit/0041.png",
+        "low_orbit/0042.png",
+        "low_orbit/0043.png",
+        "low_orbit/0044.png",
+        "low_orbit/0045.png",
+        "low_orbit/0046.png",
+        "low_orbit/0047.png",
+        "low_orbit/0048.png",
+        "low_orbit/0049.png",
+        "low_orbit/0050.png",
+        "low_orbit/0051.png",
+        "low_orbit/0052.png",
+        "low_orbit/0053.png",
+        "low_orbit/0054.png",
+        "low_orbit/0055.png",
+        "low_orbit/0056.png",
+        "low_orbit/0057.png",
+        "low_orbit/0058.png",
+        "low_orbit/0059.png",
+        "low_orbit/0060.png",
+        "low_orbit/0061.png",
+        "low_orbit/0062.png",
+        "low_orbit/0063.png",
+        "low_orbit/0064.png",
+        "low_orbit/0065.png",
+        "low_orbit/0066.png",
+        "low_orbit/0067.png",
+        "low_orbit/0068.png",
+        "low_orbit/0069.png",
+        "low_orbit/0070.png",
+        "low_orbit/0071.png",
+        "low_orbit/0072.png",
+        "low_orbit/0073.png",
+        "low_orbit/0074.png",
+        "low_orbit/0075.png",
+        "low_orbit/0076.png",
+        "low_orbit/0077.png",
+        "low_orbit/0078.png",
+        "low_orbit/0079.png",
+        "low_orbit/0080.png",
+        "low_orbit/0081.png",
+        "low_orbit/0082.png",
+        "low_orbit/0083.png",
+        "low_orbit/0084.png",
+        "low_orbit/0085.png",
+        "low_orbit/0086.png",
+        "low_orbit/0087.png",
+        "low_orbit/0088.png",
+        "low_orbit/0089.png",
+        "low_orbit/0090.png",
+        "low_orbit/0091.png",
+        "low_orbit/0092.png",
+        "low_orbit/0093.png",
+        "low_orbit/0094.png",
+        "low_orbit/0095.png",
+        "low_orbit/0096.png",
+        "low_orbit/0097.png",
+        "low_orbit/0098.png",
+        "low_orbit/0099.png",
+        "low_orbit/0100.png",
+        "low_orbit/0101.png",
+        "low_orbit/0102.png",
+        "low_orbit/0103.png",
+        "low_orbit/0104.png",
+        "low_orbit/0105.png",
+        "low_orbit/0106.png",
+        "low_orbit/0107.png",
+        "low_orbit/0108.png",
+        "low_orbit/0109.png",
+        "low_orbit/0110.png",
+        "low_orbit/0111.png",
+        "low_orbit/0112.png",
+        "low_orbit/0113.png",
+        "low_orbit/0114.png",
+        "low_orbit/0115.png",
+        "low_orbit/0116.png",
+        "low_orbit/0117.png",
+        "low_orbit/0118.png",
+        "low_orbit/0119.png",
+        "low_orbit/0120.png",
+        "low_orbit/0121.png",
+        "low_orbit/0122.png",
+        "low_orbit/0123.png",
+        "low_orbit/0124.png",
+        "low_orbit/0125.png",
+        "low_orbit/0126.png",
+        "low_orbit/0127.png",
+        "low_orbit/0128.png",
+        "low_orbit/0129.png",
+        "low_orbit/0130.png",
+        "low_orbit/0131.png",
+        "low_orbit/0132.png",
+        "low_orbit/0133.png",
+        "low_orbit/0134.png",
+        "low_orbit/0135.png",
+        "low_orbit/0136.png",
+        "low_orbit/0137.png",
+        "low_orbit/0138.png",
+        "low_orbit/0139.png",
+        "low_orbit/0140.png",
+        "low_orbit/0141.png",
+        "low_orbit/0142.png",
+        "low_orbit/0143.png",
+        "low_orbit/0144.png",
+        "low_orbit/0145.png",
+        "low_orbit/0146.png",
+        "low_orbit/0147.png",
+        "low_orbit/0148.png",
+        "low_orbit/0149.png",
+        "low_orbit/0150.png",
+        "low_orbit/0151.png",
+        "low_orbit/0152.png",
+        "low_orbit/0153.png",
+        "low_orbit/0154.png",
+        "low_orbit/0155.png",
+        "low_orbit/0156.png",
+        "low_orbit/0157.png",
+        "low_orbit/0158.png",
+        "low_orbit/0159.png",
+        "low_orbit/0160.png",
+        "low_orbit/0161.png",
+        "low_orbit/0162.png",
+        "low_orbit/0163.png",
+        "low_orbit/0164.png",
+        "low_orbit/0165.png",
+        "low_orbit/0166.png",
+        "low_orbit/0167.png",
+        "low_orbit/0168.png",
+        "low_orbit/0169.png",
+        "low_orbit/0170.png",
+        "low_orbit/0171.png",
+        "low_orbit/0172.png",
+        "low_orbit/0173.png",
+        "low_orbit/0174.png",
+        "low_orbit/0175.png",
+        "low_orbit/0176.png",
+        "low_orbit/0177.png",
+        "low_orbit/0178.png",
+        "low_orbit/0179.png",
+        "low_orbit/0180.png",
+        "low_orbit/0181.png",
+        "low_orbit/0182.png",
+        "low_orbit/0183.png",
+        "low_orbit/0184.png",
+        "low_orbit/0185.png",
+        "low_orbit/0186.png",
+        "low_orbit/0187.png",
+        "low_orbit/0188.png",
+        "low_orbit/0189.png",
+        "low_orbit/0190.png",
+        "low_orbit/0191.png",
+        "low_orbit/0192.png",
+        "low_orbit/0193.png",
+        "low_orbit/0194.png",
+        "low_orbit/0195.png",
+        "low_orbit/0196.png",
+        "low_orbit/0197.png",
+        "low_orbit/0198.png",
+        "low_orbit/0199.png",
+        "low_orbit/0200.png",
+        "low_orbit/0201.png",
+        "low_orbit/0202.png",
+        "low_orbit/0203.png",
+        "low_orbit/0204.png",
+        "low_orbit/0205.png",
+        "low_orbit/0206.png",
+        "low_orbit/0207.png",
+        "low_orbit/0208.png",
+        "low_orbit/0209.png",
+        "low_orbit/0210.png",
+        "low_orbit/0211.png",
+        "low_orbit/0212.png",
+        "low_orbit/0213.png",
+        "low_orbit/0214.png",
+        "low_orbit/0215.png",
+        "low_orbit/0216.png",
+        "low_orbit/0217.png",
+        "low_orbit/0218.png",
+        "low_orbit/0219.png",
+        "low_orbit/0220.png",
+        "low_orbit/0221.png",
+        "low_orbit/0222.png",
+        "low_orbit/0223.png",
+        "low_orbit/0224.png",
+        "low_orbit/0225.png",
+        "low_orbit/0226.png",
+        "low_orbit/0227.png",
+        "low_orbit/0228.png",
+        "low_orbit/0229.png",
+        "low_orbit/0230.png",
+        "low_orbit/0231.png",
+        "low_orbit/0232.png",
+        "low_orbit/0233.png",
+        "low_orbit/0234.png",
+        "low_orbit/0235.png",
+        "low_orbit/0236.png",
+        "low_orbit/0237.png",
+        "low_orbit/0238.png",
+        "low_orbit/0239.png",
+        "low_orbit/0240.png",
+        "low_orbit/0241.png",
+        "low_orbit/0242.png",
+        "low_orbit/0243.png",
+        "low_orbit/0244.png",
+        "low_orbit/0245.png",
+        "low_orbit/0246.png",
+        "low_orbit/0247.png",
+        "low_orbit/0248.png",
+        "low_orbit/0249.png",
+        "low_orbit/0250.png",
+        "low_orbit/0251.png",
+        "low_orbit/0252.png",
+        "low_orbit/0253.png",
+        "low_orbit/0254.png",
+        "low_orbit/0255.png",
+        "low_orbit/0256.png",
+        "low_orbit/0257.png",
+        "low_orbit/0258.png",
+        "low_orbit/0259.png",
+        "low_orbit/0260.png",
+        "low_orbit/0261.png",
+        "low_orbit/0262.png",
+        "low_orbit/0263.png",
+        "low_orbit/0264.png",
+        "low_orbit/0265.png",
+        "low_orbit/0266.png",
+        "low_orbit/0267.png",
+        "low_orbit/0268.png",
+        "low_orbit/0269.png",
+        "low_orbit/0270.png",
+        "low_orbit/0271.png",
+        "low_orbit/0272.png",
+        "low_orbit/0273.png",
+        "low_orbit/0274.png",
+        "low_orbit/0275.png",
+        "low_orbit/0276.png",
+        "low_orbit/0277.png",
+        "low_orbit/0278.png",
+        "low_orbit/0279.png",
+        "low_orbit/0280.png",
+        "low_orbit/0281.png",
+        "low_orbit/0282.png",
+        "low_orbit/0283.png",
+        "low_orbit/0284.png",
+        "low_orbit/0285.png",
+        "low_orbit/0286.png",
+        "low_orbit/0287.png",
+        "low_orbit/0288.png",
+        "low_orbit/0289.png",
+        "low_orbit/0290.png",
+        "low_orbit/0291.png",
+        "low_orbit/0292.png",
+        "low_orbit/0293.png",
+        "low_orbit/0294.png",
+        "low_orbit/0295.png",
+        "low_orbit/0296.png",
+        "low_orbit/0297.png",
+        "low_orbit/0298.png",
+        "low_orbit/0299.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0000_0011.png",
+          "sha256": "f0ad84620378c5a578bef38101e3c82c652e01837a12f6b8e042e9b877307a75",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0012_0023.png",
+          "sha256": "65cba3e76a458215d189046065770d7475cb8b98cb128becaf15cf1fee23d1e7",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0024_0035.png",
+          "sha256": "cb1c411d7e843e327b591005d51bd701d4827811b7e76ba40547002b78afb514",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0036_0047.png",
+          "sha256": "268c7e81dc7d2da4c9f3443fde01a87fe771a4af1490c48d60d2b8889f96fdf8",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0048_0059.png",
+          "sha256": "deb09becb4fad510b2b3c4847f8b4c3411658edf3fb855d1325f92853ba24b24",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0060_0071.png",
+          "sha256": "5a4cf608ce87a5fcd9f1ae5cc3480b3d66511aab2c6d13455b1f6a809ff82731",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0072_0083.png",
+          "sha256": "2137c9b90a95df2187e2205127305070647e561a7d43c768eb03393ff7e54ba5",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0084_0095.png",
+          "sha256": "a431b2f4cd8a295a2178f6f443adb85f4c40dc16b415c37ede7bb998885f2a26",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0096_0107.png",
+          "sha256": "0ffab3ccbc18f4938b9fc4ab92d12805373c109aa3692e1683a2d28f7b629c5c",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0108_0119.png",
+          "sha256": "774856f37211566505ea7d39445f24c4b0fe654ad08115bc9cc62ce42b17e7ed",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0120_0131.png",
+          "sha256": "4f3a462c4c8be790d0c13616bc153e5158b4080fad6e73abda5023fa87a2b324",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0132_0143.png",
+          "sha256": "374b7404da039c2093b0680bd8440c202b7a425531ca9bf95ea7136118c1e59b",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0144_0155.png",
+          "sha256": "617f35e339a6f5f7f6750b0ced62163a504c30a4d767c5288a6dbc94d6f340ac",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0156_0167.png",
+          "sha256": "a6f74ae1c56d0091fb3909561adb61daee6e127fa3923ba24d027e743d700f56",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0168_0179.png",
+          "sha256": "950e2ade6e9e1d58e28f554deefb9b6375d4dd08d0c1d9f767d9b850774717e7",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0180_0191.png",
+          "sha256": "79a327f96441e35a42ab5241edc86804ed047da4aedd4d46fde12f8c193013d9",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0192_0203.png",
+          "sha256": "d99895f787dbf38153a8cefcadcbd004f89a66e3db2ace0d1bd52e63eb674c38",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0204_0215.png",
+          "sha256": "08154d17be132bc75c53b956f118daf84e06bf5413c3093fb8acf049bd4fc8c1",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0216_0227.png",
+          "sha256": "a25dd2ef1c6f9267526c1a9659029c991aa1b0596b660cc8bac4ecdc0c99fb57",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0228_0239.png",
+          "sha256": "5394cf407dbedc669e4a938cffa3f32a3b459b09cb1528da8485fcb92b3f4424",
+          "source_indices": [
+            228,
+            239
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0240_0251.png",
+          "sha256": "e5d620a05425b4d8e6bb57456d164d632ba09998b399bded0acc0a9d7f5af14f",
+          "source_indices": [
+            240,
+            251
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0252_0263.png",
+          "sha256": "98936087d6f169d76a8542dc8e936e4785d6396e47f76617378af88d0dca1118",
+          "source_indices": [
+            252,
+            263
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0264_0275.png",
+          "sha256": "fbb3c7970824748dcb62c9d680dbb1ce39e7666c98799c49d3f931efe004c642",
+          "source_indices": [
+            264,
+            275
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0276_0287.png",
+          "sha256": "18f18d1d8c932989f1de1936b0a36a35975866ccc0f3bd3092cb364ad1f96ed1",
+          "source_indices": [
+            276,
+            287
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/low_orbit_0288_0299.png",
+          "sha256": "c4dbe3c3a73622f586c595ffa48d5a7a187e5da3e2f63702e560c705b8c6d248",
+          "source_indices": [
+            288,
+            299
+          ]
+        }
+      ]
+    },
+    "crater_sweep": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 0.003765335539355874,
+        "maximum": 0.003976383712142706,
+        "worst_source_index": 17
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.0,
+        "worst_source_index": 1
+      },
+      "inclusive_endpoint": {
+        "source_frame": "crater_sweep/0240.png",
+        "sha256": "b18f57aac0791a3edc36086076608784dd7ecf94befe88f84e388b91f2bf1004",
+        "mean_delta_from_start": 0.046622201800346375,
+        "mean_delta_from_last_played": 0.003683593822643161
+      },
+      "ordered_source_frames": [
+        "crater_sweep/0000.png",
+        "crater_sweep/0001.png",
+        "crater_sweep/0002.png",
+        "crater_sweep/0003.png",
+        "crater_sweep/0004.png",
+        "crater_sweep/0005.png",
+        "crater_sweep/0006.png",
+        "crater_sweep/0007.png",
+        "crater_sweep/0008.png",
+        "crater_sweep/0009.png",
+        "crater_sweep/0010.png",
+        "crater_sweep/0011.png",
+        "crater_sweep/0012.png",
+        "crater_sweep/0013.png",
+        "crater_sweep/0014.png",
+        "crater_sweep/0015.png",
+        "crater_sweep/0016.png",
+        "crater_sweep/0017.png",
+        "crater_sweep/0018.png",
+        "crater_sweep/0019.png",
+        "crater_sweep/0020.png",
+        "crater_sweep/0021.png",
+        "crater_sweep/0022.png",
+        "crater_sweep/0023.png",
+        "crater_sweep/0024.png",
+        "crater_sweep/0025.png",
+        "crater_sweep/0026.png",
+        "crater_sweep/0027.png",
+        "crater_sweep/0028.png",
+        "crater_sweep/0029.png",
+        "crater_sweep/0030.png",
+        "crater_sweep/0031.png",
+        "crater_sweep/0032.png",
+        "crater_sweep/0033.png",
+        "crater_sweep/0034.png",
+        "crater_sweep/0035.png",
+        "crater_sweep/0036.png",
+        "crater_sweep/0037.png",
+        "crater_sweep/0038.png",
+        "crater_sweep/0039.png",
+        "crater_sweep/0040.png",
+        "crater_sweep/0041.png",
+        "crater_sweep/0042.png",
+        "crater_sweep/0043.png",
+        "crater_sweep/0044.png",
+        "crater_sweep/0045.png",
+        "crater_sweep/0046.png",
+        "crater_sweep/0047.png",
+        "crater_sweep/0048.png",
+        "crater_sweep/0049.png",
+        "crater_sweep/0050.png",
+        "crater_sweep/0051.png",
+        "crater_sweep/0052.png",
+        "crater_sweep/0053.png",
+        "crater_sweep/0054.png",
+        "crater_sweep/0055.png",
+        "crater_sweep/0056.png",
+        "crater_sweep/0057.png",
+        "crater_sweep/0058.png",
+        "crater_sweep/0059.png",
+        "crater_sweep/0060.png",
+        "crater_sweep/0061.png",
+        "crater_sweep/0062.png",
+        "crater_sweep/0063.png",
+        "crater_sweep/0064.png",
+        "crater_sweep/0065.png",
+        "crater_sweep/0066.png",
+        "crater_sweep/0067.png",
+        "crater_sweep/0068.png",
+        "crater_sweep/0069.png",
+        "crater_sweep/0070.png",
+        "crater_sweep/0071.png",
+        "crater_sweep/0072.png",
+        "crater_sweep/0073.png",
+        "crater_sweep/0074.png",
+        "crater_sweep/0075.png",
+        "crater_sweep/0076.png",
+        "crater_sweep/0077.png",
+        "crater_sweep/0078.png",
+        "crater_sweep/0079.png",
+        "crater_sweep/0080.png",
+        "crater_sweep/0081.png",
+        "crater_sweep/0082.png",
+        "crater_sweep/0083.png",
+        "crater_sweep/0084.png",
+        "crater_sweep/0085.png",
+        "crater_sweep/0086.png",
+        "crater_sweep/0087.png",
+        "crater_sweep/0088.png",
+        "crater_sweep/0089.png",
+        "crater_sweep/0090.png",
+        "crater_sweep/0091.png",
+        "crater_sweep/0092.png",
+        "crater_sweep/0093.png",
+        "crater_sweep/0094.png",
+        "crater_sweep/0095.png",
+        "crater_sweep/0096.png",
+        "crater_sweep/0097.png",
+        "crater_sweep/0098.png",
+        "crater_sweep/0099.png",
+        "crater_sweep/0100.png",
+        "crater_sweep/0101.png",
+        "crater_sweep/0102.png",
+        "crater_sweep/0103.png",
+        "crater_sweep/0104.png",
+        "crater_sweep/0105.png",
+        "crater_sweep/0106.png",
+        "crater_sweep/0107.png",
+        "crater_sweep/0108.png",
+        "crater_sweep/0109.png",
+        "crater_sweep/0110.png",
+        "crater_sweep/0111.png",
+        "crater_sweep/0112.png",
+        "crater_sweep/0113.png",
+        "crater_sweep/0114.png",
+        "crater_sweep/0115.png",
+        "crater_sweep/0116.png",
+        "crater_sweep/0117.png",
+        "crater_sweep/0118.png",
+        "crater_sweep/0119.png",
+        "crater_sweep/0120.png",
+        "crater_sweep/0121.png",
+        "crater_sweep/0122.png",
+        "crater_sweep/0123.png",
+        "crater_sweep/0124.png",
+        "crater_sweep/0125.png",
+        "crater_sweep/0126.png",
+        "crater_sweep/0127.png",
+        "crater_sweep/0128.png",
+        "crater_sweep/0129.png",
+        "crater_sweep/0130.png",
+        "crater_sweep/0131.png",
+        "crater_sweep/0132.png",
+        "crater_sweep/0133.png",
+        "crater_sweep/0134.png",
+        "crater_sweep/0135.png",
+        "crater_sweep/0136.png",
+        "crater_sweep/0137.png",
+        "crater_sweep/0138.png",
+        "crater_sweep/0139.png",
+        "crater_sweep/0140.png",
+        "crater_sweep/0141.png",
+        "crater_sweep/0142.png",
+        "crater_sweep/0143.png",
+        "crater_sweep/0144.png",
+        "crater_sweep/0145.png",
+        "crater_sweep/0146.png",
+        "crater_sweep/0147.png",
+        "crater_sweep/0148.png",
+        "crater_sweep/0149.png",
+        "crater_sweep/0150.png",
+        "crater_sweep/0151.png",
+        "crater_sweep/0152.png",
+        "crater_sweep/0153.png",
+        "crater_sweep/0154.png",
+        "crater_sweep/0155.png",
+        "crater_sweep/0156.png",
+        "crater_sweep/0157.png",
+        "crater_sweep/0158.png",
+        "crater_sweep/0159.png",
+        "crater_sweep/0160.png",
+        "crater_sweep/0161.png",
+        "crater_sweep/0162.png",
+        "crater_sweep/0163.png",
+        "crater_sweep/0164.png",
+        "crater_sweep/0165.png",
+        "crater_sweep/0166.png",
+        "crater_sweep/0167.png",
+        "crater_sweep/0168.png",
+        "crater_sweep/0169.png",
+        "crater_sweep/0170.png",
+        "crater_sweep/0171.png",
+        "crater_sweep/0172.png",
+        "crater_sweep/0173.png",
+        "crater_sweep/0174.png",
+        "crater_sweep/0175.png",
+        "crater_sweep/0176.png",
+        "crater_sweep/0177.png",
+        "crater_sweep/0178.png",
+        "crater_sweep/0179.png",
+        "crater_sweep/0180.png",
+        "crater_sweep/0181.png",
+        "crater_sweep/0182.png",
+        "crater_sweep/0183.png",
+        "crater_sweep/0184.png",
+        "crater_sweep/0185.png",
+        "crater_sweep/0186.png",
+        "crater_sweep/0187.png",
+        "crater_sweep/0188.png",
+        "crater_sweep/0189.png",
+        "crater_sweep/0190.png",
+        "crater_sweep/0191.png",
+        "crater_sweep/0192.png",
+        "crater_sweep/0193.png",
+        "crater_sweep/0194.png",
+        "crater_sweep/0195.png",
+        "crater_sweep/0196.png",
+        "crater_sweep/0197.png",
+        "crater_sweep/0198.png",
+        "crater_sweep/0199.png",
+        "crater_sweep/0200.png",
+        "crater_sweep/0201.png",
+        "crater_sweep/0202.png",
+        "crater_sweep/0203.png",
+        "crater_sweep/0204.png",
+        "crater_sweep/0205.png",
+        "crater_sweep/0206.png",
+        "crater_sweep/0207.png",
+        "crater_sweep/0208.png",
+        "crater_sweep/0209.png",
+        "crater_sweep/0210.png",
+        "crater_sweep/0211.png",
+        "crater_sweep/0212.png",
+        "crater_sweep/0213.png",
+        "crater_sweep/0214.png",
+        "crater_sweep/0215.png",
+        "crater_sweep/0216.png",
+        "crater_sweep/0217.png",
+        "crater_sweep/0218.png",
+        "crater_sweep/0219.png",
+        "crater_sweep/0220.png",
+        "crater_sweep/0221.png",
+        "crater_sweep/0222.png",
+        "crater_sweep/0223.png",
+        "crater_sweep/0224.png",
+        "crater_sweep/0225.png",
+        "crater_sweep/0226.png",
+        "crater_sweep/0227.png",
+        "crater_sweep/0228.png",
+        "crater_sweep/0229.png",
+        "crater_sweep/0230.png",
+        "crater_sweep/0231.png",
+        "crater_sweep/0232.png",
+        "crater_sweep/0233.png",
+        "crater_sweep/0234.png",
+        "crater_sweep/0235.png",
+        "crater_sweep/0236.png",
+        "crater_sweep/0237.png",
+        "crater_sweep/0238.png",
+        "crater_sweep/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0000_0011.png",
+          "sha256": "2b9337438dcb85a77e0c0bd6155d4312b8594da384c5e183f42bc51ef2772f34",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0012_0023.png",
+          "sha256": "79ad5cad0397c9c1ea658676b8387e5a5872eb7b5ab4af42cf8c8027ba147b23",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0024_0035.png",
+          "sha256": "3e2ca34c5727c4fdb06617c37d149162a5d870c55b35adb7125f15d14dad9737",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0036_0047.png",
+          "sha256": "91691be722afa0c5f6298009cdcd0bf79397e1e068e35a88aeb5a053e16a0fb8",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0048_0059.png",
+          "sha256": "7790b01b94e9119b2f95f30a30c1a9488dcd9c21a4993638e29b39e6996dcfae",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0060_0071.png",
+          "sha256": "20c191ca3db4587436dcb067ae61ac97eb023a9c2bd71fcabc34042f19ac8a52",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0072_0083.png",
+          "sha256": "63a6aae985f7c88a28a30593827df26ea982d38b29395efb2290a055c8f98a7d",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0084_0095.png",
+          "sha256": "1dee4a5127a73513f33040be9b6d7c82553a8c64d83cd4b0bf636b0e28c4898d",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0096_0107.png",
+          "sha256": "b917924442b0be42462c6f515ede089dd6cc94d979d4cd7fbd8e99d80b30076e",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0108_0119.png",
+          "sha256": "5a8cfa8bd9ee134aff2309c515c87784cb2dc1efb61a293ef7aacd5c597cc642",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0120_0131.png",
+          "sha256": "dde081b64105d095af1ac4742f03cb402584050f475704c68455e760ac0b0486",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0132_0143.png",
+          "sha256": "67ac62d61f2dfd7b123ac3fb2d786a7c760bf1f8a1a0a8dbffce5f32c3e11532",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0144_0155.png",
+          "sha256": "0a4d1267516d9d9ebd1c676d3aa1bbd40c19cebcbdab41ffe2712d281c635f86",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0156_0167.png",
+          "sha256": "c8b8e6b77216372dc1a94a0e6a7522f30fb4673bae5dd9d83129d5375f291e95",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0168_0179.png",
+          "sha256": "2e91cc8d5db9559062a8509fe7ce483cbe225aa3d29169a966bae539abf6b6be",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0180_0191.png",
+          "sha256": "5c3e987ae1ca70ae7b99f4907559f319f6886e9747e43b37e1a6db134ac21545",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0192_0203.png",
+          "sha256": "08013cd45a3f0218b5703d6c011047285e5337c96d6b23dddf0968e0a72b1921",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0204_0215.png",
+          "sha256": "1e3b646ceac99677c6bf773d3ef74154d2f1e3b276e19382faa29d827dbdde57",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0216_0227.png",
+          "sha256": "c298ac7bd28629eb1830a2ffde233df75b0ffb15de45ef3a358329b3d1fc977e",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/crater_sweep_0228_0239.png",
+          "sha256": "a77c1f321a62cc85cddeb6ec533ce3bbf9e788a9bdbddb1630f0146f2d4532ee",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    },
+    "shore_sweep": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 0.002411730820313096,
+        "maximum": 0.0034153820015490055,
+        "worst_source_index": 238
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.0,
+        "worst_source_index": 1
+      },
+      "inclusive_endpoint": {
+        "source_frame": "shore_sweep/0240.png",
+        "sha256": "37f67e3b294d450f261a93eabaaa586b40a7ea1294c4960c08f00a060832fc45",
+        "mean_delta_from_start": 0.08919632434844971,
+        "mean_delta_from_last_played": 0.0034325215965509415
+      },
+      "ordered_source_frames": [
+        "shore_sweep/0000.png",
+        "shore_sweep/0001.png",
+        "shore_sweep/0002.png",
+        "shore_sweep/0003.png",
+        "shore_sweep/0004.png",
+        "shore_sweep/0005.png",
+        "shore_sweep/0006.png",
+        "shore_sweep/0007.png",
+        "shore_sweep/0008.png",
+        "shore_sweep/0009.png",
+        "shore_sweep/0010.png",
+        "shore_sweep/0011.png",
+        "shore_sweep/0012.png",
+        "shore_sweep/0013.png",
+        "shore_sweep/0014.png",
+        "shore_sweep/0015.png",
+        "shore_sweep/0016.png",
+        "shore_sweep/0017.png",
+        "shore_sweep/0018.png",
+        "shore_sweep/0019.png",
+        "shore_sweep/0020.png",
+        "shore_sweep/0021.png",
+        "shore_sweep/0022.png",
+        "shore_sweep/0023.png",
+        "shore_sweep/0024.png",
+        "shore_sweep/0025.png",
+        "shore_sweep/0026.png",
+        "shore_sweep/0027.png",
+        "shore_sweep/0028.png",
+        "shore_sweep/0029.png",
+        "shore_sweep/0030.png",
+        "shore_sweep/0031.png",
+        "shore_sweep/0032.png",
+        "shore_sweep/0033.png",
+        "shore_sweep/0034.png",
+        "shore_sweep/0035.png",
+        "shore_sweep/0036.png",
+        "shore_sweep/0037.png",
+        "shore_sweep/0038.png",
+        "shore_sweep/0039.png",
+        "shore_sweep/0040.png",
+        "shore_sweep/0041.png",
+        "shore_sweep/0042.png",
+        "shore_sweep/0043.png",
+        "shore_sweep/0044.png",
+        "shore_sweep/0045.png",
+        "shore_sweep/0046.png",
+        "shore_sweep/0047.png",
+        "shore_sweep/0048.png",
+        "shore_sweep/0049.png",
+        "shore_sweep/0050.png",
+        "shore_sweep/0051.png",
+        "shore_sweep/0052.png",
+        "shore_sweep/0053.png",
+        "shore_sweep/0054.png",
+        "shore_sweep/0055.png",
+        "shore_sweep/0056.png",
+        "shore_sweep/0057.png",
+        "shore_sweep/0058.png",
+        "shore_sweep/0059.png",
+        "shore_sweep/0060.png",
+        "shore_sweep/0061.png",
+        "shore_sweep/0062.png",
+        "shore_sweep/0063.png",
+        "shore_sweep/0064.png",
+        "shore_sweep/0065.png",
+        "shore_sweep/0066.png",
+        "shore_sweep/0067.png",
+        "shore_sweep/0068.png",
+        "shore_sweep/0069.png",
+        "shore_sweep/0070.png",
+        "shore_sweep/0071.png",
+        "shore_sweep/0072.png",
+        "shore_sweep/0073.png",
+        "shore_sweep/0074.png",
+        "shore_sweep/0075.png",
+        "shore_sweep/0076.png",
+        "shore_sweep/0077.png",
+        "shore_sweep/0078.png",
+        "shore_sweep/0079.png",
+        "shore_sweep/0080.png",
+        "shore_sweep/0081.png",
+        "shore_sweep/0082.png",
+        "shore_sweep/0083.png",
+        "shore_sweep/0084.png",
+        "shore_sweep/0085.png",
+        "shore_sweep/0086.png",
+        "shore_sweep/0087.png",
+        "shore_sweep/0088.png",
+        "shore_sweep/0089.png",
+        "shore_sweep/0090.png",
+        "shore_sweep/0091.png",
+        "shore_sweep/0092.png",
+        "shore_sweep/0093.png",
+        "shore_sweep/0094.png",
+        "shore_sweep/0095.png",
+        "shore_sweep/0096.png",
+        "shore_sweep/0097.png",
+        "shore_sweep/0098.png",
+        "shore_sweep/0099.png",
+        "shore_sweep/0100.png",
+        "shore_sweep/0101.png",
+        "shore_sweep/0102.png",
+        "shore_sweep/0103.png",
+        "shore_sweep/0104.png",
+        "shore_sweep/0105.png",
+        "shore_sweep/0106.png",
+        "shore_sweep/0107.png",
+        "shore_sweep/0108.png",
+        "shore_sweep/0109.png",
+        "shore_sweep/0110.png",
+        "shore_sweep/0111.png",
+        "shore_sweep/0112.png",
+        "shore_sweep/0113.png",
+        "shore_sweep/0114.png",
+        "shore_sweep/0115.png",
+        "shore_sweep/0116.png",
+        "shore_sweep/0117.png",
+        "shore_sweep/0118.png",
+        "shore_sweep/0119.png",
+        "shore_sweep/0120.png",
+        "shore_sweep/0121.png",
+        "shore_sweep/0122.png",
+        "shore_sweep/0123.png",
+        "shore_sweep/0124.png",
+        "shore_sweep/0125.png",
+        "shore_sweep/0126.png",
+        "shore_sweep/0127.png",
+        "shore_sweep/0128.png",
+        "shore_sweep/0129.png",
+        "shore_sweep/0130.png",
+        "shore_sweep/0131.png",
+        "shore_sweep/0132.png",
+        "shore_sweep/0133.png",
+        "shore_sweep/0134.png",
+        "shore_sweep/0135.png",
+        "shore_sweep/0136.png",
+        "shore_sweep/0137.png",
+        "shore_sweep/0138.png",
+        "shore_sweep/0139.png",
+        "shore_sweep/0140.png",
+        "shore_sweep/0141.png",
+        "shore_sweep/0142.png",
+        "shore_sweep/0143.png",
+        "shore_sweep/0144.png",
+        "shore_sweep/0145.png",
+        "shore_sweep/0146.png",
+        "shore_sweep/0147.png",
+        "shore_sweep/0148.png",
+        "shore_sweep/0149.png",
+        "shore_sweep/0150.png",
+        "shore_sweep/0151.png",
+        "shore_sweep/0152.png",
+        "shore_sweep/0153.png",
+        "shore_sweep/0154.png",
+        "shore_sweep/0155.png",
+        "shore_sweep/0156.png",
+        "shore_sweep/0157.png",
+        "shore_sweep/0158.png",
+        "shore_sweep/0159.png",
+        "shore_sweep/0160.png",
+        "shore_sweep/0161.png",
+        "shore_sweep/0162.png",
+        "shore_sweep/0163.png",
+        "shore_sweep/0164.png",
+        "shore_sweep/0165.png",
+        "shore_sweep/0166.png",
+        "shore_sweep/0167.png",
+        "shore_sweep/0168.png",
+        "shore_sweep/0169.png",
+        "shore_sweep/0170.png",
+        "shore_sweep/0171.png",
+        "shore_sweep/0172.png",
+        "shore_sweep/0173.png",
+        "shore_sweep/0174.png",
+        "shore_sweep/0175.png",
+        "shore_sweep/0176.png",
+        "shore_sweep/0177.png",
+        "shore_sweep/0178.png",
+        "shore_sweep/0179.png",
+        "shore_sweep/0180.png",
+        "shore_sweep/0181.png",
+        "shore_sweep/0182.png",
+        "shore_sweep/0183.png",
+        "shore_sweep/0184.png",
+        "shore_sweep/0185.png",
+        "shore_sweep/0186.png",
+        "shore_sweep/0187.png",
+        "shore_sweep/0188.png",
+        "shore_sweep/0189.png",
+        "shore_sweep/0190.png",
+        "shore_sweep/0191.png",
+        "shore_sweep/0192.png",
+        "shore_sweep/0193.png",
+        "shore_sweep/0194.png",
+        "shore_sweep/0195.png",
+        "shore_sweep/0196.png",
+        "shore_sweep/0197.png",
+        "shore_sweep/0198.png",
+        "shore_sweep/0199.png",
+        "shore_sweep/0200.png",
+        "shore_sweep/0201.png",
+        "shore_sweep/0202.png",
+        "shore_sweep/0203.png",
+        "shore_sweep/0204.png",
+        "shore_sweep/0205.png",
+        "shore_sweep/0206.png",
+        "shore_sweep/0207.png",
+        "shore_sweep/0208.png",
+        "shore_sweep/0209.png",
+        "shore_sweep/0210.png",
+        "shore_sweep/0211.png",
+        "shore_sweep/0212.png",
+        "shore_sweep/0213.png",
+        "shore_sweep/0214.png",
+        "shore_sweep/0215.png",
+        "shore_sweep/0216.png",
+        "shore_sweep/0217.png",
+        "shore_sweep/0218.png",
+        "shore_sweep/0219.png",
+        "shore_sweep/0220.png",
+        "shore_sweep/0221.png",
+        "shore_sweep/0222.png",
+        "shore_sweep/0223.png",
+        "shore_sweep/0224.png",
+        "shore_sweep/0225.png",
+        "shore_sweep/0226.png",
+        "shore_sweep/0227.png",
+        "shore_sweep/0228.png",
+        "shore_sweep/0229.png",
+        "shore_sweep/0230.png",
+        "shore_sweep/0231.png",
+        "shore_sweep/0232.png",
+        "shore_sweep/0233.png",
+        "shore_sweep/0234.png",
+        "shore_sweep/0235.png",
+        "shore_sweep/0236.png",
+        "shore_sweep/0237.png",
+        "shore_sweep/0238.png",
+        "shore_sweep/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0000_0011.png",
+          "sha256": "9ea72397b72de94b9470d993fe4f965b77b0bc980d50f5a95c96c9344236faef",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0012_0023.png",
+          "sha256": "352635b431976f1f44ea96a445ca87084519a27ba5f043f0a20c6f7cc9da6836",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0024_0035.png",
+          "sha256": "5db18c36599f60c7e1dcdef02224868a73d76da82b359d7370a0348dc5ed3bc6",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0036_0047.png",
+          "sha256": "d6df2fb82e1bc8d2876a1b6a27fc53faf5c9b1fa183464c762daf586785c04f2",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0048_0059.png",
+          "sha256": "4e56f009e291d1639a12128eb9a1fa94a524bed5ba5c1c50d5190ff126766de4",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0060_0071.png",
+          "sha256": "20a256ad3a430c726c4e3d2f364fe36470491101507142474517601e5f0a4c78",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0072_0083.png",
+          "sha256": "99327b30a35c0f51cb3a1ee309ceefed8ccb5540ae672f43ea1e84f61c38c9f3",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0084_0095.png",
+          "sha256": "d092e680aa1ca755d64732af15d73059c51913ac0a7d1afb463232fa071039a0",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0096_0107.png",
+          "sha256": "6641f5777c97a8ba2ec2c97f2738da97ea99fee8570f1511c8ba4422f0f34dc4",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0108_0119.png",
+          "sha256": "ebd6fd2f55e4d116a45808e5dbd4f967ad5b160403d672235a3f98238f15077c",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0120_0131.png",
+          "sha256": "97d596b26ad050b930378f6fe7a97cdcbf34e000c471c2b3e6db087ba8bb927c",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0132_0143.png",
+          "sha256": "012c1cf56791ca6ca0ac948834d2e82d5893b80bb4c547618dc56e95df69e80d",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0144_0155.png",
+          "sha256": "a06130e4ee5c0cb557543fee9aa524f9212a745ddb702fc210a0afcedcf9573d",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0156_0167.png",
+          "sha256": "c7c7fe84f4b53551a0b6574cf6941d88d13d20e350378b1d335769c3fc30209a",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0168_0179.png",
+          "sha256": "8e84a96a9e35eb833d38cdfd77535c49f3b20e1e2e51f8c4a2c4251acddcde1a",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0180_0191.png",
+          "sha256": "1af91f22da82f0aa1b1383185911302e56ebe1827a47e2e66d8ee87dbf51c7a8",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0192_0203.png",
+          "sha256": "d9254d7838aedabb329cfcce234abf2834babc00861de992aad371ce6c22ea63",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0204_0215.png",
+          "sha256": "c9b8cfe7f925975168e516526c7b7afdd5dce6a86029d11467f96da0c4ebd57c",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0216_0227.png",
+          "sha256": "81fb93ef2cbc2e19b554a39c88f1ad807dea8482b0771fb52e862f9000c8866b",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/tmp/jrpg-island-r40-chronology/shore_sweep_0228_0239.png",
+          "sha256": "4eb081921966fea187144d58e536aa2e2f55c02bda6a71531de793eee4611b3f",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Pixel differences include expected camera and water motion.",
+    "Flash counts flag candidates for inspection, not automatic art judgments.",
+    "Ordered burst sheets use every consecutive source frame; no interpolated pictures.",
+    "Continuous playback and independent visual assessment remain required."
+  ]
+}

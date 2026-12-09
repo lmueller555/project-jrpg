@@ -1,0 +1,455 @@
+{
+  "candidate_id": "main-island-r40",
+  "manifest_sha256": "0a6515cdf641554f09f5f67b548319a930967f252616af72a2bf0a37704a8afb",
+  "game_validation_sha256": "baac67828c81212f44432900eeaf8f7645b2cac7188eccee5fa0e4b3d9bce2b5",
+  "comparisons": [
+    {
+      "case": "view_01_wnw_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_01_wnw.png",
+      "reference_sha256": "ed9934e6ba026f796cd61bbd3e3d64de947183737827cede241841b0666b09af",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_01_wnw_neutral.png",
+      "game_capture_sha256": "e1ed7f550503ff51a355096be82bf30e20fcb64eb42b93bad847254f0351c729",
+      "comparison": "compare_view_01_wnw_neutral.png",
+      "comparison_sha256": "12787825ab184892bbf4ea665988b41144e61fbbc0f953a8e743495621798b32"
+    },
+    {
+      "case": "view_02_nnw_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_02_nnw.png",
+      "reference_sha256": "5ea2d0ee48fca1cae120c1d4fb7c3ac48da2462cf377fc9cc4ae64111eb9a37a",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_02_nnw_neutral.png",
+      "game_capture_sha256": "e4b26900fb0ea790e7b6dda4f366bf6b6c713ddf7ca091795661750f8884d175",
+      "comparison": "compare_view_02_nnw_neutral.png",
+      "comparison_sha256": "037e9d9c726beb1ec1a451c38dfda745aa33971b60926c74abe8777f963f4837"
+    },
+    {
+      "case": "view_03_nne_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_03_nne.png",
+      "reference_sha256": "91f11137807a05c1053b2f0b15494968643a5c518cd4f8e381f5419deed5749a",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_03_nne_neutral.png",
+      "game_capture_sha256": "538aae9b589e04f6cd22bdc02fdd04d6cbe67f4577cd3b89b5ce32110457a96d",
+      "comparison": "compare_view_03_nne_neutral.png",
+      "comparison_sha256": "27a38d5563b195d733d7bfd8012d03f338c9e30a8ab4c98661b77308e9c32a27"
+    },
+    {
+      "case": "view_04_ene_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_04_ene.png",
+      "reference_sha256": "33279933dc1c579df595cf23a3d1ec6b81467bc450652e95128fa5a62c8d9780",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_04_ene_neutral.png",
+      "game_capture_sha256": "e37a75420ffea2f809cf6be80594923d6c8920a150da2b43e003f2af6a3f7286",
+      "comparison": "compare_view_04_ene_neutral.png",
+      "comparison_sha256": "b8f403025a5ee992e9038b60ccc7d32ba8bb3089c2d33a890fd6527373b0b8d2"
+    },
+    {
+      "case": "view_05_ese_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_05_ese.png",
+      "reference_sha256": "bef62833f64522e1055ea2e299bac7b251dc8892958565393d1963d1205af023",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_05_ese_neutral.png",
+      "game_capture_sha256": "186d43b4c7adeba0c4a0cdda3a2bd09f55d7e4dd0e440b102600ff58d97517d8",
+      "comparison": "compare_view_05_ese_neutral.png",
+      "comparison_sha256": "19c42e47ea53d12a57c0377830fcdab95620606aa4b9da35216f9abe28f15056"
+    },
+    {
+      "case": "view_06_sse_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_06_sse.png",
+      "reference_sha256": "d545941f89672470e176e904b7c53f85cef641c42147999af3cd6be84d93d0ac",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_06_sse_neutral.png",
+      "game_capture_sha256": "b82d96c322b744e31bde55a8e1708b8be0cf97ec629f06f6cb5ef7d3b618d886",
+      "comparison": "compare_view_06_sse_neutral.png",
+      "comparison_sha256": "8c85de8f9c50d144658a5335283ab73710ee7c329803ff907037cb800d23158b"
+    },
+    {
+      "case": "view_07_ssw_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_07_ssw.png",
+      "reference_sha256": "ba1dba1967da407567fd7921973a61df1dceb7114b23a8af6ec3f64b356a8d2d",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_07_ssw_neutral.png",
+      "game_capture_sha256": "291d1de1582705d605660dbff21e32eeb17a5414c63f03dae7ea651aa5cd9f63",
+      "comparison": "compare_view_07_ssw_neutral.png",
+      "comparison_sha256": "b61bacc0e4efa992c8e8f2f5fa6e3c1b497335844bb6830814f8065d08fe522c"
+    },
+    {
+      "case": "view_08_wsw_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_08_wsw.png",
+      "reference_sha256": "eb23c5147db153e51608882fbc43af381f40e56fbd5fb00cfdfce93844a5fbf8",
+      "reference_crop_normalized": [
+        0.02,
+        0.08,
+        0.98,
+        0.93
+      ],
+      "game_capture": "game/view_08_wsw_neutral.png",
+      "game_capture_sha256": "870a345cf403ab61c4a25a32eebdf2057c24218932c438cd910b71138ee16003",
+      "comparison": "compare_view_08_wsw_neutral.png",
+      "comparison_sha256": "61b071ebdf12d7eb5076c9fb54b59db1e3ca47d40fa1ca1dbff3323948c4e8dc"
+    },
+    {
+      "case": "merovar_night",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "reference_sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245",
+      "reference_crop_normalized": null,
+      "game_capture": "game/merovar_night.png",
+      "game_capture_sha256": "48c13cf0348f305467e54b3f78d9666f5da2c5970f6cca8bb2bd32e6b54ed541",
+      "comparison": "compare_merovar_night.png",
+      "comparison_sha256": "8a7a93a725ed0afc07c8b1e553af8932e9d0b1f23bfe8f70640a090bc95fd724"
+    },
+    {
+      "case": "reverse_night",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "reference_sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2",
+      "reference_crop_normalized": null,
+      "game_capture": "game/reverse_night.png",
+      "game_capture_sha256": "27b344fd444469ee973d4cedcb51123bd3045bb705975344a54e643f924db1aa",
+      "comparison": "compare_reverse_night.png",
+      "comparison_sha256": "45158197134e9045dcfe3ca67837f83c512bff973b3648055d6e45f5d246658c"
+    },
+    {
+      "case": "crater_oblique_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+      "reference_crop_normalized": [
+        0,
+        0.49,
+        0.52,
+        0.96
+      ],
+      "game_capture": "game/crater_oblique_neutral.png",
+      "game_capture_sha256": "495543e665e8430089e430dcf69b3e17adcfd5b02a17f8664491730fcbd5af33",
+      "comparison": "compare_crater_oblique_neutral.png",
+      "comparison_sha256": "7b03c031cb5f418a269fd41793c1edca3db68d4273e26f9995ef5cdbc164c8bf"
+    },
+    {
+      "case": "crater_oblique_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+      "reference_crop_normalized": [
+        0,
+        0.49,
+        0.52,
+        0.96
+      ],
+      "game_capture": "game/crater_oblique_moonlit.png",
+      "game_capture_sha256": "664a37f293890a1caf5746ac81cfb519f1aca1eda7fdb6e8be69d060a712fa1d",
+      "comparison": "compare_crater_oblique_moonlit.png",
+      "comparison_sha256": "795abc1ec4a4759962393f3ed2040b199234c83c0bd210e8623b0e2d202f0fe0"
+    },
+    {
+      "case": "crater_floor_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+      "reference_crop_normalized": [
+        0.53,
+        0.49,
+        0.99,
+        0.96
+      ],
+      "game_capture": "game/crater_floor_neutral.png",
+      "game_capture_sha256": "d12c4d4155bdfced526065622bceb2976e047a4d4b7e17abbd49708975fd0f7e",
+      "comparison": "compare_crater_floor_neutral.png",
+      "comparison_sha256": "df235c6f3d56dfaadb19272dce5257e9a979231546140169c974f269f604ece9"
+    },
+    {
+      "case": "crater_floor_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+      "reference_crop_normalized": [
+        0.53,
+        0.49,
+        0.99,
+        0.96
+      ],
+      "game_capture": "game/crater_floor_moonlit.png",
+      "game_capture_sha256": "8bb68c7e59daf1be78aa8c01506ad0667b1096eec02d5dd0057d24a35fb7080c",
+      "comparison": "compare_crater_floor_moonlit.png",
+      "comparison_sha256": "8803cde21ffc4332270e77d28f79b9edb25dc681d95cce3371317a971b650332"
+    },
+    {
+      "case": "vent_detail_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+      "reference_crop_normalized": [
+        0.53,
+        0.49,
+        0.99,
+        0.96
+      ],
+      "game_capture": "game/vent_detail_neutral.png",
+      "game_capture_sha256": "49d530b7c15df6f7d80e9b2e1ad495c99af4e8e1546a1384d246952f7a13ad2b",
+      "comparison": "compare_vent_detail_neutral.png",
+      "comparison_sha256": "3ff33b2615c6b50d6a03a92c5da9d6867f4c0e08b65cca574e386d6801ee67bc"
+    },
+    {
+      "case": "vent_detail_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "reference_sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7",
+      "reference_crop_normalized": [
+        0.53,
+        0.49,
+        0.99,
+        0.96
+      ],
+      "game_capture": "game/vent_detail_moonlit.png",
+      "game_capture_sha256": "eb7d79181ea42eff4f4d81727e5945383b46ba8a857f039b077c541111220f55",
+      "comparison": "compare_vent_detail_moonlit.png",
+      "comparison_sha256": "ca26b7dec4b2cc698c6dcfaac414ed502d5ec6cbe06cf81803007b3e0fa12771"
+    },
+    {
+      "case": "shoreline_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0,
+        0.08,
+        0.5,
+        0.5
+      ],
+      "game_capture": "game/shoreline_neutral.png",
+      "game_capture_sha256": "3b3c534b59b676501eced2da1a4c3892c0ce5ad7f706aed8e96d1535e435f4d5",
+      "comparison": "compare_shoreline_neutral.png",
+      "comparison_sha256": "f716a0d48369414b279f0481d3fb9365fb146a439d1541fb7a43d4212698c6be"
+    },
+    {
+      "case": "shoreline_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0,
+        0.08,
+        0.5,
+        0.5
+      ],
+      "game_capture": "game/shoreline_moonlit.png",
+      "game_capture_sha256": "a559ec100bd81ac54ef9ba2c4d3c7a7e59246b462519ca154f507788404790ae",
+      "comparison": "compare_shoreline_moonlit.png",
+      "comparison_sha256": "1221c92c0139419d381b632160cee76d99aaf4efc73fbbc55495d27a25590923"
+    },
+    {
+      "case": "foreland_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0.5,
+        0.08,
+        1,
+        0.5
+      ],
+      "game_capture": "game/foreland_neutral.png",
+      "game_capture_sha256": "ff5c03fc3bcce8ad2fedb43050c5df8c7e4abc3267082666807e5c444b2d00ba",
+      "comparison": "compare_foreland_neutral.png",
+      "comparison_sha256": "f8224faa2d6787f6a2b5fb1ab353d85738556f6a4cf42a84c17919ddb3a39d41"
+    },
+    {
+      "case": "foreland_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0.5,
+        0.08,
+        1,
+        0.5
+      ],
+      "game_capture": "game/foreland_moonlit.png",
+      "game_capture_sha256": "ebc8bbabf111bba2d503fd18ab32acc1b7aed423cfe0719c2fde2e843582e38f",
+      "comparison": "compare_foreland_moonlit.png",
+      "comparison_sha256": "dbe43858fc92804f13ca5cf3b90eb474ac423b6bb5d9fbf5a7d29371a16ab7d1"
+    },
+    {
+      "case": "outcrop_ground_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0,
+        0.5,
+        0.5,
+        0.97
+      ],
+      "game_capture": "game/outcrop_ground_neutral.png",
+      "game_capture_sha256": "f3dd62e8a4e645707f71d76a72faf6dfb98555d67c84704b379149f401eac9eb",
+      "comparison": "compare_outcrop_ground_neutral.png",
+      "comparison_sha256": "f4f9b9182a1c977e1c13f6127d1d009f0cc4bff416d082c24f296c76e5381418"
+    },
+    {
+      "case": "outcrop_ground_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0,
+        0.5,
+        0.5,
+        0.97
+      ],
+      "game_capture": "game/outcrop_ground_moonlit.png",
+      "game_capture_sha256": "09a19cc17a5cf15f1a399df5aa464b6922abf3935667d60dcae03b28bfa426e6",
+      "comparison": "compare_outcrop_ground_moonlit.png",
+      "comparison_sha256": "249949660c30f1419eaa5a42e454af8d315930ddefcd019409493b759844b20e"
+    },
+    {
+      "case": "merovar_pad_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0.5,
+        0.5,
+        1,
+        0.97
+      ],
+      "game_capture": "game/merovar_pad_neutral.png",
+      "game_capture_sha256": "49914c3ee94de2b89c72c28a5173ace5bd16039e16c05e504338442d25779af8",
+      "comparison": "compare_merovar_pad_neutral.png",
+      "comparison_sha256": "e710ee0dd6cd10de6a3245eda8e8be92e99c1e1f21ae4b75e85e0f868e9a6c3c"
+    },
+    {
+      "case": "merovar_pad_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0.5,
+        0.5,
+        1,
+        0.97
+      ],
+      "game_capture": "game/merovar_pad_moonlit.png",
+      "game_capture_sha256": "933809aad30ba5a6f89694c087dcc0adc0b7278375e0a6fcbe7a3c73ba7b3e35",
+      "comparison": "compare_merovar_pad_moonlit.png",
+      "comparison_sha256": "1456490d5af4fdb09ede316143d9466eded5b68767496fa6519d2f68f0d36ab9"
+    },
+    {
+      "case": "damar_pad_neutral",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0.5,
+        0.5,
+        1,
+        0.97
+      ],
+      "game_capture": "game/damar_pad_neutral.png",
+      "game_capture_sha256": "a7f13f412b7f10ccc800d9abec37eb58b8ecfbf113c202505090b76c4b559adb",
+      "comparison": "compare_damar_pad_neutral.png",
+      "comparison_sha256": "bf5113463d7f8901547ba633ca384bca7d15616e75c8139c230abfa2a54f3971"
+    },
+    {
+      "case": "damar_pad_moonlit",
+      "reference_path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "reference_sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f",
+      "reference_crop_normalized": [
+        0.5,
+        0.5,
+        1,
+        0.97
+      ],
+      "game_capture": "game/damar_pad_moonlit.png",
+      "game_capture_sha256": "685a6acd7e63b1e9eca8b0d3e449a3bc985a800f0c8eb005b017d468e5414650",
+      "comparison": "compare_damar_pad_moonlit.png",
+      "comparison_sha256": "b626f184ed4aa8cac373e66ae2a4d8dcb2d6a765f55419e777747e44f1bf8876"
+    }
+  ],
+  "silhouette_overlays": [
+    {
+      "case": "view_01_wnw_neutral",
+      "file": "silhouette_overlay_view_01_wnw_neutral.png",
+      "sha256": "42e9b936d4162b573eac97a913c1be0a73f23648972a7b8462bb98bdc9cbd475"
+    },
+    {
+      "case": "view_02_nnw_neutral",
+      "file": "silhouette_overlay_view_02_nnw_neutral.png",
+      "sha256": "db8d54008b00b7efba21af796afaa96bc33acc9d2f390e307fd913aa37dee228"
+    },
+    {
+      "case": "view_03_nne_neutral",
+      "file": "silhouette_overlay_view_03_nne_neutral.png",
+      "sha256": "bf961fb8b33e6e82d9a0cd7c65557798b9f2603c1336f7b05695a954766ca74c"
+    },
+    {
+      "case": "view_04_ene_neutral",
+      "file": "silhouette_overlay_view_04_ene_neutral.png",
+      "sha256": "99b4b7b9f51db09821414db6ee7080cf5827743dd7b0d24bf662e7e75df01c36"
+    },
+    {
+      "case": "view_05_ese_neutral",
+      "file": "silhouette_overlay_view_05_ese_neutral.png",
+      "sha256": "d1e426e2e0b652f278087954981b07a0dece4c11ca647cb2d6365f5a8708b2ff"
+    },
+    {
+      "case": "view_06_sse_neutral",
+      "file": "silhouette_overlay_view_06_sse_neutral.png",
+      "sha256": "00182a6456deca169385b57c2e398bc85988fd3182589f8cb5cae9ce3edbe22a"
+    },
+    {
+      "case": "view_07_ssw_neutral",
+      "file": "silhouette_overlay_view_07_ssw_neutral.png",
+      "sha256": "e09b693d70407415544d6ce1c8a5d2414f91e0c71f6ec6662662f4b28f4e0456"
+    },
+    {
+      "case": "view_08_wsw_neutral",
+      "file": "silhouette_overlay_view_08_wsw_neutral.png",
+      "sha256": "e8dca243e4d2ede81ac454393580016135faf02138fc49c576f14c03882eb3a8"
+    },
+    {
+      "case": "plan_neutral",
+      "file": "silhouette_overlay_plan_neutral.png",
+      "sha256": "fa06d73249c4b620ab02dc8c4151b8b2c574c6527d76cc8fe92c1ed2ac63bf76"
+    },
+    {
+      "case": "elevation_north",
+      "file": "silhouette_overlay_elevation_north.png",
+      "sha256": "f20cc458020bd0a04e37a57390d363de6432ebe3627b1d34e0f3262e4c2175a2"
+    },
+    {
+      "case": "elevation_south",
+      "file": "silhouette_overlay_elevation_south.png",
+      "sha256": "5c3ba32874a6a7935f82db1bf7c5245a23c9e605822cb2b68f6ca9fc26e7ce0c"
+    },
+    {
+      "case": "elevation_east",
+      "file": "silhouette_overlay_elevation_east.png",
+      "sha256": "12979cb3c075f8b06aa928196944a336067eb7494a0c5cfe02c3577587e0478c"
+    },
+    {
+      "case": "elevation_west",
+      "file": "silhouette_overlay_elevation_west.png",
+      "sha256": "de46c7baa44caf470aa1032f9d937bbee096b82a2da83720f8388b75b8caccd8"
+    }
+  ],
+  "limits": "Painted views are approximate projections; no geometry warping or evidence retouching. Masks are actual saved geometry with labeled diagnostic shader override."
+}

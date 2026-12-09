@@ -15,24 +15,27 @@ BANK = ROOT / 'assets/story/fire_veinhold_material_study'
 OUT = ROOT / 'docs/reviews/fire_veinhold_material_study'
 
 
-def analyze(output, chronology=None):
+def analyze(output, chronology=None, *, bank=BANK, segments=None, loop_segments=None):
     output.mkdir(parents=True,exist_ok=True)
-    manifest = json.loads((BANK / 'manifest.json').read_text())
+    manifest = json.loads((bank / 'manifest.json').read_text())
+    segments = segments or ['neutral', 'moonlit', 'water_loop', 'cast_neutral', 'cast_moonlit']
+    loop_segments = ['water_loop'] if loop_segments is None else loop_segments
     import hashlib
     result = {'candidate_id': manifest['candidate_id'],
-              'manifest_sha256':hashlib.sha256((BANK/'manifest.json').read_bytes()).hexdigest(),
+              'manifest_sha256':hashlib.sha256((bank/'manifest.json').read_bytes()).hexdigest(),
               'source_freeze_sha256':manifest['source_freeze_sha256'], 'fps': 60, 'sequences': {},
               'limits': ['Pixel differences include expected camera and water motion.',
                          'Flash counts flag candidates for inspection, not automatic art judgments.',
                          'Ordered burst sheets use every consecutive source frame; no interpolated pictures.',
                          'Continuous playback and independent visual assessment remain required.']}
-    for name in ['neutral', 'moonlit', 'water_loop', 'cast_neutral', 'cast_moonlit']:
+    for name in segments:
         case=next(case for case in manifest['cases'] if case['id']==name+'_motion')
-        count=240 if name=='water_loop' else round(case['duration']*60)
-        names = [f'{name}/{n:04}.png' for n in range(count)]
+        count=round(case['duration']*60)
+        names = case['frames'][:count]
+        assert len(names)==count
         arrays = []
         for relative in names:
-            with Image.open(BANK / relative) as frame:
+            with Image.open(bank / relative) as frame:
                 arrays.append(np.asarray(frame.convert('RGB'), dtype=np.float32) / 255)
         frames = np.stack(arrays)
         differences = np.abs(frames[1:] - frames[:-1]).mean(axis=(1, 2, 3))
@@ -47,11 +50,20 @@ def analyze(output, chronology=None):
                                               'worst_source_index': worst},
                   'isolated_flash_fraction': {'maximum': float(flashes.max()),
                                                'worst_source_index': int(np.argmax(flashes)) + 1}}
-        if name == 'water_loop':
+        assert len(case['frames'])==count+1, 'Missing inclusive endpoint'
+        endpoint_path=bank/case['frames'][count]
+        with Image.open(endpoint_path) as image:
+            endpoint=np.asarray(image.convert('RGB'),dtype=np.float32)/255
+        report['inclusive_endpoint']={'source_frame':case['frames'][count],
+            'sha256':hashlib.sha256(endpoint_path.read_bytes()).hexdigest(),
+            'mean_delta_from_start':float(np.abs(endpoint-frames[0]).mean()),
+            'mean_delta_from_last_played':float(np.abs(endpoint-frames[-1]).mean())}
+        if name in loop_segments:
+            assert report['inclusive_endpoint']['mean_delta_from_start']<=.5/255, 'Rendered loop endpoint does not close'
             seam = float(np.abs(frames[-1] - frames[0]).mean())
             report['loop_boundary_delta'] = seam
             seam_flashes=[]
-            for index in [239,0]:
+            for index in [count-1,0]:
                 previous,middle,following=frames[(index-1)%count],frames[index],frames[(index+1)%count]
                 excursion=np.abs(middle-(previous+following)/2).max(axis=2)
                 agreement=np.abs(previous-following).max(axis=2)
@@ -78,7 +90,7 @@ def analyze(output, chronology=None):
                 draw = ImageDraw.Draw(board)
                 for slot, index in enumerate(range(offset, offset + 12)):
                     x, y = slot % 4 * 480, slot // 4 * 346
-                    with Image.open(BANK / names[index]) as frame:
+                    with Image.open(bank / names[index]) as frame:
                         board.paste(frame.convert('RGB'), (x, y + 26))
                     draw.text((x + 5, y + 5), f'{name} {index:04} / {index / 60:.4f}s', fill='white')
                 path = chronology / f'{name}_{offset:04}_{offset + 11:04}.png'
@@ -90,16 +102,15 @@ def analyze(output, chronology=None):
         bursts = {'worst_delta': list(range(start, start + 12))}
         flash_start = max(0, min(count-12, int(np.argmax(flashes)) - 4))
         bursts['worst_flash'] = list(range(flash_start, flash_start + 12))
-        if name != 'water_loop':
-            bursts['endpoint'] = list(range(count-11,count+1))
-        if name == 'water_loop':
-            bursts['seam'] = [234, 235, 236, 237, 238, 239, 0, 1, 2, 3, 4, 5]
+        bursts['endpoint'] = list(range(count-11,count+1))
+        if name in loop_segments:
+            bursts['seam'] = list(range(count-6,count))+list(range(6))
         for kind, indices in bursts.items():
             board = Image.new('RGB', (1920, 1038), '#101925')
             draw = ImageDraw.Draw(board)
             for slot, index in enumerate(indices):
                 x, y = (slot % 4) * 480, (slot // 4) * 346
-                with Image.open(BANK / f'{name}/{index:04}.png') as frame:
+                with Image.open(bank / case['frames'][index]) as frame:
                     board.paste(frame.convert('RGB'), (x, y + 26))
                 draw.text((x + 5, y + 5), f'{name} {kind}: frame {index:04} / {index / 60:.4f}s', fill='white')
             board.save(output / f'temporal_{name}_{kind}.png', optimize=True)

@@ -6,6 +6,7 @@ Only the setup is manufactured; no story lines or animation clocks are copied.
 """
 from dataclasses import dataclass
 from functools import partial
+from pathlib import Path
 from typing import Callable
 
 import pygame
@@ -154,6 +155,17 @@ def _fire_veinhold_material_study(game, playback):
     game.opening_audio.set_paused(True)
     game.music.stop()
     game.cinematic = MaterialStudyPlayer(game)
+    game.cinematic.start(on_finish=playback.done)
+    playback.watch(lambda: not game.cinematic.active)
+
+
+def _fire_veinhold_main_island_study(game, playback):
+    from material_study_player import MaterialStudyPlayer
+    playback.hold_seconds = 0.
+    game.opening_audio.set_paused(True)
+    game.music.stop()
+    game.cinematic = MaterialStudyPlayer(game, manifest_path=(
+        Path(__file__).resolve().parent / 'assets/story/fire_veinhold_main_island_study/manifest.json'))
     game.cinematic.start(on_finish=playback.done)
     playback.watch(lambda: not game.cinematic.active)
 
@@ -418,6 +430,10 @@ GALLERY_ENTRIES = (
            'Scene Studies', 'Local Blender study: matched materials, fixed moonlight, cast calibration and 60 FPS motion.',
            'assets/ui/gallery/fire_veinhold_material_study.png',
            'P: pause · [ / ]: study · R: restart · Esc: Gallery', _fire_veinhold_material_study),
+    GalleryEntry('fire_veinhold_main_island_study', 'Fire Veinhold — Main Island & Inactive Volcano',
+           'Scene Studies', 'Blender island terrain: eight directions, crater, shore, supported landings and 60 FPS inspection paths.',
+           'assets/ui/gallery/fire_veinhold_main_island_study.png',
+           'P: pause · [ / ]: study · R: restart · Esc: Gallery', _fire_veinhold_main_island_study),
     GalleryEntry('mira_arm_rig', 'Mira: Aether Arm Rig', 'Scene Studies',
            'A 45-second wearable arm-rig art study with local power-routing controls. '
            'Future techniques are animation previews; they do not change battle rules.',
