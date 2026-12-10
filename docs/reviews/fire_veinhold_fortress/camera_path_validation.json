@@ -1,0 +1,6344 @@
+{
+  "pass": true,
+  "candidate_id": "fortress-r27",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "blend_sha256": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55",
+  "capture_recipe": {
+    "recipe": "docs/reviews/fire_veinhold_fortress/capture_recipe.json",
+    "recipe_sha256": "d8dbf76671850944c7bbf724fd48d2601be0fc8d0200f4f6fd69fa59c6979e16",
+    "capture_helper": "tools/fire_veinhold_fortress_capture.py",
+    "capture_helper_sha256": "d3dd7e149d63c8a94cc029887811f419e450b4eb2e3a0962eb49e3892f70cad0"
+  },
+  "audit_script_sha256": "2d15d73d160f3adb9ab513d646c077fe3d5bebb0cc0f2877844254073aa6c79b",
+  "samples": [
+    {
+      "index": 0,
+      "position": [
+        58.883476483184495,
+        -1608.8834764831845,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07107710838317871,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "position": [
+        49.579175641707025,
+        -1618.090849541004,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07259351015090942,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "position": [
+        40.17896733800853,
+        -1627.2002851229527,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07414472103118896,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "position": [
+        30.683882410861088,
+        -1636.2107842767641,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07573062181472778,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "position": [
+        21.094962103325884,
+        -1645.121358899668,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07735025882720947,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "position": [
+        11.413257948572891,
+        -1653.9310318467424,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07900285720825195,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "position": [
+        1.639831654564773,
+        -1662.6388370380746,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08068829774856567,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "position": [
+        -8.224245012367987,
+        -1671.2438195646955,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08174578845500946,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "position": [
+        -18.177890345061883,
+        -1679.7450357933028,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08004027605056763,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "position": [
+        -28.220012814137704,
+        -1688.1415534697364,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07836727052927017,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "position": [
+        -38.34951118770323,
+        -1696.4324518212136,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07672712951898575,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "position": [
+        -48.56527465211184,
+        -1704.6168216572996,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07512050867080688,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "position": [
+        -58.866182933779555,
+        -1712.693765469613,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07354766875505447,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "position": [
+        -69.25110642203128,
+        -1720.6623975302455,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07200974971055984,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "position": [
+        -79.71890629298036,
+        -1728.5218439888931,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07050713151693344,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "position": [
+        -90.26843463440844,
+        -1736.2712429686842,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06904029846191406,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "position": [
+        -100.89853457165123,
+        -1743.9097446606925,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06760995835065842,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "position": [
+        -111.60804039446032,
+        -1751.43651141713,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06621693819761276,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "position": [
+        -122.3957776848365,
+        -1758.8507178432021,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06486180424690247,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "position": [
+        -133.2605634458199,
+        -1766.1515508876244,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06354495137929916,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "position": [
+        -144.2012062312159,
+        -1773.3382099317798,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.062267664819955826,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "position": [
+        -155.21650627625422,
+        -1780.4099068775188,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06103018298745155,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "position": [
+        -166.30525562915284,
+        -1787.3658662335797,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05983322486281395,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "position": [
+        -177.46623828358724,
+        -1794.2053252006333,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.058677542954683304,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "position": [
+        -188.69823031203566,
+        -1800.9275337549295,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05756344273686409,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "position": [
+        -200.0000000000001,
+        -1807.5317547305483,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05649222806096077,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "position": [
+        -211.37030798107378,
+        -1814.0172639002367,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05546457692980766,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "position": [
+        -222.807907372856,
+        -1820.3833500548294,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.054480720311403275,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "position": [
+        -234.31154391368239,
+        -1826.6293150812403,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05354207009077072,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "position": [
+        -245.87995610017242,
+        -1832.754474039018,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05264859274029732,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "position": [
+        -257.5118753255664,
+        -1838.7581552354598,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05180145427584648,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "position": [
+        -269.2060260188408,
+        -1844.6397002992662,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05100126564502716,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "position": [
+        -280.96112578459054,
+        -1850.3984642527419,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05024894326925278,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "position": [
+        -292.7758855436589,
+        -1856.033815582524,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04954509064555168,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "position": [
+        -304.64900967449853,
+        -1861.5451363088357,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04889044910669327,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "position": [
+        -316.57919615524946,
+        -1866.931822053251,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04828571900725365,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "position": [
+        -328.56513670652424,
+        -1872.1932821049763,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047732122242450714,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "position": [
+        -340.60551693487105,
+        -1877.3289394856256,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04722981154918671,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "position": [
+        -352.6990164769161,
+        -1882.3382310124935,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.046779733151197433,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "position": [
+        -364.8443091441523,
+        -1887.2206073603143,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04638287052512169,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "position": [
+        -377.0400630683747,
+        -1891.9755331215022,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.046039797365665436,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "position": [
+        -389.2849408477308,
+        -1896.6024868648642,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04575200378894806,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "position": [
+        -401.5775996933859,
+        -1901.1009611927818,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04551894590258598,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "position": [
+        -413.91669157677075,
+        -1905.4704627968513,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04534246399998665,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "position": [
+        -426.3008633774121,
+        -1909.710512511982,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04522302746772766,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "position": [
+        -438.72875703131564,
+        -1913.820645368942,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045161426067352295,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "position": [
+        -451.1990096798913,
+        -1917.8004106453461,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04515860602259636,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "position": [
+        -463.7102538194104,
+        -1921.649371915084,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04521489143371582,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "position": [
+        -476.26111745096307,
+        -1925.3671070961786,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04533139988780022,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "position": [
+        -488.8502242309178,
+        -1928.9532084970726,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045509424060583115,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "position": [
+        -501.4761936218493,
+        -1932.4072828613355,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045748788863420486,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "position": [
+        -514.1376410439315,
+        -1935.7289514107888,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.046051025390625,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "position": [
+        -526.8331780267736,
+        -1938.917849887045,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04641661047935486,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "position": [
+        -539.5614123616804,
+        -1941.9736285914503,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.046846505254507065,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "position": [
+        -552.3209482543216,
+        -1944.8959524234342,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047341275960206985,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "position": [
+        -565.1103864778008,
+        -1947.684500917257,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047901932150125504,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "position": [
+        -577.9283245260921,
+        -1950.3389682771522,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04852936789393425,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "position": [
+        -590.7733567678442,
+        -1952.859063410861,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04922374337911606,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "position": [
+        -603.6440746005208,
+        -1955.2445099615522,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04998648911714554,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "position": [
+        -616.5390666048718,
+        -1957.495046338131,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05081820487976074,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "position": [
+        -629.4569186997113,
+        -1959.6104257439222,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05171941593289375,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "position": [
+        -642.3962142969856,
+        -1961.5904162037355,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05269110947847366,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "position": [
+        -655.3555344571195,
+        -1963.4348005893046,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05373411998152733,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "position": [
+        -668.3334580446193,
+        -1965.143376643097,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05484890192747116,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "position": [
+        -681.3285618839167,
+        -1966.7159570004956,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05603634938597679,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "position": [
+        -694.3394209154328,
+        -1968.1523692103417,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05729693919420242,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "position": [
+        -707.3646083518571,
+        -1969.45245575385,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05863191559910774,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "position": [
+        -720.4026958346053,
+        -1970.6160740618805,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06004152074456215,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "position": [
+        -733.4522535904604,
+        -1971.6430965305726,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0615268275141716,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "position": [
+        -746.511850588358,
+        -1972.5334105353395,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06308780610561371,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "position": [
+        -759.5800546963197,
+        -1973.2869184432172,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06472599506378174,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "position": [
+        -772.6554328385002,
+        -1973.903537623573,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06644147634506226,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "position": [
+        -785.7365511523398,
+        -1974.3832004571645,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06823515146970749,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "position": [
+        -798.8219751458037,
+        -1974.7258543435569,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0701073631644249,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "position": [
+        -811.9102698546923,
+        -1974.93146170689,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07205894589424133,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "position": [
+        -824.9999999999999,
+        -1975.0,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07409030199050903,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "position": [
+        -838.0897301453068,
+        -1974.93146170689,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07205891609191895,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "position": [
+        -851.1780248541961,
+        -1974.7258543435569,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07010746002197266,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "position": [
+        -864.26344884766,
+        -1974.3832004571645,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06823521852493286,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "position": [
+        -877.3445671614994,
+        -1973.903537623573,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06644153594970703,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "position": [
+        -890.4199453036795,
+        -1973.2869184432172,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06472587585449219,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "position": [
+        -903.4881494116416,
+        -1972.5334105353395,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06308799982070923,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "position": [
+        -916.5477464095393,
+        -1971.6430965305726,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06152665615081787,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "position": [
+        -929.5973041653943,
+        -1970.6160740618805,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06004154682159424,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "position": [
+        -942.6353916481427,
+        -1969.45245575385,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05863213539123535,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "position": [
+        -955.6605790845668,
+        -1968.1523692103417,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0572969913482666,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "position": [
+        -968.671438116083,
+        -1966.7159570004956,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05603647232055664,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "position": [
+        -981.6665419553804,
+        -1965.1433766430973,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05484884977340698,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "position": [
+        -994.6444655428803,
+        -1963.4348005893046,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05373412370681763,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "position": [
+        -1007.6037857030146,
+        -1961.5904162037355,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05269116163253784,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "position": [
+        -1020.5430813002883,
+        -1959.6104257439222,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0517195463180542,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "position": [
+        -1033.460933395128,
+        -1957.495046338131,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05081820487976074,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "position": [
+        -1046.355925399479,
+        -1955.2445099615525,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04998648166656494,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "position": [
+        -1059.2266432321553,
+        -1952.859063410861,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04922384023666382,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "position": [
+        -1072.0716754739076,
+        -1950.3389682771524,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04852938652038574,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "position": [
+        -1084.8896135221994,
+        -1947.684500917257,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047902047634124756,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "position": [
+        -1097.6790517456782,
+        -1944.8959524234342,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047341346740722656,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "position": [
+        -1110.4385876383194,
+        -1941.9736285914503,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04684644937515259,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "position": [
+        -1123.166821973226,
+        -1938.9178498870451,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0464167594909668,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "position": [
+        -1135.8623589560689,
+        -1935.7289514107888,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04605114459991455,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "position": [
+        -1148.523806378151,
+        -1932.4072828613355,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04574882984161377,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "position": [
+        -1161.149775769082,
+        -1928.9532084970729,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045509278774261475,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "position": [
+        -1173.7388825490366,
+        -1925.3671070961789,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04533141851425171,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "position": [
+        -1186.2897461805892,
+        -1921.6493719150842,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045214951038360596,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "position": [
+        -1198.8009903201078,
+        -1917.8004106453461,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045158565044403076,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "position": [
+        -1211.271242968684,
+        -1913.820645368942,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04516148567199707,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "position": [
+        -1223.6991366225875,
+        -1909.7105125119822,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0452229380607605,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "position": [
+        -1236.083308423229,
+        -1905.4704627968513,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04534238576889038,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "position": [
+        -1248.4224003066138,
+        -1901.100961192782,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04551893472671509,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "position": [
+        -1260.7150591522689,
+        -1896.6024868648644,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04575192928314209,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "position": [
+        -1272.9599369316256,
+        -1891.9755331215022,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04603999853134155,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "position": [
+        -1285.1556908558473,
+        -1887.2206073603143,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04638296365737915,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "position": [
+        -1297.3009835230837,
+        -1882.3382310124935,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0467798113822937,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "position": [
+        -1309.3944830651287,
+        -1877.3289394856256,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047229766845703125,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "position": [
+        -1321.4348632934755,
+        -1872.1932821049766,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047731995582580566,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "position": [
+        -1333.4208038447503,
+        -1866.9318220532512,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.048285841941833496,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "position": [
+        -1345.3509903255012,
+        -1861.5451363088357,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04889047145843506,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "position": [
+        -1357.2241144563409,
+        -1856.0338155825243,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0495450496673584,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "position": [
+        -1369.0388742154091,
+        -1850.398464252742,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.050248920917510986,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "position": [
+        -1380.793973981159,
+        -1844.6397002992662,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05100136995315552,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "position": [
+        -1392.4881246744335,
+        -1838.75815523546,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05180138349533081,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "position": [
+        -1404.1200438998274,
+        -1832.7544740390183,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05264866352081299,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "position": [
+        -1415.6884560863173,
+        -1826.6293150812403,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05354195833206177,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "position": [
+        -1427.1920926271437,
+        -1820.3833500548296,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05448102951049805,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "position": [
+        -1438.629692018926,
+        -1814.017263900237,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.055464327335357666,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "position": [
+        -1449.9999999999995,
+        -1807.5317547305485,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.056492388248443604,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "position": [
+        -1461.301769687964,
+        -1800.9275337549295,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05756354331970215,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "position": [
+        -1472.5337617164123,
+        -1794.2053252006335,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.058677494525909424,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "position": [
+        -1483.6947443708468,
+        -1787.36586623358,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0598331093788147,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "position": [
+        -1494.7834937237456,
+        -1780.409906877519,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06103026866912842,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "position": [
+        -1505.7987937687835,
+        -1773.3382099317803,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06226778030395508,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 131,
+      "position": [
+        -1516.73943655418,
+        -1766.1515508876246,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06354516744613647,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 132,
+      "position": [
+        -1527.6042223151633,
+        -1758.8507178432023,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06486183404922485,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "position": [
+        -1538.3919596055393,
+        -1751.43651141713,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06621700525283813,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 134,
+      "position": [
+        -1549.101465428348,
+        -1743.909744660693,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06760996580123901,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 135,
+      "position": [
+        -1559.7315653655915,
+        -1736.2712429686844,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06904035806655884,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "position": [
+        -1570.2810937070199,
+        -1728.5218439888931,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07050704956054688,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "position": [
+        -1580.7488935779684,
+        -1720.6623975302455,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0720098614692688,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 138,
+      "position": [
+        -1591.1338170662202,
+        -1712.693765469613,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07354766130447388,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 139,
+      "position": [
+        -1601.434725347888,
+        -1704.6168216572999,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07512038946151733,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 140,
+      "position": [
+        -1611.6504888122963,
+        -1696.4324518212138,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07672727108001709,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 141,
+      "position": [
+        -1621.7799871858615,
+        -1688.1415534697371,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07836723327636719,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 142,
+      "position": [
+        -1631.8221096549378,
+        -1679.745035793303,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08004051446914673,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 143,
+      "position": [
+        -1641.7757549876317,
+        -1671.2438195646955,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08174562454223633,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 144,
+      "position": [
+        -1651.6398316545647,
+        -1662.6388370380746,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08068820834159851,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 145,
+      "position": [
+        -1661.4132579485724,
+        -1653.9310318467433,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07900267094373703,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 146,
+      "position": [
+        -1671.0949621033258,
+        -1645.121358899668,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07735035568475723,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 147,
+      "position": [
+        -1680.6838824108609,
+        -1636.2107842767646,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07573056221008301,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 148,
+      "position": [
+        -1690.1789673380085,
+        -1627.2002851229527,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07414481788873672,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 149,
+      "position": [
+        -1699.5791756417063,
+        -1618.0908495410047,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07259348034858704,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 150,
+      "position": [
+        -1708.8834764831845,
+        -1608.8834764831845,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07107685506343842,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 151,
+      "position": [
+        -1718.0908495410044,
+        -1599.5791756417066,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06959660351276398,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 152,
+      "position": [
+        -1727.2002851229522,
+        -1590.178967338009,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06815221160650253,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 153,
+      "position": [
+        -1736.2107842767641,
+        -1580.6838824108613,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06674487888813019,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 154,
+      "position": [
+        -1745.1213588996677,
+        -1571.094962103326,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06537511944770813,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 155,
+      "position": [
+        -1753.9310318467428,
+        -1561.4132579485727,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06404374539852142,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 156,
+      "position": [
+        -1762.638837038074,
+        -1551.6398316545653,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0627513974905014,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 157,
+      "position": [
+        -1771.2438195646955,
+        -1541.775754987632,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06149820610880852,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 158,
+      "position": [
+        -1779.7450357933026,
+        -1531.8221096549382,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.060285769402980804,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 159,
+      "position": [
+        -1788.1415534697367,
+        -1521.779987185862,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05911407247185707,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 160,
+      "position": [
+        -1796.4324518212134,
+        -1511.6504888122972,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05798397958278656,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 161,
+      "position": [
+        -1804.6168216572996,
+        -1501.4347253478882,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05689677596092224,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 162,
+      "position": [
+        -1812.693765469613,
+        -1491.1338170662207,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05585234612226486,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 163,
+      "position": [
+        -1820.662397530245,
+        -1480.7488935779693,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05485157668590546,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 164,
+      "position": [
+        -1828.521843988893,
+        -1470.2810937070203,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05389551818370819,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 165,
+      "position": [
+        -1836.2712429686842,
+        -1459.7315653655915,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05298478528857231,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 166,
+      "position": [
+        -1843.909744660693,
+        -1449.1014654283485,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05211953818798065,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 167,
+      "position": [
+        -1851.4365114171303,
+        -1438.3919596055393,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.051301516592502594,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 168,
+      "position": [
+        -1858.8507178432021,
+        -1427.6042223151635,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05053094029426575,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 169,
+      "position": [
+        -1866.1515508876244,
+        -1416.7394365541804,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.049808111041784286,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 170,
+      "position": [
+        -1873.33820993178,
+        -1405.7987937687838,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.049134623259305954,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 171,
+      "position": [
+        -1880.4099068775186,
+        -1394.7834937237462,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0485108308494091,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 172,
+      "position": [
+        -1887.3658662335797,
+        -1383.6947443708473,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047937531024217606,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 173,
+      "position": [
+        -1894.2053252006333,
+        -1372.5337617164128,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04741569608449936,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 174,
+      "position": [
+        -1900.927533754929,
+        -1361.3017696879647,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04694538190960884,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 175,
+      "position": [
+        -1907.531754730548,
+        -1350.0000000000005,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04652846232056618,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 176,
+      "position": [
+        -1914.0172639002367,
+        -1338.6296920189263,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04616464301943779,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 177,
+      "position": [
+        -1920.3833500548294,
+        -1327.1920926271441,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04585546255111694,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 178,
+      "position": [
+        -1926.6293150812405,
+        -1315.6884560863173,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04560121148824692,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 179,
+      "position": [
+        -1932.754474039018,
+        -1304.1200438998276,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04540339112281799,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 180,
+      "position": [
+        -1938.7581552354598,
+        -1292.4881246744335,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04526160657405853,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 181,
+      "position": [
+        -1944.6397002992662,
+        -1280.7939739811593,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04517814517021179,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 182,
+      "position": [
+        -1950.3984642527416,
+        -1269.03887421541,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04515223577618599,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 183,
+      "position": [
+        -1956.033815582524,
+        -1257.2241144563413,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04518616199493408,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 184,
+      "position": [
+        -1961.5451363088357,
+        -1245.3509903255017,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045279692858457565,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 185,
+      "position": [
+        -1966.9318220532507,
+        -1233.4208038447512,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04543384164571762,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 186,
+      "position": [
+        -1972.193282104976,
+        -1221.4348632934764,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045649923384189606,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 187,
+      "position": [
+        -1977.3289394856256,
+        -1209.394483065129,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04592793062329292,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 188,
+      "position": [
+        -1982.3382310124935,
+        -1197.300983523084,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.046269360929727554,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 189,
+      "position": [
+        -1987.2206073603143,
+        -1185.1556908558473,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04667455703020096,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 190,
+      "position": [
+        -1991.975533121502,
+        -1172.9599369316259,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047144439071416855,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 191,
+      "position": [
+        -1996.6024868648642,
+        -1160.7150591522693,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.047679901123046875,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 192,
+      "position": [
+        -2001.1009611927818,
+        -1148.4224003066142,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0482814684510231,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 193,
+      "position": [
+        -2005.470462796851,
+        -1136.08330842323,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.048950135707855225,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 194,
+      "position": [
+        -2009.710512511982,
+        -1123.699136622588,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04968658834695816,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 195,
+      "position": [
+        -2013.820645368942,
+        -1111.2712429686844,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05049184709787369,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 196,
+      "position": [
+        -2017.8004106453457,
+        -1098.8009903201093,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.051366712898015976,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 197,
+      "position": [
+        -2021.6493719150842,
+        -1086.2897461805892,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05231110006570816,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 198,
+      "position": [
+        -2025.3671070961786,
+        -1073.738882549037,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05332686007022858,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 199,
+      "position": [
+        -2028.9532084970726,
+        -1061.1497757690822,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.054414086043834686,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 200,
+      "position": [
+        -2032.4072828613355,
+        -1048.5238063781508,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.055573709309101105,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 201,
+      "position": [
+        -2035.7289514107888,
+        -1035.862358956069,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05680649355053902,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 202,
+      "position": [
+        -2038.917849887045,
+        -1023.1668219732264,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.058112915605306625,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 203,
+      "position": [
+        -2041.9736285914503,
+        -1010.4385876383197,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05949360132217407,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 204,
+      "position": [
+        -2044.895952423434,
+        -997.6790517456791,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06095017492771149,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 205,
+      "position": [
+        -2047.684500917257,
+        -984.8896135221997,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06248222663998604,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 206,
+      "position": [
+        -2050.338968277152,
+        -972.071675473908,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06409063935279846,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 207,
+      "position": [
+        -2052.8590634108605,
+        -959.2266432321569,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06577613949775696,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 208,
+      "position": [
+        -2055.2445099615525,
+        -946.3559253994788,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06754050403833389,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 209,
+      "position": [
+        -2057.495046338131,
+        -933.4609333951283,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0693821907043457,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 210,
+      "position": [
+        -2059.610425743922,
+        -920.5430813002888,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07130342721939087,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 211,
+      "position": [
+        -2061.5904162037355,
+        -907.6037857030144,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07330437004566193,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 212,
+      "position": [
+        -2063.4348005893044,
+        -894.6444655428812,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07538522034883499,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 213,
+      "position": [
+        -2065.1433766430973,
+        -881.6665419553808,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07754696905612946,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 214,
+      "position": [
+        -2066.7159570004956,
+        -868.6714381160834,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07979036122560501,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 215,
+      "position": [
+        -2068.152369210342,
+        -855.6605790845678,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08211534470319748,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 216,
+      "position": [
+        -2069.45245575385,
+        -842.6353916481424,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08452286571264267,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 217,
+      "position": [
+        -2070.61607406188,
+        -829.5973041653947,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08701242506504059,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 218,
+      "position": [
+        -2071.6430965305726,
+        -816.5477464095408,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08958600461483002,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 219,
+      "position": [
+        -2072.5334105353395,
+        -803.4881494116415,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.09224274754524231,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 220,
+      "position": [
+        -2073.2869184432175,
+        -790.4199453036804,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0949835404753685,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 221,
+      "position": [
+        -2073.903537623573,
+        -777.3445671614999,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.09780853241682053,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 222,
+      "position": [
+        -2074.3832004571645,
+        -764.2634488476604,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.10071850568056107,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 223,
+      "position": [
+        -2074.725854343557,
+        -751.178024854197,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.10371331125497818,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 224,
+      "position": [
+        -2074.9314617068903,
+        -738.0897301453067,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.1067933663725853,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 225,
+      "position": [
+        -2075.0,
+        -725.0000000000002,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.10995882749557495,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 226,
+      "position": [
+        -2074.9314617068903,
+        -711.9102698546938,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.10679346323013306,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 227,
+      "position": [
+        -2074.725854343557,
+        -698.8219751458034,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.1037132740020752,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 228,
+      "position": [
+        -2074.3832004571645,
+        -685.7365511523401,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.10071879625320435,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 229,
+      "position": [
+        -2073.903537623573,
+        -672.6554328385017,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.09780889749526978,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 230,
+      "position": [
+        -2073.2869184432175,
+        -659.5800546963201,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.09498351812362671,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 231,
+      "position": [
+        -2072.5334105353395,
+        -646.5118505883589,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.09224295616149902,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 232,
+      "position": [
+        -2071.6430965305726,
+        -633.4522535904607,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08958584070205688,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 233,
+      "position": [
+        -2070.6160740618807,
+        -620.4026958346058,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08701270818710327,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 234,
+      "position": [
+        -2069.4524557538502,
+        -607.364608351858,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0845227837562561,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 235,
+      "position": [
+        -2068.152369210342,
+        -594.3394209154327,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.08211523294448853,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 236,
+      "position": [
+        -2066.7159570004956,
+        -581.328561883917,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07979059219360352,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 237,
+      "position": [
+        -2065.1433766430973,
+        -568.3334580446208,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07754778861999512,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 238,
+      "position": [
+        -2063.4348005893044,
+        -555.3555344571192,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0753856897354126,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 239,
+      "position": [
+        -2061.5904162037355,
+        -542.396214296986,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07330459356307983,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 240,
+      "position": [
+        -2059.610425743922,
+        -529.4569186997117,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.07130354642868042,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 241,
+      "position": [
+        -2057.495046338131,
+        -516.5390666048721,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06938254833221436,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 242,
+      "position": [
+        -2055.2445099615525,
+        -503.64407460052166,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0675402283668518,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 243,
+      "position": [
+        -2052.8590634108605,
+        -490.77335676784355,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06577682495117188,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 244,
+      "position": [
+        -2050.338968277152,
+        -477.92832452609247,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06409090757369995,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 245,
+      "position": [
+        -2047.6845009172573,
+        -465.1103864778018,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06248229742050171,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 246,
+      "position": [
+        -2044.8959524234342,
+        -452.32094825432137,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06095016002655029,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 247,
+      "position": [
+        -2041.9736285914503,
+        -439.5614123616807,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0594937801361084,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 248,
+      "position": [
+        -2038.9178498870451,
+        -426.833178026774,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.058113038539886475,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 249,
+      "position": [
+        -2035.7289514107888,
+        -414.13764104393135,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05680644512176514,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 250,
+      "position": [
+        -2032.4072828613355,
+        -401.47619362184963,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05557382106781006,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 251,
+      "position": [
+        -2028.9532084970724,
+        -388.8502242309171,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05441415309906006,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 252,
+      "position": [
+        -2025.3671070961789,
+        -376.26111745096347,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05332672595977783,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 253,
+      "position": [
+        -2021.6493719150844,
+        -363.7102538194113,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05231153964996338,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 254,
+      "position": [
+        -2017.800410645346,
+        -351.1990096798911,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05136686563491821,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 255,
+      "position": [
+        -2013.820645368942,
+        -338.728757031316,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05049222707748413,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 256,
+      "position": [
+        -2009.7105125119824,
+        -326.3008633774136,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.049687206745147705,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 257,
+      "position": [
+        -2005.4704627968513,
+        -313.91669157677063,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0489504337310791,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 258,
+      "position": [
+        -2001.100961192782,
+        -301.5775996933862,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.048281729221343994,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 259,
+      "position": [
+        -1996.6024868648644,
+        -289.28494084773115,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04768013954162598,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 260,
+      "position": [
+        -1991.9755331215022,
+        -277.04006306837454,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04714465141296387,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 261,
+      "position": [
+        -1987.2206073603145,
+        -264.8443091441532,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04667478799819946,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 262,
+      "position": [
+        -1982.3382310124932,
+        -252.6990164769154,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04626953601837158,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 263,
+      "position": [
+        -1977.3289394856256,
+        -240.6055169348714,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04592788219451904,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 264,
+      "position": [
+        -1972.1932821049768,
+        -228.56513670652504,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04565006494522095,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 265,
+      "position": [
+        -1966.931822053251,
+        -216.57919615524935,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04543417692184448,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 266,
+      "position": [
+        -1961.5451363088357,
+        -204.64900967449887,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045279860496520996,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_RESERVOIR"
+        }
+      ]
+    },
+    {
+      "index": 267,
+      "position": [
+        -1956.0338155825245,
+        -192.77588554365923,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04518604278564453,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 268,
+      "position": [
+        -1950.3984642527419,
+        -180.96112578459042,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045152485370635986,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 269,
+      "position": [
+        -1944.6397002992662,
+        -169.20602601884116,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.045178115367889404,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 270,
+      "position": [
+        -1938.75815523546,
+        -157.51187532556673,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04526233673095703,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 271,
+      "position": [
+        -1932.7544740390183,
+        -145.87995610017276,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04540365934371948,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 272,
+      "position": [
+        -1926.6293150812405,
+        -134.31154391368318,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0456010103225708,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 273,
+      "position": [
+        -1920.3833500548292,
+        -122.80790737285531,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04585540294647217,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 274,
+      "position": [
+        -1914.017263900237,
+        -111.37030798107412,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04616457223892212,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 275,
+      "position": [
+        -1907.5317547305483,
+        -99.99999999999989,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.046528398990631104,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 276,
+      "position": [
+        -1900.9275337549293,
+        -88.69823031203555,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04694563150405884,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 277,
+      "position": [
+        -1894.2053252006335,
+        -77.46623828358759,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04741543531417847,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 278,
+      "position": [
+        -1887.36586623358,
+        -66.30525562915318,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04793769121170044,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 279,
+      "position": [
+        -1880.4099068775188,
+        -55.216506276253995,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.04851120710372925,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 280,
+      "position": [
+        -1873.3382099317803,
+        -44.2012062312167,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.049134790897369385,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 281,
+      "position": [
+        -1866.1515508876246,
+        -33.26056344582014,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.0498085618019104,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 282,
+      "position": [
+        -1858.8507178432023,
+        -22.39577768483673,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.050530970096588135,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 283,
+      "position": [
+        -1851.4365114171305,
+        -11.608040394461,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.051301538944244385,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 284,
+      "position": [
+        -1843.9097446606925,
+        -0.8985345716509983,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.052119553089141846,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 285,
+      "position": [
+        -1836.2712429686844,
+        9.73156536559111,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.052984654903411865,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 286,
+      "position": [
+        -1828.5218439888931,
+        20.28109370701975,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.053895652294158936,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 287,
+      "position": [
+        -1820.662397530245,
+        30.74889357796883,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05485129356384277,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 288,
+      "position": [
+        -1812.6937654696133,
+        41.13381706622022,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.055852413177490234,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 289,
+      "position": [
+        -1804.6168216572999,
+        51.43472534788771,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05689704418182373,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 290,
+      "position": [
+        -1796.4324518212134,
+        61.650488812296885,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05798459053039551,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 291,
+      "position": [
+        -1788.1415534697371,
+        71.77998718586161,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.05911421775817871,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 292,
+      "position": [
+        -1779.745035793303,
+        81.82210965493789,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.060285985469818115,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 293,
+      "position": [
+        -1771.2438195646955,
+        91.77575498763167,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06149846315383911,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 294,
+      "position": [
+        -1762.6388370380744,
+        101.63983165456489,
+        160
+      ],
+      "terrain_z": 0.0,
+      "clearance_m": 160.0,
+      "frame_margin": 0.06275147199630737,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 295,
+      "position": [
+        -1753.9310318467424,
+        111.41325794857312,
+        160
+      ],
+      "terrain_z": 35.0,
+      "clearance_m": 125.0,
+      "frame_margin": 0.06404381990432739,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 296,
+      "position": [
+        -1745.1213588996682,
+        121.09496210332566,
+        160
+      ],
+      "terrain_z": 35.000244140625,
+      "clearance_m": 124.999755859375,
+      "frame_margin": 0.06537514925003052,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 297,
+      "position": [
+        -1736.2107842767646,
+        130.68388241086075,
+        160
+      ],
+      "terrain_z": 35.0,
+      "clearance_m": 125.0,
+      "frame_margin": 0.0667451024055481,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 298,
+      "position": [
+        -1727.2002851229527,
+        140.17896733800865,
+        160
+      ],
+      "terrain_z": 35.000244140625,
+      "clearance_m": 124.999755859375,
+      "frame_margin": 0.06815236806869507,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 299,
+      "position": [
+        -1718.0908495410047,
+        149.57917564170634,
+        160
+      ],
+      "terrain_z": 35.000244140625,
+      "clearance_m": 124.999755859375,
+      "frame_margin": 0.06959664821624756,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    },
+    {
+      "index": 300,
+      "position": [
+        -1708.8834764831845,
+        158.88347648318415,
+        160
+      ],
+      "terrain_z": 34.999755859375,
+      "clearance_m": 125.000244140625,
+      "frame_margin": 0.07107710838317871,
+      "rays": [
+        {
+          "target": "keep",
+          "first_hit": "FV_KEEP"
+        },
+        {
+          "target": "reservoir",
+          "first_hit": "FV_KEEP"
+        }
+      ]
+    }
+  ],
+  "sample_count": 301,
+  "minimum_clearance_m": 124.999755859375,
+  "minimum_frame_margin": 0.04515223577618599,
+  "old_arc_negative_control": {
+    "index": 271,
+    "diagnostic": "('camera terrain clearance', 271, [-361.7039648801383, 161.2035792312147, 160], 157.932861328125, 2.067138671875)"
+  },
+  "source_unchanged": true
+}

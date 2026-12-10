@@ -1,0 +1,138 @@
+{
+  "asset_id": "fire_veinhold_fortress",
+  "reference_revision": "d973742c756b080851d83d8764661370b1a4dbb2",
+  "authority": "Approved numeric controls own geometry; art owns finish; immutable reference approval supersedes submission-time PROPOSED labels.",
+  "reference_manifest_sha256": "8d643d1bb56093138324f2cab54e0bbece1778a0e363b22104b939cc015ec33e",
+  "references": [
+    {
+      "path": "01_compound_layout_R3.png",
+      "bytes": 3242923,
+      "sha256": "03415cefa8316614128e0e85b92e93ba4434cdc8efe984d806b915419851cc23",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "02_elevations_sections_R2.png",
+      "bytes": 3053866,
+      "sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "03A_exterior_cardinal_R1.png",
+      "bytes": 3972305,
+      "sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "03B_exterior_diagonal_R2.png",
+      "bytes": 4093888,
+      "sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "04_ground_approaches_R1.png",
+      "bytes": 3582875,
+      "sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "05_reservoir_extraction_R2.png",
+      "bytes": 3107460,
+      "sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "06_materials_operating_states_R2.png",
+      "bytes": 3043675,
+      "sha256": "4136bec85dd2fd3f41bb690e6ba780fa1caee743067ac32f0cbae7aaa5bbbe08",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    },
+    {
+      "path": "construction_controls_R1.json",
+      "bytes": 6378,
+      "sha256": "0be796f25d33b4df693ae7af64f1577c310b6d678363d2829d11b1f70cf7c1b9"
+    },
+    {
+      "path": "measured_compound_plan_R1.svg",
+      "bytes": 25131,
+      "sha256": "9bda42d93145c252f68c20c254badc0aaebdfe938d0c287bfaac2c91e70b311e"
+    },
+    {
+      "path": "measured_elevations_sections_R1.svg",
+      "bytes": 45500,
+      "sha256": "572b99992d6a367acc5e7b9cc1a501701e2373835f6909e2a860d315a1bc267f"
+    }
+  ],
+  "signature_features": {
+    "F01": "130x120 keep with four attached turrets and slate roof",
+    "F02": "four corner towers, perimeter walls, west and south gates",
+    "F03": "two west barracks, southwest stores, southeast workshop, open central yard",
+    "F04": "raised eastern reservoir, real160m interior,8pylons, ribbed floor and suspended amber",
+    "F05": "rock portal, two separately readable 8m conduits and actual grounded trestles",
+    "F06": "two detached44x36x32 bridgeheads with18x8 clear rectangles",
+    "F07": "charcoal copper split-ring banners; independent red warnings; steady windows",
+    "F08": "clustered pixel finish, neutral/moonlit/alert readability"
+  },
+  "required_views": [
+    "8 compass directions neutral+moonlit",
+    "plan and4orthographic elevations",
+    "Merovar/Damar gate approach and courtyard neutral+moonlit",
+    "keep/heraldry/steel/slate detail",
+    "reservoir interior/floor/inlet/pylon detail",
+    "extraction wide/anchor/trestle detail",
+    "actual reservoir and gate geometry sections",
+    "normal/reduced/ordinary-window Gallery",
+    "full36012s,low1805s,reservoir4s,alarm4s at60Hz",
+    "Each bridgehead side/rear/top neutral+moonlit isolated inspection, in addition to assembled ground approaches.",
+    "Four explicitly isolated compound orthographic profiles supplement the original assembled elevations; terrain and detached bridgeheads are hidden only for these diagnostic views."
+  ],
+  "budgets": {
+    "added_triangles": 750000,
+    "assembly_triangles": 3000000,
+    "added_texture_bytes": 33554432,
+    "decoded_texture_bytes": 67108864,
+    "source_and_playback_bytes": 100663296,
+    "cache_frames": 16,
+    "playback_p95_ms": 16.666666666666668,
+    "render_p95_seconds": 60
+  },
+  "tolerances": {
+    "anchor_metres": 0.01,
+    "structural_metres": 0.05,
+    "support_contact_metres": 0.15
+  },
+  "scope": "Finished exterior cinematic scenery, operating effects, local approach decks and assembly/Gallery evidence.",
+  "geometry_permissions": "True structural volume, openings and supports required. Cloth is a thin modeled sheet; amber motes/filaments may use emissive geometry. No building/terrain image cards.",
+  "fitting_decisions": {
+    "keep": "130x120x70 envelope: central heraldic bay and rear turret crowns reach70m, foreground turrets32m. Main hall shoulder40m; narrower setback clerestory and steep slate roof use44m eaves and65.5m ridge surface (66m ridge trim). This reconciles the stepped command-keep hierarchy with the approved steep roof, within unchanged controls. Actual closed recessed porch, modeled surround, stairs and landing; no interior room.",
+    "reservoir": "220m outer envelope,160m nominal floor/rim opening; floor36/rim55. Section-authored gallery/stairs/inner columns occupy peripheral74..80m band; the central74m radius field stays free of service structure. Rim diameter survey excludes two inlet penetrations. No terrain excavation.",
+    "intake": "96W x70D rock-anchored frame; real80W x26D x18H machined housing behind fixed outletXY, two bored feed ports/flanges, service deck and grounded ladder. Housing embeds into the existing hillside; original terrain remains unchanged. Owned faceted basalt cheek/foot sockets and a drilled rear cradle connect the steel head to existing rock without editing accepted ground; paired rock bores remain open.",
+    "conduits": "Controls are route concept; smooth supported bends remain within route corridor and preserve endpoints and12m pair spacing.",
+    "bridgeheads": "44x36x32 prototype with four tall inner banner/cupola towers, four lower outer warning shafts, raised central cupolas and a modeled side entry/stepped canopy. All real18x8 passages remain open. Three measured loose coastal stones omitted locally, original accepted terrain and surviving linked IDs unchanged.",
+    "window_panes": "Opaque arched glass closes a modeled raised reveal; no building interiors are implied. Window trim is included within controlled footprints.",
+    "lighting": "All stone/steel/copper/cloth are non-emissive. Fixed world-space practicals supply contained light; warning spots remain300W/55degrees. R27 uses3.8m housings/4.2m hoods/3.2m glass on the narrow gate shafts and doubled physical dimensions on the broad perimeter tower crowns (7.6m housing/8.4m hood/6.4m glass). The enlarged corner fixtures remain inside the existing32m tower height and crown footprint; upper glass supplies actual native overview area without bloom. Local normalized lens UVs preserve dark glass rims, deep-red faces and bright red cores without clipped uniform panels; phase strengths remain0/3 and ordinary windows stay2. Passage sconces are above the8m traffic prism. Corner mounting platform is27m abovegrade, merlon tops28.25m and lens bottom27.44m; the crown no longer intersects the active glass. Overall tower top remains32m. Stone shaft top26.5m is below the27m crown surface, leaving0.5m copper skin without coincident caps.",
+    "paving": "Separate6mm textured forecourts expose accepted ash between buildings; brighter service routes/yard retain24m clearance. Low curbs, rubble and loading props avoid routes/door approaches. Original ground unchanged; calibration cast raised.12m to match service paving.",
+    "finish": "R27 keeps the nearest-sampled original painted atlas for human-scale near paving (~.8m stones); its fine contrast fades80..280m into quiet metric wear groups, without large slab joints. Cloth uses4m fold shading and restrained.65/.50m clustered warp/weft (25%thread contrast fades50..140m), not masonry courses. Slate/caps/vessel retain stable metric course treatment. Palette reserves all128 inherited entries plus actual measured neutral/warm-shadow ramps and separate geometry-derived paving training. All geometry and display grids stay fixed."
+  },
+  "non_applicability": [
+    "Full bridge spans/mainlands/offsite road grading",
+    "Gameplay collision/quests/combat",
+    "Steam/weather and audio",
+    "New cast actions/final opening cameras or movie replacement"
+  ],
+  "review_standard": "docs/REFERENCE_TO_3D_STANDARD.md",
+  "camera_matching": "Eight elevated inspections use a common isometric orthographic framing for the illustrative sheets; plan/elevations are measured orthographic. Ground/close-up/low180 views use perspective, all transforms recorded. No exact lens recovery from generated paintings is claimed. The courtyard painting implies an eye high enough to see over the20m reservoir rim. Both honest2.4m ground courtyard and65m elevated courtyard_overview are retained; the latter is the illustrative comparison, explicitly not presented as ground level. Extraction has paired close3/4 machine and wider terrain-context cameras. Compound-gate eye moves past an existing foreland boulder, retaining a2.4m ground-height camera. Heraldry close-up frames the entire raised banner and emblem. Isolated gate side/rear/top views retain the same asset and lighting, hide accepted neighboring scenery and other owned components, and record actual visibility in render reports; assembled ground approaches remain the presentation reference. Four isolated compound profiles use exact orthographic projection and fit the numeric compound span; assembled elevation views remain separately labeled context, even where accepted landforms occlude the architecture."
+}

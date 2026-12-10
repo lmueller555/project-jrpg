@@ -1,0 +1,24 @@
+{
+  "candidate_id": "fortress-r27",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "status": "declared_for_final_independent_review_before_acceptance",
+  "planning_target_bytes": 100663296,
+  "delivery_cap_bytes": 167772160,
+  "scope": "Editable fortress source and approved references plus complete lossless PNG Gallery playback bank; shared accepted terrain remains counted once as a dependency.",
+  "reason": "The complete reference-based scenery and1504 inclusive60Hz motion samples project to approximately142MiB, versus the initial96MiB planning target. Lossless WebP, PNG/byte-delta/LZMA and lossless RGB/monochrome video trials did not meet that target without adding decoder complexity. Retain the established PNG player, exact256-color pixels, logical dimensions and every authored sample. This explicit bounded delivery cap is declared before final technical acceptance and three independent final reviews.",
+  "unchanged_limits": [
+    "750000 added evaluated triangles",
+    "3000000 assembly triangles",
+    "32MiB added/64MiB total decoded textures",
+    "16 cached logical frames",
+    "16.667ms p95 Gallery draw",
+    "60s p95 offline render under recorded setup",
+    "three independent reviewers, all category floors and zero blockers"
+  ],
+  "planning_projection_MiB": {
+    "source": 39.89,
+    "still_bank": 4.34,
+    "motion_bank": 97.63,
+    "total_before_manifest": 141.85
+  }
+}

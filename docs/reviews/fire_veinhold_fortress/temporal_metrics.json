@@ -1,0 +1,2904 @@
+{
+  "candidate_id": "fortress-r27",
+  "manifest_sha256": "39d4acde6a97f4425a2695116ea5f6e5bdc346aad0a2b62bdfdbf1eb626ed1b1",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "fps": 60,
+  "sequences": {
+    "elevated_orbit": {
+      "frames_inspected": 720,
+      "adjacent_pairs": 719,
+      "mean_absolute_rgb_delta": {
+        "median": 0.018605411052703857,
+        "maximum": 0.02081189677119255,
+        "worst_source_index": 640
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.00072265625,
+        "worst_source_index": 95
+      },
+      "inclusive_endpoint": {
+        "source_frame": "elevated_orbit/0720.png",
+        "sha256": "fa07e8a5d1a4722838ff03636183845b4a1def29846094e37f38c2c331fb2114",
+        "mean_delta_from_start": 0.0,
+        "mean_delta_from_last_played": 0.018320143222808838
+      },
+      "loop_boundary_delta": 0.018320143222808838,
+      "wrapped_seam_triplets": [
+        {
+          "source_index": 719,
+          "isolated_flash_fraction": 0.00029296875,
+          "maximum_middle_excursion": 0.6215686202049255
+        },
+        {
+          "source_index": 0,
+          "isolated_flash_fraction": 0.00030598958333333335,
+          "maximum_middle_excursion": 0.6627451181411743
+        }
+      ],
+      "loop_to_median_delta_ratio": 0.9846674803858438,
+      "all_frames_static": false,
+      "loop_boundary_guard": {
+        "reference_kind": "smooth_motion",
+        "seam_to_median_ratio": 0.9846674803858438
+      },
+      "ordered_source_frames": [
+        "elevated_orbit/0000.png",
+        "elevated_orbit/0001.png",
+        "elevated_orbit/0002.png",
+        "elevated_orbit/0003.png",
+        "elevated_orbit/0004.png",
+        "elevated_orbit/0005.png",
+        "elevated_orbit/0006.png",
+        "elevated_orbit/0007.png",
+        "elevated_orbit/0008.png",
+        "elevated_orbit/0009.png",
+        "elevated_orbit/0010.png",
+        "elevated_orbit/0011.png",
+        "elevated_orbit/0012.png",
+        "elevated_orbit/0013.png",
+        "elevated_orbit/0014.png",
+        "elevated_orbit/0015.png",
+        "elevated_orbit/0016.png",
+        "elevated_orbit/0017.png",
+        "elevated_orbit/0018.png",
+        "elevated_orbit/0019.png",
+        "elevated_orbit/0020.png",
+        "elevated_orbit/0021.png",
+        "elevated_orbit/0022.png",
+        "elevated_orbit/0023.png",
+        "elevated_orbit/0024.png",
+        "elevated_orbit/0025.png",
+        "elevated_orbit/0026.png",
+        "elevated_orbit/0027.png",
+        "elevated_orbit/0028.png",
+        "elevated_orbit/0029.png",
+        "elevated_orbit/0030.png",
+        "elevated_orbit/0031.png",
+        "elevated_orbit/0032.png",
+        "elevated_orbit/0033.png",
+        "elevated_orbit/0034.png",
+        "elevated_orbit/0035.png",
+        "elevated_orbit/0036.png",
+        "elevated_orbit/0037.png",
+        "elevated_orbit/0038.png",
+        "elevated_orbit/0039.png",
+        "elevated_orbit/0040.png",
+        "elevated_orbit/0041.png",
+        "elevated_orbit/0042.png",
+        "elevated_orbit/0043.png",
+        "elevated_orbit/0044.png",
+        "elevated_orbit/0045.png",
+        "elevated_orbit/0046.png",
+        "elevated_orbit/0047.png",
+        "elevated_orbit/0048.png",
+        "elevated_orbit/0049.png",
+        "elevated_orbit/0050.png",
+        "elevated_orbit/0051.png",
+        "elevated_orbit/0052.png",
+        "elevated_orbit/0053.png",
+        "elevated_orbit/0054.png",
+        "elevated_orbit/0055.png",
+        "elevated_orbit/0056.png",
+        "elevated_orbit/0057.png",
+        "elevated_orbit/0058.png",
+        "elevated_orbit/0059.png",
+        "elevated_orbit/0060.png",
+        "elevated_orbit/0061.png",
+        "elevated_orbit/0062.png",
+        "elevated_orbit/0063.png",
+        "elevated_orbit/0064.png",
+        "elevated_orbit/0065.png",
+        "elevated_orbit/0066.png",
+        "elevated_orbit/0067.png",
+        "elevated_orbit/0068.png",
+        "elevated_orbit/0069.png",
+        "elevated_orbit/0070.png",
+        "elevated_orbit/0071.png",
+        "elevated_orbit/0072.png",
+        "elevated_orbit/0073.png",
+        "elevated_orbit/0074.png",
+        "elevated_orbit/0075.png",
+        "elevated_orbit/0076.png",
+        "elevated_orbit/0077.png",
+        "elevated_orbit/0078.png",
+        "elevated_orbit/0079.png",
+        "elevated_orbit/0080.png",
+        "elevated_orbit/0081.png",
+        "elevated_orbit/0082.png",
+        "elevated_orbit/0083.png",
+        "elevated_orbit/0084.png",
+        "elevated_orbit/0085.png",
+        "elevated_orbit/0086.png",
+        "elevated_orbit/0087.png",
+        "elevated_orbit/0088.png",
+        "elevated_orbit/0089.png",
+        "elevated_orbit/0090.png",
+        "elevated_orbit/0091.png",
+        "elevated_orbit/0092.png",
+        "elevated_orbit/0093.png",
+        "elevated_orbit/0094.png",
+        "elevated_orbit/0095.png",
+        "elevated_orbit/0096.png",
+        "elevated_orbit/0097.png",
+        "elevated_orbit/0098.png",
+        "elevated_orbit/0099.png",
+        "elevated_orbit/0100.png",
+        "elevated_orbit/0101.png",
+        "elevated_orbit/0102.png",
+        "elevated_orbit/0103.png",
+        "elevated_orbit/0104.png",
+        "elevated_orbit/0105.png",
+        "elevated_orbit/0106.png",
+        "elevated_orbit/0107.png",
+        "elevated_orbit/0108.png",
+        "elevated_orbit/0109.png",
+        "elevated_orbit/0110.png",
+        "elevated_orbit/0111.png",
+        "elevated_orbit/0112.png",
+        "elevated_orbit/0113.png",
+        "elevated_orbit/0114.png",
+        "elevated_orbit/0115.png",
+        "elevated_orbit/0116.png",
+        "elevated_orbit/0117.png",
+        "elevated_orbit/0118.png",
+        "elevated_orbit/0119.png",
+        "elevated_orbit/0120.png",
+        "elevated_orbit/0121.png",
+        "elevated_orbit/0122.png",
+        "elevated_orbit/0123.png",
+        "elevated_orbit/0124.png",
+        "elevated_orbit/0125.png",
+        "elevated_orbit/0126.png",
+        "elevated_orbit/0127.png",
+        "elevated_orbit/0128.png",
+        "elevated_orbit/0129.png",
+        "elevated_orbit/0130.png",
+        "elevated_orbit/0131.png",
+        "elevated_orbit/0132.png",
+        "elevated_orbit/0133.png",
+        "elevated_orbit/0134.png",
+        "elevated_orbit/0135.png",
+        "elevated_orbit/0136.png",
+        "elevated_orbit/0137.png",
+        "elevated_orbit/0138.png",
+        "elevated_orbit/0139.png",
+        "elevated_orbit/0140.png",
+        "elevated_orbit/0141.png",
+        "elevated_orbit/0142.png",
+        "elevated_orbit/0143.png",
+        "elevated_orbit/0144.png",
+        "elevated_orbit/0145.png",
+        "elevated_orbit/0146.png",
+        "elevated_orbit/0147.png",
+        "elevated_orbit/0148.png",
+        "elevated_orbit/0149.png",
+        "elevated_orbit/0150.png",
+        "elevated_orbit/0151.png",
+        "elevated_orbit/0152.png",
+        "elevated_orbit/0153.png",
+        "elevated_orbit/0154.png",
+        "elevated_orbit/0155.png",
+        "elevated_orbit/0156.png",
+        "elevated_orbit/0157.png",
+        "elevated_orbit/0158.png",
+        "elevated_orbit/0159.png",
+        "elevated_orbit/0160.png",
+        "elevated_orbit/0161.png",
+        "elevated_orbit/0162.png",
+        "elevated_orbit/0163.png",
+        "elevated_orbit/0164.png",
+        "elevated_orbit/0165.png",
+        "elevated_orbit/0166.png",
+        "elevated_orbit/0167.png",
+        "elevated_orbit/0168.png",
+        "elevated_orbit/0169.png",
+        "elevated_orbit/0170.png",
+        "elevated_orbit/0171.png",
+        "elevated_orbit/0172.png",
+        "elevated_orbit/0173.png",
+        "elevated_orbit/0174.png",
+        "elevated_orbit/0175.png",
+        "elevated_orbit/0176.png",
+        "elevated_orbit/0177.png",
+        "elevated_orbit/0178.png",
+        "elevated_orbit/0179.png",
+        "elevated_orbit/0180.png",
+        "elevated_orbit/0181.png",
+        "elevated_orbit/0182.png",
+        "elevated_orbit/0183.png",
+        "elevated_orbit/0184.png",
+        "elevated_orbit/0185.png",
+        "elevated_orbit/0186.png",
+        "elevated_orbit/0187.png",
+        "elevated_orbit/0188.png",
+        "elevated_orbit/0189.png",
+        "elevated_orbit/0190.png",
+        "elevated_orbit/0191.png",
+        "elevated_orbit/0192.png",
+        "elevated_orbit/0193.png",
+        "elevated_orbit/0194.png",
+        "elevated_orbit/0195.png",
+        "elevated_orbit/0196.png",
+        "elevated_orbit/0197.png",
+        "elevated_orbit/0198.png",
+        "elevated_orbit/0199.png",
+        "elevated_orbit/0200.png",
+        "elevated_orbit/0201.png",
+        "elevated_orbit/0202.png",
+        "elevated_orbit/0203.png",
+        "elevated_orbit/0204.png",
+        "elevated_orbit/0205.png",
+        "elevated_orbit/0206.png",
+        "elevated_orbit/0207.png",
+        "elevated_orbit/0208.png",
+        "elevated_orbit/0209.png",
+        "elevated_orbit/0210.png",
+        "elevated_orbit/0211.png",
+        "elevated_orbit/0212.png",
+        "elevated_orbit/0213.png",
+        "elevated_orbit/0214.png",
+        "elevated_orbit/0215.png",
+        "elevated_orbit/0216.png",
+        "elevated_orbit/0217.png",
+        "elevated_orbit/0218.png",
+        "elevated_orbit/0219.png",
+        "elevated_orbit/0220.png",
+        "elevated_orbit/0221.png",
+        "elevated_orbit/0222.png",
+        "elevated_orbit/0223.png",
+        "elevated_orbit/0224.png",
+        "elevated_orbit/0225.png",
+        "elevated_orbit/0226.png",
+        "elevated_orbit/0227.png",
+        "elevated_orbit/0228.png",
+        "elevated_orbit/0229.png",
+        "elevated_orbit/0230.png",
+        "elevated_orbit/0231.png",
+        "elevated_orbit/0232.png",
+        "elevated_orbit/0233.png",
+        "elevated_orbit/0234.png",
+        "elevated_orbit/0235.png",
+        "elevated_orbit/0236.png",
+        "elevated_orbit/0237.png",
+        "elevated_orbit/0238.png",
+        "elevated_orbit/0239.png",
+        "elevated_orbit/0240.png",
+        "elevated_orbit/0241.png",
+        "elevated_orbit/0242.png",
+        "elevated_orbit/0243.png",
+        "elevated_orbit/0244.png",
+        "elevated_orbit/0245.png",
+        "elevated_orbit/0246.png",
+        "elevated_orbit/0247.png",
+        "elevated_orbit/0248.png",
+        "elevated_orbit/0249.png",
+        "elevated_orbit/0250.png",
+        "elevated_orbit/0251.png",
+        "elevated_orbit/0252.png",
+        "elevated_orbit/0253.png",
+        "elevated_orbit/0254.png",
+        "elevated_orbit/0255.png",
+        "elevated_orbit/0256.png",
+        "elevated_orbit/0257.png",
+        "elevated_orbit/0258.png",
+        "elevated_orbit/0259.png",
+        "elevated_orbit/0260.png",
+        "elevated_orbit/0261.png",
+        "elevated_orbit/0262.png",
+        "elevated_orbit/0263.png",
+        "elevated_orbit/0264.png",
+        "elevated_orbit/0265.png",
+        "elevated_orbit/0266.png",
+        "elevated_orbit/0267.png",
+        "elevated_orbit/0268.png",
+        "elevated_orbit/0269.png",
+        "elevated_orbit/0270.png",
+        "elevated_orbit/0271.png",
+        "elevated_orbit/0272.png",
+        "elevated_orbit/0273.png",
+        "elevated_orbit/0274.png",
+        "elevated_orbit/0275.png",
+        "elevated_orbit/0276.png",
+        "elevated_orbit/0277.png",
+        "elevated_orbit/0278.png",
+        "elevated_orbit/0279.png",
+        "elevated_orbit/0280.png",
+        "elevated_orbit/0281.png",
+        "elevated_orbit/0282.png",
+        "elevated_orbit/0283.png",
+        "elevated_orbit/0284.png",
+        "elevated_orbit/0285.png",
+        "elevated_orbit/0286.png",
+        "elevated_orbit/0287.png",
+        "elevated_orbit/0288.png",
+        "elevated_orbit/0289.png",
+        "elevated_orbit/0290.png",
+        "elevated_orbit/0291.png",
+        "elevated_orbit/0292.png",
+        "elevated_orbit/0293.png",
+        "elevated_orbit/0294.png",
+        "elevated_orbit/0295.png",
+        "elevated_orbit/0296.png",
+        "elevated_orbit/0297.png",
+        "elevated_orbit/0298.png",
+        "elevated_orbit/0299.png",
+        "elevated_orbit/0300.png",
+        "elevated_orbit/0301.png",
+        "elevated_orbit/0302.png",
+        "elevated_orbit/0303.png",
+        "elevated_orbit/0304.png",
+        "elevated_orbit/0305.png",
+        "elevated_orbit/0306.png",
+        "elevated_orbit/0307.png",
+        "elevated_orbit/0308.png",
+        "elevated_orbit/0309.png",
+        "elevated_orbit/0310.png",
+        "elevated_orbit/0311.png",
+        "elevated_orbit/0312.png",
+        "elevated_orbit/0313.png",
+        "elevated_orbit/0314.png",
+        "elevated_orbit/0315.png",
+        "elevated_orbit/0316.png",
+        "elevated_orbit/0317.png",
+        "elevated_orbit/0318.png",
+        "elevated_orbit/0319.png",
+        "elevated_orbit/0320.png",
+        "elevated_orbit/0321.png",
+        "elevated_orbit/0322.png",
+        "elevated_orbit/0323.png",
+        "elevated_orbit/0324.png",
+        "elevated_orbit/0325.png",
+        "elevated_orbit/0326.png",
+        "elevated_orbit/0327.png",
+        "elevated_orbit/0328.png",
+        "elevated_orbit/0329.png",
+        "elevated_orbit/0330.png",
+        "elevated_orbit/0331.png",
+        "elevated_orbit/0332.png",
+        "elevated_orbit/0333.png",
+        "elevated_orbit/0334.png",
+        "elevated_orbit/0335.png",
+        "elevated_orbit/0336.png",
+        "elevated_orbit/0337.png",
+        "elevated_orbit/0338.png",
+        "elevated_orbit/0339.png",
+        "elevated_orbit/0340.png",
+        "elevated_orbit/0341.png",
+        "elevated_orbit/0342.png",
+        "elevated_orbit/0343.png",
+        "elevated_orbit/0344.png",
+        "elevated_orbit/0345.png",
+        "elevated_orbit/0346.png",
+        "elevated_orbit/0347.png",
+        "elevated_orbit/0348.png",
+        "elevated_orbit/0349.png",
+        "elevated_orbit/0350.png",
+        "elevated_orbit/0351.png",
+        "elevated_orbit/0352.png",
+        "elevated_orbit/0353.png",
+        "elevated_orbit/0354.png",
+        "elevated_orbit/0355.png",
+        "elevated_orbit/0356.png",
+        "elevated_orbit/0357.png",
+        "elevated_orbit/0358.png",
+        "elevated_orbit/0359.png",
+        "elevated_orbit/0360.png",
+        "elevated_orbit/0361.png",
+        "elevated_orbit/0362.png",
+        "elevated_orbit/0363.png",
+        "elevated_orbit/0364.png",
+        "elevated_orbit/0365.png",
+        "elevated_orbit/0366.png",
+        "elevated_orbit/0367.png",
+        "elevated_orbit/0368.png",
+        "elevated_orbit/0369.png",
+        "elevated_orbit/0370.png",
+        "elevated_orbit/0371.png",
+        "elevated_orbit/0372.png",
+        "elevated_orbit/0373.png",
+        "elevated_orbit/0374.png",
+        "elevated_orbit/0375.png",
+        "elevated_orbit/0376.png",
+        "elevated_orbit/0377.png",
+        "elevated_orbit/0378.png",
+        "elevated_orbit/0379.png",
+        "elevated_orbit/0380.png",
+        "elevated_orbit/0381.png",
+        "elevated_orbit/0382.png",
+        "elevated_orbit/0383.png",
+        "elevated_orbit/0384.png",
+        "elevated_orbit/0385.png",
+        "elevated_orbit/0386.png",
+        "elevated_orbit/0387.png",
+        "elevated_orbit/0388.png",
+        "elevated_orbit/0389.png",
+        "elevated_orbit/0390.png",
+        "elevated_orbit/0391.png",
+        "elevated_orbit/0392.png",
+        "elevated_orbit/0393.png",
+        "elevated_orbit/0394.png",
+        "elevated_orbit/0395.png",
+        "elevated_orbit/0396.png",
+        "elevated_orbit/0397.png",
+        "elevated_orbit/0398.png",
+        "elevated_orbit/0399.png",
+        "elevated_orbit/0400.png",
+        "elevated_orbit/0401.png",
+        "elevated_orbit/0402.png",
+        "elevated_orbit/0403.png",
+        "elevated_orbit/0404.png",
+        "elevated_orbit/0405.png",
+        "elevated_orbit/0406.png",
+        "elevated_orbit/0407.png",
+        "elevated_orbit/0408.png",
+        "elevated_orbit/0409.png",
+        "elevated_orbit/0410.png",
+        "elevated_orbit/0411.png",
+        "elevated_orbit/0412.png",
+        "elevated_orbit/0413.png",
+        "elevated_orbit/0414.png",
+        "elevated_orbit/0415.png",
+        "elevated_orbit/0416.png",
+        "elevated_orbit/0417.png",
+        "elevated_orbit/0418.png",
+        "elevated_orbit/0419.png",
+        "elevated_orbit/0420.png",
+        "elevated_orbit/0421.png",
+        "elevated_orbit/0422.png",
+        "elevated_orbit/0423.png",
+        "elevated_orbit/0424.png",
+        "elevated_orbit/0425.png",
+        "elevated_orbit/0426.png",
+        "elevated_orbit/0427.png",
+        "elevated_orbit/0428.png",
+        "elevated_orbit/0429.png",
+        "elevated_orbit/0430.png",
+        "elevated_orbit/0431.png",
+        "elevated_orbit/0432.png",
+        "elevated_orbit/0433.png",
+        "elevated_orbit/0434.png",
+        "elevated_orbit/0435.png",
+        "elevated_orbit/0436.png",
+        "elevated_orbit/0437.png",
+        "elevated_orbit/0438.png",
+        "elevated_orbit/0439.png",
+        "elevated_orbit/0440.png",
+        "elevated_orbit/0441.png",
+        "elevated_orbit/0442.png",
+        "elevated_orbit/0443.png",
+        "elevated_orbit/0444.png",
+        "elevated_orbit/0445.png",
+        "elevated_orbit/0446.png",
+        "elevated_orbit/0447.png",
+        "elevated_orbit/0448.png",
+        "elevated_orbit/0449.png",
+        "elevated_orbit/0450.png",
+        "elevated_orbit/0451.png",
+        "elevated_orbit/0452.png",
+        "elevated_orbit/0453.png",
+        "elevated_orbit/0454.png",
+        "elevated_orbit/0455.png",
+        "elevated_orbit/0456.png",
+        "elevated_orbit/0457.png",
+        "elevated_orbit/0458.png",
+        "elevated_orbit/0459.png",
+        "elevated_orbit/0460.png",
+        "elevated_orbit/0461.png",
+        "elevated_orbit/0462.png",
+        "elevated_orbit/0463.png",
+        "elevated_orbit/0464.png",
+        "elevated_orbit/0465.png",
+        "elevated_orbit/0466.png",
+        "elevated_orbit/0467.png",
+        "elevated_orbit/0468.png",
+        "elevated_orbit/0469.png",
+        "elevated_orbit/0470.png",
+        "elevated_orbit/0471.png",
+        "elevated_orbit/0472.png",
+        "elevated_orbit/0473.png",
+        "elevated_orbit/0474.png",
+        "elevated_orbit/0475.png",
+        "elevated_orbit/0476.png",
+        "elevated_orbit/0477.png",
+        "elevated_orbit/0478.png",
+        "elevated_orbit/0479.png",
+        "elevated_orbit/0480.png",
+        "elevated_orbit/0481.png",
+        "elevated_orbit/0482.png",
+        "elevated_orbit/0483.png",
+        "elevated_orbit/0484.png",
+        "elevated_orbit/0485.png",
+        "elevated_orbit/0486.png",
+        "elevated_orbit/0487.png",
+        "elevated_orbit/0488.png",
+        "elevated_orbit/0489.png",
+        "elevated_orbit/0490.png",
+        "elevated_orbit/0491.png",
+        "elevated_orbit/0492.png",
+        "elevated_orbit/0493.png",
+        "elevated_orbit/0494.png",
+        "elevated_orbit/0495.png",
+        "elevated_orbit/0496.png",
+        "elevated_orbit/0497.png",
+        "elevated_orbit/0498.png",
+        "elevated_orbit/0499.png",
+        "elevated_orbit/0500.png",
+        "elevated_orbit/0501.png",
+        "elevated_orbit/0502.png",
+        "elevated_orbit/0503.png",
+        "elevated_orbit/0504.png",
+        "elevated_orbit/0505.png",
+        "elevated_orbit/0506.png",
+        "elevated_orbit/0507.png",
+        "elevated_orbit/0508.png",
+        "elevated_orbit/0509.png",
+        "elevated_orbit/0510.png",
+        "elevated_orbit/0511.png",
+        "elevated_orbit/0512.png",
+        "elevated_orbit/0513.png",
+        "elevated_orbit/0514.png",
+        "elevated_orbit/0515.png",
+        "elevated_orbit/0516.png",
+        "elevated_orbit/0517.png",
+        "elevated_orbit/0518.png",
+        "elevated_orbit/0519.png",
+        "elevated_orbit/0520.png",
+        "elevated_orbit/0521.png",
+        "elevated_orbit/0522.png",
+        "elevated_orbit/0523.png",
+        "elevated_orbit/0524.png",
+        "elevated_orbit/0525.png",
+        "elevated_orbit/0526.png",
+        "elevated_orbit/0527.png",
+        "elevated_orbit/0528.png",
+        "elevated_orbit/0529.png",
+        "elevated_orbit/0530.png",
+        "elevated_orbit/0531.png",
+        "elevated_orbit/0532.png",
+        "elevated_orbit/0533.png",
+        "elevated_orbit/0534.png",
+        "elevated_orbit/0535.png",
+        "elevated_orbit/0536.png",
+        "elevated_orbit/0537.png",
+        "elevated_orbit/0538.png",
+        "elevated_orbit/0539.png",
+        "elevated_orbit/0540.png",
+        "elevated_orbit/0541.png",
+        "elevated_orbit/0542.png",
+        "elevated_orbit/0543.png",
+        "elevated_orbit/0544.png",
+        "elevated_orbit/0545.png",
+        "elevated_orbit/0546.png",
+        "elevated_orbit/0547.png",
+        "elevated_orbit/0548.png",
+        "elevated_orbit/0549.png",
+        "elevated_orbit/0550.png",
+        "elevated_orbit/0551.png",
+        "elevated_orbit/0552.png",
+        "elevated_orbit/0553.png",
+        "elevated_orbit/0554.png",
+        "elevated_orbit/0555.png",
+        "elevated_orbit/0556.png",
+        "elevated_orbit/0557.png",
+        "elevated_orbit/0558.png",
+        "elevated_orbit/0559.png",
+        "elevated_orbit/0560.png",
+        "elevated_orbit/0561.png",
+        "elevated_orbit/0562.png",
+        "elevated_orbit/0563.png",
+        "elevated_orbit/0564.png",
+        "elevated_orbit/0565.png",
+        "elevated_orbit/0566.png",
+        "elevated_orbit/0567.png",
+        "elevated_orbit/0568.png",
+        "elevated_orbit/0569.png",
+        "elevated_orbit/0570.png",
+        "elevated_orbit/0571.png",
+        "elevated_orbit/0572.png",
+        "elevated_orbit/0573.png",
+        "elevated_orbit/0574.png",
+        "elevated_orbit/0575.png",
+        "elevated_orbit/0576.png",
+        "elevated_orbit/0577.png",
+        "elevated_orbit/0578.png",
+        "elevated_orbit/0579.png",
+        "elevated_orbit/0580.png",
+        "elevated_orbit/0581.png",
+        "elevated_orbit/0582.png",
+        "elevated_orbit/0583.png",
+        "elevated_orbit/0584.png",
+        "elevated_orbit/0585.png",
+        "elevated_orbit/0586.png",
+        "elevated_orbit/0587.png",
+        "elevated_orbit/0588.png",
+        "elevated_orbit/0589.png",
+        "elevated_orbit/0590.png",
+        "elevated_orbit/0591.png",
+        "elevated_orbit/0592.png",
+        "elevated_orbit/0593.png",
+        "elevated_orbit/0594.png",
+        "elevated_orbit/0595.png",
+        "elevated_orbit/0596.png",
+        "elevated_orbit/0597.png",
+        "elevated_orbit/0598.png",
+        "elevated_orbit/0599.png",
+        "elevated_orbit/0600.png",
+        "elevated_orbit/0601.png",
+        "elevated_orbit/0602.png",
+        "elevated_orbit/0603.png",
+        "elevated_orbit/0604.png",
+        "elevated_orbit/0605.png",
+        "elevated_orbit/0606.png",
+        "elevated_orbit/0607.png",
+        "elevated_orbit/0608.png",
+        "elevated_orbit/0609.png",
+        "elevated_orbit/0610.png",
+        "elevated_orbit/0611.png",
+        "elevated_orbit/0612.png",
+        "elevated_orbit/0613.png",
+        "elevated_orbit/0614.png",
+        "elevated_orbit/0615.png",
+        "elevated_orbit/0616.png",
+        "elevated_orbit/0617.png",
+        "elevated_orbit/0618.png",
+        "elevated_orbit/0619.png",
+        "elevated_orbit/0620.png",
+        "elevated_orbit/0621.png",
+        "elevated_orbit/0622.png",
+        "elevated_orbit/0623.png",
+        "elevated_orbit/0624.png",
+        "elevated_orbit/0625.png",
+        "elevated_orbit/0626.png",
+        "elevated_orbit/0627.png",
+        "elevated_orbit/0628.png",
+        "elevated_orbit/0629.png",
+        "elevated_orbit/0630.png",
+        "elevated_orbit/0631.png",
+        "elevated_orbit/0632.png",
+        "elevated_orbit/0633.png",
+        "elevated_orbit/0634.png",
+        "elevated_orbit/0635.png",
+        "elevated_orbit/0636.png",
+        "elevated_orbit/0637.png",
+        "elevated_orbit/0638.png",
+        "elevated_orbit/0639.png",
+        "elevated_orbit/0640.png",
+        "elevated_orbit/0641.png",
+        "elevated_orbit/0642.png",
+        "elevated_orbit/0643.png",
+        "elevated_orbit/0644.png",
+        "elevated_orbit/0645.png",
+        "elevated_orbit/0646.png",
+        "elevated_orbit/0647.png",
+        "elevated_orbit/0648.png",
+        "elevated_orbit/0649.png",
+        "elevated_orbit/0650.png",
+        "elevated_orbit/0651.png",
+        "elevated_orbit/0652.png",
+        "elevated_orbit/0653.png",
+        "elevated_orbit/0654.png",
+        "elevated_orbit/0655.png",
+        "elevated_orbit/0656.png",
+        "elevated_orbit/0657.png",
+        "elevated_orbit/0658.png",
+        "elevated_orbit/0659.png",
+        "elevated_orbit/0660.png",
+        "elevated_orbit/0661.png",
+        "elevated_orbit/0662.png",
+        "elevated_orbit/0663.png",
+        "elevated_orbit/0664.png",
+        "elevated_orbit/0665.png",
+        "elevated_orbit/0666.png",
+        "elevated_orbit/0667.png",
+        "elevated_orbit/0668.png",
+        "elevated_orbit/0669.png",
+        "elevated_orbit/0670.png",
+        "elevated_orbit/0671.png",
+        "elevated_orbit/0672.png",
+        "elevated_orbit/0673.png",
+        "elevated_orbit/0674.png",
+        "elevated_orbit/0675.png",
+        "elevated_orbit/0676.png",
+        "elevated_orbit/0677.png",
+        "elevated_orbit/0678.png",
+        "elevated_orbit/0679.png",
+        "elevated_orbit/0680.png",
+        "elevated_orbit/0681.png",
+        "elevated_orbit/0682.png",
+        "elevated_orbit/0683.png",
+        "elevated_orbit/0684.png",
+        "elevated_orbit/0685.png",
+        "elevated_orbit/0686.png",
+        "elevated_orbit/0687.png",
+        "elevated_orbit/0688.png",
+        "elevated_orbit/0689.png",
+        "elevated_orbit/0690.png",
+        "elevated_orbit/0691.png",
+        "elevated_orbit/0692.png",
+        "elevated_orbit/0693.png",
+        "elevated_orbit/0694.png",
+        "elevated_orbit/0695.png",
+        "elevated_orbit/0696.png",
+        "elevated_orbit/0697.png",
+        "elevated_orbit/0698.png",
+        "elevated_orbit/0699.png",
+        "elevated_orbit/0700.png",
+        "elevated_orbit/0701.png",
+        "elevated_orbit/0702.png",
+        "elevated_orbit/0703.png",
+        "elevated_orbit/0704.png",
+        "elevated_orbit/0705.png",
+        "elevated_orbit/0706.png",
+        "elevated_orbit/0707.png",
+        "elevated_orbit/0708.png",
+        "elevated_orbit/0709.png",
+        "elevated_orbit/0710.png",
+        "elevated_orbit/0711.png",
+        "elevated_orbit/0712.png",
+        "elevated_orbit/0713.png",
+        "elevated_orbit/0714.png",
+        "elevated_orbit/0715.png",
+        "elevated_orbit/0716.png",
+        "elevated_orbit/0717.png",
+        "elevated_orbit/0718.png",
+        "elevated_orbit/0719.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0000_0011.png",
+          "sha256": "d19e960b51ca04216911635524ed34e3ab5661aa38e8051baa6056713e709ee8",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0012_0023.png",
+          "sha256": "d43c66b368206029cf622fe2cd1a2d35a4ec2ee470cd4fb129651903d7d1d406",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0024_0035.png",
+          "sha256": "334237b0c74f42b3a1a1f781d3abeb8bab98da27e361b4e05753f792b36ed11d",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0036_0047.png",
+          "sha256": "e5f9d4e11423c77ec07efb89f37f631eb741bc164966e8ee0997c06d0d24bca6",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0048_0059.png",
+          "sha256": "c064fe22cbcac197483a7b645bfa85c1eeb64aafaa34aacd9a8171ea4f2c80bc",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0060_0071.png",
+          "sha256": "0b8451ebeb82f5fa4b78a372599ec75f0cd5f80668cd503514c8c66f378b411a",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0072_0083.png",
+          "sha256": "cc8181acca8f3cb141c868aebcefbbd7604a9dd0dbfc345b951a046a5970dad8",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0084_0095.png",
+          "sha256": "c8a029d6a5f80690280e094174322706fca2949aed172f6942e962750e57cfc6",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0096_0107.png",
+          "sha256": "b81156fa6907cd90a0c80d1b42acea474e3d3d891c3de90f56af45e47f4ee276",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0108_0119.png",
+          "sha256": "8a74804a7b82d9229a4cf3b94df2b014c183f2a1743196bf08832e8c1bdc29d3",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0120_0131.png",
+          "sha256": "07fa2a6155766feb38eaa42e24b8cffa3281258362afa08d6c65a3126af57191",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0132_0143.png",
+          "sha256": "635ce23945982c88c088ebcfa8aa00f5c44a14d5bf72e25da0b4ef9eef4ca9c6",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0144_0155.png",
+          "sha256": "85b0f6ad0dda83dcc43e318cb17879c788eac7fee7f4742ecdf776250f4e7d81",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0156_0167.png",
+          "sha256": "0587fd99fc729c71299b1b1c269aa14f9fa9c0568945a3c8349dc8daae24871d",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0168_0179.png",
+          "sha256": "0b73c2a9f315b4e625185a90093f963373198c8ee16ef97db373b8b66adf9c8e",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0180_0191.png",
+          "sha256": "ed2c7b46768556682a9eb8301353175daeb6d9ccbd103802ae9c3734a5ec89c3",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0192_0203.png",
+          "sha256": "68656eb646baeae053a4a0a9711d68239008cd96d921832470e31307206f4227",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0204_0215.png",
+          "sha256": "51d3b8bfb935ecea3e2841cb9d4f987b4897320d2fe3029375e2944091f4459a",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0216_0227.png",
+          "sha256": "6544770cf8254663d74e056cbe2e7da5913fad5b2ec537a206e30406946b8d79",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0228_0239.png",
+          "sha256": "9844b0c617c7479292227c4e0993198e7882eab92ceda535bba15b60dfaabc01",
+          "source_indices": [
+            228,
+            239
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0240_0251.png",
+          "sha256": "e96282b3901be980dfc404fc303577eedfed867bc773e393651eaa7bbb579cc7",
+          "source_indices": [
+            240,
+            251
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0252_0263.png",
+          "sha256": "b7883df76c31b41acca43d65e1d9df17174230aac28602b3161dbba680258b84",
+          "source_indices": [
+            252,
+            263
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0264_0275.png",
+          "sha256": "822bfaaf73ca6c1f5bdd2c213998a73b6d54e149fca3eaa8a0b46d177c49c016",
+          "source_indices": [
+            264,
+            275
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0276_0287.png",
+          "sha256": "c6c0fe1f314261d7044970d645c64965980eb0bce457a3052b45f9358cf12c0d",
+          "source_indices": [
+            276,
+            287
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0288_0299.png",
+          "sha256": "0c0e8fc59e3bc2ca0f3ddd750124391ed9b07a27e423ed9c88c073192d096a6e",
+          "source_indices": [
+            288,
+            299
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0300_0311.png",
+          "sha256": "4130ee273a5d1aedfa3712fd3081218253dcf14a705697562c8776a1414f7bf8",
+          "source_indices": [
+            300,
+            311
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0312_0323.png",
+          "sha256": "398ce3c865f171e191ab2a81c2145a51bfebbdf8749300ad47316bfab1d44fc7",
+          "source_indices": [
+            312,
+            323
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0324_0335.png",
+          "sha256": "2d8c03a44d01e8db039c7b580a80b868601476aee0b2e02cf7ee2a1dbb491564",
+          "source_indices": [
+            324,
+            335
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0336_0347.png",
+          "sha256": "51dbf156be818e1bf04be1ec77381957dc6023bba93d39a1e2be3b9d7cb8cff6",
+          "source_indices": [
+            336,
+            347
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0348_0359.png",
+          "sha256": "f0d92106def4de353d519e85182ac0f46aed6e40aacf14850c88d3e2463af9a7",
+          "source_indices": [
+            348,
+            359
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0360_0371.png",
+          "sha256": "5024d24e4b1b13931a4f7e796da8354916a95d82c9bd0bb98b7d9bbdbea3526a",
+          "source_indices": [
+            360,
+            371
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0372_0383.png",
+          "sha256": "a9c436a8c7c1c1a8025fab53c71203b6458cbe72f342ae7d12d878b8f58df446",
+          "source_indices": [
+            372,
+            383
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0384_0395.png",
+          "sha256": "97b3b412ee5229b54db92111aaaa2b31b50b4f6d8d2720d1d6574de196f93f54",
+          "source_indices": [
+            384,
+            395
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0396_0407.png",
+          "sha256": "3e2f9f8c90c77271d67db66c4c66f02908f6d969e8e52894b4ac565ba55cbba8",
+          "source_indices": [
+            396,
+            407
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0408_0419.png",
+          "sha256": "04c2c49ac8691a574fafcf0c80b176d15f6cd9238c02e51c02bed70afbd8cc54",
+          "source_indices": [
+            408,
+            419
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0420_0431.png",
+          "sha256": "40f18e3d399c59a47c158f84c9592c10ddd03f16d25dfa064b6c2f7bf68b62da",
+          "source_indices": [
+            420,
+            431
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0432_0443.png",
+          "sha256": "9e0dda7b95151df3cab130e524ab0b2eea2f4d829fe9d8efd1b893c9d024dac8",
+          "source_indices": [
+            432,
+            443
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0444_0455.png",
+          "sha256": "726668d4e9ae5eb9b1acc38a6d9cc72744fd225e970ac32b0165d056aac06ade",
+          "source_indices": [
+            444,
+            455
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0456_0467.png",
+          "sha256": "7a693a989e149886e882e50ab12087c0f18ee85647d651b51ffac01d895e0b34",
+          "source_indices": [
+            456,
+            467
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0468_0479.png",
+          "sha256": "f6621666f25232d7a49768f059a6edcbc14c08a83db0dac7663014611a889ed2",
+          "source_indices": [
+            468,
+            479
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0480_0491.png",
+          "sha256": "9b9d180e2a18592051df5779efd8f74d4dcc34ce63d0b57b0d507dc38cf02485",
+          "source_indices": [
+            480,
+            491
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0492_0503.png",
+          "sha256": "b7f4e02d7d3e5f788100b023df0156d4cfa63a87bb83be5be4610c2533ef2f97",
+          "source_indices": [
+            492,
+            503
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0504_0515.png",
+          "sha256": "54c9c4a31495599022f83775ca65e06712921dc49bc98e8185f78e1a1b6960fd",
+          "source_indices": [
+            504,
+            515
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0516_0527.png",
+          "sha256": "01f3e38efc36b01899463fae8928118be95ee482670868f0eed50365908df313",
+          "source_indices": [
+            516,
+            527
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0528_0539.png",
+          "sha256": "4e5bfd36f4a1311cdcb3cf9c78fa5c311924cfe243265654d4bdfc97eb29bfd1",
+          "source_indices": [
+            528,
+            539
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0540_0551.png",
+          "sha256": "e47f79d8e382229b7c6ad1fe65a42ed38732ecc5f6e344de433fdf9db5552f0f",
+          "source_indices": [
+            540,
+            551
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0552_0563.png",
+          "sha256": "1001813b0423ddabfd9e6d0f74675d41cb3f537d5e5b97a0b754e255219052da",
+          "source_indices": [
+            552,
+            563
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0564_0575.png",
+          "sha256": "87e7757ca1ec03f2406e052f7b7be83a60d07e8e4784842adf20ad502831937c",
+          "source_indices": [
+            564,
+            575
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0576_0587.png",
+          "sha256": "fce3c1b309e4a3ea251ea312701975d172f14500c63ad76982947ae1afa1c4a8",
+          "source_indices": [
+            576,
+            587
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0588_0599.png",
+          "sha256": "48f2830d94753799e61b23b25fc768e470fe9868723c92a5ef93b6c32524157b",
+          "source_indices": [
+            588,
+            599
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0600_0611.png",
+          "sha256": "852d6476439587dc3b94b391f9ac03d380f84a3dd51f4443e90eca59ba58f07c",
+          "source_indices": [
+            600,
+            611
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0612_0623.png",
+          "sha256": "1b21024dfde472b32e6fc9978a5c09bfdd1bf5df075d5eb014eed5517aa1774b",
+          "source_indices": [
+            612,
+            623
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0624_0635.png",
+          "sha256": "9d9e4e2935ff2aa215d643840b4d7b0e73f25e7f726a74bbd4604f7d11f0d266",
+          "source_indices": [
+            624,
+            635
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0636_0647.png",
+          "sha256": "90bb79d0a34af11f9d3843639ca2891fd938122f8b7b5357107ae62f5f1154a2",
+          "source_indices": [
+            636,
+            647
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0648_0659.png",
+          "sha256": "fc6882a3c91830bc38acac1792d4c5b187d34e68296e3ecdeeadb671d37fc74a",
+          "source_indices": [
+            648,
+            659
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0660_0671.png",
+          "sha256": "f7c096c94c59b035a8dcca8f19b3bf195a30811560e54955e7e6267163b811b5",
+          "source_indices": [
+            660,
+            671
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0672_0683.png",
+          "sha256": "4aba8071a781006b8558b6c2cdd15e9c2b6d566b7df66814100d106742abff88",
+          "source_indices": [
+            672,
+            683
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0684_0695.png",
+          "sha256": "ff4f8d865441232735324c9668846d864fd7eabb2e7fb7bf73c7f8caa87b6d32",
+          "source_indices": [
+            684,
+            695
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0696_0707.png",
+          "sha256": "651a1d29d673e09199f1ba697f493d5ca00fc946756ca83bc5d3329fe5b49dc7",
+          "source_indices": [
+            696,
+            707
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/elevated_orbit_0708_0719.png",
+          "sha256": "72f8cd95214de8ab5150f883f42669cdf2261cb785e717be7431d92bf3720164",
+          "source_indices": [
+            708,
+            719
+          ]
+        }
+      ]
+    },
+    "low_orbit": {
+      "frames_inspected": 300,
+      "adjacent_pairs": 299,
+      "mean_absolute_rgb_delta": {
+        "median": 0.015664979815483093,
+        "maximum": 0.021810583770275116,
+        "worst_source_index": 290
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.003411458333333333,
+        "worst_source_index": 31
+      },
+      "inclusive_endpoint": {
+        "source_frame": "low_orbit/0300.png",
+        "sha256": "1762c8bf7c6d145abba9f5275533e7dcfc78a3921916556e2ca53ce42e0d8ae7",
+        "mean_delta_from_start": 0.07282201200723648,
+        "mean_delta_from_last_played": 0.018294688314199448
+      },
+      "ordered_source_frames": [
+        "low_orbit/0000.png",
+        "low_orbit/0001.png",
+        "low_orbit/0002.png",
+        "low_orbit/0003.png",
+        "low_orbit/0004.png",
+        "low_orbit/0005.png",
+        "low_orbit/0006.png",
+        "low_orbit/0007.png",
+        "low_orbit/0008.png",
+        "low_orbit/0009.png",
+        "low_orbit/0010.png",
+        "low_orbit/0011.png",
+        "low_orbit/0012.png",
+        "low_orbit/0013.png",
+        "low_orbit/0014.png",
+        "low_orbit/0015.png",
+        "low_orbit/0016.png",
+        "low_orbit/0017.png",
+        "low_orbit/0018.png",
+        "low_orbit/0019.png",
+        "low_orbit/0020.png",
+        "low_orbit/0021.png",
+        "low_orbit/0022.png",
+        "low_orbit/0023.png",
+        "low_orbit/0024.png",
+        "low_orbit/0025.png",
+        "low_orbit/0026.png",
+        "low_orbit/0027.png",
+        "low_orbit/0028.png",
+        "low_orbit/0029.png",
+        "low_orbit/0030.png",
+        "low_orbit/0031.png",
+        "low_orbit/0032.png",
+        "low_orbit/0033.png",
+        "low_orbit/0034.png",
+        "low_orbit/0035.png",
+        "low_orbit/0036.png",
+        "low_orbit/0037.png",
+        "low_orbit/0038.png",
+        "low_orbit/0039.png",
+        "low_orbit/0040.png",
+        "low_orbit/0041.png",
+        "low_orbit/0042.png",
+        "low_orbit/0043.png",
+        "low_orbit/0044.png",
+        "low_orbit/0045.png",
+        "low_orbit/0046.png",
+        "low_orbit/0047.png",
+        "low_orbit/0048.png",
+        "low_orbit/0049.png",
+        "low_orbit/0050.png",
+        "low_orbit/0051.png",
+        "low_orbit/0052.png",
+        "low_orbit/0053.png",
+        "low_orbit/0054.png",
+        "low_orbit/0055.png",
+        "low_orbit/0056.png",
+        "low_orbit/0057.png",
+        "low_orbit/0058.png",
+        "low_orbit/0059.png",
+        "low_orbit/0060.png",
+        "low_orbit/0061.png",
+        "low_orbit/0062.png",
+        "low_orbit/0063.png",
+        "low_orbit/0064.png",
+        "low_orbit/0065.png",
+        "low_orbit/0066.png",
+        "low_orbit/0067.png",
+        "low_orbit/0068.png",
+        "low_orbit/0069.png",
+        "low_orbit/0070.png",
+        "low_orbit/0071.png",
+        "low_orbit/0072.png",
+        "low_orbit/0073.png",
+        "low_orbit/0074.png",
+        "low_orbit/0075.png",
+        "low_orbit/0076.png",
+        "low_orbit/0077.png",
+        "low_orbit/0078.png",
+        "low_orbit/0079.png",
+        "low_orbit/0080.png",
+        "low_orbit/0081.png",
+        "low_orbit/0082.png",
+        "low_orbit/0083.png",
+        "low_orbit/0084.png",
+        "low_orbit/0085.png",
+        "low_orbit/0086.png",
+        "low_orbit/0087.png",
+        "low_orbit/0088.png",
+        "low_orbit/0089.png",
+        "low_orbit/0090.png",
+        "low_orbit/0091.png",
+        "low_orbit/0092.png",
+        "low_orbit/0093.png",
+        "low_orbit/0094.png",
+        "low_orbit/0095.png",
+        "low_orbit/0096.png",
+        "low_orbit/0097.png",
+        "low_orbit/0098.png",
+        "low_orbit/0099.png",
+        "low_orbit/0100.png",
+        "low_orbit/0101.png",
+        "low_orbit/0102.png",
+        "low_orbit/0103.png",
+        "low_orbit/0104.png",
+        "low_orbit/0105.png",
+        "low_orbit/0106.png",
+        "low_orbit/0107.png",
+        "low_orbit/0108.png",
+        "low_orbit/0109.png",
+        "low_orbit/0110.png",
+        "low_orbit/0111.png",
+        "low_orbit/0112.png",
+        "low_orbit/0113.png",
+        "low_orbit/0114.png",
+        "low_orbit/0115.png",
+        "low_orbit/0116.png",
+        "low_orbit/0117.png",
+        "low_orbit/0118.png",
+        "low_orbit/0119.png",
+        "low_orbit/0120.png",
+        "low_orbit/0121.png",
+        "low_orbit/0122.png",
+        "low_orbit/0123.png",
+        "low_orbit/0124.png",
+        "low_orbit/0125.png",
+        "low_orbit/0126.png",
+        "low_orbit/0127.png",
+        "low_orbit/0128.png",
+        "low_orbit/0129.png",
+        "low_orbit/0130.png",
+        "low_orbit/0131.png",
+        "low_orbit/0132.png",
+        "low_orbit/0133.png",
+        "low_orbit/0134.png",
+        "low_orbit/0135.png",
+        "low_orbit/0136.png",
+        "low_orbit/0137.png",
+        "low_orbit/0138.png",
+        "low_orbit/0139.png",
+        "low_orbit/0140.png",
+        "low_orbit/0141.png",
+        "low_orbit/0142.png",
+        "low_orbit/0143.png",
+        "low_orbit/0144.png",
+        "low_orbit/0145.png",
+        "low_orbit/0146.png",
+        "low_orbit/0147.png",
+        "low_orbit/0148.png",
+        "low_orbit/0149.png",
+        "low_orbit/0150.png",
+        "low_orbit/0151.png",
+        "low_orbit/0152.png",
+        "low_orbit/0153.png",
+        "low_orbit/0154.png",
+        "low_orbit/0155.png",
+        "low_orbit/0156.png",
+        "low_orbit/0157.png",
+        "low_orbit/0158.png",
+        "low_orbit/0159.png",
+        "low_orbit/0160.png",
+        "low_orbit/0161.png",
+        "low_orbit/0162.png",
+        "low_orbit/0163.png",
+        "low_orbit/0164.png",
+        "low_orbit/0165.png",
+        "low_orbit/0166.png",
+        "low_orbit/0167.png",
+        "low_orbit/0168.png",
+        "low_orbit/0169.png",
+        "low_orbit/0170.png",
+        "low_orbit/0171.png",
+        "low_orbit/0172.png",
+        "low_orbit/0173.png",
+        "low_orbit/0174.png",
+        "low_orbit/0175.png",
+        "low_orbit/0176.png",
+        "low_orbit/0177.png",
+        "low_orbit/0178.png",
+        "low_orbit/0179.png",
+        "low_orbit/0180.png",
+        "low_orbit/0181.png",
+        "low_orbit/0182.png",
+        "low_orbit/0183.png",
+        "low_orbit/0184.png",
+        "low_orbit/0185.png",
+        "low_orbit/0186.png",
+        "low_orbit/0187.png",
+        "low_orbit/0188.png",
+        "low_orbit/0189.png",
+        "low_orbit/0190.png",
+        "low_orbit/0191.png",
+        "low_orbit/0192.png",
+        "low_orbit/0193.png",
+        "low_orbit/0194.png",
+        "low_orbit/0195.png",
+        "low_orbit/0196.png",
+        "low_orbit/0197.png",
+        "low_orbit/0198.png",
+        "low_orbit/0199.png",
+        "low_orbit/0200.png",
+        "low_orbit/0201.png",
+        "low_orbit/0202.png",
+        "low_orbit/0203.png",
+        "low_orbit/0204.png",
+        "low_orbit/0205.png",
+        "low_orbit/0206.png",
+        "low_orbit/0207.png",
+        "low_orbit/0208.png",
+        "low_orbit/0209.png",
+        "low_orbit/0210.png",
+        "low_orbit/0211.png",
+        "low_orbit/0212.png",
+        "low_orbit/0213.png",
+        "low_orbit/0214.png",
+        "low_orbit/0215.png",
+        "low_orbit/0216.png",
+        "low_orbit/0217.png",
+        "low_orbit/0218.png",
+        "low_orbit/0219.png",
+        "low_orbit/0220.png",
+        "low_orbit/0221.png",
+        "low_orbit/0222.png",
+        "low_orbit/0223.png",
+        "low_orbit/0224.png",
+        "low_orbit/0225.png",
+        "low_orbit/0226.png",
+        "low_orbit/0227.png",
+        "low_orbit/0228.png",
+        "low_orbit/0229.png",
+        "low_orbit/0230.png",
+        "low_orbit/0231.png",
+        "low_orbit/0232.png",
+        "low_orbit/0233.png",
+        "low_orbit/0234.png",
+        "low_orbit/0235.png",
+        "low_orbit/0236.png",
+        "low_orbit/0237.png",
+        "low_orbit/0238.png",
+        "low_orbit/0239.png",
+        "low_orbit/0240.png",
+        "low_orbit/0241.png",
+        "low_orbit/0242.png",
+        "low_orbit/0243.png",
+        "low_orbit/0244.png",
+        "low_orbit/0245.png",
+        "low_orbit/0246.png",
+        "low_orbit/0247.png",
+        "low_orbit/0248.png",
+        "low_orbit/0249.png",
+        "low_orbit/0250.png",
+        "low_orbit/0251.png",
+        "low_orbit/0252.png",
+        "low_orbit/0253.png",
+        "low_orbit/0254.png",
+        "low_orbit/0255.png",
+        "low_orbit/0256.png",
+        "low_orbit/0257.png",
+        "low_orbit/0258.png",
+        "low_orbit/0259.png",
+        "low_orbit/0260.png",
+        "low_orbit/0261.png",
+        "low_orbit/0262.png",
+        "low_orbit/0263.png",
+        "low_orbit/0264.png",
+        "low_orbit/0265.png",
+        "low_orbit/0266.png",
+        "low_orbit/0267.png",
+        "low_orbit/0268.png",
+        "low_orbit/0269.png",
+        "low_orbit/0270.png",
+        "low_orbit/0271.png",
+        "low_orbit/0272.png",
+        "low_orbit/0273.png",
+        "low_orbit/0274.png",
+        "low_orbit/0275.png",
+        "low_orbit/0276.png",
+        "low_orbit/0277.png",
+        "low_orbit/0278.png",
+        "low_orbit/0279.png",
+        "low_orbit/0280.png",
+        "low_orbit/0281.png",
+        "low_orbit/0282.png",
+        "low_orbit/0283.png",
+        "low_orbit/0284.png",
+        "low_orbit/0285.png",
+        "low_orbit/0286.png",
+        "low_orbit/0287.png",
+        "low_orbit/0288.png",
+        "low_orbit/0289.png",
+        "low_orbit/0290.png",
+        "low_orbit/0291.png",
+        "low_orbit/0292.png",
+        "low_orbit/0293.png",
+        "low_orbit/0294.png",
+        "low_orbit/0295.png",
+        "low_orbit/0296.png",
+        "low_orbit/0297.png",
+        "low_orbit/0298.png",
+        "low_orbit/0299.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0000_0011.png",
+          "sha256": "d958ed281d6c2742fd0d97eb7efdaa31a13389c25dbef385d5e8a97ffabc53d9",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0012_0023.png",
+          "sha256": "85bf64190c30ac32e54868fe9ce0dbf6f17338aea17ee173f61df3cf2330a71c",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0024_0035.png",
+          "sha256": "def617c2a038782eb5903a93e327cc7ba1abf9ccedf23a076d582d7c2a55751c",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0036_0047.png",
+          "sha256": "8f409ce6e13089c2c76040b9776dcf1495050902757885d9b3f9231d2bb734f7",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0048_0059.png",
+          "sha256": "9ad50d2f4871bc366baf6c55bc4837c0cca7a6961ce5280f1bfc5406acf2b567",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0060_0071.png",
+          "sha256": "65587a34688f450c95ce624cebb5f8522e9bc22313e413c9fff2510d5a3829d1",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0072_0083.png",
+          "sha256": "5029f1a199416ff7b0549b6ec8df5ee854329dbaeda8104bb7da95ee9e7920c7",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0084_0095.png",
+          "sha256": "a59500880c62af1faf2bc28d6fbc6b3aa7e1dbaa6124c0d5ab24980902e01e78",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0096_0107.png",
+          "sha256": "9cfdd2c6614bcde93aaf7fe965709ac8048c9ae45cdb133f5405fcde7ab62172",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0108_0119.png",
+          "sha256": "d49939518014274739518fe462d7f538c4ed3f3d608e0bbc1ffb074278dc8acf",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0120_0131.png",
+          "sha256": "5c6da88fcfc032cb002cc2f8230cc4de83c17402edf2b61e1f0080f7ec03e7b0",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0132_0143.png",
+          "sha256": "1f8857fb8ffe170b8eda633420755b44236abf49e1018bec7a078b61f82ac07a",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0144_0155.png",
+          "sha256": "94158ba4f56c6dbff5def96d5cf2650b8df9b306bceb3a76b3e80dcddfbac9c3",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0156_0167.png",
+          "sha256": "b3277b2cda462832af5cdaa977fe3b9241f0fbc00e861b1972206dfd39954ec8",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0168_0179.png",
+          "sha256": "9774cc875a45f96e46dd2031c7339159d3db0913b8fba0d8df1f0f66bdca120e",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0180_0191.png",
+          "sha256": "ee432f421e0082db91fb1947a4167417f63745c9da34828e8d1e6171fa6b5bcc",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0192_0203.png",
+          "sha256": "8c62c93b1d5290b32f9534b4977b77f8058f5e4a37304b9bdca8d56d3759b0f4",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0204_0215.png",
+          "sha256": "5bda04b60403e2b5a07c25042f6d33d90662387fac36d75e188da2473af04c7b",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0216_0227.png",
+          "sha256": "7d45656cb9ebc1dcba467012b363ab7e87f7e9461f80f527f858fb15a2ee281e",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0228_0239.png",
+          "sha256": "a543ce0c7e0ea39639f99c1d50155f670d1b4476b4b78cdb1d4b0ded6c24c5ba",
+          "source_indices": [
+            228,
+            239
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0240_0251.png",
+          "sha256": "383b5dff32efbd6caccc7df3d3c3b25d4d745572316780d40cce54dae370467e",
+          "source_indices": [
+            240,
+            251
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0252_0263.png",
+          "sha256": "279319bb76c8889fc432b6680e7cd7ecabab9adaa2e2f12dee4a8fee95297927",
+          "source_indices": [
+            252,
+            263
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0264_0275.png",
+          "sha256": "477bd2ae23482140aaaf3d00266b2ab22484e546150c352bae61e22343c444d1",
+          "source_indices": [
+            264,
+            275
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0276_0287.png",
+          "sha256": "f28e3e2061acc7ec17f0e1594a631556799968d2ff414ad1ddd1a0c4e8543e12",
+          "source_indices": [
+            276,
+            287
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/low_orbit_0288_0299.png",
+          "sha256": "92d8f32a166c239a505b475d2bacf0a850710af082936e809e96144467d8a210",
+          "source_indices": [
+            288,
+            299
+          ]
+        }
+      ]
+    },
+    "reservoir_sweep": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 0.01320116687566042,
+        "maximum": 0.01498503889888525,
+        "worst_source_index": 239
+      },
+      "isolated_flash_fraction": {
+        "maximum": 0.0004557291666666667,
+        "worst_source_index": 233
+      },
+      "inclusive_endpoint": {
+        "source_frame": "reservoir_sweep/0240.png",
+        "sha256": "394fbdd9e6f714fb6136d2203dc3080cc6ee18a7a6d17a6c7d826e67b11efc4a",
+        "mean_delta_from_start": 0.07917055487632751,
+        "mean_delta_from_last_played": 0.014964171685278416
+      },
+      "ordered_source_frames": [
+        "reservoir_sweep/0000.png",
+        "reservoir_sweep/0001.png",
+        "reservoir_sweep/0002.png",
+        "reservoir_sweep/0003.png",
+        "reservoir_sweep/0004.png",
+        "reservoir_sweep/0005.png",
+        "reservoir_sweep/0006.png",
+        "reservoir_sweep/0007.png",
+        "reservoir_sweep/0008.png",
+        "reservoir_sweep/0009.png",
+        "reservoir_sweep/0010.png",
+        "reservoir_sweep/0011.png",
+        "reservoir_sweep/0012.png",
+        "reservoir_sweep/0013.png",
+        "reservoir_sweep/0014.png",
+        "reservoir_sweep/0015.png",
+        "reservoir_sweep/0016.png",
+        "reservoir_sweep/0017.png",
+        "reservoir_sweep/0018.png",
+        "reservoir_sweep/0019.png",
+        "reservoir_sweep/0020.png",
+        "reservoir_sweep/0021.png",
+        "reservoir_sweep/0022.png",
+        "reservoir_sweep/0023.png",
+        "reservoir_sweep/0024.png",
+        "reservoir_sweep/0025.png",
+        "reservoir_sweep/0026.png",
+        "reservoir_sweep/0027.png",
+        "reservoir_sweep/0028.png",
+        "reservoir_sweep/0029.png",
+        "reservoir_sweep/0030.png",
+        "reservoir_sweep/0031.png",
+        "reservoir_sweep/0032.png",
+        "reservoir_sweep/0033.png",
+        "reservoir_sweep/0034.png",
+        "reservoir_sweep/0035.png",
+        "reservoir_sweep/0036.png",
+        "reservoir_sweep/0037.png",
+        "reservoir_sweep/0038.png",
+        "reservoir_sweep/0039.png",
+        "reservoir_sweep/0040.png",
+        "reservoir_sweep/0041.png",
+        "reservoir_sweep/0042.png",
+        "reservoir_sweep/0043.png",
+        "reservoir_sweep/0044.png",
+        "reservoir_sweep/0045.png",
+        "reservoir_sweep/0046.png",
+        "reservoir_sweep/0047.png",
+        "reservoir_sweep/0048.png",
+        "reservoir_sweep/0049.png",
+        "reservoir_sweep/0050.png",
+        "reservoir_sweep/0051.png",
+        "reservoir_sweep/0052.png",
+        "reservoir_sweep/0053.png",
+        "reservoir_sweep/0054.png",
+        "reservoir_sweep/0055.png",
+        "reservoir_sweep/0056.png",
+        "reservoir_sweep/0057.png",
+        "reservoir_sweep/0058.png",
+        "reservoir_sweep/0059.png",
+        "reservoir_sweep/0060.png",
+        "reservoir_sweep/0061.png",
+        "reservoir_sweep/0062.png",
+        "reservoir_sweep/0063.png",
+        "reservoir_sweep/0064.png",
+        "reservoir_sweep/0065.png",
+        "reservoir_sweep/0066.png",
+        "reservoir_sweep/0067.png",
+        "reservoir_sweep/0068.png",
+        "reservoir_sweep/0069.png",
+        "reservoir_sweep/0070.png",
+        "reservoir_sweep/0071.png",
+        "reservoir_sweep/0072.png",
+        "reservoir_sweep/0073.png",
+        "reservoir_sweep/0074.png",
+        "reservoir_sweep/0075.png",
+        "reservoir_sweep/0076.png",
+        "reservoir_sweep/0077.png",
+        "reservoir_sweep/0078.png",
+        "reservoir_sweep/0079.png",
+        "reservoir_sweep/0080.png",
+        "reservoir_sweep/0081.png",
+        "reservoir_sweep/0082.png",
+        "reservoir_sweep/0083.png",
+        "reservoir_sweep/0084.png",
+        "reservoir_sweep/0085.png",
+        "reservoir_sweep/0086.png",
+        "reservoir_sweep/0087.png",
+        "reservoir_sweep/0088.png",
+        "reservoir_sweep/0089.png",
+        "reservoir_sweep/0090.png",
+        "reservoir_sweep/0091.png",
+        "reservoir_sweep/0092.png",
+        "reservoir_sweep/0093.png",
+        "reservoir_sweep/0094.png",
+        "reservoir_sweep/0095.png",
+        "reservoir_sweep/0096.png",
+        "reservoir_sweep/0097.png",
+        "reservoir_sweep/0098.png",
+        "reservoir_sweep/0099.png",
+        "reservoir_sweep/0100.png",
+        "reservoir_sweep/0101.png",
+        "reservoir_sweep/0102.png",
+        "reservoir_sweep/0103.png",
+        "reservoir_sweep/0104.png",
+        "reservoir_sweep/0105.png",
+        "reservoir_sweep/0106.png",
+        "reservoir_sweep/0107.png",
+        "reservoir_sweep/0108.png",
+        "reservoir_sweep/0109.png",
+        "reservoir_sweep/0110.png",
+        "reservoir_sweep/0111.png",
+        "reservoir_sweep/0112.png",
+        "reservoir_sweep/0113.png",
+        "reservoir_sweep/0114.png",
+        "reservoir_sweep/0115.png",
+        "reservoir_sweep/0116.png",
+        "reservoir_sweep/0117.png",
+        "reservoir_sweep/0118.png",
+        "reservoir_sweep/0119.png",
+        "reservoir_sweep/0120.png",
+        "reservoir_sweep/0121.png",
+        "reservoir_sweep/0122.png",
+        "reservoir_sweep/0123.png",
+        "reservoir_sweep/0124.png",
+        "reservoir_sweep/0125.png",
+        "reservoir_sweep/0126.png",
+        "reservoir_sweep/0127.png",
+        "reservoir_sweep/0128.png",
+        "reservoir_sweep/0129.png",
+        "reservoir_sweep/0130.png",
+        "reservoir_sweep/0131.png",
+        "reservoir_sweep/0132.png",
+        "reservoir_sweep/0133.png",
+        "reservoir_sweep/0134.png",
+        "reservoir_sweep/0135.png",
+        "reservoir_sweep/0136.png",
+        "reservoir_sweep/0137.png",
+        "reservoir_sweep/0138.png",
+        "reservoir_sweep/0139.png",
+        "reservoir_sweep/0140.png",
+        "reservoir_sweep/0141.png",
+        "reservoir_sweep/0142.png",
+        "reservoir_sweep/0143.png",
+        "reservoir_sweep/0144.png",
+        "reservoir_sweep/0145.png",
+        "reservoir_sweep/0146.png",
+        "reservoir_sweep/0147.png",
+        "reservoir_sweep/0148.png",
+        "reservoir_sweep/0149.png",
+        "reservoir_sweep/0150.png",
+        "reservoir_sweep/0151.png",
+        "reservoir_sweep/0152.png",
+        "reservoir_sweep/0153.png",
+        "reservoir_sweep/0154.png",
+        "reservoir_sweep/0155.png",
+        "reservoir_sweep/0156.png",
+        "reservoir_sweep/0157.png",
+        "reservoir_sweep/0158.png",
+        "reservoir_sweep/0159.png",
+        "reservoir_sweep/0160.png",
+        "reservoir_sweep/0161.png",
+        "reservoir_sweep/0162.png",
+        "reservoir_sweep/0163.png",
+        "reservoir_sweep/0164.png",
+        "reservoir_sweep/0165.png",
+        "reservoir_sweep/0166.png",
+        "reservoir_sweep/0167.png",
+        "reservoir_sweep/0168.png",
+        "reservoir_sweep/0169.png",
+        "reservoir_sweep/0170.png",
+        "reservoir_sweep/0171.png",
+        "reservoir_sweep/0172.png",
+        "reservoir_sweep/0173.png",
+        "reservoir_sweep/0174.png",
+        "reservoir_sweep/0175.png",
+        "reservoir_sweep/0176.png",
+        "reservoir_sweep/0177.png",
+        "reservoir_sweep/0178.png",
+        "reservoir_sweep/0179.png",
+        "reservoir_sweep/0180.png",
+        "reservoir_sweep/0181.png",
+        "reservoir_sweep/0182.png",
+        "reservoir_sweep/0183.png",
+        "reservoir_sweep/0184.png",
+        "reservoir_sweep/0185.png",
+        "reservoir_sweep/0186.png",
+        "reservoir_sweep/0187.png",
+        "reservoir_sweep/0188.png",
+        "reservoir_sweep/0189.png",
+        "reservoir_sweep/0190.png",
+        "reservoir_sweep/0191.png",
+        "reservoir_sweep/0192.png",
+        "reservoir_sweep/0193.png",
+        "reservoir_sweep/0194.png",
+        "reservoir_sweep/0195.png",
+        "reservoir_sweep/0196.png",
+        "reservoir_sweep/0197.png",
+        "reservoir_sweep/0198.png",
+        "reservoir_sweep/0199.png",
+        "reservoir_sweep/0200.png",
+        "reservoir_sweep/0201.png",
+        "reservoir_sweep/0202.png",
+        "reservoir_sweep/0203.png",
+        "reservoir_sweep/0204.png",
+        "reservoir_sweep/0205.png",
+        "reservoir_sweep/0206.png",
+        "reservoir_sweep/0207.png",
+        "reservoir_sweep/0208.png",
+        "reservoir_sweep/0209.png",
+        "reservoir_sweep/0210.png",
+        "reservoir_sweep/0211.png",
+        "reservoir_sweep/0212.png",
+        "reservoir_sweep/0213.png",
+        "reservoir_sweep/0214.png",
+        "reservoir_sweep/0215.png",
+        "reservoir_sweep/0216.png",
+        "reservoir_sweep/0217.png",
+        "reservoir_sweep/0218.png",
+        "reservoir_sweep/0219.png",
+        "reservoir_sweep/0220.png",
+        "reservoir_sweep/0221.png",
+        "reservoir_sweep/0222.png",
+        "reservoir_sweep/0223.png",
+        "reservoir_sweep/0224.png",
+        "reservoir_sweep/0225.png",
+        "reservoir_sweep/0226.png",
+        "reservoir_sweep/0227.png",
+        "reservoir_sweep/0228.png",
+        "reservoir_sweep/0229.png",
+        "reservoir_sweep/0230.png",
+        "reservoir_sweep/0231.png",
+        "reservoir_sweep/0232.png",
+        "reservoir_sweep/0233.png",
+        "reservoir_sweep/0234.png",
+        "reservoir_sweep/0235.png",
+        "reservoir_sweep/0236.png",
+        "reservoir_sweep/0237.png",
+        "reservoir_sweep/0238.png",
+        "reservoir_sweep/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0000_0011.png",
+          "sha256": "fff451b3b09c4371ae374409929dd7ce79f90acc5f764cd386b1e49619200436",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0012_0023.png",
+          "sha256": "26b5b99a63df8ac8f851bc0149fb3621a3e09206412899b1cf71faa290cf0252",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0024_0035.png",
+          "sha256": "cfe762f7cb61f7c1affb74e1c400ae335d9ace09035d25374f5dd891cf1c1795",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0036_0047.png",
+          "sha256": "0609914807fb9a1666681b67f5cedc4d8dc740a8f9ebef9b107da6650c239c4d",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0048_0059.png",
+          "sha256": "bccfbf6bebf8802b07ef9f41ce91bb4504a580a6db561fe3d0e9170dd53c1e5b",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0060_0071.png",
+          "sha256": "9215ed5f1f49a24ae53d133d8c7f568469755e82852821170498191a542db753",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0072_0083.png",
+          "sha256": "1b8ffb2fdc7badf92db5d42be140df439a0cf665df0e9b3c3f793f37b8c3e9be",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0084_0095.png",
+          "sha256": "9b8c94379531204746431a2807b707868d4a361e26dc143b2e31554f2aeb11af",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0096_0107.png",
+          "sha256": "286554e265777c770e486a87cb4a4df30d61e6a309256d795db171f71098013e",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0108_0119.png",
+          "sha256": "71bbe828b3e9b0a114793238f7c84753e8f8d7664964418fdc0bb9d619bc96a4",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0120_0131.png",
+          "sha256": "995038d4f4bb3abdbda85b00eb5bf33e0aab93b7cafd58599b901e8eaec5bb22",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0132_0143.png",
+          "sha256": "7895a08eeddf610df884c457944bed7218de8a5489dc5e9e84234ad676a3fba9",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0144_0155.png",
+          "sha256": "d21e915a6d9e00b303bd6ac343d579dc007b053bd04c320f2116749874ea20d5",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0156_0167.png",
+          "sha256": "52b2299ac9174028ecadaf9d9e9211be018d043b6e47114a7e59aceb70cd3792",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0168_0179.png",
+          "sha256": "411f3c7b42df2e7c07c5d442dc5161dff297efac227a3e432049e03481c534d0",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0180_0191.png",
+          "sha256": "7f9f8bf077315967af8d8d2706aba971b077539d22ef9356b6cf2989714cf7b4",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0192_0203.png",
+          "sha256": "6cccdf4cccad971c5bc040e6e3ae6bef06526606480b9422eef1c97437b6ae66",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0204_0215.png",
+          "sha256": "6b585b190f110e46062e26f04b4c223df5a6621da82409a419cb2a23d6af93a5",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0216_0227.png",
+          "sha256": "6d04cc29d6c139f06edbb94f40924c3359a0956a27c7b09de71966c4a4b4d915",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/reservoir_sweep_0228_0239.png",
+          "sha256": "0ed04015a4bf0922ec65e6b9f9a80d6384f6a808e4121bb743c7e297da8e55dd",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    },
+    "alarm_cycle": {
+      "frames_inspected": 240,
+      "adjacent_pairs": 239,
+      "mean_absolute_rgb_delta": {
+        "median": 7.575912604806945e-05,
+        "maximum": 0.0008815275505185127,
+        "worst_source_index": 90
+      },
+      "isolated_flash_fraction": {
+        "maximum": 6.510416666666667e-06,
+        "worst_source_index": 12
+      },
+      "inclusive_endpoint": {
+        "source_frame": "alarm_cycle/0240.png",
+        "sha256": "fa07e8a5d1a4722838ff03636183845b4a1def29846094e37f38c2c331fb2114",
+        "mean_delta_from_start": 0.0,
+        "mean_delta_from_last_played": 0.000891569652594626
+      },
+      "loop_boundary_delta": 0.000891569652594626,
+      "wrapped_seam_triplets": [
+        {
+          "source_index": 239,
+          "isolated_flash_fraction": 0.0,
+          "maximum_middle_excursion": 0.4058823585510254
+        },
+        {
+          "source_index": 0,
+          "isolated_flash_fraction": 0.0,
+          "maximum_middle_excursion": 0.4058823585510254
+        }
+      ],
+      "loop_to_median_delta_ratio": 11.768478586050763,
+      "all_frames_static": false,
+      "loop_boundary_guard": {
+        "reference_kind": "recorded_state_transition",
+        "state_before": 3.0,
+        "state_after": 0.0,
+        "matching_transition_indices": [
+          60,
+          120,
+          180
+        ],
+        "matching_transition_deltas": [
+          0.0008617154089733958,
+          0.0008651875541545451,
+          0.0008634600089862943
+        ],
+        "seam_to_matching_transition_ratio": 1.032554656053304
+      },
+      "ordered_source_frames": [
+        "alarm_cycle/0000.png",
+        "alarm_cycle/0001.png",
+        "alarm_cycle/0002.png",
+        "alarm_cycle/0003.png",
+        "alarm_cycle/0004.png",
+        "alarm_cycle/0005.png",
+        "alarm_cycle/0006.png",
+        "alarm_cycle/0007.png",
+        "alarm_cycle/0008.png",
+        "alarm_cycle/0009.png",
+        "alarm_cycle/0010.png",
+        "alarm_cycle/0011.png",
+        "alarm_cycle/0012.png",
+        "alarm_cycle/0013.png",
+        "alarm_cycle/0014.png",
+        "alarm_cycle/0015.png",
+        "alarm_cycle/0016.png",
+        "alarm_cycle/0017.png",
+        "alarm_cycle/0018.png",
+        "alarm_cycle/0019.png",
+        "alarm_cycle/0020.png",
+        "alarm_cycle/0021.png",
+        "alarm_cycle/0022.png",
+        "alarm_cycle/0023.png",
+        "alarm_cycle/0024.png",
+        "alarm_cycle/0025.png",
+        "alarm_cycle/0026.png",
+        "alarm_cycle/0027.png",
+        "alarm_cycle/0028.png",
+        "alarm_cycle/0029.png",
+        "alarm_cycle/0030.png",
+        "alarm_cycle/0031.png",
+        "alarm_cycle/0032.png",
+        "alarm_cycle/0033.png",
+        "alarm_cycle/0034.png",
+        "alarm_cycle/0035.png",
+        "alarm_cycle/0036.png",
+        "alarm_cycle/0037.png",
+        "alarm_cycle/0038.png",
+        "alarm_cycle/0039.png",
+        "alarm_cycle/0040.png",
+        "alarm_cycle/0041.png",
+        "alarm_cycle/0042.png",
+        "alarm_cycle/0043.png",
+        "alarm_cycle/0044.png",
+        "alarm_cycle/0045.png",
+        "alarm_cycle/0046.png",
+        "alarm_cycle/0047.png",
+        "alarm_cycle/0048.png",
+        "alarm_cycle/0049.png",
+        "alarm_cycle/0050.png",
+        "alarm_cycle/0051.png",
+        "alarm_cycle/0052.png",
+        "alarm_cycle/0053.png",
+        "alarm_cycle/0054.png",
+        "alarm_cycle/0055.png",
+        "alarm_cycle/0056.png",
+        "alarm_cycle/0057.png",
+        "alarm_cycle/0058.png",
+        "alarm_cycle/0059.png",
+        "alarm_cycle/0060.png",
+        "alarm_cycle/0061.png",
+        "alarm_cycle/0062.png",
+        "alarm_cycle/0063.png",
+        "alarm_cycle/0064.png",
+        "alarm_cycle/0065.png",
+        "alarm_cycle/0066.png",
+        "alarm_cycle/0067.png",
+        "alarm_cycle/0068.png",
+        "alarm_cycle/0069.png",
+        "alarm_cycle/0070.png",
+        "alarm_cycle/0071.png",
+        "alarm_cycle/0072.png",
+        "alarm_cycle/0073.png",
+        "alarm_cycle/0074.png",
+        "alarm_cycle/0075.png",
+        "alarm_cycle/0076.png",
+        "alarm_cycle/0077.png",
+        "alarm_cycle/0078.png",
+        "alarm_cycle/0079.png",
+        "alarm_cycle/0080.png",
+        "alarm_cycle/0081.png",
+        "alarm_cycle/0082.png",
+        "alarm_cycle/0083.png",
+        "alarm_cycle/0084.png",
+        "alarm_cycle/0085.png",
+        "alarm_cycle/0086.png",
+        "alarm_cycle/0087.png",
+        "alarm_cycle/0088.png",
+        "alarm_cycle/0089.png",
+        "alarm_cycle/0090.png",
+        "alarm_cycle/0091.png",
+        "alarm_cycle/0092.png",
+        "alarm_cycle/0093.png",
+        "alarm_cycle/0094.png",
+        "alarm_cycle/0095.png",
+        "alarm_cycle/0096.png",
+        "alarm_cycle/0097.png",
+        "alarm_cycle/0098.png",
+        "alarm_cycle/0099.png",
+        "alarm_cycle/0100.png",
+        "alarm_cycle/0101.png",
+        "alarm_cycle/0102.png",
+        "alarm_cycle/0103.png",
+        "alarm_cycle/0104.png",
+        "alarm_cycle/0105.png",
+        "alarm_cycle/0106.png",
+        "alarm_cycle/0107.png",
+        "alarm_cycle/0108.png",
+        "alarm_cycle/0109.png",
+        "alarm_cycle/0110.png",
+        "alarm_cycle/0111.png",
+        "alarm_cycle/0112.png",
+        "alarm_cycle/0113.png",
+        "alarm_cycle/0114.png",
+        "alarm_cycle/0115.png",
+        "alarm_cycle/0116.png",
+        "alarm_cycle/0117.png",
+        "alarm_cycle/0118.png",
+        "alarm_cycle/0119.png",
+        "alarm_cycle/0120.png",
+        "alarm_cycle/0121.png",
+        "alarm_cycle/0122.png",
+        "alarm_cycle/0123.png",
+        "alarm_cycle/0124.png",
+        "alarm_cycle/0125.png",
+        "alarm_cycle/0126.png",
+        "alarm_cycle/0127.png",
+        "alarm_cycle/0128.png",
+        "alarm_cycle/0129.png",
+        "alarm_cycle/0130.png",
+        "alarm_cycle/0131.png",
+        "alarm_cycle/0132.png",
+        "alarm_cycle/0133.png",
+        "alarm_cycle/0134.png",
+        "alarm_cycle/0135.png",
+        "alarm_cycle/0136.png",
+        "alarm_cycle/0137.png",
+        "alarm_cycle/0138.png",
+        "alarm_cycle/0139.png",
+        "alarm_cycle/0140.png",
+        "alarm_cycle/0141.png",
+        "alarm_cycle/0142.png",
+        "alarm_cycle/0143.png",
+        "alarm_cycle/0144.png",
+        "alarm_cycle/0145.png",
+        "alarm_cycle/0146.png",
+        "alarm_cycle/0147.png",
+        "alarm_cycle/0148.png",
+        "alarm_cycle/0149.png",
+        "alarm_cycle/0150.png",
+        "alarm_cycle/0151.png",
+        "alarm_cycle/0152.png",
+        "alarm_cycle/0153.png",
+        "alarm_cycle/0154.png",
+        "alarm_cycle/0155.png",
+        "alarm_cycle/0156.png",
+        "alarm_cycle/0157.png",
+        "alarm_cycle/0158.png",
+        "alarm_cycle/0159.png",
+        "alarm_cycle/0160.png",
+        "alarm_cycle/0161.png",
+        "alarm_cycle/0162.png",
+        "alarm_cycle/0163.png",
+        "alarm_cycle/0164.png",
+        "alarm_cycle/0165.png",
+        "alarm_cycle/0166.png",
+        "alarm_cycle/0167.png",
+        "alarm_cycle/0168.png",
+        "alarm_cycle/0169.png",
+        "alarm_cycle/0170.png",
+        "alarm_cycle/0171.png",
+        "alarm_cycle/0172.png",
+        "alarm_cycle/0173.png",
+        "alarm_cycle/0174.png",
+        "alarm_cycle/0175.png",
+        "alarm_cycle/0176.png",
+        "alarm_cycle/0177.png",
+        "alarm_cycle/0178.png",
+        "alarm_cycle/0179.png",
+        "alarm_cycle/0180.png",
+        "alarm_cycle/0181.png",
+        "alarm_cycle/0182.png",
+        "alarm_cycle/0183.png",
+        "alarm_cycle/0184.png",
+        "alarm_cycle/0185.png",
+        "alarm_cycle/0186.png",
+        "alarm_cycle/0187.png",
+        "alarm_cycle/0188.png",
+        "alarm_cycle/0189.png",
+        "alarm_cycle/0190.png",
+        "alarm_cycle/0191.png",
+        "alarm_cycle/0192.png",
+        "alarm_cycle/0193.png",
+        "alarm_cycle/0194.png",
+        "alarm_cycle/0195.png",
+        "alarm_cycle/0196.png",
+        "alarm_cycle/0197.png",
+        "alarm_cycle/0198.png",
+        "alarm_cycle/0199.png",
+        "alarm_cycle/0200.png",
+        "alarm_cycle/0201.png",
+        "alarm_cycle/0202.png",
+        "alarm_cycle/0203.png",
+        "alarm_cycle/0204.png",
+        "alarm_cycle/0205.png",
+        "alarm_cycle/0206.png",
+        "alarm_cycle/0207.png",
+        "alarm_cycle/0208.png",
+        "alarm_cycle/0209.png",
+        "alarm_cycle/0210.png",
+        "alarm_cycle/0211.png",
+        "alarm_cycle/0212.png",
+        "alarm_cycle/0213.png",
+        "alarm_cycle/0214.png",
+        "alarm_cycle/0215.png",
+        "alarm_cycle/0216.png",
+        "alarm_cycle/0217.png",
+        "alarm_cycle/0218.png",
+        "alarm_cycle/0219.png",
+        "alarm_cycle/0220.png",
+        "alarm_cycle/0221.png",
+        "alarm_cycle/0222.png",
+        "alarm_cycle/0223.png",
+        "alarm_cycle/0224.png",
+        "alarm_cycle/0225.png",
+        "alarm_cycle/0226.png",
+        "alarm_cycle/0227.png",
+        "alarm_cycle/0228.png",
+        "alarm_cycle/0229.png",
+        "alarm_cycle/0230.png",
+        "alarm_cycle/0231.png",
+        "alarm_cycle/0232.png",
+        "alarm_cycle/0233.png",
+        "alarm_cycle/0234.png",
+        "alarm_cycle/0235.png",
+        "alarm_cycle/0236.png",
+        "alarm_cycle/0237.png",
+        "alarm_cycle/0238.png",
+        "alarm_cycle/0239.png"
+      ],
+      "chronology_sheets": [
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0000_0011.png",
+          "sha256": "75c2150cf1dbfc9992ad35a5a7104d38afc0fd385be628da60c7a12e0a22bb90",
+          "source_indices": [
+            0,
+            11
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0012_0023.png",
+          "sha256": "28bcaac6bae27f30c3b3d333d9fd49be3477170c6b3d4e0f68086f2b22e67d1f",
+          "source_indices": [
+            12,
+            23
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0024_0035.png",
+          "sha256": "776122e5984a4bb9c5a84b555b293b102d097a113407b52f2153b1d047dae486",
+          "source_indices": [
+            24,
+            35
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0036_0047.png",
+          "sha256": "5cf32decd1b546507704ddbdc320ad36795a3ac1fcf11857b6a52012b6b53e46",
+          "source_indices": [
+            36,
+            47
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0048_0059.png",
+          "sha256": "676b7cd524478cca364633308cbdd83aa85965eab4449f68951d2fe955c7d3d5",
+          "source_indices": [
+            48,
+            59
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0060_0071.png",
+          "sha256": "58f2da1833c67d37e4d5f88ea57314bb19b4cda7e8278aae8178b9ff469d4709",
+          "source_indices": [
+            60,
+            71
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0072_0083.png",
+          "sha256": "995ac84f1da63b6883b2c1f07860e2ef15c899907e64927cf8b6912995d85f68",
+          "source_indices": [
+            72,
+            83
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0084_0095.png",
+          "sha256": "f07e2bde3d66a707313b775cb156a529d110521d5eebea532c36a04bdb53a70c",
+          "source_indices": [
+            84,
+            95
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0096_0107.png",
+          "sha256": "03187173874c666169e99500271aeb2d8c69255466bc83960c207038ce0182e4",
+          "source_indices": [
+            96,
+            107
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0108_0119.png",
+          "sha256": "f6143476808e8b363df25e9c447d75168613c3edb97e9ef2867869527ad373dd",
+          "source_indices": [
+            108,
+            119
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0120_0131.png",
+          "sha256": "7f8191ecf4aad833c8e8d4907fd632b94e1890e92f18a989da3c7634bc69b8e8",
+          "source_indices": [
+            120,
+            131
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0132_0143.png",
+          "sha256": "3cec6ead0fe8ccbe0e8125f0110729b68f8ad75a9a05568c231fe73b2438518d",
+          "source_indices": [
+            132,
+            143
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0144_0155.png",
+          "sha256": "693fcbd5d8bb0340eda816ed8cd810b46183bf7640f88032dd2cb79f2d5cc0d8",
+          "source_indices": [
+            144,
+            155
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0156_0167.png",
+          "sha256": "0db98ff2de995b8a078414dd6b794744cb43604fe35e6a027ff7af40f2589fcc",
+          "source_indices": [
+            156,
+            167
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0168_0179.png",
+          "sha256": "fc764064bb63474a185dc6be38d27aee868d3adb17623781610da77bc7ae0384",
+          "source_indices": [
+            168,
+            179
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0180_0191.png",
+          "sha256": "3e0834e97e83a571bbfee13f6371caf37a091176e754747561f33c0277318c7b",
+          "source_indices": [
+            180,
+            191
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0192_0203.png",
+          "sha256": "bde01af5c14b1fdfb27d035a647df6d89caf0f47356561f2b3af38ccfb375b79",
+          "source_indices": [
+            192,
+            203
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0204_0215.png",
+          "sha256": "5b217cca3b075e336ac07dacd6ca92bfd41fa32046a6f74af732e8876ef7d469",
+          "source_indices": [
+            204,
+            215
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0216_0227.png",
+          "sha256": "73fca788858cca61727d6200724a67328e15e0d4b7305982ba443387c4fcc489",
+          "source_indices": [
+            216,
+            227
+          ]
+        },
+        {
+          "file": "/workspace/fortress-work/r27/chronology/alarm_cycle_0228_0239.png",
+          "sha256": "3eddd730aac850ab83692417330917a50b40132233bbe5dcf323053f8912d9f1",
+          "source_indices": [
+            228,
+            239
+          ]
+        }
+      ]
+    }
+  },
+  "event_state_bindings": {
+    "alarm_cycle": {
+      "states": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "source_report_sha256": "571b110712155b07241cae4c4605cc7e0bca260e6e174052a0f057a2bf5d49ee",
+      "source_field": "cameras.alarm_cycle.warning_strength"
+    }
+  },
+  "limits": [
+    "Pixel differences include expected camera and water motion.",
+    "Flash counts flag candidates for inspection, not automatic art judgments.",
+    "Ordered burst sheets use every consecutive source frame; no interpolated pictures.",
+    "Continuous playback and independent visual assessment remain required."
+  ]
+}

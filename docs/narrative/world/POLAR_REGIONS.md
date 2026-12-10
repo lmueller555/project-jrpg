@@ -187,8 +187,9 @@ aether toward a fortified circular containment reservoir. Its captured power
 resembles suspended, turbulent embers rather than an ordinary lava lake.
 A command keep, defensive walls, barracks and service yards surround the works.
 Both bridge approaches terminate in fortified gatehouses, with roads continuing
-into the compound. Crimson insignia and red emergency beacons distinguish the
-military installation; amber power remains visually distinct from the alarms.
+into the compound. Charcoal banners with copper split-ring/vertical-bar insignia and separate red
+emergency beacons distinguish the military installation; amber power remains
+visually distinct from the alarms.
 The [scene owner](../scenes/FIRE_VEINHOLD_PROLOGUE.md) records its presentation.
 
 Two major metal bridges connect the main isle to Merovar's coast and to

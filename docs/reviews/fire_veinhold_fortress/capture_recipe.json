@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "candidate_id": "fortress-r27",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "scope": "Additional frozen inspection-camera input; editable assembly, geometry, materials, lights, clocks and original still/elevated poses are unchanged.",
+  "low_orbit": {
+    "start_degrees": 135,
+    "span_degrees": 180,
+    "radius_m": 1250,
+    "height_offset_m": 105,
+    "center_xyz": [
+      -825,
+      -725,
+      55
+    ],
+    "target_offset_m": 5,
+    "lens_mm": 38,
+    "duration_seconds": 5,
+    "fps": 60
+  },
+  "reason": "The original low inspection arc entered the accepted volcano at its northeast endpoint. This southern SE-to-S-to-SW-to-W-to-NW arc preserves180degrees/five seconds without moving or hiding terrain. Every position and keep/reservoir sightline is audited against the actual saved assembly. The1250m radius keeps the full compound framing clear at every angle."
+}

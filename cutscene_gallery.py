@@ -170,6 +170,17 @@ def _fire_veinhold_main_island_study(game, playback):
     playback.watch(lambda: not game.cinematic.active)
 
 
+def _fire_veinhold_fortress_study(game, playback):
+    from material_study_player import MaterialStudyPlayer
+    playback.hold_seconds = 0.
+    game.opening_audio.set_paused(True)
+    game.music.stop()
+    game.cinematic = MaterialStudyPlayer(game, manifest_path=(
+        Path(__file__).resolve().parent / 'assets/story/fire_veinhold_fortress_study/manifest.json'))
+    game.cinematic.start(on_finish=playback.done)
+    playback.watch(lambda: not game.cinematic.active)
+
+
 def _fire_veinhold_film(game, playback, shot_id=None):
     from fire_veinhold_opening import FireVeinholdOpening
     playback.hold_seconds = 0.
@@ -434,6 +445,10 @@ GALLERY_ENTRIES = (
            'Scene Studies', 'Blender island terrain: eight directions, crater, shore, supported landings and 60 FPS inspection paths.',
            'assets/ui/gallery/fire_veinhold_main_island_study.png',
            'P: pause · [ / ]: study · R: restart · Esc: Gallery', _fire_veinhold_main_island_study),
+    GalleryEntry('fire_veinhold_fortress_study', 'Fire Veinhold — Fortress & Reservoir',
+           'Scene Studies', 'Blender fortress assembly: eight directions, bridgeheads, reservoir, extraction works and 60 FPS operation.',
+           'assets/ui/gallery/fire_veinhold_fortress_study.png',
+           'P: pause · [ / ]: study · R: restart · Esc: Gallery', _fire_veinhold_fortress_study),
     GalleryEntry('mira_arm_rig', 'Mira: Aether Arm Rig', 'Scene Studies',
            'A 45-second wearable arm-rig art study with local power-routing controls. '
            'Future techniques are animation previews; they do not change battle rules.',

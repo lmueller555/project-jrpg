@@ -1,0 +1,636 @@
+{
+  "route": "Title \u2192 Gallery \u2192 fire_veinhold_fortress_study",
+  "candidate_id": "fortress-r27",
+  "logical_size": [
+    480,
+    320
+  ],
+  "picture_size": [
+    960,
+    640
+  ],
+  "fps": 60,
+  "normal": {
+    "exterior_south_neutral": {
+      "source_frame": "exterior_south_neutral.png",
+      "production_picture_sha256": "fbfddb4849e629aac2e9525d6f8a1e2b0d8aac3531bf6447376f0c00310c1591",
+      "game_capture": "game/exterior_south_neutral.png",
+      "game_capture_sha256": "187b5976bce0198760ec4d5e0acf28339d366cb283677a7de656d1ebfcfb8274"
+    },
+    "exterior_south_moonlit": {
+      "source_frame": "exterior_south_moonlit.png",
+      "production_picture_sha256": "edab5087b8935d76a3d8d8d272c2cccbf9de7effc7fa4e4a44108b3b368aa158",
+      "game_capture": "game/exterior_south_moonlit.png",
+      "game_capture_sha256": "ac2ea85baa37ad2e0abf5e2715f45bfbb383ef9dacd30214af16f54dd9d2cf11"
+    },
+    "exterior_southeast_neutral": {
+      "source_frame": "exterior_southeast_neutral.png",
+      "production_picture_sha256": "b55cc78295cdd07c6fb63b707aad1dded5df6dff8b4ce6a493735ff28e998a50",
+      "game_capture": "game/exterior_southeast_neutral.png",
+      "game_capture_sha256": "cf00db2dc10e1b1f5a52cddff8fdc7cbdb8c4ca8554b459957b381d414906de9"
+    },
+    "exterior_southeast_moonlit": {
+      "source_frame": "exterior_southeast_moonlit.png",
+      "production_picture_sha256": "715ca2005e3e1eb262daa49f611bfd1443260d70631a25c0f5fb710e7c763b0f",
+      "game_capture": "game/exterior_southeast_moonlit.png",
+      "game_capture_sha256": "3325378424f07698822df4355ad0d3d4946436740381a5ef524bb4572ea7f7a1"
+    },
+    "exterior_east_neutral": {
+      "source_frame": "exterior_east_neutral.png",
+      "production_picture_sha256": "dbe8168e9a27533e333e8f62aac723667dbad47d0a80ea438927b6466f8f72ef",
+      "game_capture": "game/exterior_east_neutral.png",
+      "game_capture_sha256": "0504a6eb74d2d410f47f829ee58735fc115f0842d1bd8eb60b8fa2d50b93a2c1"
+    },
+    "exterior_east_moonlit": {
+      "source_frame": "exterior_east_moonlit.png",
+      "production_picture_sha256": "88531fba49431b5aff29d561bee05ffaaa013ccb6da72acbe1859fa5ad279fe0",
+      "game_capture": "game/exterior_east_moonlit.png",
+      "game_capture_sha256": "a474df746cd95bad8b82677293cc28d867b7c528c19882496d4ad70f9fabadbe"
+    },
+    "exterior_northeast_neutral": {
+      "source_frame": "exterior_northeast_neutral.png",
+      "production_picture_sha256": "11b46693c1bfd0fafff6fe4211022ee702c9677d5b927c4de748fdb8011d4c85",
+      "game_capture": "game/exterior_northeast_neutral.png",
+      "game_capture_sha256": "19196d837d349686f008d4928a3c2ef738b32213086aca50c527e3e2e325201b"
+    },
+    "exterior_northeast_moonlit": {
+      "source_frame": "exterior_northeast_moonlit.png",
+      "production_picture_sha256": "a3a40ad0bc4f524c732b48573c7371a94dad85b92e9d84c83d5ab8a64532e0ec",
+      "game_capture": "game/exterior_northeast_moonlit.png",
+      "game_capture_sha256": "d7250cb3b260ab3f68d7e5c6fc86b472c1640edc10502b74df1e749bc75f715b"
+    },
+    "exterior_north_neutral": {
+      "source_frame": "exterior_north_neutral.png",
+      "production_picture_sha256": "07fdb6b18f75af920da71b5314e09f3fb3558df4e03a65d7b4b4f6921adf2fbf",
+      "game_capture": "game/exterior_north_neutral.png",
+      "game_capture_sha256": "a61000f8120113b1109d540225d1a4d47a13efe7a7f6214c2c727ad325110c68"
+    },
+    "exterior_north_moonlit": {
+      "source_frame": "exterior_north_moonlit.png",
+      "production_picture_sha256": "021d66c66ddf6b3247063949d197ba06146268515c678e1e38585699635405fa",
+      "game_capture": "game/exterior_north_moonlit.png",
+      "game_capture_sha256": "a76154e7bd185c6fb63b83cba88da8dbe6e9e6f36c54a0bbf55baac452611b48"
+    },
+    "exterior_northwest_neutral": {
+      "source_frame": "exterior_northwest_neutral.png",
+      "production_picture_sha256": "67656b42ac0cfcc17cdc45c353c12031d5b4020bf8a388577b4acf2f5e46db11",
+      "game_capture": "game/exterior_northwest_neutral.png",
+      "game_capture_sha256": "b2259926732e296e53de9726384a5ce9731afbffab33d628210e3308a46d4660"
+    },
+    "exterior_northwest_moonlit": {
+      "source_frame": "exterior_northwest_moonlit.png",
+      "production_picture_sha256": "aaba7650e9d8a6927cbd9a08ac58aa106b35de4b066626e2f64cde3ed2d1435f",
+      "game_capture": "game/exterior_northwest_moonlit.png",
+      "game_capture_sha256": "1c11dc8dd29ddbf13ee78bdcb42ddc753921e1a30f36853d76c4559039c21766"
+    },
+    "exterior_west_neutral": {
+      "source_frame": "exterior_west_neutral.png",
+      "production_picture_sha256": "404003dcccbe21ad38e8ac33aaea1177a8693040c1eb78cc7d7a1e8f79f261c9",
+      "game_capture": "game/exterior_west_neutral.png",
+      "game_capture_sha256": "5a0a5dc54f73d1448872f38e9df9572ae3981d3e1bde767a7d3577e11a6b6d2d"
+    },
+    "exterior_west_moonlit": {
+      "source_frame": "exterior_west_moonlit.png",
+      "production_picture_sha256": "5517a83da907f2caef847bc1e765e20dcc7c27485ca73c7fc708921ddf845226",
+      "game_capture": "game/exterior_west_moonlit.png",
+      "game_capture_sha256": "fa590ef4b44d8a91e3f342f8b32080ca0c4de91426b8cbb87e550106167386d7"
+    },
+    "exterior_southwest_neutral": {
+      "source_frame": "exterior_southwest_neutral.png",
+      "production_picture_sha256": "aac031b571b11034e946de253081000ef03c80a7c7d4077545840ecc8a3dfbc4",
+      "game_capture": "game/exterior_southwest_neutral.png",
+      "game_capture_sha256": "4e0952d8585502ce214d7602872362661c64b647f24a9b1b0782b7c91ee278e6"
+    },
+    "exterior_southwest_moonlit": {
+      "source_frame": "exterior_southwest_moonlit.png",
+      "production_picture_sha256": "81454d0d39fdc27e112e10514bc0ee7ddf2f3971876089ad86a54263e59a829f",
+      "game_capture": "game/exterior_southwest_moonlit.png",
+      "game_capture_sha256": "c3b321080f6528cfdfe3d4e3213277b243c41e217b7fc9f3eca2996602d298b3"
+    },
+    "plan": {
+      "source_frame": "plan.png",
+      "production_picture_sha256": "15569f1a09ff85b19241d65fdc32f6124862fa1b2c6f52946b1364277efae441",
+      "game_capture": "game/plan.png",
+      "game_capture_sha256": "8e57a0b136694fcb172cc4ebbe403191f98f4611e9665eeba3754b3957f31464"
+    },
+    "elevation_south": {
+      "source_frame": "elevation_south.png",
+      "production_picture_sha256": "ffcbe08315ad43050926ce8295986d79df6bcc3fc5e0f798beedb9e89e00a5f3",
+      "game_capture": "game/elevation_south.png",
+      "game_capture_sha256": "dcecf9b683a250e797e66e44c72d9adcca73181d10e9ac4e9461e367af8facf6"
+    },
+    "elevation_east": {
+      "source_frame": "elevation_east.png",
+      "production_picture_sha256": "326c9e0be5a89ccd4bc2477749e8d7d4b76aae5a3a040edc3b5c5d90681c5daa",
+      "game_capture": "game/elevation_east.png",
+      "game_capture_sha256": "70d344a963f5bd1acc75fcdec00713eaa59457c109e57a165cd14d7b5300b14b"
+    },
+    "elevation_north": {
+      "source_frame": "elevation_north.png",
+      "production_picture_sha256": "ec31d292e6988a7f7f4766c43db9738887afa6cf15bc7f3000f8680a7cf71b09",
+      "game_capture": "game/elevation_north.png",
+      "game_capture_sha256": "6fae57295254df244d5f6198513f0fc32dbc18e90b5e73ff31ade4274e643253"
+    },
+    "elevation_west": {
+      "source_frame": "elevation_west.png",
+      "production_picture_sha256": "9617cafd3b56bfbbdd0c5be09a88fd023de4d55dcdb95e195f1e8abdeb289d25",
+      "game_capture": "game/elevation_west.png",
+      "game_capture_sha256": "b007a20e4aecc92cf99c0113bb13f2d5836fb4ee344fca13bbee820a29d6ced1"
+    },
+    "compound_elevation_south": {
+      "source_frame": "compound_elevation_south.png",
+      "production_picture_sha256": "80671e5294faab47b7f8c0cbf3801dd76406b93428be6feb508bcefc68f1410b",
+      "game_capture": "game/compound_elevation_south.png",
+      "game_capture_sha256": "17ff6dab4384655ea9e7c7a279182fe2107ce927389844006acd4a3fe151b0bd"
+    },
+    "compound_elevation_east": {
+      "source_frame": "compound_elevation_east.png",
+      "production_picture_sha256": "72819971d33fec91180b3f8a3bf9372ce1740bbf49cd691c5ee93229acf1c5f8",
+      "game_capture": "game/compound_elevation_east.png",
+      "game_capture_sha256": "0c0fad2f770fa02f9df87762a5a719689c6fc0826cf322b0e702020e350af4ac"
+    },
+    "compound_elevation_north": {
+      "source_frame": "compound_elevation_north.png",
+      "production_picture_sha256": "8f4f299765fe88dc22d34e0cebb1f41f9246a57d1fad1795e8f546697ad9987a",
+      "game_capture": "game/compound_elevation_north.png",
+      "game_capture_sha256": "d1d141c62bfe3ffd7bd54a674f1cdb7703cc3e62ed91b6eebbbc8eaa999a3615"
+    },
+    "compound_elevation_west": {
+      "source_frame": "compound_elevation_west.png",
+      "production_picture_sha256": "765d21793780b8573de32c6acd3f9e341fc23580cb1d23f46a348f953fe7d2d9",
+      "game_capture": "game/compound_elevation_west.png",
+      "game_capture_sha256": "4794e4c4fdaa91f95a621a591f11cb8b19bd928067926932938dcf0b1211874d"
+    },
+    "approach_merovar_neutral": {
+      "source_frame": "approach_merovar_neutral.png",
+      "production_picture_sha256": "36e6f206ac35e7d6fcfa2c6dd0e2a11fdf6512ddc19d84c2f0531bec7ddd55d2",
+      "game_capture": "game/approach_merovar_neutral.png",
+      "game_capture_sha256": "93c1cc32ea24245226fe84be26c1c3f52b1b3b05f63c9db2c5ccc3f15786a059"
+    },
+    "gate_merovar_side_neutral": {
+      "source_frame": "gate_merovar_side_neutral.png",
+      "production_picture_sha256": "c410eadeb3f55efa671a9a28f91caf08d0fc717081656357e75e28ac7bbc8651",
+      "game_capture": "game/gate_merovar_side_neutral.png",
+      "game_capture_sha256": "620ede7f841c01ce39183c6dd83e442bb9af76801d45ea77884f2bec1bfcb51e"
+    },
+    "gate_merovar_rear_neutral": {
+      "source_frame": "gate_merovar_rear_neutral.png",
+      "production_picture_sha256": "0d12696e55768422a0d1acea9cd54c5c2294009a41d355ac0ac7968c6f1d3d8f",
+      "game_capture": "game/gate_merovar_rear_neutral.png",
+      "game_capture_sha256": "f93d035ecc5309e93946921ec53627e6cc3fd1276a7d40a64991c4781addd158"
+    },
+    "gate_merovar_top_neutral": {
+      "source_frame": "gate_merovar_top_neutral.png",
+      "production_picture_sha256": "56306db675ec891dee68e51b27e04f83e415a114458b01e6b8debea389c58ff3",
+      "game_capture": "game/gate_merovar_top_neutral.png",
+      "game_capture_sha256": "731ff26d8ccfe813b762eee6ed320d14b1437419ea539f4eb2c6b7ed140bf1b5"
+    },
+    "approach_damar_neutral": {
+      "source_frame": "approach_damar_neutral.png",
+      "production_picture_sha256": "e8c5a10f7318a44617978248808ca58ae56d49e2180c87d8bd2b1de1938662a0",
+      "game_capture": "game/approach_damar_neutral.png",
+      "game_capture_sha256": "0174bd886fae4ed42d1ad278a5ca8d49ee54fd6fea38af6516984d2d23194a30"
+    },
+    "gate_damar_side_neutral": {
+      "source_frame": "gate_damar_side_neutral.png",
+      "production_picture_sha256": "8d1754396755152e1f66a76926c2ec8cbbf0ee0c5cc043d9c7ab5a635ed5e40a",
+      "game_capture": "game/gate_damar_side_neutral.png",
+      "game_capture_sha256": "6d8cc53f834a656a55c26eacd8be6c06bc0dce0a8357dfd158509b5707d98f1a"
+    },
+    "gate_damar_rear_neutral": {
+      "source_frame": "gate_damar_rear_neutral.png",
+      "production_picture_sha256": "658de1ccfd3901432039b8eae372cf23500bf73a36d495dd3285029cc72bcb7b",
+      "game_capture": "game/gate_damar_rear_neutral.png",
+      "game_capture_sha256": "367a7e3b7ad10d4454950ff79f056bc2c7057ffa4a7382a1c612906cc42b96d4"
+    },
+    "gate_damar_top_neutral": {
+      "source_frame": "gate_damar_top_neutral.png",
+      "production_picture_sha256": "0922a265470341da7bddad7e714bd0f732f6fbbdaf02db86747369dfae0d7b62",
+      "game_capture": "game/gate_damar_top_neutral.png",
+      "game_capture_sha256": "a2ffd51d3b00c496fcb4ba0f840f022bcf53bdd69d0faaeaa195a8787d92a09b"
+    },
+    "courtyard_overview_neutral": {
+      "source_frame": "courtyard_overview_neutral.png",
+      "production_picture_sha256": "522e21ce730f23242bb3c3c7270e83d649ae654ca3cd759193196f783dd38346",
+      "game_capture": "game/courtyard_overview_neutral.png",
+      "game_capture_sha256": "f5cf2aa534db4695d97e05bbe5fc9ec153d88f83697034fe745acfaf581e682b"
+    },
+    "courtyard_neutral": {
+      "source_frame": "courtyard_neutral.png",
+      "production_picture_sha256": "5617d6831d35798d864d8e86acbf1712d21d5f85dac880a4a8e21c3e5343c8b3",
+      "game_capture": "game/courtyard_neutral.png",
+      "game_capture_sha256": "320de044e2acafed1195da068afa2e3c6f78b53f325d84feb18a4cf586c6cb96"
+    },
+    "reservoir_exterior_neutral": {
+      "source_frame": "reservoir_exterior_neutral.png",
+      "production_picture_sha256": "2417c5c91fc3f4645f6296a91176179202247c3f414e7b7f1ae293f46d3acef6",
+      "game_capture": "game/reservoir_exterior_neutral.png",
+      "game_capture_sha256": "20082aa7d1785ecbbd7012bf7c515fd1ec6506ef2a9414b591f7cae3fa3e68ea"
+    },
+    "reservoir_interior_neutral": {
+      "source_frame": "reservoir_interior_neutral.png",
+      "production_picture_sha256": "35b11b6a0686c433b8b6443804fe9be1e546c6eec4092fed09590149c27f9fd3",
+      "game_capture": "game/reservoir_interior_neutral.png",
+      "game_capture_sha256": "7c0405a421588f371fb83076035885293abf21721859c04416a228f6700179df"
+    },
+    "reservoir_floor_neutral": {
+      "source_frame": "reservoir_floor_neutral.png",
+      "production_picture_sha256": "40dc2929b51c3b71f567661e3f29238c083b57234d4afdbdcb928574f4409475",
+      "game_capture": "game/reservoir_floor_neutral.png",
+      "game_capture_sha256": "7bfa5f5e44a91635332ba5f9d0a657cd5e472a3713e7477e98d6f63414768df6"
+    },
+    "reservoir_inlet_neutral": {
+      "source_frame": "reservoir_inlet_neutral.png",
+      "production_picture_sha256": "99d3298bdc6095494d69c716e6861984ce62ca604ddde4d9d01d0c44281f0df2",
+      "game_capture": "game/reservoir_inlet_neutral.png",
+      "game_capture_sha256": "378e6e1b337f553dfc063eb74c9b08fe36c8dab88ac0c47edb3743ad8559ae12"
+    },
+    "pylon_detail_neutral": {
+      "source_frame": "pylon_detail_neutral.png",
+      "production_picture_sha256": "f09b7fec406d5869eb8733db3a1abb3b6b5d2c3972c7f77c206c14221c905262",
+      "game_capture": "game/pylon_detail_neutral.png",
+      "game_capture_sha256": "6b401f1b3746f5fa7f2cc09033b423069e53794257cd2823dd6444b894b11313"
+    },
+    "keep_detail_neutral": {
+      "source_frame": "keep_detail_neutral.png",
+      "production_picture_sha256": "156970e2143291379db55ca4cdd50e37838088e257df2b1918282646e8cccf05",
+      "game_capture": "game/keep_detail_neutral.png",
+      "game_capture_sha256": "000f3a99cdcf2e48cbc943a8258793ee757db7ef7a69c964bdaca8d73ee7e4ab"
+    },
+    "heraldry_detail_neutral": {
+      "source_frame": "heraldry_detail_neutral.png",
+      "production_picture_sha256": "44021095831251526ae27d3f6fc08543e0d4bef0d28fbfe64c07e2f5e3f8eae2",
+      "game_capture": "game/heraldry_detail_neutral.png",
+      "game_capture_sha256": "cfd905b1cb2817e8f7e0d52439c79426f60794d33d5a03697ba85db97c085669"
+    },
+    "extraction_neutral": {
+      "source_frame": "extraction_neutral.png",
+      "production_picture_sha256": "ccb7cd2c03c3f06686bf9f9a068876999c2f9ddbc53fbf4d4dff08e3b76b2e95",
+      "game_capture": "game/extraction_neutral.png",
+      "game_capture_sha256": "6c322e4bdff1e4a87861b0534bd45655ba246ea4ff689f9f53946b573cec5309"
+    },
+    "extraction_context_neutral": {
+      "source_frame": "extraction_context_neutral.png",
+      "production_picture_sha256": "99b04948d1262ecbcd95a6ab6d6a5d03ff694190ed85b2eaf1159c496316f868",
+      "game_capture": "game/extraction_context_neutral.png",
+      "game_capture_sha256": "c493a07afda5c94f3637335b962295b38bb11a21d546194ec758f1e0b3be760c"
+    },
+    "extraction_anchor_neutral": {
+      "source_frame": "extraction_anchor_neutral.png",
+      "production_picture_sha256": "33cc6a40d546b451bf1fac3cd29df7a3d59748ab2614ab4a8bb72827880abbd3",
+      "game_capture": "game/extraction_anchor_neutral.png",
+      "game_capture_sha256": "d3a9f1f746b2de41594b7f74d14babd9cb1a8ccfccbbc2670773b1bb705407cf"
+    },
+    "trestle_neutral": {
+      "source_frame": "trestle_neutral.png",
+      "production_picture_sha256": "ad00b90345b063931e3d41c63bbef7592f63b0ac0420f20e1814f623461d86ba",
+      "game_capture": "game/trestle_neutral.png",
+      "game_capture_sha256": "7354943af8e8c7048bc6d4bc8ec898e7774029561bba73707dfa43cef5e2ea60"
+    },
+    "compound_gate_neutral": {
+      "source_frame": "compound_gate_neutral.png",
+      "production_picture_sha256": "ebefb406383ead5e2b69b4ba6fa9004639ffed7cd8bf5ce675727bc0e75b0ab6",
+      "game_capture": "game/compound_gate_neutral.png",
+      "game_capture_sha256": "c088be68234f537b6f246b8e35c5d4d62ddd701311e48e4387b92ffd7c49a12a"
+    },
+    "cast_calibration_neutral": {
+      "source_frame": "cast_calibration_neutral.png",
+      "production_picture_sha256": "64acaf606e73925b7ff1df022838be523e8640ef46d534d05273d63b91d1654e",
+      "game_capture": "game/cast_calibration_neutral.png",
+      "game_capture_sha256": "ba8a46bea1b130f0fe996c1ae54528112f6abe7d8b6bfc37191006362eed009b"
+    },
+    "cast_middle_neutral": {
+      "source_frame": "cast_middle_neutral.png",
+      "production_picture_sha256": "33095a703b26210376dc76dc4fb2b8769f3fb2350df16ce2e679a8bdd88f76a7",
+      "game_capture": "game/cast_middle_neutral.png",
+      "game_capture_sha256": "410dc8d1cc4fde8506d4bc2cb816d7c7eec29f15590c828b181be6c42c7c3e26"
+    },
+    "cast_far_neutral": {
+      "source_frame": "cast_far_neutral.png",
+      "production_picture_sha256": "f5e40d0d673553ffa46325a3074f769462527ad50b47ab8ca049902ab114f01f",
+      "game_capture": "game/cast_far_neutral.png",
+      "game_capture_sha256": "e24977c13a5da026907541b5bb110de808a7895105b620b76eef9a6cf4fc70ba"
+    },
+    "island_context_neutral": {
+      "source_frame": "island_context_neutral.png",
+      "production_picture_sha256": "1b273947179380c29775549890d1ec7a036e64c3a6abbe6ffc3195a2f6c0dd32",
+      "game_capture": "game/island_context_neutral.png",
+      "game_capture_sha256": "f7b3476e2e7fded8b65ae2db88c5eae6f91dbc66dab1a5a8b0efd59daa0254e8"
+    },
+    "approach_merovar_moonlit": {
+      "source_frame": "approach_merovar_moonlit.png",
+      "production_picture_sha256": "22b52bce23c2336fa1f63ab5d6bbb5bae20633eb44f66b9a8d01553110d6a227",
+      "game_capture": "game/approach_merovar_moonlit.png",
+      "game_capture_sha256": "3c209eb13f747ee9e52303ff778f69b6a54323ecf2bdedfb92a9bbbb9b79a8b9"
+    },
+    "gate_merovar_side_moonlit": {
+      "source_frame": "gate_merovar_side_moonlit.png",
+      "production_picture_sha256": "e64821a824a7632f46a512f803b33bb8e0ccc4f719215005a9a8ec37a86821d2",
+      "game_capture": "game/gate_merovar_side_moonlit.png",
+      "game_capture_sha256": "b57df73f998bc773ea7c59cf8d1f077b3b760c5a1079607077c43a328fb2e93b"
+    },
+    "gate_merovar_rear_moonlit": {
+      "source_frame": "gate_merovar_rear_moonlit.png",
+      "production_picture_sha256": "1d631778f052d2c3f73de7c7ff74175601f7585fbe718bd892470ae65084e0e8",
+      "game_capture": "game/gate_merovar_rear_moonlit.png",
+      "game_capture_sha256": "144cca8f0160100fe846215d3ca621090b33e1d72a271deee54feabe29ea6f85"
+    },
+    "gate_merovar_top_moonlit": {
+      "source_frame": "gate_merovar_top_moonlit.png",
+      "production_picture_sha256": "7c2bfe3b3c5d0fb5e902b474754d7e5f23ab401bf3d26163c4b4d81176115e7a",
+      "game_capture": "game/gate_merovar_top_moonlit.png",
+      "game_capture_sha256": "d2048e35648b0d018a7fb972cdaccecb1f80af513927cc65d05fb5bb9c5552f8"
+    },
+    "approach_damar_moonlit": {
+      "source_frame": "approach_damar_moonlit.png",
+      "production_picture_sha256": "98a158305cce9fa05853359019e723e5aee2e74b528a4eb450e66f3923144f7b",
+      "game_capture": "game/approach_damar_moonlit.png",
+      "game_capture_sha256": "df52fd7f17a465f8f1a420c3dd94dc2c76825dfde6ae6a26854639874539fde6"
+    },
+    "gate_damar_side_moonlit": {
+      "source_frame": "gate_damar_side_moonlit.png",
+      "production_picture_sha256": "b8e9464aae70b08b7941dfc51aa541abed2626ee75aa58ea451639de5b15949f",
+      "game_capture": "game/gate_damar_side_moonlit.png",
+      "game_capture_sha256": "dea0b8b70b5eda24853305f39a29560453733b3c4093a600b98cf94ef41cdd55"
+    },
+    "gate_damar_rear_moonlit": {
+      "source_frame": "gate_damar_rear_moonlit.png",
+      "production_picture_sha256": "3bc19fdb142930b0cb39dddfded90d7f6122b4d02e441f9f19c6dd2017727b4d",
+      "game_capture": "game/gate_damar_rear_moonlit.png",
+      "game_capture_sha256": "d355b602935d39d5a2bc6e2023b2b69bf594e2013843e6c1612d2d1225f7fc4f"
+    },
+    "gate_damar_top_moonlit": {
+      "source_frame": "gate_damar_top_moonlit.png",
+      "production_picture_sha256": "2a49cee4d0d76c2c37e84a8e8310ba7f90a6a23ede042efcedd95094b74d70a2",
+      "game_capture": "game/gate_damar_top_moonlit.png",
+      "game_capture_sha256": "5bbe737a731389133a3bbbd72e14c07e4eed81bad6825d17ad8937090a2cce8e"
+    },
+    "courtyard_overview_moonlit": {
+      "source_frame": "courtyard_overview_moonlit.png",
+      "production_picture_sha256": "62c61330bdcad32e9ceed08cddc66ca51751da7dd3aa95a8359d5cb42bcddce1",
+      "game_capture": "game/courtyard_overview_moonlit.png",
+      "game_capture_sha256": "d5b4ef8b5e8242ec2c4d371e8d8e8172da6ed453ed4dc77dfbd1a1c556794957"
+    },
+    "courtyard_moonlit": {
+      "source_frame": "courtyard_moonlit.png",
+      "production_picture_sha256": "5b84c9248119a26e5abbc6b679f2e6710f8e5483317c42e7891296370aca30e9",
+      "game_capture": "game/courtyard_moonlit.png",
+      "game_capture_sha256": "c92594a6504afc9ddf3555a2da90e3e49dd13aac3acd5da31893c37253824742"
+    },
+    "reservoir_exterior_moonlit": {
+      "source_frame": "reservoir_exterior_moonlit.png",
+      "production_picture_sha256": "6b161027a1828126ce6d5e90bcda4768432913b9523a366247b818c623c18643",
+      "game_capture": "game/reservoir_exterior_moonlit.png",
+      "game_capture_sha256": "7d47ac99ba59c54f0038b81ba45cf9d3b331553b710cba032a77305ef9172c60"
+    },
+    "reservoir_interior_moonlit": {
+      "source_frame": "reservoir_interior_moonlit.png",
+      "production_picture_sha256": "b596c5c4d73bbb40b2494e6684f158dc70e95043e283607cb4df96fae0decd54",
+      "game_capture": "game/reservoir_interior_moonlit.png",
+      "game_capture_sha256": "f02045e409dfe6f39bd70dbda3161b26bbc0c280845885d2c0b28bea96b8572f"
+    },
+    "reservoir_floor_moonlit": {
+      "source_frame": "reservoir_floor_moonlit.png",
+      "production_picture_sha256": "dae4fbf3250c538bd99efe8b757a99924e1473b30fb072d8e1786b90b1f0b6d5",
+      "game_capture": "game/reservoir_floor_moonlit.png",
+      "game_capture_sha256": "b7bc7de6ca58cf93f292b5227bb1be9e0c56077bff52d7a31663d9462287c225"
+    },
+    "reservoir_inlet_moonlit": {
+      "source_frame": "reservoir_inlet_moonlit.png",
+      "production_picture_sha256": "41c50ef6298b1c3112b35f10d759e3eb57a91cfbf76c1160be6faad7fdf5084f",
+      "game_capture": "game/reservoir_inlet_moonlit.png",
+      "game_capture_sha256": "b71c9bc01bc5a9f43e5793b9cfa2d2ef62f766e92f57e2946db318f5498d05a5"
+    },
+    "pylon_detail_moonlit": {
+      "source_frame": "pylon_detail_moonlit.png",
+      "production_picture_sha256": "008cbd9536d3bc1ef46938821ad3b6da1c4146b6f2c0a10f4fb6f87f5d1aeb87",
+      "game_capture": "game/pylon_detail_moonlit.png",
+      "game_capture_sha256": "a6c4e2ae904b263b5e25fe795b62ebf7d735b1ab8762f50be0d044edbd850877"
+    },
+    "keep_detail_moonlit": {
+      "source_frame": "keep_detail_moonlit.png",
+      "production_picture_sha256": "9cef80eb65e031ab9f1066615e069d743bd69d62dfc624fe05044b49d6a48890",
+      "game_capture": "game/keep_detail_moonlit.png",
+      "game_capture_sha256": "5b0269094a8dc8097edb6aa420bcb7c21eebb350662512a22b054d6c50900a21"
+    },
+    "heraldry_detail_moonlit": {
+      "source_frame": "heraldry_detail_moonlit.png",
+      "production_picture_sha256": "3d399afae1359ad1c7b69578e1ef243feb367a64552ab1e3ba57f14d06fc88d5",
+      "game_capture": "game/heraldry_detail_moonlit.png",
+      "game_capture_sha256": "a0b953c281c4bde43c626507e6300d2b4db86c186114e07c5aed3da7e3bbd0a0"
+    },
+    "extraction_moonlit": {
+      "source_frame": "extraction_moonlit.png",
+      "production_picture_sha256": "0aecce98b49bb5d75464183a6f78ccadba3a8ad0365591355d65db505e51a6b5",
+      "game_capture": "game/extraction_moonlit.png",
+      "game_capture_sha256": "e711cbaf6d1e6276c70746c1f0992251d7c12f3d4f46ee6680366d73d63f9818"
+    },
+    "extraction_context_moonlit": {
+      "source_frame": "extraction_context_moonlit.png",
+      "production_picture_sha256": "47aab157cc4254d8eb5e1c0214be99311365ff89b9a75440468ab66799651982",
+      "game_capture": "game/extraction_context_moonlit.png",
+      "game_capture_sha256": "b400d757da581dcfd532bf85fb63a477e7a8c743bd62481bd1e659fda04c8df8"
+    },
+    "extraction_anchor_moonlit": {
+      "source_frame": "extraction_anchor_moonlit.png",
+      "production_picture_sha256": "881867d24f1c264ab74acf68462502bf57554e0a0851c7a67cdbba95eb7b171d",
+      "game_capture": "game/extraction_anchor_moonlit.png",
+      "game_capture_sha256": "eeb431dc5bdfe3a1396ce01df1e5022f27c5f3fed7d1ebf76dc5d6afac9c3706"
+    },
+    "trestle_moonlit": {
+      "source_frame": "trestle_moonlit.png",
+      "production_picture_sha256": "2dde9f4ef24c27f4547a1d2bbe65115a4feb5379894446383cf4b91bfaae7f16",
+      "game_capture": "game/trestle_moonlit.png",
+      "game_capture_sha256": "80a847838b777b92c134f672227646a5090a830f395d225a41bb012227f14934"
+    },
+    "compound_gate_moonlit": {
+      "source_frame": "compound_gate_moonlit.png",
+      "production_picture_sha256": "a845cc92dc94f1dac3ef631817eb52c6ca4a2f2972197037cf558865e6755a32",
+      "game_capture": "game/compound_gate_moonlit.png",
+      "game_capture_sha256": "51cf032e1044b601969b156f1b68ae1368bae70f2cd80a6d399595abb85e3975"
+    },
+    "cast_calibration_moonlit": {
+      "source_frame": "cast_calibration_moonlit.png",
+      "production_picture_sha256": "31904b04969aa3ebfbf4e30fbdf34cc3413b0a1567e79a32b9e4459e8bb97794",
+      "game_capture": "game/cast_calibration_moonlit.png",
+      "game_capture_sha256": "da028464ac6c687d80a745a58b85fc0681caf99a503cb8af1dcad83f3d042a60"
+    },
+    "cast_middle_moonlit": {
+      "source_frame": "cast_middle_moonlit.png",
+      "production_picture_sha256": "52bbdc5a3d69bda008ba6c6a1402de3a28b8d0195b98a8ff4394cdc77d8ac93f",
+      "game_capture": "game/cast_middle_moonlit.png",
+      "game_capture_sha256": "b7bad6939cf44cd9bca3dfceaa00b109dabd6466516b684d41c07a628cc9eab5"
+    },
+    "cast_far_moonlit": {
+      "source_frame": "cast_far_moonlit.png",
+      "production_picture_sha256": "4151bd76093019e5b1583a245ca449268a76f241eedef7d5300504150a274867",
+      "game_capture": "game/cast_far_moonlit.png",
+      "game_capture_sha256": "102f9f5dff071f28bf17f2d6209f50eeee00edd69a95e0cc3701c7a8c7b8918b"
+    },
+    "island_context_moonlit": {
+      "source_frame": "island_context_moonlit.png",
+      "production_picture_sha256": "dcced8f4b52fbc69882cf676fe85a63692ddecbe017092aeaf5351dac3602579",
+      "game_capture": "game/island_context_moonlit.png",
+      "game_capture_sha256": "bdb624556caf82c282aa3408c9044d2567d5204ace4db040c2d256764ba0c0d9"
+    },
+    "moonlit_alert": {
+      "source_frame": "moonlit_alert.png",
+      "production_picture_sha256": "a6e3f738f153959af51b5aa14dc61e9fad8ed40fd0429f81ab9fa46ee1bd9bb4",
+      "game_capture": "game/moonlit_alert.png",
+      "game_capture_sha256": "c856cd19c4956a5737a3cd02bbea4d09d7dafdfc95f14c9106fb151d901a432c"
+    },
+    "warning_detail": {
+      "source_frame": "warning_detail.png",
+      "production_picture_sha256": "ab753896f8152e2af3f44074efb924067bf888c1f8ac001f0318d22de085dfd5",
+      "game_capture": "game/warning_detail.png",
+      "game_capture_sha256": "4ec08979ffb0b73a30ab5da34bf31c7d87e811cf874f03026dcd894458cd521c"
+    },
+    "elevated_orbit_motion": {
+      "source_frame": "elevated_orbit/0000.png",
+      "production_picture_sha256": "81454d0d39fdc27e112e10514bc0ee7ddf2f3971876089ad86a54263e59a829f",
+      "game_capture": "game/elevated_orbit_motion.png",
+      "game_capture_sha256": "54a44f18b1e215706caeac813b4bf0254181547078f50ff23b468e38cd167686"
+    },
+    "low_orbit_motion": {
+      "source_frame": "low_orbit/0000.png",
+      "production_picture_sha256": "88d0b8cb8707823e9124b2b782de69690a7d62f2669a0e47739d95e497ca98f9",
+      "game_capture": "game/low_orbit_motion.png",
+      "game_capture_sha256": "cf88e4c2a8ba5fe79290b106b4cecf8f0643e4fa93ac49ab11152028545f16ef"
+    },
+    "reservoir_sweep_motion": {
+      "source_frame": "reservoir_sweep/0000.png",
+      "production_picture_sha256": "2579063e8390e4f9dfc85115c859cf0b7851b678e918c9fda53e77b76da46de4",
+      "game_capture": "game/reservoir_sweep_motion.png",
+      "game_capture_sha256": "8d0c15dd46b33a84d471e6ffe03a6f0678c4ad63b804837f77bdc5b22f231547"
+    },
+    "alarm_cycle_motion": {
+      "source_frame": "alarm_cycle/0000.png",
+      "production_picture_sha256": "81454d0d39fdc27e112e10514bc0ee7ddf2f3971876089ad86a54263e59a829f",
+      "game_capture": "game/alarm_cycle_motion.png",
+      "game_capture_sha256": "a1674dc03b2d32b104aa13cd8259f256c3ed8df084ba36f01eb03e84e3196ba5"
+    }
+  },
+  "reduced_motion": {
+    "elevated_orbit_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "source_frame": "elevated_orbit/0000.png",
+      "production_picture_sha256": "81454d0d39fdc27e112e10514bc0ee7ddf2f3971876089ad86a54263e59a829f",
+      "samples": 720,
+      "captures": [
+        "reduced_motion/elevated_orbit_motion_0000.png",
+        "reduced_motion/elevated_orbit_motion_0360.png",
+        "reduced_motion/elevated_orbit_motion_0719.png"
+      ],
+      "capture_sha256": {
+        "reduced_motion/elevated_orbit_motion_0000.png": "fd8663d5d279d31b7e72e58e04bacab054742da0280c924296e3b6b409bb5644",
+        "reduced_motion/elevated_orbit_motion_0360.png": "fd8663d5d279d31b7e72e58e04bacab054742da0280c924296e3b6b409bb5644",
+        "reduced_motion/elevated_orbit_motion_0719.png": "fd8663d5d279d31b7e72e58e04bacab054742da0280c924296e3b6b409bb5644"
+      }
+    },
+    "low_orbit_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "source_frame": "low_orbit/0000.png",
+      "production_picture_sha256": "88d0b8cb8707823e9124b2b782de69690a7d62f2669a0e47739d95e497ca98f9",
+      "samples": 300,
+      "captures": [
+        "reduced_motion/low_orbit_motion_0000.png",
+        "reduced_motion/low_orbit_motion_0150.png",
+        "reduced_motion/low_orbit_motion_0299.png"
+      ],
+      "capture_sha256": {
+        "reduced_motion/low_orbit_motion_0000.png": "c59493136ef63d9157b2a3add81512d6a53006b45645209ec7d6277233740325",
+        "reduced_motion/low_orbit_motion_0150.png": "c59493136ef63d9157b2a3add81512d6a53006b45645209ec7d6277233740325",
+        "reduced_motion/low_orbit_motion_0299.png": "c59493136ef63d9157b2a3add81512d6a53006b45645209ec7d6277233740325"
+      }
+    },
+    "reservoir_sweep_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "source_frame": "reservoir_sweep/0000.png",
+      "production_picture_sha256": "2579063e8390e4f9dfc85115c859cf0b7851b678e918c9fda53e77b76da46de4",
+      "samples": 240,
+      "captures": [
+        "reduced_motion/reservoir_sweep_motion_0000.png",
+        "reduced_motion/reservoir_sweep_motion_0120.png",
+        "reduced_motion/reservoir_sweep_motion_0239.png"
+      ],
+      "capture_sha256": {
+        "reduced_motion/reservoir_sweep_motion_0000.png": "60893db0e356a3e5a9028f84bc74d68817d88aee4c1ecbb7aae27b2191337d73",
+        "reduced_motion/reservoir_sweep_motion_0120.png": "60893db0e356a3e5a9028f84bc74d68817d88aee4c1ecbb7aae27b2191337d73",
+        "reduced_motion/reservoir_sweep_motion_0239.png": "60893db0e356a3e5a9028f84bc74d68817d88aee4c1ecbb7aae27b2191337d73"
+      }
+    },
+    "alarm_cycle_motion": {
+      "unique_production_pictures": 1,
+      "unique_source_frames": 1,
+      "source_frame": "alarm_cycle/0030.png",
+      "production_picture_sha256": "a6e3f738f153959af51b5aa14dc61e9fad8ed40fd0429f81ab9fa46ee1bd9bb4",
+      "samples": 240,
+      "captures": [
+        "reduced_motion/alarm_cycle_motion_0000.png",
+        "reduced_motion/alarm_cycle_motion_0120.png",
+        "reduced_motion/alarm_cycle_motion_0239.png"
+      ],
+      "capture_sha256": {
+        "reduced_motion/alarm_cycle_motion_0000.png": "d5e35f99b2ad4ec21d28acca83d8f42761bfab7ca1360e3cad1ef991501873bb",
+        "reduced_motion/alarm_cycle_motion_0120.png": "d5e35f99b2ad4ec21d28acca83d8f42761bfab7ca1360e3cad1ef991501873bb",
+        "reduced_motion/alarm_cycle_motion_0239.png": "d5e35f99b2ad4ec21d28acca83d8f42761bfab7ca1360e3cad1ef991501873bb"
+      }
+    }
+  },
+  "ui_text_scale": 1.0,
+  "manifest_sha256": "39d4acde6a97f4425a2695116ea5f6e5bdc346aad0a2b62bdfdbf1eb626ed1b1",
+  "motion_video": {
+    "file": "gallery_motion.mp4",
+    "sha256": "fd42a483bc652380c3be49e642b5244a489304a419914e529c5aa901afda8f5b",
+    "frames": 1500
+  },
+  "peak_cache_frames": 16,
+  "ordinary_window": {
+    "window_size": [
+      960,
+      640
+    ],
+    "embedded_surface_size": [
+      878,
+      585
+    ],
+    "viewport_rect": [
+      0,
+      55,
+      960,
+      585
+    ],
+    "picture_rect": [
+      199,
+      132,
+      480,
+      320
+    ],
+    "window_picture_rect": [
+      240,
+      187,
+      480,
+      320
+    ],
+    "source_frame": "exterior_south_neutral.png",
+    "source_file_sha256": "3501564c1af11ac28d5073d720325328a106f1e5a319726639b33015549005bb",
+    "integer_picture_scale": 1,
+    "exact_source_rgb_preserved": true,
+    "capture": "ordinary_window_960x640.png",
+    "capture_sha256": "47cea76b216f0f6a876db438b5a5f447a3f1cb714203590889c782473ff28df4"
+  },
+  "parent_progress_restored": true,
+  "save_settings_bytes_unchanged": true,
+  "natural_gallery_return": true,
+  "draw_timing": {
+    "samples": 1500,
+    "median_ms": 7.770320022245869,
+    "p95_ms": 22.398989996872842,
+    "maximum_ms": 143.5883620288223,
+    "target_frame_budget_ms": 16.666666666666668,
+    "p95_within_target": false
+  }
+}

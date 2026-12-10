@@ -1,0 +1,2144 @@
+{
+  "candidate_id": "fortress-r27",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "blend_sha256": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55",
+  "rendered_files": {
+    "exterior_southwest_moonlit.png": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85",
+    "compound_elevation_south.png": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694",
+    "gate_merovar_top_neutral.png": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61",
+    "heraldry_detail_neutral.png": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680",
+    "pylon_detail_moonlit.png": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312",
+    "moonlit_alert.png": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a",
+    "warning_detail.png": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+  },
+  "cameras": {
+    "exterior_southwest_moonlit": {
+      "position": [
+        -1744.23876953125,
+        -1644.23876953125,
+        925.0
+      ],
+      "rotation_euler": [
+        0.9810206890106201,
+        5.223021304345821e-08,
+        -0.7853980660438538
+      ],
+      "lens": 46.0,
+      "type": "ORTHO",
+      "ortho_scale": 1130.0,
+      "window_strength": 2.0,
+      "warning_strength": 0.0,
+      "visible_owned_components": [
+        "AETHER",
+        "B1",
+        "B2",
+        "BRIDGE_DAMAR",
+        "BRIDGE_MEROVAR",
+        "C",
+        "CONDUITS",
+        "D",
+        "GATE_DAMAR",
+        "GATE_MEROVAR",
+        "INTAKE",
+        "KEEP",
+        "RESERVOIR",
+        "TRESTLES",
+        "WALLS",
+        "YARD"
+      ],
+      "excluded_collections": []
+    },
+    "compound_elevation_south": {
+      "position": [
+        -825.0,
+        -2925.0,
+        70.0
+      ],
+      "rotation_euler": [
+        1.5707964897155762,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 800.0,
+      "window_strength": 2.0,
+      "warning_strength": 0.0,
+      "visible_owned_components": [
+        "AETHER",
+        "B1",
+        "B2",
+        "C",
+        "CONDUITS",
+        "D",
+        "KEEP",
+        "RESERVOIR",
+        "TRESTLES",
+        "WALLS",
+        "YARD"
+      ],
+      "excluded_collections": [
+        "FITTED_GEOLOGY",
+        "SCRUB",
+        "SEA",
+        "TERRAIN"
+      ]
+    },
+    "gate_merovar_top_neutral": {
+      "position": [
+        -1633.3648681640625,
+        659.9223022460938,
+        285.0
+      ],
+      "rotation_euler": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "lens": 40.0,
+      "type": "ORTHO",
+      "ortho_scale": 80.0,
+      "window_strength": 2.0,
+      "warning_strength": 0.0,
+      "visible_owned_components": [
+        "BRIDGE_MEROVAR",
+        "GATE_MEROVAR"
+      ],
+      "excluded_collections": [
+        "FITTED_GEOLOGY",
+        "SCRUB",
+        "SEA",
+        "TERRAIN"
+      ]
+    },
+    "heraldry_detail_neutral": {
+      "position": [
+        -855.0,
+        -650.0,
+        88.0
+      ],
+      "rotation_euler": [
+        1.5550990104675293,
+        -0.0,
+        0.0
+      ],
+      "lens": 42.0,
+      "type": "PERSP",
+      "ortho_scale": 80.0,
+      "window_strength": 2.0,
+      "warning_strength": 0.0,
+      "visible_owned_components": [
+        "AETHER",
+        "B1",
+        "B2",
+        "BRIDGE_DAMAR",
+        "BRIDGE_MEROVAR",
+        "C",
+        "CONDUITS",
+        "D",
+        "GATE_DAMAR",
+        "GATE_MEROVAR",
+        "INTAKE",
+        "KEEP",
+        "RESERVOIR",
+        "TRESTLES",
+        "WALLS",
+        "YARD"
+      ],
+      "excluded_collections": []
+    },
+    "pylon_detail_moonlit": {
+      "position": [
+        -590.0,
+        -832.0,
+        58.0
+      ],
+      "rotation_euler": [
+        1.461346983909607,
+        -1.7360971327207153e-08,
+        0.2782996892929077
+      ],
+      "lens": 35.0,
+      "type": "PERSP",
+      "ortho_scale": 80.0,
+      "window_strength": 2.0,
+      "warning_strength": 0.0,
+      "visible_owned_components": [
+        "AETHER",
+        "B1",
+        "B2",
+        "BRIDGE_DAMAR",
+        "BRIDGE_MEROVAR",
+        "C",
+        "CONDUITS",
+        "D",
+        "GATE_DAMAR",
+        "GATE_MEROVAR",
+        "INTAKE",
+        "KEEP",
+        "RESERVOIR",
+        "TRESTLES",
+        "WALLS",
+        "YARD"
+      ],
+      "excluded_collections": []
+    },
+    "moonlit_alert": {
+      "position": [
+        -1744.23876953125,
+        -1644.23876953125,
+        925.0
+      ],
+      "rotation_euler": [
+        0.9810206890106201,
+        5.223021304345821e-08,
+        -0.7853980660438538
+      ],
+      "lens": 46.0,
+      "type": "ORTHO",
+      "ortho_scale": 1130.0,
+      "window_strength": 2.0,
+      "warning_strength": 3.0,
+      "visible_owned_components": [
+        "AETHER",
+        "B1",
+        "B2",
+        "BRIDGE_DAMAR",
+        "BRIDGE_MEROVAR",
+        "C",
+        "CONDUITS",
+        "D",
+        "GATE_DAMAR",
+        "GATE_MEROVAR",
+        "INTAKE",
+        "KEEP",
+        "RESERVOIR",
+        "TRESTLES",
+        "WALLS",
+        "YARD"
+      ],
+      "excluded_collections": []
+    },
+    "warning_detail": {
+      "position": [
+        -1170.0,
+        -1065.0,
+        68.0
+      ],
+      "rotation_euler": [
+        1.481590986251831,
+        6.992969048269515e-08,
+        0.46364766359329224
+      ],
+      "lens": 40.0,
+      "type": "PERSP",
+      "ortho_scale": 1130.0,
+      "window_strength": 2.0,
+      "warning_strength": 3.0,
+      "visible_owned_components": [
+        "AETHER",
+        "B1",
+        "B2",
+        "BRIDGE_DAMAR",
+        "BRIDGE_MEROVAR",
+        "C",
+        "CONDUITS",
+        "D",
+        "GATE_DAMAR",
+        "GATE_MEROVAR",
+        "INTAKE",
+        "KEEP",
+        "RESERVOIR",
+        "TRESTLES",
+        "WALLS",
+        "YARD"
+      ],
+      "excluded_collections": []
+    }
+  },
+  "frame_times_seconds": [
+    23.26112911303062,
+    2.6060664909891784,
+    5.167490197985899,
+    18.159121764998417,
+    17.262957100989297,
+    21.08753004000755,
+    15.524055465008132
+  ],
+  "blender_version": "4.3.2",
+  "semantic_masks": {
+    "exterior_southwest_moonlit": {
+      "stone": {
+        "path": "semantic/exterior_southwest_moonlit/stone_0001.png",
+        "sha256": "17ee0afc4e6e6d753f431ac7c76172e5230385f40a7d9455b875b70f344ee656",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "paving": {
+        "path": "semantic/exterior_southwest_moonlit/paving_0001.png",
+        "sha256": "bb7eda3cd9ca78cf8277763d3bc87861fefc85addcb334e18c581788035fc7f9",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "metal": {
+        "path": "semantic/exterior_southwest_moonlit/metal_0001.png",
+        "sha256": "1aa52cd0bcd5f9624d3385583a2cb77c7450cf9079f2feba6ee38bfdc3649efd",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "copper": {
+        "path": "semantic/exterior_southwest_moonlit/copper_0001.png",
+        "sha256": "b2df6dace0f3f93e6f73ae8f7c753d61aeda504ae071083b22af9082d48f3e6e",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "amber": {
+        "path": "semantic/exterior_southwest_moonlit/amber_0001.png",
+        "sha256": "b02b8f106bddefb124d541c6dfab2a0efc4d27fd04cb842876248be6148ed8b8",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "cloth": {
+        "path": "semantic/exterior_southwest_moonlit/cloth_0001.png",
+        "sha256": "90a76a93af1527c08694bffbce91e1ea376992e4abe024129efc57649dba1b4c",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "warning": {
+        "path": "semantic/exterior_southwest_moonlit/warning_0001.png",
+        "sha256": "652f517a76679e7cc319d96c09497937278ed69b801ab9557a0c79fd76a2d663",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      },
+      "geometry": {
+        "path": "semantic/exterior_southwest_moonlit/geometry_0001.png",
+        "sha256": "41ace6b8d6c76237bcbe06b2a105e5e281a814e13b7deecbc5a0b1b8e09df11b",
+        "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85"
+      }
+    },
+    "compound_elevation_south": {
+      "stone": {
+        "path": "semantic/compound_elevation_south/stone_0001.png",
+        "sha256": "4924ca61e378a50d4378583ea5559a3c20c3ebf60ed92cdc7590b8d4da79124b",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "paving": {
+        "path": "semantic/compound_elevation_south/paving_0001.png",
+        "sha256": "8fb8f3be23cea658f738a0cf8483f0cae12bac1f1b97917ef2c39d6cd6659a76",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "metal": {
+        "path": "semantic/compound_elevation_south/metal_0001.png",
+        "sha256": "f56efdaba0d7e582eadaf7369fb652c14cd5e0ed234f8dc51e4fa136b18dd4e0",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "copper": {
+        "path": "semantic/compound_elevation_south/copper_0001.png",
+        "sha256": "e6bb4b30d03202dac14a908f3562b0abba27f45d679d1bfabd69a444d8fad87d",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "amber": {
+        "path": "semantic/compound_elevation_south/amber_0001.png",
+        "sha256": "e677d56f2e453d040ac38673855d2c08259b0914e23407906ab6a97d0486e255",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "cloth": {
+        "path": "semantic/compound_elevation_south/cloth_0001.png",
+        "sha256": "566e3012663f034e27101c8241a7ee8dec866c7fa72e2eea2a73c3bcfebd1332",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "warning": {
+        "path": "semantic/compound_elevation_south/warning_0001.png",
+        "sha256": "03e5e49eec0e590c1bfebabe9fb29ce919cda430ac205b22c7c6abe29fbc9af9",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      },
+      "geometry": {
+        "path": "semantic/compound_elevation_south/geometry_0001.png",
+        "sha256": "010d5f738c99feffd8501f77cc26a2a09a95977b284e24478ce0c24841653e9b",
+        "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694"
+      }
+    },
+    "gate_merovar_top_neutral": {
+      "stone": {
+        "path": "semantic/gate_merovar_top_neutral/stone_0001.png",
+        "sha256": "ef506fb95c373cd82d5f838af8ed9a402f014090bf1b17396141adb6f532c105",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "paving": {
+        "path": "semantic/gate_merovar_top_neutral/paving_0001.png",
+        "sha256": "b46eaa09ae523a7ee118148e765caee1399a0b6004d7dbb11120e3e40442e759",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "metal": {
+        "path": "semantic/gate_merovar_top_neutral/metal_0001.png",
+        "sha256": "65d7deb56a6429cec2866df775076b60849debb6a7ea9f23b303e0ccef629bc3",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "copper": {
+        "path": "semantic/gate_merovar_top_neutral/copper_0001.png",
+        "sha256": "bea2902fa20c20d212274aa868dafbc6efe0058ca5f5a7d457f12de368333704",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "amber": {
+        "path": "semantic/gate_merovar_top_neutral/amber_0001.png",
+        "sha256": "54c26b7442974eea1e597ac6e47ab47691df3e746d18b310d5eab029db69380e",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "cloth": {
+        "path": "semantic/gate_merovar_top_neutral/cloth_0001.png",
+        "sha256": "b46eaa09ae523a7ee118148e765caee1399a0b6004d7dbb11120e3e40442e759",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "warning": {
+        "path": "semantic/gate_merovar_top_neutral/warning_0001.png",
+        "sha256": "ae6812d9618af551f94f8fecb8f6a32b48e58915e949c7c5952dd21841cb0a26",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      },
+      "geometry": {
+        "path": "semantic/gate_merovar_top_neutral/geometry_0001.png",
+        "sha256": "d79def376a4076ed7f42f2e8eaf7583c75d08d4927c056d3706ad9cb6317cf85",
+        "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61"
+      }
+    },
+    "heraldry_detail_neutral": {
+      "stone": {
+        "path": "semantic/heraldry_detail_neutral/stone_0001.png",
+        "sha256": "109d839c630c72d8413d24a530fd1c38d3e04085b1a8d327a945944e635c3b3f",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "paving": {
+        "path": "semantic/heraldry_detail_neutral/paving_0001.png",
+        "sha256": "fdd8b6f4659c44823cd83e6e4932fc2909d86d72bbfcedc64e5c345d20d1f367",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "metal": {
+        "path": "semantic/heraldry_detail_neutral/metal_0001.png",
+        "sha256": "0a48be0bca7ca579b8528bf4cb561d81df41994d785f9567b2b1c99ca4b61401",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "copper": {
+        "path": "semantic/heraldry_detail_neutral/copper_0001.png",
+        "sha256": "461aa13f66f0eba3b7b3bdad793093a68feffe61572e581bab9bdb9eff39d288",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "amber": {
+        "path": "semantic/heraldry_detail_neutral/amber_0001.png",
+        "sha256": "3345cdd5d627468c03ac94cfced63185fcc38f37f7303da9a6c8ec3f667911b1",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "cloth": {
+        "path": "semantic/heraldry_detail_neutral/cloth_0001.png",
+        "sha256": "6f2402a3c3f57e64607bdd6d7840882b2200fb142509933fe40bec0d4ae42a26",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "warning": {
+        "path": "semantic/heraldry_detail_neutral/warning_0001.png",
+        "sha256": "fdd8b6f4659c44823cd83e6e4932fc2909d86d72bbfcedc64e5c345d20d1f367",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      },
+      "geometry": {
+        "path": "semantic/heraldry_detail_neutral/geometry_0001.png",
+        "sha256": "9be6f63b788da822557fa7943d2e6cb9bb00acb469f9652abaa2f4301aeabaa3",
+        "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680"
+      }
+    },
+    "pylon_detail_moonlit": {
+      "stone": {
+        "path": "semantic/pylon_detail_moonlit/stone_0001.png",
+        "sha256": "10bb98ccebe31d6d8b0dce4224f6dfa5457a4a28d447cc059dcc913be7e0a733",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "paving": {
+        "path": "semantic/pylon_detail_moonlit/paving_0001.png",
+        "sha256": "7508583eaa433ecab687dc68ee863c957e474527359a778b49f2288963f6e924",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "metal": {
+        "path": "semantic/pylon_detail_moonlit/metal_0001.png",
+        "sha256": "51b99df6ffa768ec8bf39ad3f417569b123f69f711059be61f47c2341e43c36b",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "copper": {
+        "path": "semantic/pylon_detail_moonlit/copper_0001.png",
+        "sha256": "4ed03a436315a5a2ff03e0dec3fb8d53c47fdd4cbe892a88459389b872b056df",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "amber": {
+        "path": "semantic/pylon_detail_moonlit/amber_0001.png",
+        "sha256": "38d54867da68010b47419a93c9ab6b34250dcb44902adf0e6b5aa567c99f020f",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "cloth": {
+        "path": "semantic/pylon_detail_moonlit/cloth_0001.png",
+        "sha256": "18956b5e5ae4806061c08a4f294ab723676ef9df158cec2f91f9e7e5a4404bd5",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "warning": {
+        "path": "semantic/pylon_detail_moonlit/warning_0001.png",
+        "sha256": "7508583eaa433ecab687dc68ee863c957e474527359a778b49f2288963f6e924",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      },
+      "geometry": {
+        "path": "semantic/pylon_detail_moonlit/geometry_0001.png",
+        "sha256": "ea4a4626a7aae975c76b1a0ee035dc5151e0fdb2dfb4a6ef035417101f592520",
+        "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312"
+      }
+    },
+    "moonlit_alert": {
+      "stone": {
+        "path": "semantic/moonlit_alert/stone_0001.png",
+        "sha256": "65279276638602bc1b25728d079aef89e9e45b660f1111e77e98159d6938afe5",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "paving": {
+        "path": "semantic/moonlit_alert/paving_0001.png",
+        "sha256": "32f30bbae6fd8c71c7af0607d936b0da4adf36de676ef5def04e720e48fef33a",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "metal": {
+        "path": "semantic/moonlit_alert/metal_0001.png",
+        "sha256": "ed383c097840528e4df8755183c34965248ab8cc0fa351c23aa74126221f746f",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "copper": {
+        "path": "semantic/moonlit_alert/copper_0001.png",
+        "sha256": "2c25cf122ad127da4dc8d76df611720c15132db0773d9f662b0deaa8c501b74b",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "amber": {
+        "path": "semantic/moonlit_alert/amber_0001.png",
+        "sha256": "9e2bd20a358434718609dc1801aa0a3109aca4fd2e94f12c89794e1fbd8f2c17",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "cloth": {
+        "path": "semantic/moonlit_alert/cloth_0001.png",
+        "sha256": "0887000277938d88553727ab7f5d4a8412737087fc6719961b5ed56ec4cf06a9",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "warning": {
+        "path": "semantic/moonlit_alert/warning_0001.png",
+        "sha256": "8ff894e76ad62fb34b887f97c6b0be2466a65df25505c592766755fd54274a13",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      },
+      "geometry": {
+        "path": "semantic/moonlit_alert/geometry_0001.png",
+        "sha256": "9e5577529e04e17d44f4dbec23c0de26facad8d8fdc3ef3bc1156a1d9dfb8bdf",
+        "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a"
+      }
+    },
+    "warning_detail": {
+      "stone": {
+        "path": "semantic/warning_detail/stone_0001.png",
+        "sha256": "35d0f57f07ea107c322f4573ca9bda0021278dea1dd16b1b7c6edc6518f74811",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "paving": {
+        "path": "semantic/warning_detail/paving_0001.png",
+        "sha256": "e7f04dad3b558a64a30e21e0d93062aeb995191d75f02010550e13323cdb3bac",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "metal": {
+        "path": "semantic/warning_detail/metal_0001.png",
+        "sha256": "de6b4ecd3085dbdfe0fd8c25771258f390b65ca93ec20490fef7c67145931eb1",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "copper": {
+        "path": "semantic/warning_detail/copper_0001.png",
+        "sha256": "c96bf8cbb209bddabb0ecdfdd4b53d4d6f7142b16688fba269d263bfb1ba3e70",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "amber": {
+        "path": "semantic/warning_detail/amber_0001.png",
+        "sha256": "5e12ee6f6f5ff466f2712adfc4f70cdcf16dfd2f4430838de4f54ec5a783dc1e",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "cloth": {
+        "path": "semantic/warning_detail/cloth_0001.png",
+        "sha256": "0d8759b236a095cbde53558abe7e58527ea664ccc69e8db8ee37eac2561c20de",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "warning": {
+        "path": "semantic/warning_detail/warning_0001.png",
+        "sha256": "f7b77894061d5a15b369b68372c9ea72a004d8aa44a709377e9284a4b98828fa",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      },
+      "geometry": {
+        "path": "semantic/warning_detail/geometry_0001.png",
+        "sha256": "5751cdb5b2f2bb50c69dc34c12b14d148db6713fccf8a998de8b81977996a2a8",
+        "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3"
+      }
+    }
+  },
+  "envelope_projection": {
+    "exterior_southwest_moonlit": [
+      [
+        [
+          173.91998291015625,
+          162.04875946044922
+        ],
+        [
+          212.96729564666748,
+          140.3316307067871
+        ],
+        [
+          176.92362785339355,
+          120.28505325317383
+        ],
+        [
+          137.87631511688232,
+          142.00218200683594
+        ],
+        [
+          173.91998291015625,
+          162.04875946044922
+        ]
+      ],
+      [
+        [
+          173.91998291015625,
+          137.3374366760254
+        ],
+        [
+          212.96729564666748,
+          115.62030792236328
+        ],
+        [
+          176.92362785339355,
+          95.57373046875
+        ],
+        [
+          137.87631511688232,
+          117.29085922241211
+        ],
+        [
+          173.91998291015625,
+          137.3374366760254
+        ]
+      ],
+      [
+        [
+          104.83627796173096,
+          193.7891674041748
+        ],
+        [
+          152.8944969177246,
+          167.06039428710938
+        ],
+        [
+          131.86902523040771,
+          155.36657333374023
+        ],
+        [
+          83.81079912185669,
+          182.0953369140625
+        ],
+        [
+          104.83627796173096,
+          193.7891674041748
+        ]
+      ],
+      [
+        [
+          104.83627796173096,
+          186.02274894714355
+        ],
+        [
+          152.8944969177246,
+          159.29397583007812
+        ],
+        [
+          131.86902523040771,
+          147.60015487670898
+        ],
+        [
+          83.81079912185669,
+          174.32891845703125
+        ],
+        [
+          104.83627796173096,
+          186.02274894714355
+        ]
+      ],
+      [
+        [
+          137.87630081176758,
+          212.16519355773926
+        ],
+        [
+          185.93453407287598,
+          185.43642044067383
+        ],
+        [
+          164.90906238555908,
+          173.74258995056152
+        ],
+        [
+          116.85082912445068,
+          200.4713535308838
+        ],
+        [
+          137.87630081176758,
+          212.16519355773926
+        ]
+      ],
+      [
+        [
+          137.87630081176758,
+          204.398775100708
+        ],
+        [
+          185.93453407287598,
+          177.67000198364258
+        ],
+        [
+          164.90906238555908,
+          165.97617149353027
+        ],
+        [
+          116.85082912445068,
+          192.70493507385254
+        ],
+        [
+          137.87630081176758,
+          204.398775100708
+        ]
+      ],
+      [
+        [
+          218.9745283126831,
+          250.58777809143066
+        ],
+        [
+          267.03280448913574,
+          223.85902404785156
+        ],
+        [
+          240.00005722045898,
+          208.82410049438477
+        ],
+        [
+          191.9417953491211,
+          235.55285453796387
+        ],
+        [
+          218.9745283126831,
+          250.58777809143066
+        ]
+      ],
+      [
+        [
+          218.9745283126831,
+          244.23343658447266
+        ],
+        [
+          267.03280448913574,
+          217.50468254089355
+        ],
+        [
+          240.00005722045898,
+          202.46975898742676
+        ],
+        [
+          191.9417953491211,
+          229.19851303100586
+        ],
+        [
+          218.9745283126831,
+          244.23343658447266
+        ]
+      ],
+      [
+        [
+          342.1237850189209,
+          188.77752304077148
+        ],
+        [
+          393.1856632232666,
+          160.3782081604004
+        ],
+        [
+          366.15291595458984,
+          145.34326553344727
+        ],
+        [
+          315.09103775024414,
+          173.74258995056152
+        ],
+        [
+          342.1237850189209,
+          188.77752304077148
+        ]
+      ],
+      [
+        [
+          342.1237850189209,
+          182.42318153381348
+        ],
+        [
+          393.1856632232666,
+          154.02387619018555
+        ],
+        [
+          366.15291595458984,
+          138.98893356323242
+        ],
+        [
+          315.09103775024414,
+          167.38824844360352
+        ],
+        [
+          342.1237850189209,
+          182.42318153381348
+        ]
+      ]
+    ],
+    "compound_elevation_south": [
+      [
+        [
+          182.99999713897705,
+          181.00022315979004
+        ],
+        [
+          260.9999942779541,
+          181.00022315979004
+        ],
+        [
+          260.9999942779541,
+          181.0002326965332
+        ],
+        [
+          182.99999713897705,
+          181.0002326965332
+        ],
+        [
+          182.99999713897705,
+          181.00022315979004
+        ]
+      ],
+      [
+        [
+          182.99999713897705,
+          139.00022506713867
+        ],
+        [
+          260.9999942779541,
+          139.00022506713867
+        ],
+        [
+          260.9999942779541,
+          139.000244140625
+        ],
+        [
+          182.99999713897705,
+          139.000244140625
+        ],
+        [
+          182.99999713897705,
+          139.00022506713867
+        ]
+      ],
+      [
+        [
+          56.99999928474426,
+          181.00022315979004
+        ],
+        [
+          152.99999713897705,
+          181.00022315979004
+        ],
+        [
+          152.99999713897705,
+          181.0002326965332
+        ],
+        [
+          56.99999928474426,
+          181.0002326965332
+        ],
+        [
+          56.99999928474426,
+          181.00022315979004
+        ]
+      ],
+      [
+        [
+          56.99999928474426,
+          167.80022621154785
+        ],
+        [
+          152.99999713897705,
+          167.80022621154785
+        ],
+        [
+          152.99999713897705,
+          167.80023574829102
+        ],
+        [
+          56.99999928474426,
+          167.80023574829102
+        ],
+        [
+          56.99999928474426,
+          167.80022621154785
+        ]
+      ],
+      [
+        [
+          56.99999928474426,
+          181.00021362304688
+        ],
+        [
+          152.99999713897705,
+          181.00021362304688
+        ],
+        [
+          152.99999713897705,
+          181.00022315979004
+        ],
+        [
+          56.99999928474426,
+          181.00022315979004
+        ],
+        [
+          56.99999928474426,
+          181.00021362304688
+        ]
+      ],
+      [
+        [
+          56.99999928474426,
+          167.8002166748047
+        ],
+        [
+          152.99999713897705,
+          167.8002166748047
+        ],
+        [
+          152.99999713897705,
+          167.80022621154785
+        ],
+        [
+          56.99999928474426,
+          167.80022621154785
+        ],
+        [
+          56.99999928474426,
+          167.8002166748047
+        ]
+      ],
+      [
+        [
+          68.99999856948853,
+          181.00019454956055
+        ],
+        [
+          165.0,
+          181.00019454956055
+        ],
+        [
+          165.0,
+          181.0002040863037
+        ],
+        [
+          68.99999856948853,
+          181.0002040863037
+        ],
+        [
+          68.99999856948853,
+          181.00019454956055
+        ]
+      ],
+      [
+        [
+          68.99999856948853,
+          170.2001953125
+        ],
+        [
+          165.0,
+          170.2001953125
+        ],
+        [
+          165.0,
+          170.2001953125
+        ],
+        [
+          68.99999856948853,
+          170.2001953125
+        ],
+        [
+          68.99999856948853,
+          170.2001953125
+        ]
+      ],
+      [
+        [
+          303.0000114440918,
+          181.00018501281738
+        ],
+        [
+          405.0,
+          181.00018501281738
+        ],
+        [
+          405.0,
+          181.00019454956055
+        ],
+        [
+          303.0000114440918,
+          181.00019454956055
+        ],
+        [
+          303.0000114440918,
+          181.00018501281738
+        ]
+      ],
+      [
+        [
+          303.0000114440918,
+          170.20018577575684
+        ],
+        [
+          405.0,
+          170.20018577575684
+        ],
+        [
+          405.0,
+          170.2001953125
+        ],
+        [
+          303.0000114440918,
+          170.2001953125
+        ],
+        [
+          303.0000114440918,
+          170.20018577575684
+        ]
+      ]
+    ],
+    "gate_merovar_top_neutral": [
+      [
+        [
+          4520.189208984375,
+          7719.53369140625
+        ],
+        [
+          5300.189208984375,
+          7719.53369140625
+        ],
+        [
+          5300.189208984375,
+          6999.53369140625
+        ],
+        [
+          4520.189208984375,
+          6999.53369140625
+        ],
+        [
+          4520.189208984375,
+          7719.53369140625
+        ]
+      ],
+      [
+        [
+          4520.189208984375,
+          7719.53369140625
+        ],
+        [
+          5300.189208984375,
+          7719.53369140625
+        ],
+        [
+          5300.189208984375,
+          6999.53369140625
+        ],
+        [
+          4520.189208984375,
+          6999.53369140625
+        ],
+        [
+          4520.189208984375,
+          7719.53369140625
+        ]
+      ],
+      [
+        [
+          3260.189208984375,
+          7599.53369140625
+        ],
+        [
+          4220.189208984375,
+          7599.53369140625
+        ],
+        [
+          4220.189208984375,
+          7179.53369140625
+        ],
+        [
+          3260.189208984375,
+          7179.53369140625
+        ],
+        [
+          3260.189208984375,
+          7599.53369140625
+        ]
+      ],
+      [
+        [
+          3260.189208984375,
+          7599.53369140625
+        ],
+        [
+          4220.189208984375,
+          7599.53369140625
+        ],
+        [
+          4220.189208984375,
+          7179.53369140625
+        ],
+        [
+          3260.189208984375,
+          7179.53369140625
+        ],
+        [
+          3260.189208984375,
+          7599.53369140625
+        ]
+      ],
+      [
+        [
+          3260.189208984375,
+          8259.53369140625
+        ],
+        [
+          4220.189208984375,
+          8259.53369140625
+        ],
+        [
+          4220.189208984375,
+          7839.53369140625
+        ],
+        [
+          3260.189208984375,
+          7839.53369140625
+        ],
+        [
+          3260.189208984375,
+          8259.53369140625
+        ]
+      ],
+      [
+        [
+          3260.189208984375,
+          8259.53369140625
+        ],
+        [
+          4220.189208984375,
+          8259.53369140625
+        ],
+        [
+          4220.189208984375,
+          7839.53369140625
+        ],
+        [
+          3260.189208984375,
+          7839.53369140625
+        ],
+        [
+          3260.189208984375,
+          8259.53369140625
+        ]
+      ],
+      [
+        [
+          3380.189208984375,
+          9759.53369140625
+        ],
+        [
+          4340.189208984375,
+          9759.53369140625
+        ],
+        [
+          4340.189208984375,
+          9219.53369140625
+        ],
+        [
+          3380.189208984375,
+          9219.53369140625
+        ],
+        [
+          3380.189208984375,
+          9759.53369140625
+        ]
+      ],
+      [
+        [
+          3380.189208984375,
+          9759.53369140625
+        ],
+        [
+          4340.189208984375,
+          9759.53369140625
+        ],
+        [
+          4340.189208984375,
+          9219.53369140625
+        ],
+        [
+          3380.189208984375,
+          9219.53369140625
+        ],
+        [
+          3380.189208984375,
+          9759.53369140625
+        ]
+      ],
+      [
+        [
+          5720.189208984375,
+          9879.53369140625
+        ],
+        [
+          6740.189208984375,
+          9879.53369140625
+        ],
+        [
+          6740.189208984375,
+          9339.53369140625
+        ],
+        [
+          5720.189208984375,
+          9339.53369140625
+        ],
+        [
+          5720.189208984375,
+          9879.53369140625
+        ]
+      ],
+      [
+        [
+          5720.189208984375,
+          9879.53369140625
+        ],
+        [
+          6740.189208984375,
+          9879.53369140625
+        ],
+        [
+          6740.189208984375,
+          9339.53369140625
+        ],
+        [
+          5720.189208984375,
+          9339.53369140625
+        ],
+        [
+          5720.189208984375,
+          9879.53369140625
+        ]
+      ]
+    ],
+    "heraldry_detail_neutral": [
+      [
+        [
+          -476.17323875427246,
+          735.23681640625
+        ],
+        [
+          956.1718940734863,
+          735.23681640625
+        ],
+        [
+          453.10086250305176,
+          324.98950332403183
+        ],
+        [
+          26.898740530014038,
+          324.98950332403183
+        ],
+        [
+          -476.17323875427246,
+          735.23681640625
+        ]
+      ],
+      [
+        [
+          -491.9978141784668,
+          -40.260162353515625
+        ],
+        [
+          971.9963836669922,
+          -40.260162353515625
+        ],
+        [
+          454.4805335998535,
+          95.10692596435547
+        ],
+        [
+          25.519056916236877,
+          95.10692596435547
+        ],
+        [
+          -491.9978141784668,
+          -40.260162353515625
+        ]
+      ],
+      [
+        [
+          -1934.4261932373047,
+          570.3315544128418
+        ],
+        [
+          -669.3058204650879,
+          570.3315544128418
+        ],
+        [
+          -217.33898162841797,
+          362.00825214385986
+        ],
+        [
+          -853.6363792419434,
+          362.00825214385986
+        ],
+        [
+          -1934.4261932373047,
+          570.3315544128418
+        ]
+      ],
+      [
+        [
+          -1945.0801849365234,
+          397.55720615386963
+        ],
+        [
+          -673.7611198425293,
+          397.55720615386963
+        ],
+        [
+          -218.46327781677246,
+          274.8096990585327
+        ],
+        [
+          -856.3248825073242,
+          274.8096990585327
+        ],
+        [
+          -1945.0801849365234,
+          397.55720615386963
+        ]
+      ],
+      [
+        [
+          4172.268218994141,
+          -606.7397308349609
+        ],
+        [
+          1884.4034957885742,
+          -606.7397308349609
+        ],
+        [
+          -1848.9947891235352,
+          1114.0809631347656
+        ],
+        [
+          -4755.420684814453,
+          1114.0809631347656
+        ],
+        [
+          4172.268218994141,
+          -606.7397308349609
+        ]
+      ],
+      [
+        [
+          4137.898406982422,
+          -288.2447052001953
+        ],
+        [
+          1870.030746459961,
+          -288.2447052001953
+        ],
+        [
+          -1872.660026550293,
+          720.7783508300781
+        ],
+        [
+          -4812.01171875,
+          720.7783508300781
+        ],
+        [
+          4137.898406982422,
+          -288.2447052001953
+        ]
+      ],
+      [
+        [
+          733.8914680480957,
+          48.54419708251953
+        ],
+        [
+          423.99885177612305,
+          48.54419708251953
+        ],
+        [
+          507.1442985534668,
+          2.152118682861328
+        ],
+        [
+          957.0712280273438,
+          2.152118682861328
+        ],
+        [
+          733.8914680480957,
+          48.54419708251953
+        ]
+      ],
+      [
+        [
+          733.4093856811523,
+          83.47759246826172
+        ],
+        [
+          423.8192653656006,
+          83.47759246826172
+        ],
+        [
+          506.76584243774414,
+          52.914581298828125
+        ],
+        [
+          956.0553359985352,
+          52.914581298828125
+        ],
+        [
+          733.4093856811523,
+          83.47759246826172
+        ]
+      ],
+      [
+        [
+          -4.557284116744995,
+          55.185546875
+        ],
+        [
+          -312.51843452453613,
+          55.185546875
+        ],
+        [
+          -539.406681060791,
+          15.75418472290039
+        ],
+        [
+          -104.98320579528809,
+          15.75418472290039
+        ],
+        [
+          -4.557284116744995,
+          55.185546875
+        ]
+      ],
+      [
+        [
+          -4.333985298871994,
+          87.85511016845703
+        ],
+        [
+          -312.0139503479004,
+          87.85511016845703
+        ],
+        [
+          -538.4030342102051,
+          61.872806549072266
+        ],
+        [
+          -104.53897476196289,
+          61.872806549072266
+        ],
+        [
+          -4.333985298871994,
+          87.85511016845703
+        ]
+      ]
+    ],
+    "pylon_detail_moonlit": [
+      [
+        [
+          -136.41258716583252,
+          143.06695938110352
+        ],
+        [
+          24.846543073654175,
+          147.43953704833984
+        ],
+        [
+          126.63777351379395,
+          136.15535736083984
+        ],
+        [
+          0.06293294951319695,
+          133.88526916503906
+        ],
+        [
+          -136.41258716583252,
+          143.06695938110352
+        ]
+      ],
+      [
+        [
+          -145.7960844039917,
+          36.77906036376953
+        ],
+        [
+          18.78097951412201,
+          27.36286163330078
+        ],
+        [
+          124.39171314239502,
+          51.54165267944336
+        ],
+        [
+          -4.290511608123779,
+          56.358280181884766
+        ],
+        [
+          -145.7960844039917,
+          36.77906036376953
+        ]
+      ],
+      [
+        [
+          -297.3123836517334,
+          136.3470458984375
+        ],
+        [
+          -158.1238031387329,
+          139.82450485229492
+        ],
+        [
+          -72.11688280105591,
+          134.7981834411621
+        ],
+        [
+          -199.1708278656006,
+          132.30878829956055
+        ],
+        [
+          -297.3123836517334,
+          136.3470458984375
+        ]
+      ],
+      [
+        [
+          -300.63660621643066,
+          109.9273681640625
+        ],
+        [
+          -160.89910984039307,
+          110.08054733276367
+        ],
+        [
+          -73.93898248672485,
+          109.85919952392578
+        ],
+        [
+          -201.48859977722168,
+          109.74977493286133
+        ],
+        [
+          -300.63660621643066,
+          109.9273681640625
+        ]
+      ],
+      [
+        [
+          -544.4044303894043,
+          146.51424407958984
+        ],
+        [
+          -389.3583583831787,
+          153.3380889892578
+        ],
+        [
+          -223.9974546432495,
+          143.6742401123047
+        ],
+        [
+          -370.11494636535645,
+          139.34268951416016
+        ],
+        [
+          -544.4044303894043,
+          146.51424407958984
+        ]
+      ],
+      [
+        [
+          -551.0583686828613,
+          110.37591934204102
+        ],
+        [
+          -395.67060470581055,
+          110.67811965942383
+        ],
+        [
+          -227.63535976409912,
+          110.25041580200195
+        ],
+        [
+          -374.3016242980957,
+          110.05931854248047
+        ],
+        [
+          -551.0583686828613,
+          110.37591934204102
+        ]
+      ],
+      [
+        [
+          -5746.439208984375,
+          370.2378749847412
+        ],
+        [
+          73221.54052734375,
+          -4384.6173095703125
+        ],
+        [
+          -1719.4719314575195,
+          237.8555393218994
+        ],
+        [
+          -1610.9152221679688,
+          193.53571891784668
+        ],
+        [
+          -5746.439208984375,
+          370.2378749847412
+        ]
+      ],
+      [
+        [
+          -6045.76171875,
+          168.41320991516113
+        ],
+        [
+          40379.99267578125,
+          -428.5289764404297
+        ],
+        [
+          -1766.656494140625,
+          137.46788024902344
+        ],
+        [
+          -1639.9492263793945,
+          127.44638442993164
+        ],
+        [
+          -6045.76171875,
+          168.41320991516113
+        ]
+      ],
+      [
+        [
+          1126.3483428955078,
+          -19.330787658691406
+        ],
+        [
+          228.23388576507568,
+          26.13372802734375
+        ],
+        [
+          -52.346946001052856,
+          -132.6834487915039
+        ],
+        [
+          -37091.66015625,
+          6486.54052734375
+        ],
+        [
+          1126.3483428955078,
+          -19.330787658691406
+        ]
+      ],
+      [
+        [
+          1106.1530685424805,
+          81.51615142822266
+        ],
+        [
+          228.40819358825684,
+          91.03143692016602
+        ],
+        [
+          -40.03759503364563,
+          58.449668884277344
+        ],
+        [
+          231661.962890625,
+          -8486.187744140625
+        ],
+        [
+          1106.1530685424805,
+          81.51615142822266
+        ]
+      ]
+    ],
+    "moonlit_alert": [
+      [
+        [
+          173.91998291015625,
+          162.04875946044922
+        ],
+        [
+          212.96729564666748,
+          140.3316307067871
+        ],
+        [
+          176.92362785339355,
+          120.28505325317383
+        ],
+        [
+          137.87631511688232,
+          142.00218200683594
+        ],
+        [
+          173.91998291015625,
+          162.04875946044922
+        ]
+      ],
+      [
+        [
+          173.91998291015625,
+          137.3374366760254
+        ],
+        [
+          212.96729564666748,
+          115.62030792236328
+        ],
+        [
+          176.92362785339355,
+          95.57373046875
+        ],
+        [
+          137.87631511688232,
+          117.29085922241211
+        ],
+        [
+          173.91998291015625,
+          137.3374366760254
+        ]
+      ],
+      [
+        [
+          104.83627796173096,
+          193.7891674041748
+        ],
+        [
+          152.8944969177246,
+          167.06039428710938
+        ],
+        [
+          131.86902523040771,
+          155.36657333374023
+        ],
+        [
+          83.81079912185669,
+          182.0953369140625
+        ],
+        [
+          104.83627796173096,
+          193.7891674041748
+        ]
+      ],
+      [
+        [
+          104.83627796173096,
+          186.02274894714355
+        ],
+        [
+          152.8944969177246,
+          159.29397583007812
+        ],
+        [
+          131.86902523040771,
+          147.60015487670898
+        ],
+        [
+          83.81079912185669,
+          174.32891845703125
+        ],
+        [
+          104.83627796173096,
+          186.02274894714355
+        ]
+      ],
+      [
+        [
+          137.87630081176758,
+          212.16519355773926
+        ],
+        [
+          185.93453407287598,
+          185.43642044067383
+        ],
+        [
+          164.90906238555908,
+          173.74258995056152
+        ],
+        [
+          116.85082912445068,
+          200.4713535308838
+        ],
+        [
+          137.87630081176758,
+          212.16519355773926
+        ]
+      ],
+      [
+        [
+          137.87630081176758,
+          204.398775100708
+        ],
+        [
+          185.93453407287598,
+          177.67000198364258
+        ],
+        [
+          164.90906238555908,
+          165.97617149353027
+        ],
+        [
+          116.85082912445068,
+          192.70493507385254
+        ],
+        [
+          137.87630081176758,
+          204.398775100708
+        ]
+      ],
+      [
+        [
+          218.9745283126831,
+          250.58777809143066
+        ],
+        [
+          267.03280448913574,
+          223.85902404785156
+        ],
+        [
+          240.00005722045898,
+          208.82410049438477
+        ],
+        [
+          191.9417953491211,
+          235.55285453796387
+        ],
+        [
+          218.9745283126831,
+          250.58777809143066
+        ]
+      ],
+      [
+        [
+          218.9745283126831,
+          244.23343658447266
+        ],
+        [
+          267.03280448913574,
+          217.50468254089355
+        ],
+        [
+          240.00005722045898,
+          202.46975898742676
+        ],
+        [
+          191.9417953491211,
+          229.19851303100586
+        ],
+        [
+          218.9745283126831,
+          244.23343658447266
+        ]
+      ],
+      [
+        [
+          342.1237850189209,
+          188.77752304077148
+        ],
+        [
+          393.1856632232666,
+          160.3782081604004
+        ],
+        [
+          366.15291595458984,
+          145.34326553344727
+        ],
+        [
+          315.09103775024414,
+          173.74258995056152
+        ],
+        [
+          342.1237850189209,
+          188.77752304077148
+        ]
+      ],
+      [
+        [
+          342.1237850189209,
+          182.42318153381348
+        ],
+        [
+          393.1856632232666,
+          154.02387619018555
+        ],
+        [
+          366.15291595458984,
+          138.98893356323242
+        ],
+        [
+          315.09103775024414,
+          167.38824844360352
+        ],
+        [
+          342.1237850189209,
+          182.42318153381348
+        ]
+      ]
+    ],
+    "warning_detail": [
+      [
+        [
+          992.5802993774414,
+          170.0740909576416
+        ],
+        [
+          1418.4797286987305,
+          183.5684871673584
+        ],
+        [
+          1144.0890884399414,
+          162.09585189819336
+        ],
+        [
+          866.9987869262695,
+          155.10921478271484
+        ],
+        [
+          992.5802993774414,
+          170.0740909576416
+        ]
+      ],
+      [
+        [
+          1008.2450866699219,
+          46.168556213378906
+        ],
+        [
+          1448.8865661621094,
+          30.324993133544922
+        ],
+        [
+          1160.262451171875,
+          55.463409423828125
+        ],
+        [
+          876.617488861084,
+          63.55939865112305
+        ],
+        [
+          1008.2450866699219,
+          46.168556213378906
+        ]
+      ],
+      [
+        [
+          563.0157852172852,
+          154.65213775634766
+        ],
+        [
+          850.2042388916016,
+          163.37835311889648
+        ],
+        [
+          797.8953552246094,
+          155.57628631591797
+        ],
+        [
+          555.8266067504883,
+          149.14434432983398
+        ],
+        [
+          563.0157852172852,
+          154.65213775634766
+        ]
+      ],
+      [
+        [
+          564.5404243469238,
+          126.48214340209961
+        ],
+        [
+          853.6811828613281,
+          129.4212532043457
+        ],
+        [
+          800.5864334106445,
+          126.79313659667969
+        ],
+        [
+          557.1226501464844,
+          124.62997436523438
+        ],
+        [
+          564.5404243469238,
+          126.48214340209961
+        ]
+      ],
+      [
+        [
+          579.9884033203125,
+          167.6553249359131
+        ],
+        [
+          985.568962097168,
+          183.56852531433105
+        ],
+        [
+          889.5350074768066,
+          169.2446804046631
+        ],
+        [
+          568.1789588928223,
+          158.60776901245117
+        ],
+        [
+          579.9884033203125,
+          167.6553249359131
+        ]
+      ],
+      [
+        [
+          582.0889091491699,
+          130.8639144897461
+        ],
+        [
+          991.5098190307617,
+          136.24359130859375
+        ],
+        [
+          893.6638641357422,
+          131.40033721923828
+        ],
+        [
+          569.8733711242676,
+          127.81375885009766
+        ],
+        [
+          582.0889091491699,
+          130.8639144897461
+        ]
+      ],
+      [
+        [
+          907.2869110107422,
+          314.0756553411484
+        ],
+        [
+          8506.037292480469,
+          1196.167984008789
+        ],
+        [
+          1859.2444610595703,
+          295.4441785812378
+        ],
+        [
+          716.3150596618652,
+          217.63347625732422
+        ],
+        [
+          907.2869110107422,
+          314.0756553411484
+        ]
+      ],
+      [
+        [
+          919.7336769104004,
+          205.7254409790039
+        ],
+        [
+          9407.787780761719,
+          658.7110900878906
+        ],
+        [
+          1886.6120910644531,
+          196.95279121398926
+        ],
+        [
+          720.9122085571289,
+          160.63942909240723
+        ],
+        [
+          919.7336769104004,
+          205.7254409790039
+        ]
+      ],
+      [
+        [
+          -2065.6555938720703,
+          -57.66685485839844
+        ],
+        [
+          -1545.3179168701172,
+          13.959102630615234
+        ],
+        [
+          -3199.519271850586,
+          -65.27469635009766
+        ],
+        [
+          -10739.987182617188,
+          -630.5787658691406
+        ],
+        [
+          -2065.6555938720703,
+          -57.66685485839844
+        ]
+      ],
+      [
+        [
+          -2030.6330108642578,
+          36.21440887451172
+        ],
+        [
+          -1529.5262145996094,
+          67.9935073852539
+        ],
+        [
+          -3144.971694946289,
+          32.862892150878906
+        ],
+        [
+          -10046.514587402344,
+          -204.0467071533203
+        ],
+        [
+          -2030.6330108642578,
+          36.21440887451172
+        ]
+      ]
+    ]
+  },
+  "material_training_roles": {
+    "fv_aether": "amber",
+    "fv_aether_faint": "amber",
+    "fv_aether_hot": "amber",
+    "fv_anchor_rock": "stone",
+    "fv_cap_bronze": "copper",
+    "fv_cloth": "cloth",
+    "fv_copper": "copper",
+    "fv_court": "paving",
+    "fv_crate": "copper",
+    "fv_edge": "stone",
+    "fv_floor": "stone",
+    "fv_gold": "copper",
+    "fv_lining": "stone",
+    "fv_paver.001": "paving",
+    "fv_slate": "metal",
+    "fv_steel": "metal",
+    "fv_stone": "stone",
+    "fv_vessel_blocks": "stone",
+    "fv_warning": "warning",
+    "fv_window": "amber"
+  },
+  "source_unchanged": true
+}

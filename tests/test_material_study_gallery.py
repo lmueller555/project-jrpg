@@ -18,6 +18,9 @@ class MaterialStudyGalleryTests(unittest.TestCase):
     def test_main_island_gallery_controls_completion_and_parent_restoration(self):
         self.exercise_gallery('fire_veinhold_main_island_study')
 
+    def test_fortress_gallery_controls_completion_and_parent_restoration(self):
+        self.exercise_gallery('fire_veinhold_fortress_study')
+
     def exercise_gallery(self, entry_id):
         with tempfile.TemporaryDirectory() as folder, patch('pygame.mixer.music',MagicMock()):
             folder=Path(folder);save=folder/'journey.json';settings=folder/'settings.json'

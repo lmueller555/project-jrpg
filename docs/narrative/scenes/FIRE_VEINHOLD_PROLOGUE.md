@@ -601,3 +601,7 @@ The [39-second orbit review](../../reviews/veinhold_orbit/README.md) records the
 earlier guard/banner palette and film length.
 The [eagle-exit review](../../reviews/eagle_exit/README.md) and earlier studies
 remain historical evidence of their recorded revisions.
+
+## Separate Blender scenery studies
+
+The [fortress and reservoir source](../../../assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/README.md) and [local conversion review](../../reviews/fire_veinhold_fortress/README.md) cover the exterior asset conversion on the accepted main island. Its dedicated Gallery entry is **Fire Veinhold — Fortress & Reservoir**. The study does not replace the opening reel or change the approved shot choreography, bridge spans, cast actions or soundtrack. Final cinematic integration remains a separate step.

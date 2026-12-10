@@ -1,0 +1,722 @@
+{
+  "comparisons": [
+    {
+      "case": "exterior_south_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        20,
+        65,
+        750,
+        493
+      ],
+      "game_capture": "game/exterior_south_neutral.png",
+      "game_capture_sha256": "187b5976bce0198760ec4d5e0acf28339d366cb283677a7de656d1ebfcfb8274",
+      "comparison": "comparisons/exterior_south_neutral.png",
+      "comparison_sha256": "a494f6885482ba9b0bc3c8fc1af3b48c1a6581fe0e45bc7524dbad00bfa087c5"
+    },
+    {
+      "case": "exterior_south_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        20,
+        65,
+        750,
+        493
+      ],
+      "game_capture": "game/exterior_south_moonlit.png",
+      "game_capture_sha256": "ac2ea85baa37ad2e0abf5e2715f45bfbb383ef9dacd30214af16f54dd9d2cf11",
+      "comparison": "comparisons/exterior_south_moonlit.png",
+      "comparison_sha256": "eee09c4401f78462a75775d26b81d27e6126d1a1be16062578e73546184826c8"
+    },
+    {
+      "case": "exterior_east_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        790,
+        65,
+        1515,
+        493
+      ],
+      "game_capture": "game/exterior_east_neutral.png",
+      "game_capture_sha256": "0504a6eb74d2d410f47f829ee58735fc115f0842d1bd8eb60b8fa2d50b93a2c1",
+      "comparison": "comparisons/exterior_east_neutral.png",
+      "comparison_sha256": "a933de1df34f7ff560e99d155e03b4d5862aef75b04b779b14c296d070fa9fb5"
+    },
+    {
+      "case": "exterior_east_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        790,
+        65,
+        1515,
+        493
+      ],
+      "game_capture": "game/exterior_east_moonlit.png",
+      "game_capture_sha256": "a474df746cd95bad8b82677293cc28d867b7c528c19882496d4ad70f9fabadbe",
+      "comparison": "comparisons/exterior_east_moonlit.png",
+      "comparison_sha256": "96ad6f3c0071fdcb8cd890fd1c763b2a958b325b087f7fcc5d604206a2660b6e"
+    },
+    {
+      "case": "exterior_north_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        20,
+        545,
+        750,
+        958
+      ],
+      "game_capture": "game/exterior_north_neutral.png",
+      "game_capture_sha256": "a61000f8120113b1109d540225d1a4d47a13efe7a7f6214c2c727ad325110c68",
+      "comparison": "comparisons/exterior_north_neutral.png",
+      "comparison_sha256": "4652ea818268cbe6bc571b997ad9a0c143dfad0849b40a2d8ac78257c3d3bf51"
+    },
+    {
+      "case": "exterior_north_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        20,
+        545,
+        750,
+        958
+      ],
+      "game_capture": "game/exterior_north_moonlit.png",
+      "game_capture_sha256": "a76154e7bd185c6fb63b83cba88da8dbe6e9e6f36c54a0bbf55baac452611b48",
+      "comparison": "comparisons/exterior_north_moonlit.png",
+      "comparison_sha256": "4393d9702c16fbd0ea011d2436fa5168c19cf41d1703f641a91befd283d567a1"
+    },
+    {
+      "case": "exterior_west_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        790,
+        545,
+        1515,
+        958
+      ],
+      "game_capture": "game/exterior_west_neutral.png",
+      "game_capture_sha256": "5a0a5dc54f73d1448872f38e9df9572ae3981d3e1bde767a7d3577e11a6b6d2d",
+      "comparison": "comparisons/exterior_west_neutral.png",
+      "comparison_sha256": "a979fa40939f402e2fff8636d8167496dee3b8a8f3d82c7c9103475ae1a915bc"
+    },
+    {
+      "case": "exterior_west_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "reference_sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2",
+      "reference_crop": [
+        790,
+        545,
+        1515,
+        958
+      ],
+      "game_capture": "game/exterior_west_moonlit.png",
+      "game_capture_sha256": "fa590ef4b44d8a91e3f342f8b32080ca0c4de91426b8cbb87e550106167386d7",
+      "comparison": "comparisons/exterior_west_moonlit.png",
+      "comparison_sha256": "a78c1cf41d28b5fc98108a8bf4f6a72198b2032a3f19f4b5567eaf4b73695cce"
+    },
+    {
+      "case": "exterior_northwest_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        20,
+        65,
+        750,
+        493
+      ],
+      "game_capture": "game/exterior_northwest_neutral.png",
+      "game_capture_sha256": "b2259926732e296e53de9726384a5ce9731afbffab33d628210e3308a46d4660",
+      "comparison": "comparisons/exterior_northwest_neutral.png",
+      "comparison_sha256": "7f0b88eefb415da4bf08f9dd3948d3461eeae23f0663452a2508d92c742527ce"
+    },
+    {
+      "case": "exterior_northwest_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        20,
+        65,
+        750,
+        493
+      ],
+      "game_capture": "game/exterior_northwest_moonlit.png",
+      "game_capture_sha256": "1c11dc8dd29ddbf13ee78bdcb42ddc753921e1a30f36853d76c4559039c21766",
+      "comparison": "comparisons/exterior_northwest_moonlit.png",
+      "comparison_sha256": "e34453a0c5b88b9fa98de62872c26d5892d381f0d797577eaf612cfc128ea3b1"
+    },
+    {
+      "case": "exterior_northeast_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        790,
+        65,
+        1515,
+        493
+      ],
+      "game_capture": "game/exterior_northeast_neutral.png",
+      "game_capture_sha256": "19196d837d349686f008d4928a3c2ef738b32213086aca50c527e3e2e325201b",
+      "comparison": "comparisons/exterior_northeast_neutral.png",
+      "comparison_sha256": "37d3ab21340d0b93e8f84cb09d949e5a9d5bbbe6df8f6fc324b7dacbf8b17d7a"
+    },
+    {
+      "case": "exterior_northeast_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        790,
+        65,
+        1515,
+        493
+      ],
+      "game_capture": "game/exterior_northeast_moonlit.png",
+      "game_capture_sha256": "d7250cb3b260ab3f68d7e5c6fc86b472c1640edc10502b74df1e749bc75f715b",
+      "comparison": "comparisons/exterior_northeast_moonlit.png",
+      "comparison_sha256": "95d5e3e9d52ecebf7bd57029e48c556ba7719a30f7cc3e99b9f42e93361b44ab"
+    },
+    {
+      "case": "exterior_southeast_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        20,
+        545,
+        750,
+        958
+      ],
+      "game_capture": "game/exterior_southeast_neutral.png",
+      "game_capture_sha256": "cf00db2dc10e1b1f5a52cddff8fdc7cbdb8c4ca8554b459957b381d414906de9",
+      "comparison": "comparisons/exterior_southeast_neutral.png",
+      "comparison_sha256": "5da7e6c98d4325315fd62d6998a5cd3f2af9b68f37e5847a283df1f7f2f27a94"
+    },
+    {
+      "case": "exterior_southeast_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        20,
+        545,
+        750,
+        958
+      ],
+      "game_capture": "game/exterior_southeast_moonlit.png",
+      "game_capture_sha256": "3325378424f07698822df4355ad0d3d4946436740381a5ef524bb4572ea7f7a1",
+      "comparison": "comparisons/exterior_southeast_moonlit.png",
+      "comparison_sha256": "d7325e4a48bf1d38b599c536f2f98f16e90d4dd41d999a1e023aecde3f097a71"
+    },
+    {
+      "case": "exterior_southwest_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        790,
+        545,
+        1515,
+        958
+      ],
+      "game_capture": "game/exterior_southwest_neutral.png",
+      "game_capture_sha256": "4e0952d8585502ce214d7602872362661c64b647f24a9b1b0782b7c91ee278e6",
+      "comparison": "comparisons/exterior_southwest_neutral.png",
+      "comparison_sha256": "ab4599ed153361d3b38e6108f136a2323463df9e07e4cbcc0f94e8dd44495e24"
+    },
+    {
+      "case": "exterior_southwest_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "reference_sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d",
+      "reference_crop": [
+        790,
+        545,
+        1515,
+        958
+      ],
+      "game_capture": "game/exterior_southwest_moonlit.png",
+      "game_capture_sha256": "c3b321080f6528cfdfe3d4e3213277b243c41e217b7fc9f3eca2996602d298b3",
+      "comparison": "comparisons/exterior_southwest_moonlit.png",
+      "comparison_sha256": "f63f871bb18de81b196487ca6bd0926802e5ac862ddded214e5c7118eb5061ee"
+    },
+    {
+      "case": "approach_merovar_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "reference_sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "reference_crop": [
+        20,
+        110,
+        750,
+        495
+      ],
+      "game_capture": "game/approach_merovar_neutral.png",
+      "game_capture_sha256": "93c1cc32ea24245226fe84be26c1c3f52b1b3b05f63c9db2c5ccc3f15786a059",
+      "comparison": "comparisons/approach_merovar_neutral.png",
+      "comparison_sha256": "7f00a89b29d523df12d76e29ade4bb1d3af759fcb1c9fadd1f50177dd825120b"
+    },
+    {
+      "case": "approach_merovar_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "reference_sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "reference_crop": [
+        20,
+        110,
+        750,
+        495
+      ],
+      "game_capture": "game/approach_merovar_moonlit.png",
+      "game_capture_sha256": "3c209eb13f747ee9e52303ff778f69b6a54323ecf2bdedfb92a9bbbb9b79a8b9",
+      "comparison": "comparisons/approach_merovar_moonlit.png",
+      "comparison_sha256": "7059544b68e1e8f7e609d62941923fde2bdd0574e6332c995b1f81585b7be8c6"
+    },
+    {
+      "case": "approach_damar_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "reference_sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "reference_crop": [
+        790,
+        110,
+        1520,
+        495
+      ],
+      "game_capture": "game/approach_damar_neutral.png",
+      "game_capture_sha256": "0174bd886fae4ed42d1ad278a5ca8d49ee54fd6fea38af6516984d2d23194a30",
+      "comparison": "comparisons/approach_damar_neutral.png",
+      "comparison_sha256": "f2ea7b410870d8d5e531cf7cd174c9d6a9bf355761ca356c7c4780b39bb60cb5"
+    },
+    {
+      "case": "approach_damar_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "reference_sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "reference_crop": [
+        790,
+        110,
+        1520,
+        495
+      ],
+      "game_capture": "game/approach_damar_moonlit.png",
+      "game_capture_sha256": "df52fd7f17a465f8f1a420c3dd94dc2c76825dfde6ae6a26854639874539fde6",
+      "comparison": "comparisons/approach_damar_moonlit.png",
+      "comparison_sha256": "cdc4d2952584c071300fb2eb77163f27adcb65a694e6258e827fd58c0590fa0b"
+    },
+    {
+      "case": "courtyard_overview_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "reference_sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "reference_crop": [
+        20,
+        540,
+        1520,
+        970
+      ],
+      "game_capture": "game/courtyard_overview_neutral.png",
+      "game_capture_sha256": "f5cf2aa534db4695d97e05bbe5fc9ec153d88f83697034fe745acfaf581e682b",
+      "comparison": "comparisons/courtyard_overview_neutral.png",
+      "comparison_sha256": "846ae141329026608686a8ed1b807bf5cd6131140961314751d8112c07305a29"
+    },
+    {
+      "case": "courtyard_overview_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "reference_sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162",
+      "reference_crop": [
+        20,
+        540,
+        1520,
+        970
+      ],
+      "game_capture": "game/courtyard_overview_moonlit.png",
+      "game_capture_sha256": "d5b4ef8b5e8242ec2c4d371e8d8e8172da6ed453ed4dc77dfbd1a1c556794957",
+      "comparison": "comparisons/courtyard_overview_moonlit.png",
+      "comparison_sha256": "d5ff0e53e53f2739da9d30539168cfd4c2a00cf291e4443a3ce3bc6e5801cf69"
+    },
+    {
+      "case": "reservoir_exterior_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        10,
+        70,
+        730,
+        530
+      ],
+      "game_capture": "game/reservoir_exterior_neutral.png",
+      "game_capture_sha256": "20082aa7d1785ecbbd7012bf7c515fd1ec6506ef2a9414b591f7cae3fa3e68ea",
+      "comparison": "comparisons/reservoir_exterior_neutral.png",
+      "comparison_sha256": "c400c03f02cc99dcabcf616fc99d571b6e7a33f39f76f6ad8a3729376f762609"
+    },
+    {
+      "case": "reservoir_exterior_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        10,
+        70,
+        730,
+        530
+      ],
+      "game_capture": "game/reservoir_exterior_moonlit.png",
+      "game_capture_sha256": "7d47ac99ba59c54f0038b81ba45cf9d3b331553b710cba032a77305ef9172c60",
+      "comparison": "comparisons/reservoir_exterior_moonlit.png",
+      "comparison_sha256": "ff8db341a72e1c01de07cc0b11eee58752648e9258ed311c5ad6ce01ff3e2813"
+    },
+    {
+      "case": "reservoir_interior_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        740,
+        70,
+        1520,
+        530
+      ],
+      "game_capture": "game/reservoir_interior_neutral.png",
+      "game_capture_sha256": "7c0405a421588f371fb83076035885293abf21721859c04416a228f6700179df",
+      "comparison": "comparisons/reservoir_interior_neutral.png",
+      "comparison_sha256": "94e8886d9ce803fa3245fc007aa6f7a921f04b6e6a24fdba177e5650bb8e6a91"
+    },
+    {
+      "case": "reservoir_interior_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        740,
+        70,
+        1520,
+        530
+      ],
+      "game_capture": "game/reservoir_interior_moonlit.png",
+      "game_capture_sha256": "f02045e409dfe6f39bd70dbda3161b26bbc0c280845885d2c0b28bea96b8572f",
+      "comparison": "comparisons/reservoir_interior_moonlit.png",
+      "comparison_sha256": "0b5368eed00067c9bc236ae84bdfbda6a61c8978d798c76e7320b42603b15bff"
+    },
+    {
+      "case": "extraction_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        10,
+        555,
+        730,
+        968
+      ],
+      "game_capture": "game/extraction_neutral.png",
+      "game_capture_sha256": "6c322e4bdff1e4a87861b0534bd45655ba246ea4ff689f9f53946b573cec5309",
+      "comparison": "comparisons/extraction_neutral.png",
+      "comparison_sha256": "09f8806dd7ae29ed644aba9934bb6bc08555694ed19d75084ddd8a2305341b5c"
+    },
+    {
+      "case": "extraction_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        10,
+        555,
+        730,
+        968
+      ],
+      "game_capture": "game/extraction_moonlit.png",
+      "game_capture_sha256": "e711cbaf6d1e6276c70746c1f0992251d7c12f3d4f46ee6680366d73d63f9818",
+      "comparison": "comparisons/extraction_moonlit.png",
+      "comparison_sha256": "b6b5160661f1993426d7a13e7c5b3031732a31cfe0a1ea87bed0e8cfd6017be0"
+    },
+    {
+      "case": "trestle_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        750,
+        555,
+        1520,
+        817
+      ],
+      "game_capture": "game/trestle_neutral.png",
+      "game_capture_sha256": "7354943af8e8c7048bc6d4bc8ec898e7774029561bba73707dfa43cef5e2ea60",
+      "comparison": "comparisons/trestle_neutral.png",
+      "comparison_sha256": "7ec9037b4a5d875381dd326d4e007cb476a74ad0d859146f87929ebededb279f"
+    },
+    {
+      "case": "trestle_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "reference_sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce",
+      "reference_crop": [
+        750,
+        555,
+        1520,
+        817
+      ],
+      "game_capture": "game/trestle_moonlit.png",
+      "game_capture_sha256": "80a847838b777b92c134f672227646a5090a830f395d225a41bb012227f14934",
+      "comparison": "comparisons/trestle_moonlit.png",
+      "comparison_sha256": "5931a2ca8ce216650a99833c318ea2089629f136259cceee3443d5b23c0fcf3b"
+    },
+    {
+      "case": "gate_merovar_side_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        1295,
+        660,
+        1518,
+        877
+      ],
+      "game_capture": "game/gate_merovar_side_neutral.png",
+      "game_capture_sha256": "620ede7f841c01ce39183c6dd83e442bb9af76801d45ea77884f2bec1bfcb51e",
+      "comparison": "comparisons/gate_merovar_side_neutral.png",
+      "comparison_sha256": "a4f89cb316dfda274b99eba75a9ae04e8915adb0e28e20ba104a1aa0c44a014b"
+    },
+    {
+      "case": "gate_merovar_side_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        1295,
+        660,
+        1518,
+        877
+      ],
+      "game_capture": "game/gate_merovar_side_moonlit.png",
+      "game_capture_sha256": "b57df73f998bc773ea7c59cf8d1f077b3b760c5a1079607077c43a328fb2e93b",
+      "comparison": "comparisons/gate_merovar_side_moonlit.png",
+      "comparison_sha256": "b3a9b2340fc71af1a8ee85c1bc317ed3e86a01f70f6fae4910d866664ace9e11"
+    },
+    {
+      "case": "gate_damar_side_neutral",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        1295,
+        660,
+        1518,
+        877
+      ],
+      "game_capture": "game/gate_damar_side_neutral.png",
+      "game_capture_sha256": "6d8cc53f834a656a55c26eacd8be6c06bc0dce0a8357dfd158509b5707d98f1a",
+      "comparison": "comparisons/gate_damar_side_neutral.png",
+      "comparison_sha256": "c0c292e11428596b98c74af600f2352f305901979b396875e532303d7ab2e0d1"
+    },
+    {
+      "case": "gate_damar_side_moonlit",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        1295,
+        660,
+        1518,
+        877
+      ],
+      "game_capture": "game/gate_damar_side_moonlit.png",
+      "game_capture_sha256": "dea0b8b70b5eda24853305f39a29560453733b3c4093a600b98cf94ef41cdd55",
+      "comparison": "comparisons/gate_damar_side_moonlit.png",
+      "comparison_sha256": "5f4d2688e0a5a19324cc6bfad3322daf41a4b8af11e8de0ec2e5ccfe63beeebf"
+    },
+    {
+      "case": "compound_elevation_south",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        125,
+        75,
+        1515,
+        255
+      ],
+      "game_capture": "game/compound_elevation_south.png",
+      "game_capture_sha256": "17ff6dab4384655ea9e7c7a279182fe2107ce927389844006acd4a3fe151b0bd",
+      "comparison": "comparisons/compound_elevation_south.png",
+      "comparison_sha256": "43258e62aec2ec41d896217d225b3765e97dfc3d68fd411bbae74c6fc0c96ea6"
+    },
+    {
+      "case": "compound_elevation_north",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        125,
+        270,
+        1515,
+        446
+      ],
+      "game_capture": "game/compound_elevation_north.png",
+      "game_capture_sha256": "d1d141c62bfe3ffd7bd54a674f1cdb7703cc3e62ed91b6eebbbc8eaa999a3615",
+      "comparison": "comparisons/compound_elevation_north.png",
+      "comparison_sha256": "9b337bcaf719a26822e7a1c585c1b19a465864cf9a18eb1429e72d7781f6915d"
+    },
+    {
+      "case": "compound_elevation_west",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        125,
+        465,
+        755,
+        623
+      ],
+      "game_capture": "game/compound_elevation_west.png",
+      "game_capture_sha256": "4794e4c4fdaa91f95a621a591f11cb8b19bd928067926932938dcf0b1211874d",
+      "comparison": "comparisons/compound_elevation_west.png",
+      "comparison_sha256": "cfdbb274500e2e4588bb6b455f9df94c769473f1c68600a271ec2fe8b27ad573"
+    },
+    {
+      "case": "compound_elevation_east",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "reference_sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34",
+      "reference_crop": [
+        775,
+        465,
+        1425,
+        623
+      ],
+      "game_capture": "game/compound_elevation_east.png",
+      "game_capture_sha256": "0c0fad2f770fa02f9df87762a5a719689c6fc0826cf322b0e702020e350af4ac",
+      "comparison": "comparisons/compound_elevation_east.png",
+      "comparison_sha256": "70c49dd74d363fe870f0359703c21bb0b34ee811a638937bc346db0674089763"
+    },
+    {
+      "case": "moonlit_alert",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/06_materials_operating_states_R2.png",
+      "reference_sha256": "4136bec85dd2fd3f41bb690e6ba780fa1caee743067ac32f0cbae7aaa5bbbe08",
+      "reference_crop": [
+        1026,
+        90,
+        1520,
+        530
+      ],
+      "game_capture": "game/moonlit_alert.png",
+      "game_capture_sha256": "c856cd19c4956a5737a3cd02bbea4d09d7dafdfc95f14c9106fb151d901a432c",
+      "comparison": "comparisons/moonlit_alert.png",
+      "comparison_sha256": "73d0f3b5941fbe7f7a7b1be2aec45b8fcf2495b051759130fac642b279a3bf1d"
+    }
+  ],
+  "silhouette_overlays": [
+    {
+      "case": "exterior_south_neutral",
+      "file": "comparisons/envelope_exterior_south_neutral.png",
+      "sha256": "da77881d18194da5726d9666165873889f608a2c59fab350b3340f3b2b7bc862",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_south_moonlit",
+      "file": "comparisons/envelope_exterior_south_moonlit.png",
+      "sha256": "da77881d18194da5726d9666165873889f608a2c59fab350b3340f3b2b7bc862",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_northeast_neutral",
+      "file": "comparisons/envelope_exterior_northeast_neutral.png",
+      "sha256": "452624fd04ab29362fe78b712b4def2d17a29432219485e4e67f01922aed4f6d",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_northeast_moonlit",
+      "file": "comparisons/envelope_exterior_northeast_moonlit.png",
+      "sha256": "452624fd04ab29362fe78b712b4def2d17a29432219485e4e67f01922aed4f6d",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_northwest_neutral",
+      "file": "comparisons/envelope_exterior_northwest_neutral.png",
+      "sha256": "e8477f645ba342cd3df16011c711bf96b5dcde7f8f4b31047efdddeab5412c2c",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_northwest_moonlit",
+      "file": "comparisons/envelope_exterior_northwest_moonlit.png",
+      "sha256": "e8477f645ba342cd3df16011c711bf96b5dcde7f8f4b31047efdddeab5412c2c",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_east_neutral",
+      "file": "comparisons/envelope_exterior_east_neutral.png",
+      "sha256": "e80c5dead96836a731b265289f5bc7ec9cb3a2b4db34254bdb0911fe596947dc",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_east_moonlit",
+      "file": "comparisons/envelope_exterior_east_moonlit.png",
+      "sha256": "e80c5dead96836a731b265289f5bc7ec9cb3a2b4db34254bdb0911fe596947dc",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_north_neutral",
+      "file": "comparisons/envelope_exterior_north_neutral.png",
+      "sha256": "0be4547a770e8185910e329dd24a3f0f98cacc1a5cf1ae0780396afd504a8390",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_north_moonlit",
+      "file": "comparisons/envelope_exterior_north_moonlit.png",
+      "sha256": "0be4547a770e8185910e329dd24a3f0f98cacc1a5cf1ae0780396afd504a8390",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_southeast_neutral",
+      "file": "comparisons/envelope_exterior_southeast_neutral.png",
+      "sha256": "08a6149d39bc5f51b230f0dbd9b96f4aee4d79c11dd2d86b2b105c57890b5a5e",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_southeast_moonlit",
+      "file": "comparisons/envelope_exterior_southeast_moonlit.png",
+      "sha256": "08a6149d39bc5f51b230f0dbd9b96f4aee4d79c11dd2d86b2b105c57890b5a5e",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_west_neutral",
+      "file": "comparisons/envelope_exterior_west_neutral.png",
+      "sha256": "1b6e0578da0b696c1a8e93ca89771cfa980fe9f99a66faeb53148bcb490aa92e",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_west_moonlit",
+      "file": "comparisons/envelope_exterior_west_moonlit.png",
+      "sha256": "1b6e0578da0b696c1a8e93ca89771cfa980fe9f99a66faeb53148bcb490aa92e",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_southwest_neutral",
+      "file": "comparisons/envelope_exterior_southwest_neutral.png",
+      "sha256": "6a9ec2e87170a688ca39ddee87d6efee9f225ff20e5d6fd1efd3d7c492262d6a",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "plan",
+      "file": "comparisons/envelope_plan.png",
+      "sha256": "b83a9df0d5d2ec0ccf3ab4efb1fa95f8d64dd85164416533fc6d8a9b67d5cd76",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "exterior_southwest_moonlit",
+      "file": "comparisons/envelope_exterior_southwest_moonlit.png",
+      "sha256": "6a9ec2e87170a688ca39ddee87d6efee9f225ff20e5d6fd1efd3d7c492262d6a",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "compound_elevation_south",
+      "file": "comparisons/envelope_compound_elevation_south.png",
+      "sha256": "a8913e501abecb50fe1e2fc4652a804d768d6931135444a4882acd0a3c5d8cde",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "compound_elevation_east",
+      "file": "comparisons/envelope_compound_elevation_east.png",
+      "sha256": "3b2b400778d2cda342c85d645da3210477e1b0f1e028eec073b1398c6339a287",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "compound_elevation_north",
+      "file": "comparisons/envelope_compound_elevation_north.png",
+      "sha256": "ac520efa701e06ed440fd2a6979ea59ddee3389bad7c352dbc9283ba29c553ca",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    },
+    {
+      "case": "compound_elevation_west",
+      "file": "comparisons/envelope_compound_elevation_west.png",
+      "sha256": "1fb471f1b440c1863fb8209a0999d7b5999d2840bcfde775c21506d6b393b6c6",
+      "kind": "Actual structural silhouette plus projected approved building envelopes; not painted-contour registration."
+    }
+  ],
+  "style": {
+    "file": "comparisons/ice_reaper_style.png",
+    "sha256": "a19ef2ce3890d97afe9e81f41e89d2f0b61f5bedfc64876a2304bcb99744d48c",
+    "ice_reaper_reference_sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+  }
+}

@@ -1,0 +1,1265 @@
+{
+  "exterior_south_neutral": {
+    "position": [
+      -825.0,
+      -2025.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_south_moonlit": {
+    "position": [
+      -825.0,
+      -2025.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_southeast_neutral": {
+    "position": [
+      94.23876953125,
+      -1644.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_southeast_moonlit": {
+    "position": [
+      94.23876953125,
+      -1644.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_east_neutral": {
+    "position": [
+      475.0,
+      -725.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_east_moonlit": {
+    "position": [
+      475.0,
+      -725.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_northeast_neutral": {
+    "position": [
+      94.23876953125,
+      194.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_northeast_moonlit": {
+    "position": [
+      94.23876953125,
+      194.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_north_neutral": {
+    "position": [
+      -825.0,
+      575.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_north_moonlit": {
+    "position": [
+      -825.0,
+      575.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_northwest_neutral": {
+    "position": [
+      -1744.23876953125,
+      194.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_northwest_moonlit": {
+    "position": [
+      -1744.23876953125,
+      194.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_west_neutral": {
+    "position": [
+      -2125.0,
+      -725.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_west_moonlit": {
+    "position": [
+      -2125.0,
+      -725.0,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "exterior_southwest_neutral": {
+    "position": [
+      -1744.23876953125,
+      -1644.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "exterior_southwest_moonlit": {
+    "position": [
+      -1744.23876953125,
+      -1644.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit"
+  },
+  "plan": {
+    "position": [
+      -825,
+      -725,
+      2200
+    ],
+    "target": [
+      -825,
+      -725,
+      35
+    ],
+    "ortho": 1130,
+    "light": "neutral"
+  },
+  "elevation_south": {
+    "position": [
+      -825,
+      -2925,
+      75
+    ],
+    "target": [
+      -825,
+      -725,
+      75
+    ],
+    "ortho": 1100,
+    "light": "neutral"
+  },
+  "elevation_east": {
+    "position": [
+      1375,
+      -725,
+      75
+    ],
+    "target": [
+      -825,
+      -725,
+      75
+    ],
+    "ortho": 1100,
+    "light": "neutral"
+  },
+  "elevation_north": {
+    "position": [
+      -825,
+      1475,
+      75
+    ],
+    "target": [
+      -825,
+      -725,
+      75
+    ],
+    "ortho": 1100,
+    "light": "neutral"
+  },
+  "elevation_west": {
+    "position": [
+      -3025,
+      -725,
+      75
+    ],
+    "target": [
+      -825,
+      -725,
+      75
+    ],
+    "ortho": 1100,
+    "light": "neutral"
+  },
+  "compound_elevation_south": {
+    "position": [
+      -825,
+      -2925,
+      70
+    ],
+    "target": [
+      -825,
+      -725,
+      70
+    ],
+    "ortho": 800,
+    "light": "neutral",
+    "isolate": [
+      "KEEP",
+      "B1",
+      "B2",
+      "C",
+      "D",
+      "WALLS",
+      "RESERVOIR",
+      "YARD",
+      "AETHER",
+      "CONDUITS",
+      "TRESTLES"
+    ]
+  },
+  "compound_elevation_east": {
+    "position": [
+      1375,
+      -725,
+      70
+    ],
+    "target": [
+      -825,
+      -725,
+      70
+    ],
+    "ortho": 700,
+    "light": "neutral",
+    "isolate": [
+      "KEEP",
+      "B1",
+      "B2",
+      "C",
+      "D",
+      "WALLS",
+      "RESERVOIR",
+      "YARD",
+      "AETHER",
+      "CONDUITS",
+      "TRESTLES"
+    ]
+  },
+  "compound_elevation_north": {
+    "position": [
+      -825,
+      1475,
+      70
+    ],
+    "target": [
+      -825,
+      -725,
+      70
+    ],
+    "ortho": 800,
+    "light": "neutral",
+    "isolate": [
+      "KEEP",
+      "B1",
+      "B2",
+      "C",
+      "D",
+      "WALLS",
+      "RESERVOIR",
+      "YARD",
+      "AETHER",
+      "CONDUITS",
+      "TRESTLES"
+    ]
+  },
+  "compound_elevation_west": {
+    "position": [
+      -3025,
+      -725,
+      70
+    ],
+    "target": [
+      -825,
+      -725,
+      70
+    ],
+    "ortho": 700,
+    "light": "neutral",
+    "isolate": [
+      "KEEP",
+      "B1",
+      "B2",
+      "C",
+      "D",
+      "WALLS",
+      "RESERVOIR",
+      "YARD",
+      "AETHER",
+      "CONDUITS",
+      "TRESTLES"
+    ]
+  },
+  "approach_merovar_neutral": {
+    "position": [
+      -1698.267822265625,
+      686.144775390625,
+      37.400001525878906
+    ],
+    "target": [
+      -1634.2921142578125,
+      660.2969360351562,
+      47.0
+    ],
+    "lens": 28,
+    "light": "neutral"
+  },
+  "gate_merovar_side_neutral": {
+    "position": [
+      -1667.0794677734375,
+      576.4757690429688,
+      51.0
+    ],
+    "target": [
+      -1633.3648681640625,
+      659.9223022460938,
+      51.0
+    ],
+    "ortho": 80,
+    "light": "neutral",
+    "isolate": [
+      "GATE_MEROVAR",
+      "BRIDGE_MEROVAR"
+    ]
+  },
+  "gate_merovar_rear_neutral": {
+    "position": [
+      -1546.9688720703125,
+      673.5501098632812,
+      115.0
+    ],
+    "target": [
+      -1633.3648681640625,
+      659.9223022460938,
+      51.0
+    ],
+    "lens": 45,
+    "light": "neutral",
+    "isolate": [
+      "GATE_MEROVAR",
+      "BRIDGE_MEROVAR"
+    ]
+  },
+  "gate_merovar_top_neutral": {
+    "position": [
+      -1633.3648681640625,
+      659.9223022460938,
+      285.0
+    ],
+    "target": [
+      -1633.3648681640625,
+      659.9223022460938,
+      35.0
+    ],
+    "ortho": 80,
+    "light": "neutral",
+    "isolate": [
+      "GATE_MEROVAR",
+      "BRIDGE_MEROVAR"
+    ]
+  },
+  "approach_damar_neutral": {
+    "position": [
+      1350.678466796875,
+      843.99755859375,
+      37.400001525878906
+    ],
+    "target": [
+      1292.1632080078125,
+      807.43310546875,
+      47.0
+    ],
+    "lens": 28,
+    "light": "neutral"
+  },
+  "gate_damar_side_neutral": {
+    "position": [
+      1243.6224365234375,
+      883.2275390625,
+      51.0
+    ],
+    "target": [
+      1291.315185546875,
+      806.9031982421875,
+      51.0
+    ],
+    "ortho": 80,
+    "light": "neutral",
+    "isolate": [
+      "GATE_DAMAR",
+      "BRIDGE_DAMAR"
+    ]
+  },
+  "gate_damar_rear_neutral": {
+    "position": [
+      1251.557861328125,
+      728.9970092773438,
+      115.0
+    ],
+    "target": [
+      1291.315185546875,
+      806.9031982421875,
+      51.0
+    ],
+    "lens": 45,
+    "light": "neutral",
+    "isolate": [
+      "GATE_DAMAR",
+      "BRIDGE_DAMAR"
+    ]
+  },
+  "gate_damar_top_neutral": {
+    "position": [
+      1291.315185546875,
+      806.9031982421875,
+      285.0
+    ],
+    "target": [
+      1291.315185546875,
+      806.9031982421875,
+      35.0
+    ],
+    "ortho": 80,
+    "light": "neutral",
+    "isolate": [
+      "GATE_DAMAR",
+      "BRIDGE_DAMAR"
+    ]
+  },
+  "courtyard_overview_neutral": {
+    "position": [
+      -1055,
+      -850,
+      100
+    ],
+    "target": [
+      -760,
+      -600,
+      60
+    ],
+    "lens": 32,
+    "light": "neutral",
+    "cast": false
+  },
+  "courtyard_neutral": {
+    "position": [
+      -1030,
+      -800,
+      37.4
+    ],
+    "target": [
+      -760,
+      -615,
+      62
+    ],
+    "lens": 24,
+    "light": "neutral",
+    "cast": false
+  },
+  "reservoir_exterior_neutral": {
+    "position": [
+      -790,
+      -905,
+      120
+    ],
+    "target": [
+      -600,
+      -700,
+      48
+    ],
+    "lens": 34,
+    "light": "neutral",
+    "cast": false
+  },
+  "reservoir_interior_neutral": {
+    "position": [
+      -670,
+      -785,
+      95
+    ],
+    "target": [
+      -600,
+      -700,
+      41
+    ],
+    "lens": 28,
+    "light": "neutral",
+    "cast": false
+  },
+  "reservoir_floor_neutral": {
+    "position": [
+      -625,
+      -720,
+      53
+    ],
+    "target": [
+      -590,
+      -680,
+      36
+    ],
+    "lens": 35,
+    "light": "neutral",
+    "cast": false
+  },
+  "reservoir_inlet_neutral": {
+    "position": [
+      -640,
+      -785,
+      75
+    ],
+    "target": [
+      -548,
+      -610,
+      53
+    ],
+    "lens": 45,
+    "light": "neutral",
+    "cast": false
+  },
+  "pylon_detail_neutral": {
+    "position": [
+      -590,
+      -832,
+      58
+    ],
+    "target": [
+      -600,
+      -797,
+      54
+    ],
+    "lens": 35,
+    "light": "neutral",
+    "cast": false
+  },
+  "keep_detail_neutral": {
+    "position": [
+      -940,
+      -685,
+      80
+    ],
+    "target": [
+      -855,
+      -584,
+      72
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": false
+  },
+  "heraldry_detail_neutral": {
+    "position": [
+      -855,
+      -650,
+      88
+    ],
+    "target": [
+      -855,
+      -586.3,
+      87
+    ],
+    "lens": 42,
+    "light": "neutral",
+    "cast": false
+  },
+  "extraction_neutral": {
+    "position": [
+      -495,
+      -260,
+      135
+    ],
+    "target": [
+      -330,
+      -230,
+      102
+    ],
+    "lens": 45,
+    "light": "neutral",
+    "cast": false
+  },
+  "extraction_context_neutral": {
+    "position": [
+      -490,
+      -490,
+      160
+    ],
+    "target": [
+      -330,
+      -230,
+      98
+    ],
+    "lens": 38,
+    "light": "neutral",
+    "cast": false
+  },
+  "extraction_anchor_neutral": {
+    "position": [
+      -455,
+      -280,
+      104
+    ],
+    "target": [
+      -379.7346,
+      -235.145,
+      75.0281
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": false
+  },
+  "trestle_neutral": {
+    "position": [
+      -560,
+      -460,
+      90
+    ],
+    "target": [
+      -445,
+      -411,
+      61
+    ],
+    "lens": 38,
+    "light": "neutral",
+    "cast": false
+  },
+  "compound_gate_neutral": {
+    "position": [
+      -840,
+      -1090,
+      37.4
+    ],
+    "target": [
+      -840,
+      -1042,
+      50
+    ],
+    "lens": 22,
+    "light": "neutral",
+    "cast": false
+  },
+  "cast_calibration_neutral": {
+    "position": [
+      -847,
+      -762,
+      38.2
+    ],
+    "target": [
+      -848,
+      -750,
+      36.1
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": true
+  },
+  "cast_middle_neutral": {
+    "position": [
+      -847,
+      -790,
+      39
+    ],
+    "target": [
+      -848,
+      -750,
+      38
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": true
+  },
+  "cast_far_neutral": {
+    "position": [
+      -848,
+      -875,
+      45
+    ],
+    "target": [
+      -848,
+      -750,
+      40
+    ],
+    "lens": 40,
+    "light": "neutral",
+    "cast": true
+  },
+  "island_context_neutral": {
+    "position": [
+      -3300,
+      -3000,
+      1600
+    ],
+    "target": [
+      -450,
+      -350,
+      180
+    ],
+    "lens": 42,
+    "light": "neutral",
+    "cast": false
+  },
+  "approach_merovar_moonlit": {
+    "position": [
+      -1698.267822265625,
+      686.144775390625,
+      37.400001525878906
+    ],
+    "target": [
+      -1634.2921142578125,
+      660.2969360351562,
+      47.0
+    ],
+    "lens": 28,
+    "light": "moonlit"
+  },
+  "gate_merovar_side_moonlit": {
+    "position": [
+      -1667.0794677734375,
+      576.4757690429688,
+      51.0
+    ],
+    "target": [
+      -1633.3648681640625,
+      659.9223022460938,
+      51.0
+    ],
+    "ortho": 80,
+    "light": "moonlit",
+    "isolate": [
+      "GATE_MEROVAR",
+      "BRIDGE_MEROVAR"
+    ]
+  },
+  "gate_merovar_rear_moonlit": {
+    "position": [
+      -1546.9688720703125,
+      673.5501098632812,
+      115.0
+    ],
+    "target": [
+      -1633.3648681640625,
+      659.9223022460938,
+      51.0
+    ],
+    "lens": 45,
+    "light": "moonlit",
+    "isolate": [
+      "GATE_MEROVAR",
+      "BRIDGE_MEROVAR"
+    ]
+  },
+  "gate_merovar_top_moonlit": {
+    "position": [
+      -1633.3648681640625,
+      659.9223022460938,
+      285.0
+    ],
+    "target": [
+      -1633.3648681640625,
+      659.9223022460938,
+      35.0
+    ],
+    "ortho": 80,
+    "light": "moonlit",
+    "isolate": [
+      "GATE_MEROVAR",
+      "BRIDGE_MEROVAR"
+    ]
+  },
+  "approach_damar_moonlit": {
+    "position": [
+      1350.678466796875,
+      843.99755859375,
+      37.400001525878906
+    ],
+    "target": [
+      1292.1632080078125,
+      807.43310546875,
+      47.0
+    ],
+    "lens": 28,
+    "light": "moonlit"
+  },
+  "gate_damar_side_moonlit": {
+    "position": [
+      1243.6224365234375,
+      883.2275390625,
+      51.0
+    ],
+    "target": [
+      1291.315185546875,
+      806.9031982421875,
+      51.0
+    ],
+    "ortho": 80,
+    "light": "moonlit",
+    "isolate": [
+      "GATE_DAMAR",
+      "BRIDGE_DAMAR"
+    ]
+  },
+  "gate_damar_rear_moonlit": {
+    "position": [
+      1251.557861328125,
+      728.9970092773438,
+      115.0
+    ],
+    "target": [
+      1291.315185546875,
+      806.9031982421875,
+      51.0
+    ],
+    "lens": 45,
+    "light": "moonlit",
+    "isolate": [
+      "GATE_DAMAR",
+      "BRIDGE_DAMAR"
+    ]
+  },
+  "gate_damar_top_moonlit": {
+    "position": [
+      1291.315185546875,
+      806.9031982421875,
+      285.0
+    ],
+    "target": [
+      1291.315185546875,
+      806.9031982421875,
+      35.0
+    ],
+    "ortho": 80,
+    "light": "moonlit",
+    "isolate": [
+      "GATE_DAMAR",
+      "BRIDGE_DAMAR"
+    ]
+  },
+  "courtyard_overview_moonlit": {
+    "position": [
+      -1055,
+      -850,
+      100
+    ],
+    "target": [
+      -760,
+      -600,
+      60
+    ],
+    "lens": 32,
+    "light": "moonlit",
+    "cast": false
+  },
+  "courtyard_moonlit": {
+    "position": [
+      -1030,
+      -800,
+      37.4
+    ],
+    "target": [
+      -760,
+      -615,
+      62
+    ],
+    "lens": 24,
+    "light": "moonlit",
+    "cast": false
+  },
+  "reservoir_exterior_moonlit": {
+    "position": [
+      -790,
+      -905,
+      120
+    ],
+    "target": [
+      -600,
+      -700,
+      48
+    ],
+    "lens": 34,
+    "light": "moonlit",
+    "cast": false
+  },
+  "reservoir_interior_moonlit": {
+    "position": [
+      -670,
+      -785,
+      95
+    ],
+    "target": [
+      -600,
+      -700,
+      41
+    ],
+    "lens": 28,
+    "light": "moonlit",
+    "cast": false
+  },
+  "reservoir_floor_moonlit": {
+    "position": [
+      -625,
+      -720,
+      53
+    ],
+    "target": [
+      -590,
+      -680,
+      36
+    ],
+    "lens": 35,
+    "light": "moonlit",
+    "cast": false
+  },
+  "reservoir_inlet_moonlit": {
+    "position": [
+      -640,
+      -785,
+      75
+    ],
+    "target": [
+      -548,
+      -610,
+      53
+    ],
+    "lens": 45,
+    "light": "moonlit",
+    "cast": false
+  },
+  "pylon_detail_moonlit": {
+    "position": [
+      -590,
+      -832,
+      58
+    ],
+    "target": [
+      -600,
+      -797,
+      54
+    ],
+    "lens": 35,
+    "light": "moonlit",
+    "cast": false
+  },
+  "keep_detail_moonlit": {
+    "position": [
+      -940,
+      -685,
+      80
+    ],
+    "target": [
+      -855,
+      -584,
+      72
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": false
+  },
+  "heraldry_detail_moonlit": {
+    "position": [
+      -855,
+      -650,
+      88
+    ],
+    "target": [
+      -855,
+      -586.3,
+      87
+    ],
+    "lens": 42,
+    "light": "moonlit",
+    "cast": false
+  },
+  "extraction_moonlit": {
+    "position": [
+      -495,
+      -260,
+      135
+    ],
+    "target": [
+      -330,
+      -230,
+      102
+    ],
+    "lens": 45,
+    "light": "moonlit",
+    "cast": false
+  },
+  "extraction_context_moonlit": {
+    "position": [
+      -490,
+      -490,
+      160
+    ],
+    "target": [
+      -330,
+      -230,
+      98
+    ],
+    "lens": 38,
+    "light": "moonlit",
+    "cast": false
+  },
+  "extraction_anchor_moonlit": {
+    "position": [
+      -455,
+      -280,
+      104
+    ],
+    "target": [
+      -379.7346,
+      -235.145,
+      75.0281
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": false
+  },
+  "trestle_moonlit": {
+    "position": [
+      -560,
+      -460,
+      90
+    ],
+    "target": [
+      -445,
+      -411,
+      61
+    ],
+    "lens": 38,
+    "light": "moonlit",
+    "cast": false
+  },
+  "compound_gate_moonlit": {
+    "position": [
+      -840,
+      -1090,
+      37.4
+    ],
+    "target": [
+      -840,
+      -1042,
+      50
+    ],
+    "lens": 22,
+    "light": "moonlit",
+    "cast": false
+  },
+  "cast_calibration_moonlit": {
+    "position": [
+      -847,
+      -762,
+      38.2
+    ],
+    "target": [
+      -848,
+      -750,
+      36.1
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": true
+  },
+  "cast_middle_moonlit": {
+    "position": [
+      -847,
+      -790,
+      39
+    ],
+    "target": [
+      -848,
+      -750,
+      38
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": true
+  },
+  "cast_far_moonlit": {
+    "position": [
+      -848,
+      -875,
+      45
+    ],
+    "target": [
+      -848,
+      -750,
+      40
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "cast": true
+  },
+  "island_context_moonlit": {
+    "position": [
+      -3300,
+      -3000,
+      1600
+    ],
+    "target": [
+      -450,
+      -350,
+      180
+    ],
+    "lens": 42,
+    "light": "moonlit",
+    "cast": false
+  },
+  "moonlit_alert": {
+    "position": [
+      -1744.23876953125,
+      -1644.23876953125,
+      925.0
+    ],
+    "target": [
+      -825.0,
+      -725.0,
+      55.0
+    ],
+    "lens": 46,
+    "ortho": 1130,
+    "light": "moonlit",
+    "alert": true,
+    "seconds": 0.5
+  },
+  "warning_detail": {
+    "position": [
+      -1170,
+      -1065,
+      68
+    ],
+    "target": [
+      -1185,
+      -1035,
+      65
+    ],
+    "lens": 40,
+    "light": "moonlit",
+    "alert": true,
+    "seconds": 0.5
+  }
+}
