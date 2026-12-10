@@ -15,7 +15,27 @@ BANK = ROOT / 'assets/story/fire_veinhold_material_study'
 OUT = ROOT / 'docs/reviews/fire_veinhold_material_study'
 
 
-def analyze(output, chronology=None, *, bank=BANK, segments=None, loop_segments=None):
+def loop_transition_guard(differences, seam, states=None):
+    """Compare a seam with motion or with the same recorded discrete edge."""
+    median=float(np.median(differences));smooth_ratio=seam/max(median,1e-9)
+    if states is None:
+        assert smooth_ratio<3,'Loop boundary needs investigation'
+        return {'reference_kind':'smooth_motion','seam_to_median_ratio':smooth_ratio}
+    assert len(states)==len(differences)+1,'Loop state samples do not cover every played frame'
+    before,after=states[-1],states[0]
+    assert before!=after,'State-edge comparison requires a recorded state change'
+    edges=[i for i in range(1,len(states)) if states[i-1]==before and states[i]==after]
+    assert len(edges)>=2,'Need multiple matching internal state edges to judge the seam'
+    values=[float(differences[i-1]) for i in edges];reference=float(np.median(values))
+    assert reference>0,'Recorded state edges have no rendered change'
+    ratio=seam/reference
+    assert .75<=ratio<=1.25,'Loop state transition differs from matching internal transitions'
+    return {'reference_kind':'recorded_state_transition','state_before':before,'state_after':after,
+            'matching_transition_indices':edges,'matching_transition_deltas':values,
+            'seam_to_matching_transition_ratio':ratio}
+
+
+def analyze(output, chronology=None, *, bank=BANK, segments=None, loop_segments=None, event_state_bindings=None):
     output.mkdir(parents=True,exist_ok=True)
     manifest = json.loads((bank / 'manifest.json').read_text())
     segments = segments or ['neutral', 'moonlit', 'water_loop', 'cast_neutral', 'cast_moonlit']
@@ -24,6 +44,7 @@ def analyze(output, chronology=None, *, bank=BANK, segments=None, loop_segments=
     result = {'candidate_id': manifest['candidate_id'],
               'manifest_sha256':hashlib.sha256((bank/'manifest.json').read_bytes()).hexdigest(),
               'source_freeze_sha256':manifest['source_freeze_sha256'], 'fps': 60, 'sequences': {},
+              'event_state_bindings':event_state_bindings or {},
               'limits': ['Pixel differences include expected camera and water motion.',
                          'Flash counts flag candidates for inspection, not automatic art judgments.',
                          'Ordered burst sheets use every consecutive source frame; no interpolated pictures.',
@@ -73,7 +94,8 @@ def analyze(output, chronology=None, *, bank=BANK, segments=None, loop_segments=
             report['loop_to_median_delta_ratio'] = seam / max(float(np.median(differences)), 1e-9)
             report['all_frames_static'] = bool(np.max(differences) == 0)
             assert not report['all_frames_static'], 'Water animation unexpectedly static'
-            assert report['loop_to_median_delta_ratio'] < 3, 'Loop boundary needs investigation'
+            binding=(event_state_bindings or {}).get(name)
+            report['loop_boundary_guard']=loop_transition_guard(differences,seam,binding['states'] if binding else None)
         result['sequences'][name] = report
         # Retain paths/order for every frame, so reviewers can inspect complete
         # chronology rather than only selected good samples. The source bank is

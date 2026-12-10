@@ -42,7 +42,10 @@ class MainIslandReviewTests(unittest.TestCase):
         if mode_change:
             path=paths[0];path.chmod(path.stat().st_mode|0o111)
         with patch.object(review,'ROOT',self.folder),patch.object(review,'REVIEW',self.folder),contextlib.redirect_stdout(io.StringIO()):
-            if technical:return review.gate()
+            if technical:
+                # A missing-packet fixture must not read the production bank
+                # or its historical source freeze before reaching our fixture.
+                with patch.object(review,'BANK',self.folder/'missing_bank'):return review.gate()
             if coverage_extra or mode_change:
                 with patch.object(review,'validate_technical_packet',return_value=None),patch.object(review,'current_changed_paths',return_value=actual):return review.gate()
             return {'pass':True,'reviews':review.validate_review_reports(frozen,digest,self.folder)}

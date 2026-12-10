@@ -1,0 +1,103 @@
+{
+  "candidate_id": "fortress-r27",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "blend_sha256": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55",
+  "controls": [
+    {
+      "defect": "cropped_anchor_camera",
+      "exit_code": 1,
+      "expected_diagnostic": "complete intake anchor framing",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 130, in <module>\n    report['inspection_cameras']=camera_checks(s,overrides,ground_tree=land)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/assembly_checks.py\", line 46, in camera_checks\n    assert all(q.z>0 and .07<=q.x<=.93 and .07<=q.y<=.93 for q in projections),('complete intake anchor framing',[(min(q[i] for q in projections),max(q[i] for q in projections)) for i in range(2)])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('complete intake anchor framing', [(0.5633212924003601, 0.7579052448272705), (-0.18315055966377258, 0.11775708943605423)])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "filled_keep_porch",
+      "exit_code": 1,
+      "expected_diagnostic": "keep entry recess",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 50, in <module>\n    assert entry and -579<=entry.y<=-577,('keep entry recess',entry)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('keep entry recess', Vector((-855.0, -586.0, 50.0)))\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "filled_reservoir",
+      "exit_code": 1,
+      "expected_diagnostic": "reservoir open interior/floor",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 55, in <module>\n    assert hit and 35.99<=hit.z<=36.3,('reservoir open interior/floor',deg,hit);floor.append(float(hit.z))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('reservoir open interior/floor', 5, Vector((-545.2092895507812, -695.2064208984375, 49.0)))\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "blocked_gate",
+      "exit_code": 1,
+      "expected_diagnostic": "18x8 traffic prism blocked",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 77, in <module>\n    hit=gate.ray_cast(o+u*x+Vector((0,0,z)),v,61)[0];assert hit is None,('18x8 traffic prism blocked',name,x,z,hit);samples+=1\n                                                            ^^^^^^^^^^^\nAssertionError: ('18x8 traffic prism blocked', 'Merovar', 0, 1, Vector((-1635.3648681640625, 660.7303466796875, 36.0)))\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "lifted_supports",
+      "exit_code": 1,
+      "expected_diagnostic": "support not grounded",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 118, in <module>\n    g=land.ray_cast(Vector((x,y,1500)),Vector((0,0,-1)),1700)[0];assert g and abs(g.z-bottom)<=.15,('support not grounded',x,y,bottom,g)\n                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('support not grounded', -351.64739990234375, -240.81155395507812, 73.746337890625, Vector((-351.64739990234375, -240.81155395507812, 71.746337890625)))\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "moved_reservoir",
+      "exit_code": 1,
+      "expected_diagnostic": "structural bounds",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 41, in <module>\n    assert max(abs(x-y) for x,y in zip(bounds,exp))<=.05,(name,'structural bounds',bounds,exp)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('RESERVOIR', 'structural bounds', (-708.0, -488.0, -810.0, -590.0, 35.0, 67.0), (-710, -490, -810, -590, 35, 67))\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "swapped_bridgeheads",
+      "exit_code": 1,
+      "expected_diagnostic": "bridgehead actual pad fit",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 69, in <module>\n    assert max(abs(x-y) for x,y in zip(bounds,expected))<.05,('bridgehead actual pad fit',name,bounds)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('bridgehead actual pad fit', 'Merovar', [1204.389907836914, 1259.3769836425781, 2658.277847290039, 2715.0347938537598, 35.0, 67.0])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "plugged_intake",
+      "exit_code": 1,
+      "expected_diagnostic": "intake feed bore blocked",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 140, in <module>\n    start=port+d*4+u*lateral+Vector((0,0,vertical));hit=intake_tree.ray_cast(start,-d,33)[0];assert hit is None,('intake feed bore blocked',sign,lateral,vertical,hit);bore_samples+=1\n                                                                                                    ^^^^^^^^^^^\nAssertionError: ('intake feed bore blocked', -1, 0, 0, Vector((-333.7724914550781, -224.6255645751953, 102.0)))\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "approach_rock",
+      "exit_code": 1,
+      "expected_diagnostic": "assembled 18m approach blocked",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 122, in <module>\n    report['assembled_approaches']=approach_intrusions(s,{terrain.name:land})\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/assembly_checks.py\", line 26, in approach_intrusions\n    assert not hits,('assembled 18m approach blocked',hits)\n           ^^^^^^^^\nAssertionError: ('assembled 18m approach blocked', [{'landing': 'Damar', 'object': 'deliberate_approach_rock', 'samples': [{'across': -1, 'inland': -11.5, 'world_z': 39.0}, {'across': -1, 'inland': -10.0, 'world_z': 39.0}, {'across': -1, 'inland': -8.5, 'world_z': 39.0}, {'across': 0, 'inland': -11.5, 'world_z': 39.0}, {'across': 0, 'inland': -10.0, 'world_z': 39.0}, {'across': 0, 'inland': -8.5, 'world_z': 39.0}, {'across': 1, 'inland': -11.5, 'world_z': 39.0}, {'across': 1, 'inland': -10.0, 'world_z': 39.0}, {'across': 1, 'inland': -8.5, 'world_z': 39.0}]}])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "cropped_heraldry",
+      "exit_code": 1,
+      "expected_diagnostic": "complete heraldry framing",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 130, in <module>\n    report['inspection_cameras']=camera_checks(s,overrides,ground_tree=land)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/assembly_checks.py\", line 34, in camera_checks\n    q=world_to_camera_view(scene,scene.camera,Vector((x,-586.5,z)));assert q.z>0 and .05<=q.x<=.95 and .05<=q.y<=.95,('complete heraldry framing',list(q));projections.append(list(q))\n                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('complete heraldry framing', [0.22987064719200134, 2.12337589263916, 38.50001525878906])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "occluded_gate_camera",
+      "exit_code": 1,
+      "expected_diagnostic": "compound gate camera occluded",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 130, in <module>\n    report['inspection_cameras']=camera_checks(s,overrides,ground_tree=land)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/assembly_checks.py\", line 37, in camera_checks\n    assert hit and ob.name=='FV_WALLS',('compound gate camera occluded',ob.name if hit else None,list(location) if hit else None)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('compound gate camera occluded', 'foreland_group_23_1', [-840.0, -1102.3292236328125, 40.58831024169922])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    },
+    {
+      "defect": "deck_gap",
+      "exit_code": 1,
+      "expected_diagnostic": "local deck gap/datum",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py\", line 73, in <module>\n    hit=deck.ray_cast(o+u*x+v*y+Vector((0,0,20)),Vector((0,0,-1)),30)[0];assert hit and abs(hit.z-35)<.01,('local deck gap/datum',name,x,y,hit)\n                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('local deck gap/datum', 'Damar', -8.9, 9.1, None)\n\nError: script failed, file: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py', exiting.\n\nBlender quit\n",
+      "rejected": true,
+      "source_unchanged": true
+    }
+  ]
+}

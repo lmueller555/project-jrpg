@@ -1,0 +1,469 @@
+{
+  "candidate_id": "fortress-r27",
+  "files": [
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/assembly_checks.py",
+      "sha256": "af48a1b1287a89571cb870b3819998f28f1fccb65efc551bd11e8970c4ffc096"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/asset_contract.py",
+      "sha256": "15013cb4980cf47ee26c4ccd32c81e0ceb9d9fe6311f7f554f2a358ea6f548a5"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/build_scene.py",
+      "sha256": "09eda3c843085a0218a573cc8fab5bbce66d3bf0ee201da8cc3b230f1859b9ce"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend",
+      "sha256": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_reservoir.blend",
+      "sha256": "e2cb2f420a413873d27645c80b08cd6abc8c4d906201cc65695cb1ce5c8b1a88"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_scene.py",
+      "sha256": "13e8ee78e0164124a928c9ee086237ea1e6fb9c5f2a4949f79593ab62b7b9888"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspect_scene.py",
+      "sha256": "ade484d9bd4a0cac85af47505b7b3be51d632f698485c4112300b35e253e19cd"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/inspection_views.json",
+      "sha256": "db588f480bf36f2e41da5300ddcc71744b89673f39b8361f469377c08c8ea8dc"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/model_geometry.py",
+      "sha256": "f173e8c7422964da1ab9e75a9e76eca78463f76dea4e0715641889e67bf9fb77"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/01_compound_layout_R3.png",
+      "sha256": "03415cefa8316614128e0e85b92e93ba4434cdc8efe984d806b915419851cc23"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/02_elevations_sections_R2.png",
+      "sha256": "01d389c87cb239cf4cea01310a5561c556cb31637c21128c214c7e00ef0fbe34"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03A_exterior_cardinal_R1.png",
+      "sha256": "1dd1a0c36c13e6c1a074eebfa4248ba4b890b700b26d29ecbfe82629e50b81e2"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/03B_exterior_diagonal_R2.png",
+      "sha256": "7f2d1613f8d15649d1d7086ab4278b9e8bbe88d2b599d4e991c3d9bde93fc44d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/04_ground_approaches_R1.png",
+      "sha256": "b56149356f992fb50bb45ad20bc922b093d4e7b974a42d2c5e040f5b9ba3a162"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/05_reservoir_extraction_R2.png",
+      "sha256": "c5f941dd7d681bd5ccf6b5301eabdaff567db94719a645a3e567bb3bd91d40ce"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/06_materials_operating_states_R2.png",
+      "sha256": "4136bec85dd2fd3f41bb690e6ba780fa1caee743067ac32f0cbae7aaa5bbbe08"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/README.md",
+      "sha256": "ec5635379d5264d4a5f9fda48250ac9716d59e6b8f19cfec6b858c30be834a20"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/approval.json",
+      "sha256": "bf8ae5ba0d707aa07af8bb54ca8a717ba8d073a1adff18837d1a938b5ed7e352"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/authoring/build_direction_guide.py",
+      "sha256": "9af9ee82fa9a351ed04c30741279815455ed0e00f9679209f0f0262a991edb0e"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/authoring/direction_layout_guide_R1.png",
+      "sha256": "96b8d2c010e265ffa1a0903298a9c37af598e435b3111938aa2abaee4e588a50"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/build_reference_controls.py",
+      "sha256": "802e866b0c12beaa698d2b8b09d5fb582aaa8a721ef77336346a16636ba9f65b"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/construction_controls_R1.json",
+      "sha256": "0be796f25d33b4df693ae7af64f1577c310b6d678363d2829d11b1f70cf7c1b9"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/control_validation_R1.json",
+      "sha256": "79cc4fbe21be99cf1973b623025ec1ad5b1b0da9204ed4fcfaaee2d306a05878"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/generation_prompts_R1.json",
+      "sha256": "292f2cf53bae4aa7eed7166a4146fd18d36a0c4da811b597c8b591cafb2e7b85"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/measured_compound_plan_R1.png",
+      "sha256": "e386c96697d48eace0ba50066a09ac6748f280da2436a20593df409e23d89f65"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/measured_compound_plan_R1.svg",
+      "sha256": "9bda42d93145c252f68c20c254badc0aaebdfe938d0c287bfaac2c91e70b311e"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/measured_elevations_sections_R1.png",
+      "sha256": "d09f29704598305d23f4e6d477848b0b85f827d98b5e8448c512f39024028e97"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/measured_elevations_sections_R1.svg",
+      "sha256": "572b99992d6a367acc5e7b9cc1a501701e2373835f6909e2a860d315a1bc267f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference/reference_manifest_R1.json",
+      "sha256": "8d643d1bb56093138324f2cab54e0bbece1778a0e363b22104b939cc015ec33e"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference_contract.json",
+      "sha256": "2a667b7c8d247f59555817afa9830d6ea2493627fd89273e4890184d0cfb6a13"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/render_scene.py",
+      "sha256": "bb88439d6dfbbc261b40e02692b1dc7338c483e9aedcb2381520cef69be66705"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/scene_config.json",
+      "sha256": "e183beeaf3f14ac918f97b79327908e49121b06181a396d36cb1b007e49be77c"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/textures/architecture_atlas.png",
+      "sha256": "860bc77f4cc76d82cfa60f835990b02976e6d5b71977647d4dcbba68811cec09"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/textures/atlas_provenance.json",
+      "sha256": "f9c2b619997366c746aa08a1c5cede40900b97c1871535b7ca139a313ffc4256"
+    }
+  ],
+  "accepted_dependencies": [
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/build_scene.py",
+      "sha256": "215dc79812d5260313133377656f3bec4185b19ba084d01a1b6482701d5bb2d1"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/material_study.blend",
+      "sha256": "acae78bbe8e0a770770c1eb9cb1f87ee6ec23a76fd8c6d75e149f4edeee68016"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/palette.json",
+      "sha256": "a668b9dd211852c4db17e5bac91f7d04eb08d6967bfb1dd7967c26049abb7ad5"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/material_study/scene_config.json",
+      "sha256": "a0f5423b53772d3cdd3d174c6e2949b7c7e261919cc53cef00859b858f9da2f7"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/README.md",
+      "sha256": "06113113f26ed53a6868988430ff70b28b96e66745513b7f5547274db56a2f1a",
+      "historical_terrain_hash": "a1d62f2d57f7f4fd4519dee2cd6859e342fe7e8e0de3bf9db9628c6d2a3e5381",
+      "documentation_only_update": "Approved fortress link/status in PR698; no render input changed. Historical terrain freeze remains untouched."
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/approval.json",
+      "sha256": "55fe5259d45edb2b2c7b0a8d840e71752e8142c4421325ffa5c21c74f5c798d8"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/build_sheets.py",
+      "sha256": "daf2e58580216b5b4468ed9ce3b6f3729061c17665a00b9fe8c8445a629c6073"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/README.md",
+      "sha256": "6a7e4cb83c5c9161291b8e6b7bdcbd2fb1039bed293a7bca9baf4d370a377cb5"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/approval.json",
+      "sha256": "1ece14e9baba31c2f57c9c1905d378a5ff901f0430003c673f1608fd99696b2e"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/build_crater_guide.py",
+      "sha256": "bd1b643b5380b73195f3e1bb21c2378f772ba04e585a565a52acc3a3bf65feb7"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/construction_controls.json",
+      "sha256": "6db97e31039f0e00c2de89ed38b7b6b35ef3a8b0b812c2239c347742123ad79f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/crater_summit_construction_guide.png",
+      "sha256": "a56a3d27cdf45cd100491e0882c6caf4b12996a87c9cffdfa0af43c45dcacb42"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/crater_summit/painted_crater_summit_R2.png",
+      "sha256": "c1d42011e57aea0fe1e7dc3f9050f6d1552baeca09d8ed168a928246a8b016c7"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/geometry.json",
+      "sha256": "c89b4b215dacc81bd24f1ad9b7e1867d9bf3fabbc31b13fc2a593ef676321e0d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/main_island_elevations_sections_R2.svg",
+      "sha256": "8b94a3d9eec581edfad5eb7f34b23e36865ad865b848082fa6aefb08ecd380e4"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/main_island_master_site_plan_R3.svg",
+      "sha256": "e320ade54c88174037758e85c45f08bfe3f482e8f4277afca663b5d21d60afc8"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/README.md",
+      "sha256": "4d14219651f0bd99e6dc81ce5c20f0450149a11391f2acac045cd3a8852e7555"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/approval.json",
+      "sha256": "a862e0f4a33ad92d3c34a5a9d20303fc9737e65364725db3b92fdc01ea8222b7"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "sha256": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/README.md",
+      "sha256": "4fc31b83ce5a01dc06e8b527ef8023f948b9f8a930f0d02c594ca250ed7d7cbc"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/approval.json",
+      "sha256": "61f530ad0e442249f4e079bd039ce07767ae043b19bd1c1d14eb1774cc884cc3"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/ese_reverse_night_establishing_R1.png",
+      "sha256": "c3f997a460fdcc3046fc239a42a43625b4563b2be6989f261d966c79720753f2"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/lighting_guide.json",
+      "sha256": "309241988faadc6ee4d3efac664177bd3b543e3ef4ef7dca94ca0ced6c2252f1"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/merovar_night_establishing_R1.png",
+      "sha256": "efd1efe55c6b5e0fe8ddaca9a2f1b7356905522ae6b066d0a119ad2b37189245"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_approval.json",
+      "sha256": "ef54b3e96ac1f2b547e1dd918bfb729bb1d406dca7e8bf647af3f1827a4f6946"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/nighttime/reverse_lighting_guide.json",
+      "sha256": "980842e7a23ce579d2b1f2f6b0d1541af00c8bb096ed2254bfe54f2dc3f3e025"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/painted_elevations_sections_R4.png",
+      "sha256": "3804f65d8786ae8e6b8b32a009ed1adb4d203c6f7abb74e370c6d1e2db8c8dc0"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/painted_master_site_plan_R5.png",
+      "sha256": "b3d2baa605863edc7c89e3835bb016245a0279f37c2d1b280d4de7ed969b7d6d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/README.md",
+      "sha256": "2f0e31134b24f338e1437cb1cd162d7b2e981fbcc2c0fc4c19a6a40e094b278d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/approval.json",
+      "sha256": "21ee50fc3694889a378aefdb08d2096b81fd6a7b6e826a432eb2387b4dc63cd2"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/camera_manifest.json",
+      "sha256": "9e1419e46e38756453b24c49875c2290a032f8e0f0d4cf1164d6b6f465894124"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_01_wnw.png",
+      "sha256": "ed9934e6ba026f796cd61bbd3e3d64de947183737827cede241841b0666b09af"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_02_nnw.png",
+      "sha256": "5ea2d0ee48fca1cae120c1d4fb7c3ac48da2462cf377fc9cc4ae64111eb9a37a"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_03_nne.png",
+      "sha256": "91f11137807a05c1053b2f0b15494968643a5c518cd4f8e381f5419deed5749a"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_04_ene.png",
+      "sha256": "33279933dc1c579df595cf23a3d1ec6b81467bc450652e95128fa5a62c8d9780"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_05_ese.png",
+      "sha256": "bef62833f64522e1055ea2e299bac7b251dc8892958565393d1963d1205af023"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_06_sse.png",
+      "sha256": "d545941f89672470e176e904b7c53f85cef641c42147999af3cd6be84d93d0ac"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_07_ssw.png",
+      "sha256": "ba1dba1967da407567fd7921973a61df1dceb7114b23a8af6ec3f64b356a8d2d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/perspectives/view_08_wsw.png",
+      "sha256": "eb23c5147db153e51608882fbc43af381f40e56fbd5fb00cfdfce93844a5fbf8"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/README.md",
+      "sha256": "99e5fcdc431d9f0e5280e6855ffbccd47a4b8fbd203b0f6e506595b4dcfc8779"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/approval.json",
+      "sha256": "54fd43c85827d405312f967fa1a79333b305e45f58ad3b92718f248b32ec033e"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/build_shoreline_guide.py",
+      "sha256": "645287c7c14320847871a67a3b53679bbea9bd610b93c1681100423b78b6674f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/construction_controls.json",
+      "sha256": "89086ff3583d1ec21e13b0976d89566475c030adc319ae39cf03dbdb0ce0779b"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/painted_shoreline_foreland_R1.png",
+      "sha256": "d2c750ffc87b9f21b5b84678f8fd74c3e184b69a57c036e37a43890012e7192f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/shoreline_foreland/shoreline_foreland_construction_guide.png",
+      "sha256": "f256117e2fe6bd20d3577cc935f1c469ebd8737e72c7dd856e056e1d4194438b"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/validation.json",
+      "sha256": "2cc89f611a9eebaae43ce7c18c4938248e20d1e4a8789885e526b648b92992c4"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/accepted_geology.py",
+      "sha256": "5088ad034a1c1e7b2ae3b06573466ca21e945b75cf4cf41afd64e20fc923e4fc"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/build_mineral_texture.py",
+      "sha256": "1400b853db1de636ac807ae32a4bdeb49a71d12dd92835f740c036814788231d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/build_scene.py",
+      "sha256": "a0a823252ab4cffa94b9349883e9984d763af5e9989af7e412cac2149ab78dd6"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/capture_inspection.py",
+      "sha256": "5a8c19280a32a79bcf03fd58f3b9a1995ac98f9946f0105f019e61bb82ea24e9"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/capture_palette_masks.py",
+      "sha256": "9ff991b7150fa13d135c998f525b2805af621e9a7ae59aa197eb5bba05319b5d"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/far_water.py",
+      "sha256": "28cb070c8f3740e172f1ebc07c31fcbf805bdd0defca0e6d067af2fffe69c8dc"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/generate_glint_mask.py",
+      "sha256": "cc6e29f9eb1f441311b090a5787db7ec099ac2073d0dea84d18de72a4cefec8c"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/geology_finish.py",
+      "sha256": "24708944959b2111c4aa0a89118a35f6acc04d62a9605c1ffdbcebcb5b43c9f7"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/inspect_scene.py",
+      "sha256": "9b9283d749368a1de5a957a150bf711b70f1b848fdd80e55ef0fa21a099115c4"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/inspection_views.json",
+      "sha256": "b12bae7de66ca898ebe4f3ead6ce64cc737a6a0e13d0df8cddc891261d10a44f"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/island_surface_materials.py",
+      "sha256": "7a318e41173d45446212cca9b6d548fd7bc1d6deb64dcc845509bdf166048a86"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/knoll_relief.py",
+      "sha256": "0b15098f7e8568d022e28c9784bf7a5a679d6b4d2da077949595aa45b849f717"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend",
+      "sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/midscale_detail.py",
+      "sha256": "112f85285a573983c471961660a4c4112c3068e681c76e9aaeee4bc7fa9406a7"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/mineral_finish.py",
+      "sha256": "b8f09d67dd6112050449a2dada40dc296f05972b408d499399d1c6ae8b034c17"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/presentation_finish.py",
+      "sha256": "574a52cb553d4684d3f4f7bc7c01633e9db26d131585d5e99ef2b4fb3294e49a"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/reference_contract.json",
+      "sha256": "a083f7e455ab63ba176c7aa39fa553e1a1f7ac7d050ab93ab0015f145acb2855"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/reference_surface.py",
+      "sha256": "fe0ba3bac30dce0d01efe4764b0d67423aeed18f801ef79906a8cb02790552e9"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/render_scene.py",
+      "sha256": "4ffb39873baa16ef39a808597336728b0893d598f9602b3ae14ea1b53cd67bc6"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/scene_config.json",
+      "sha256": "c555c6c10cff8ed3c47d1687f1bbdf1f9e07b09f7d0e3a315b16e6a3f6129d14"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/scene_tools.py",
+      "sha256": "db13cb7969c8c2640d52782ec3106dae48eaba55d134b2d9edf67540edf30e72"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/texture_generation.json",
+      "sha256": "fec5866ddad3c4b8aab23acd65be47822ae8cbf26618e63e258df56e9a390fc9"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/textures/far_glint_groups.json",
+      "sha256": "06be70516ea3fa01912dac1c077f8f1f24baf9171cdf9892c8152ef1964123f6"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/textures/far_glint_groups.png",
+      "sha256": "e765b411725b21f445d1ebef000b8cd485e8ba3d0500900cacc5b5b39f98d1b9"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/textures/island_diffuse.png",
+      "sha256": "716462ffa2bbd5900f98b1d473f993b260d136f78030157b132a8047fea75c09"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/textures/island_diffuse_source.png",
+      "sha256": "ee9cdfbba431c153d7eef0a8d5628fcc2c73a48e05eb42bb5297527a15a5ea13"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/textures/mineral_chips.json",
+      "sha256": "e76eaf85f88bd0673c793ca9739571b4a197d200607972930b41f9a227947173"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/textures/mineral_chips.png",
+      "sha256": "e18745d64434f01dc7df99fb3e58b0b049335e4968586c8d4e75f85f16f7b7ad"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/crown_soldier/frame_00.png",
+      "sha256": "ee7d965b3f0f6d28afec83efee1f6af2b19dcf597439e5506e556be0c2421c89"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/iselin/frame_00.png",
+      "sha256": "b6093bad03f91b4333ee5c0c5dbf1f5b149d1a3fcab42cbc336fdf12407790cb"
+    },
+    {
+      "path": "assets/story/fire_veinhold_opening/shot07/characters/lucan_pixel/pose_00.png",
+      "sha256": "b310b93636a53453a6566e0dad9114d15bd3a9d810b370a4444a4fa0b4103479"
+    },
+    {
+      "path": "docs/reviews/ice_reaper_scene_awakening/final.png",
+      "sha256": "db7ceab8863823edd4711df67a4267bbdf71de24df1300e76f73d43bf8aea353"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend",
+      "sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed"
+    },
+    {
+      "path": "assets/source/cinematics/fire_veinhold/environment/main_island/terrain/source_freeze.json",
+      "sha256": "f07b812a6fa7e295c8883428c03e32d3c22aafc94e18ace37432f42e73ba8fbc"
+    },
+    {
+      "path": "docs/reviews/fire_veinhold_main_island/scene_inspection.json",
+      "sha256": "4ac234566138a1c6cd312d97cff14ac01cc669e09d9cda26fbbccf8a2e0cec19"
+    }
+  ]
+}

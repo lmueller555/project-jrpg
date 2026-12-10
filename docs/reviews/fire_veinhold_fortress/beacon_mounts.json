@@ -1,0 +1,478 @@
+{
+  "candidate_id": "fortress-r27",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "blend_sha256": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55",
+  "audit_script_sha256": "264223d2e8d68e6dc850b1a9c66ef77254a9ee1089e04630c6b44094d3d540f4",
+  "corners": [
+    {
+      "center_xy": [
+        -1185.0,
+        -1035.0
+      ],
+      "tower_top_m": 32.0,
+      "platform_tops_m": [
+        26.999996185302734,
+        26.999996185302734,
+        27.0,
+        27.0
+      ],
+      "side_glass_bottom_m": 27.440006256103516,
+      "clear_core_rays": [
+        {
+          "glass_center": [
+            -1185.0,
+            -1038.8399658203125,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1185.0,
+            -1038.9000244140625,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1185.0,
+            -1031.1600341796875,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1185.0,
+            -1031.0999755859375,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1188.8399658203125,
+            -1035.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1188.9000244140625,
+            -1035.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1181.1600341796875,
+            -1035.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1181.0999755859375,
+            -1035.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1185.0,
+            -1034.9998779296875,
+            66.94000244140625
+          ],
+          "first_hit": [
+            -1185.0,
+            -1034.9998779296875,
+            67.0
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "platform_cap_faces": [
+        {
+          "material": "fv_copper",
+          "height_m": 27.0,
+          "vertices": 8
+        }
+      ]
+    },
+    {
+      "center_xy": [
+        -1185.0,
+        -415.0
+      ],
+      "tower_top_m": 32.0,
+      "platform_tops_m": [
+        27.0,
+        27.0,
+        26.999996185302734,
+        26.999996185302734
+      ],
+      "side_glass_bottom_m": 27.440006256103516,
+      "clear_core_rays": [
+        {
+          "glass_center": [
+            -1185.0,
+            -418.8399658203125,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1185.0,
+            -418.8999938964844,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1185.0,
+            -411.1600341796875,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1185.0,
+            -411.1000061035156,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1188.8399658203125,
+            -415.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1188.9000244140625,
+            -415.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1181.1600341796875,
+            -415.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -1181.0999755859375,
+            -415.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -1185.0,
+            -415.0000305175781,
+            66.94000244140625
+          ],
+          "first_hit": [
+            -1185.0,
+            -415.0000305175781,
+            67.0
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "platform_cap_faces": [
+        {
+          "material": "fv_copper",
+          "height_m": 27.0,
+          "vertices": 8
+        }
+      ]
+    },
+    {
+      "center_xy": [
+        -465.0,
+        -1035.0
+      ],
+      "tower_top_m": 32.0,
+      "platform_tops_m": [
+        26.999996185302734,
+        26.999996185302734,
+        26.999996185302734,
+        26.999996185302734
+      ],
+      "side_glass_bottom_m": 27.440006256103516,
+      "clear_core_rays": [
+        {
+          "glass_center": [
+            -465.0,
+            -1038.8399658203125,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -465.0,
+            -1038.9000244140625,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -465.0,
+            -1031.1600341796875,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -465.0,
+            -1031.0999755859375,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -468.8399658203125,
+            -1035.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -468.8999938964844,
+            -1035.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -461.1600341796875,
+            -1035.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -461.1000061035156,
+            -1035.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -465.0,
+            -1034.9998779296875,
+            66.94000244140625
+          ],
+          "first_hit": [
+            -465.0,
+            -1034.9998779296875,
+            67.0
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "platform_cap_faces": [
+        {
+          "material": "fv_copper",
+          "height_m": 27.0,
+          "vertices": 8
+        }
+      ]
+    },
+    {
+      "center_xy": [
+        -465.0,
+        -415.0
+      ],
+      "tower_top_m": 32.0,
+      "platform_tops_m": [
+        27.0,
+        27.0,
+        27.0,
+        27.0
+      ],
+      "side_glass_bottom_m": 27.440006256103516,
+      "clear_core_rays": [
+        {
+          "glass_center": [
+            -465.0,
+            -418.8399658203125,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -465.0,
+            -418.8999938964844,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -465.0,
+            -411.1600341796875,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -465.0,
+            -411.1000061035156,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -468.8399658203125,
+            -415.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -468.8999938964844,
+            -415.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            -1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -461.1600341796875,
+            -415.0,
+            64.24000549316406
+          ],
+          "first_hit": [
+            -461.1000061035156,
+            -415.0,
+            64.24000549316406
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "glass_center": [
+            -465.0,
+            -415.0000305175781,
+            66.94000244140625
+          ],
+          "first_hit": [
+            -465.0,
+            -415.0000305175781,
+            67.0
+          ],
+          "material": "fv_warning",
+          "outward_normal": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "platform_cap_faces": [
+        {
+          "material": "fv_copper",
+          "height_m": 27.0,
+          "vertices": 8
+        }
+      ]
+    }
+  ],
+  "negative_controls": [
+    {
+      "defect": "buried_warning_lens",
+      "rejected": true,
+      "exit_code": 1,
+      "expected_diagnostic": "beacon glass core occluded",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/tools/audit_fortress_beacons.py\", line 59, in <module>\n    assert hit is not None and material=='fv_warning' and (hit-center).length<.15,('beacon glass core occluded',list(corner),list(center),material,list(hit) if hit else None)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('beacon glass core occluded', [-1185.0, -1035.0, 35.0], [-1185.0, -1038.8399658203125, 64.24000549316406], 'fv_stone', [-1185.0, -1039.5, 64.24000549316406])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/tools/audit_fortress_beacons.py', exiting.\n\nBlender quit\n"
+    },
+    {
+      "defect": "coincident_platform_cap",
+      "rejected": true,
+      "exit_code": 1,
+      "expected_diagnostic": "corner platform coincident caps",
+      "output_tail": "Blender 4.3.2 (hash 32f5fdce0a0a built 2024-12-17 01:31:14)\nRead blend: \"/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/fortress_assembly.blend\"\nInfo: Read library: '/workspace/island-approved-reference-pr/assets/source/cinematics/fire_veinhold/environment/main_island/terrain/main_island.blend', '//../terrain/main_island.blend', parent '<direct>'\nTraceback (most recent call last):\n  File \"/workspace/island-approved-reference-pr/tools/audit_fortress_beacons.py\", line 74, in <module>\n    assert len(caps)==1 and caps[0]['material']=='fv_copper',('corner platform coincident caps',list(corner),caps)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('corner platform coincident caps', [-1185.0, -1035.0, 35.0], [{'material': 'fv_copper', 'height_m': 27.0, 'vertices': 8}, {'material': 'fv_stone', 'height_m': 27.0, 'vertices': 8}])\n\nError: script failed, file: '/workspace/island-approved-reference-pr/tools/audit_fortress_beacons.py', exiting.\n\nBlender quit\n"
+    }
+  ],
+  "source_unchanged": true,
+  "pass": true
+}

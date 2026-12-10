@@ -1,0 +1,417 @@
+{
+  "candidate_id": "fortress-r27",
+  "reviewer_id": "/root/fortress_review_3",
+  "creator_id": "/root",
+  "frozen_manifest_sha256": "d43d6214f4ba23c5e95b6b0160bcdbe3c160b348597340ed8b03ec1a8e4d5d15",
+  "scores": {
+    "silhouette": null,
+    "forms": null,
+    "materials": null,
+    "lighting": null,
+    "detail": null
+  },
+  "total": null,
+  "scoring_status": "Final category totals withheld because mandatory continuous visual playback observation remains unavailable. Full rubric assessed below on the completed scene/still/ordered-frame/decoded-sample scope; no inferred perfect score or PASS for unobserved temporal behavior. The observed material deduction is recorded independently of any desired threshold.",
+  "deductions": [
+    {
+      "id": "R3-M01",
+      "category": "materials",
+      "points": 2,
+      "points_scope": "Observed finish discrepancy on inspected static/ordered-frame evidence; this is not a complete final category score.",
+      "feature": "F08 pixel finish; rust-red ash granular mineral variation and readable clustered shadows",
+      "reference": "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png",
+      "reference_location": "Rust-red ash row, neutral and moonlit columns; clustered-shading/readable-shadows panel; central standard sections2.1,2.2,2.5",
+      "candidate_evidence": [
+        "docs/reviews/fire_veinhold_fortress/game/approach_damar_neutral.png",
+        "docs/reviews/fire_veinhold_fortress/game/extraction_moonlit.png",
+        "docs/reviews/fire_veinhold_fortress/game/extraction_anchor_moonlit.png"
+      ],
+      "raw_comparison": [
+        "/workspace/fortress-work/r27/raw/approach_damar_neutral.png",
+        "/workspace/fortress-work/r27/raw/extraction_moonlit.png",
+        "/workspace/fortress-work/r27/raw/extraction_anchor_moonlit.png"
+      ],
+      "discrepancy": "In the shaded ground seen through the Damar arch, the encoded image merges the raw granular red-brown variation into an almost uniform dark-red patch. Under and behind the extraction structure, portions of shaded ash become coarse gray/brown plateaus with harder noisy transitions while the raw image retains finer mineral variation. This remains visible in the final native Gallery captures, not merely an enlarged diagnostic.",
+      "effect_and_severity": "Localized finish-fidelity loss. It does not remove an architectural signature feature or turn the ash into a different material; rust-red ash remains recognizable. Cool purple moonlit shadows and discrete palette steps by themselves are not defects. The lost granular grouping is the discrepancy. I do not classify this localized loss as a substantial palette/style redesign or a geometry blocker."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "R3-OBS01",
+      "type": "required_inspection_incomplete",
+      "requirement": "docs/REFERENCE_TO_3D_STANDARD.md sections2.5,4,6; FINAL_REVIEW_BRIEF.md required honesty about motion observation",
+      "description": "Continuous visual playback, including motion/state transitions and loop seams, was not observed. Available tools supplied still images and command execution; ffmpeg decode and recorded wall-clock results do not constitute watching motion.",
+      "affected_assessment": "Temporal texture crawling/shimmer, perceived outline/field continuity, cadence and repeated alarm/seam perception remain unassessed in continuous presentation.",
+      "evidence_availability": "The final actual Gallery movie and source frames exist and are hash-bound. This is an observation-capability limitation, not a claim of missing media or an observed animation failure.",
+      "resolution": "Complete independent continuous visual observation against this exact freeze using a capable viewing method, then finalize the rubric and decision. No user authorization to substitute frame-by-frame review has been received."
+    }
+  ],
+  "decision": "INCOMPLETE",
+  "views_states_features_scene_inspected": [
+    {
+      "scope": "actual saved scene",
+      "method": "Fresh headless Blender4.3.2 open and strict inspect mode, no build/save; own output actual-scene-inspection.json",
+      "findings": "Actual mesh volumes, keep porch/crowns, gate and service clearances, reservoir floor/ribs/rim/pylons, intake bores/anchors, supported conduits and approach assembly queried; inspection pass, source unchanged."
+    },
+    {
+      "feature": "F01",
+      "views": "All eight exterior directions neutral/moonlit; plan; four elevations and four isolated compound profiles; keep details, courtyard, complete elevated and low ordered frames",
+      "finding": "Keep north placement, dominant volume, four turret crowns, setback steep slate roof, real recessed porch and charcoal/copper massing present. Numeric controls own dimensions; illustrative sheets are not certified shared-lens contours."
+    },
+    {
+      "feature": "F02",
+      "views": "Eight-direction paired exteriors, plan/profiles, compound gate, warning details, alarm states",
+      "finding": "Four32m corner towers,16m perimeter walls and west/south compound entries present; near geometry and actual mount audit agree with broad crown beacons, separate housings and cap/glass placement. No new missing profile surface observed across ordered source frames."
+    },
+    {
+      "feature": "F03",
+      "views": "Plan, exteriors, courtyard, cast near/middle/far both lights, low/elevated ordered frames",
+      "finding": "Two west barracks, southwest stores, southeast workshop and open central yard retain measured positions/footprints/heights. Paving is small stone at cast distance, quiet grouped wear at far framing rather than huge slab joints."
+    },
+    {
+      "feature": "F04",
+      "views": "Reservoir exterior/interior/floor/inlet/pylon details both lights, actual diameter section,241-frame full reservoir sweep ordered coverage",
+      "finding": "Real220m outer/160m inner raised bowl, floor/ribs/hub below field, eight tapering pylons, open conduits and suspended amber field visible. Field reads above the floor from changing views; no liquid surface substitute observed. Continuous pulse quality is not claimed."
+    },
+    {
+      "feature": "F05",
+      "views": "Extraction, context, anchor and trestle both lights; assembly views; actual mesh raycasts",
+      "finding": "Braced intake frames the accepted rock, two open8m conduits on12m centers connect to reservoir; supports/anchor shoes and exposed lower anchors visible. No target terrain change inferred from differences in illustrative scenery."
+    },
+    {
+      "feature": "F06",
+      "views": "Both approaches front/side/rear/top neutral/moonlit, gate section and actual63-ray clearance tests per passage",
+      "finding": "Both44x36x32m bridgeheads have real18x8m traffic openings and local approach stubs. Full bridge spans are future scope."
+    },
+    {
+      "feature": "F07",
+      "views": "Heraldry/keep/pylon/warning close-ups both lights; exact normal/alert overview pairs;241 alarm source frames and sampled movie edge frames",
+      "finding": "Charcoal cloth reads as folded fabric with restrained threads, copper split-ring/bar retained. Warning housings retain dark rim/red face/brighter core in close view; all four corner red accents visible at alert overview; ordinary amber windows remain visually warm across sampled states. Not a claim of zero pixel variation or continuously steady perception."
+    },
+    {
+      "feature": "F08",
+      "views": "All79 production stills; source ordered motion1504inclusive; actual83native Gallery captures, four unique Reduced Motion states, ordinary window, Ice Reaper/current cast calibration, decoded movie samples",
+      "finding": "Nearest pixel clusters/stepped edges and material separation remain readable at intended display. Slate is cool gray-blue, metal gray/brown and copper distinguishable, cloth not masonry. Local shaded-ash finish loss recorded in R3-M01. Moving-camera shimmer remains unobserved continuously."
+    }
+  ],
+  "rubric_assessment": {
+    "silhouette": {
+      "maximum": 30,
+      "floor": 29,
+      "assessment": "All required key and intermediate angles inspected. Measured compound, keep/roof/turret, lower buildings, reservoir and intake silhouettes are supported by the actual scene, plan/profiles and native game pictures. No independently identified contour/scale discrepancy against controlling numeric geometry in the inspected scope. Final points are not a motion approval."
+    },
+    "forms": {
+      "maximum": 25,
+      "floor": 24,
+      "assessment": "Major masses, real depth and negative spaces survive front/rear/top and sweeps. Actual gate rays/porch recess, true reservoir floor and suspended field, bore holes and supported interfaces are present. Illustrated cutaway is not demanded of intact candidate. No additional concrete required-volume failure found on completed inspection."
+    },
+    "materials": {
+      "maximum": 20,
+      "floor": 18,
+      "assessment": "Native palette3 evidence retains charcoal stone, slate gray-blue roofs, moderate brown/copper hardware, actual cloth folds/threads and paving at cast scale. Pixel clusters are authored and nearest enlarged. R3-M01 is a two-point observed localized shaded-ash finish loss. Overview trim is substantially quieter than the luminous painting; close/detail views still identify copper/charcoal materials. I do not use literal painting brightness as a certified photometric target. Continuous texture/edge stability remains required before final points."
+    },
+    "lighting": {
+      "maximum": 15,
+      "floor": 14,
+      "assessment": "Both reproducible neutral and moonlit states inspected; world-light shadows, cool stone groups and warm windows/amber field remain distinguishable. Red warning state is separate in exact overview pairs and close glass, with ordinary windows readable in both. Actual movie sampled alarm on/off edges show all four perimeter accents changing, without an observed corresponding whole-window switch. Timing reports are bound but do not prove perceptual cadence or absence of shimmer; final lighting/state points withheld."
+    },
+    "detail": {
+      "maximum": 10,
+      "floor": 9,
+      "assessment": "Banner insignia, hardware/metal bands, arch keys/keystone, roof edge/crown trim, reservoir buttresses/channels/hub, intake shoes/anchors and conduit braces present in close views and actual scene. Small distant trim naturally resolves to few logical pixels; no new missing signature detail identified. F08 ash concern counted once under materials. No perfect temporal-detail score inferred."
+    }
+  },
+  "inspection_methods_and_coverage": [
+    {
+      "method": "Independent hash/mode/path review at start and end",
+      "coverage": "All2638 frozen files hashed, byte sizes/git modes/link targets checked; exact2547 changed paths including untracked candidate files checked against base9b80cf51b4b58d6111b684b38a4ee63104cf1f22. Final recheck errors0."
+    },
+    {
+      "method": "Read-only technical validator",
+      "coverage": "tools.review_fire_veinhold_fortress.validate_technical(), no freeze/gate mutation; PASS result saved externally."
+    },
+    {
+      "method": "Actual saved Blender inspection",
+      "coverage": "Fresh inspect-only invocation via tools/build_fire_veinhold_fortress.py, actual assembly read and geometry queried; own scene report saved externally. No source creation, build or save."
+    },
+    {
+      "method": "Source frame/still visual review plus final byte identity",
+      "coverage": "Every final bank PNG byte-identical to my previously inspected canonical P3 evidence. Complete79stills and1504inclusive source motion: elevated0..720, low0..300, reservoir0..240, alarm0..240. All ordered samples inspected on native RGB-exact chronology boards, raws compared as needed. Elevated0/720 and alarm0/240 inclusive endpoints plus wrapped played seams inspected. Prior preflights are supporting observations only, never approvals."
+    },
+    {
+      "method": "Fresh actual native game image inspection",
+      "coverage": "All83 normal960x640 Gallery captures on21native2x2boards; four unique ReducedMotion states ononeboard (all12 bound repeats checked); ordinary960x640 window capture; all39 matched comparison images;21silhouette/envelope overlays; both geometry sections; IceReaper/currentcast style comparison. Boards unresampled with source/tile identity verification."
+    },
+    {
+      "method": "ffmpeg native movie decode then view_image still observation",
+      "coverage": "All1500 movie frames decoded as native960x640 RGB stream.151selectedframes visually inspected on38native boards, everyquartersecond plus first/last6 and path/state-edge adjacents. Exact indices in movie_visual_coverage below. No resizing/interpolation, no continuous watching."
+    },
+    {
+      "method": "Final referenced ash raw/encoded comparison",
+      "coverage": "Reopened approved pixel-finish sheet, raw/extraction_moonlit.png and raw/approach_damar_neutral.png and exact P3 counterparts at native480x320, plus final Gallery comparisons. Earlier extraction_anchor paired observation retained via identity binding."
+    }
+  ],
+  "movie_visual_coverage": {
+    "method": "ffmpeg native960x640 decoded PNG, no resize, quarter-second plus adjacent path/state edges",
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270,
+      285,
+      300,
+      315,
+      330,
+      345,
+      360,
+      375,
+      390,
+      405,
+      420,
+      435,
+      450,
+      465,
+      480,
+      495,
+      510,
+      525,
+      540,
+      555,
+      570,
+      585,
+      600,
+      615,
+      630,
+      645,
+      660,
+      675,
+      690,
+      705,
+      718,
+      719,
+      720,
+      721,
+      722,
+      735,
+      750,
+      765,
+      780,
+      795,
+      810,
+      825,
+      840,
+      855,
+      870,
+      885,
+      900,
+      915,
+      930,
+      945,
+      960,
+      975,
+      990,
+      1005,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1035,
+      1050,
+      1065,
+      1080,
+      1095,
+      1110,
+      1125,
+      1140,
+      1155,
+      1170,
+      1185,
+      1200,
+      1215,
+      1230,
+      1245,
+      1258,
+      1259,
+      1260,
+      1261,
+      1262,
+      1275,
+      1288,
+      1289,
+      1290,
+      1291,
+      1292,
+      1305,
+      1318,
+      1319,
+      1320,
+      1321,
+      1322,
+      1335,
+      1348,
+      1349,
+      1350,
+      1351,
+      1352,
+      1365,
+      1378,
+      1379,
+      1380,
+      1381,
+      1382,
+      1395,
+      1408,
+      1409,
+      1410,
+      1411,
+      1412,
+      1425,
+      1438,
+      1439,
+      1440,
+      1441,
+      1442,
+      1455,
+      1468,
+      1469,
+      1470,
+      1471,
+      1472,
+      1485,
+      1494,
+      1495,
+      1496,
+      1497,
+      1498,
+      1499
+    ],
+    "frames_total": 1500,
+    "sample_count": 151,
+    "continuous_watched": false,
+    "all_1500_decoded": true,
+    "visually_inspected_samples": 151,
+    "boards_viewed": 38,
+    "source_inclusive_frames_visual_coverage": 1504,
+    "path_boundaries_inspected": [
+      [
+        718,
+        719,
+        720,
+        721,
+        722
+      ],
+      [
+        1018,
+        1019,
+        1020,
+        1021,
+        1022
+      ],
+      [
+        1258,
+        1259,
+        1260,
+        1261,
+        1262
+      ]
+    ],
+    "alarm_edges_inspected": [
+      1290,
+      1320,
+      1350,
+      1380,
+      1410,
+      1440,
+      1470
+    ],
+    "decoded_picture_observation": "Some expected chroma/edge softening compared with lossless PNGs, but sampled roofs, masonry, outlines, amber field and red accents retain recognizable pixel groups. No concrete new compression-caused identity loss or missing object found in samples. This does not certify every decoded frame or continuous perceptual quality."
+  },
+  "inspection_limitations": [
+    "No tool capable of continuous visual video observation was exposed. Tool discovery found only still-image viewing and command/decoder access for this local media. I did not watch live/timed playback and do not substitute the creator's wall-clock test, hashes, metrics or ordered still review for that requirement.",
+    "Only151of1500decoded movie frames were visually observed; all1500were decoded programmatically. All1504inclusive source motion frames were visually inspected as ordered stills and byte-verified final, which is separate coverage.",
+    "Reports of saved-scene exact RGB reproduction,14deliberate negative controls, game lifecycle and local test execution were hash-bound and validated, not independently rerun except the actual scene inspector and read-only technical validator.",
+    "Matched painting crops are illustrative and not certified common-lens orthographics; numeric approved controls and actual geometry govern dimensions. Comparisons were not interpreted as pixel-registered contour differences.",
+    "Future full bridge spans, interiors, new character action, audio/weather, final opening integration and gameplay collision are outside this declared asset study."
+  ],
+  "reference_and_candidate_hashes": {
+    "common_freeze": "d43d6214f4ba23c5e95b6b0160bcdbe3c160b348597340ed8b03ec1a8e4d5d15",
+    "raw_CG_source_freeze": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+    "assembly_blend": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55",
+    "production_palette": "0d8cb7ff6f087de2ca3377eb3061eb9f3566eebb41ddf9924e8c8163b0946f78",
+    "bank_manifest": "39d4acde6a97f4425a2695116ea5f6e5bdc346aad0a2b62bdfdbf1eb626ed1b1",
+    "movie": "fd42a483bc652380c3be49e642b5244a489304a419914e529c5aa901afda8f5b",
+    "pinned_inputs": {
+      "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/reference_contract.json": "2a667b7c8d247f59555817afa9830d6ea2493627fd89273e4890184d0cfb6a13",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/fortress_reservoir/source_freeze.json": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+      "assets/source/cinematics/fire_veinhold/environment/main_island/reference/materials_lighting/painted_materials_lighting_pixel_study_R1.png": "1852b4f10a7541e936a740bc90ab45a7c5f92f7701999c3131cc615bef164ed3"
+    },
+    "own_inspection_sha256": "813b1d234f021238716011e6404a1907914dc3f3aba636d96afc44ce12fa7547"
+  },
+  "technical_findings": {
+    "independent_read_only_validator_pass": true,
+    "fresh_actual_scene_inspection_pass": true,
+    "source_unchanged_after_scene_inspection": true,
+    "assembly_triangles": 2327998,
+    "added_triangles": 358078,
+    "decoded_texture_bytes": 18075648,
+    "added_decoded_texture_bytes": 6291456,
+    "source_and_playback_bytes": 147160588,
+    "planning_target_bytes": 100663296,
+    "declared_delivery_cap_bytes": 167772160,
+    "storage_assessment": "Exceeds initial96MiB planning target, below explicitly declared160MiB final cap. Cap was declared before acceptance.",
+    "bank_images": 1583,
+    "bank_stills": 79,
+    "inclusive_source_motion_images": 1504,
+    "movie_played_frames": 1500,
+    "movie_rate": "60/1",
+    "movie_seconds": 25,
+    "movie_size": [
+      960,
+      640
+    ],
+    "local_checks": "Bound local report145pytest tests plus185subtests, zero failures/errors; no GitHub Actions.",
+    "render_cost": "Bound p95 27.203734s, maximum48.198714s under60s cap.",
+    "draw_cost": "Bound median5.57224ms/p95 10.51921ms under16.667ms p95 budget; maximum85.38849ms, so not all-frame budget compliance.",
+    "wall_clock": "Bound actual Gallery playback12.004438/5.003203/4.003126/4.002507s; timing supplements observation. Natural return, settings/saves and parent progress restoration recorded.",
+    "negative_controls": "All14 frozen deliberate geometry/camera controls reject; validator checks bound reports. Not rerun by this reviewer.",
+    "saved_scene_reproduction": "Frozen exact RGB reproduction report bound to current saved assembly/source and raw reference; validated, not rerendered by this reviewer.",
+    "continuous_visual_motion_gate": "Incomplete; cannot certify temporal stability/readability without required continuous observation.",
+    "final_freeze_recheck": {
+      "freeze_sha256": "d43d6214f4ba23c5e95b6b0160bcdbe3c160b348597340ed8b03ec1a8e4d5d15",
+      "files_reverified": 2638,
+      "changed_paths": 2547,
+      "errors": [],
+      "inputs_unchanged": true
+    }
+  },
+  "independence": {
+    "peer_reports_accessed": false,
+    "peer_scores_accessed": false,
+    "candidate_inputs_modified": false,
+    "repository_outputs_written": false,
+    "own_outputs_directory": "/workspace/fortress-work/r27/final-reviewer-3",
+    "no_earlier_approval_carried_forward": true
+  },
+  "completion_scope": "All inspectable required work completed. Final rubric/acceptance remains incomplete for precisely the unavailable continuous observation; the independent static F08 discrepancy is retained separately."
+}

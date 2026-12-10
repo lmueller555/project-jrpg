@@ -1,0 +1,41 @@
+{
+  "schema": "project-jrpg/explicit-owner-acceptance/v1",
+  "candidate_id": "fortress-r27",
+  "frozen_manifest_sha256": "d43d6214f4ba23c5e95b6b0160bcdbe3c160b348597340ed8b03ec1a8e4d5d15",
+  "base_commit": "9b80cf51b4b58d6111b684b38a4ee63104cf1f22",
+  "recorded_at_utc": "2026-12-10T17:01:37.075314+00:00",
+  "merge_authorized": true,
+  "acceptance_basis": "Explicit owner approval after personally watching the reviewed preview",
+  "owner_statement": "It's ok, I was able to watch and approve of this myself, so merge it into main.",
+  "authorization_source": "User message in the current development conversation",
+  "scope": "This frozen fortress-r27 candidate only; no global standard or reviewer-score change",
+  "preview": {
+    "path": "gallery_motion.mp4",
+    "sha256": "fd42a483bc652380c3be49e642b5244a489304a419914e529c5aa901afda8f5b"
+  },
+  "technical_validation_pass": true,
+  "frozen_files_and_modes_verified": 2638,
+  "changed_paths_verified": 2547,
+  "standard_three_reviewer_gate_pass": false,
+  "independent_reviews_preserved": [
+    {
+      "reviewer_id": "/root/fortress_review_1",
+      "decision": "INCOMPLETE",
+      "report": "reviewer_1.json",
+      "sha256": "221949153273faf992a89d70dccf16fd0c219b1e2a464a07a40a39076a78e18b"
+    },
+    {
+      "reviewer_id": "/root/fortress_review_2",
+      "decision": "INCOMPLETE",
+      "report": "reviewer_2.json",
+      "sha256": "6261a618708db49dff030e8e2c732fda327d2b0678a5c24ffc31edfaaad1f18e"
+    },
+    {
+      "reviewer_id": "/root/fortress_review_3",
+      "decision": "INCOMPLETE",
+      "report": "reviewer_3.json",
+      "sha256": "78ac3c4129e46b0d0fea393ebbd316ba1a11de420c6dcb8d716d2beec507f119"
+    }
+  ],
+  "note": "The three agent reports remain INCOMPLETE because their tools could not observe continuous video. No agent PASS or final total is claimed. The owner reviewed playback and explicitly authorized merge, superseding the remaining acceptance condition for this candidate."
+}

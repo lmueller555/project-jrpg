@@ -1,0 +1,55 @@
+{
+  "candidate_id": "fortress-r27",
+  "asset_id": "fire_veinhold_fortress",
+  "blender_version": "4.3.2",
+  "blender_build_hash": "32f5fdce0a0a",
+  "logical_size": [
+    480,
+    320
+  ],
+  "presentation_size": [
+    960,
+    640
+  ],
+  "fps": 60,
+  "samples": 32,
+  "min_samples": 16,
+  "seed": 19,
+  "threads": 5,
+  "motion": {
+    "elevated_orbit": 12,
+    "low_orbit": 5,
+    "reservoir_sweep": 4,
+    "alarm_cycle": 4
+  },
+  "loop_segments": [
+    "elevated_orbit",
+    "alarm_cycle"
+  ],
+  "budgets": {
+    "added_triangles": 750000,
+    "assembly_triangles": 3000000,
+    "added_texture_bytes": 33554432,
+    "decoded_texture_bytes": 67108864,
+    "source_and_playback_bytes": 100663296,
+    "cache_frames": 16,
+    "playback_p95_ms": 16.666666666666668,
+    "render_p95_seconds": 60
+  },
+  "tolerances": {
+    "anchor_metres": 0.01,
+    "structural_metres": 0.05,
+    "support_contact_metres": 0.15
+  },
+  "moon": {
+    "azimuth": 120,
+    "elevation": 15,
+    "diameter": 0.8
+  },
+  "terrain_sha256": "45676fb8d26a1c2f5ab9d3ae9fd1e5b2c41e2c868fe2bc6ecb434423f0f1feed",
+  "assembly_dressing_exclusions": {
+    "coastal_lip_stone_1132": "Merovar local bridge deck intrusion",
+    "coastal_lip_stone_268": "Damar local bridge deck intrusion",
+    "coastal_lip_stone_272": "Damar local bridge deck intrusion"
+  }
+}

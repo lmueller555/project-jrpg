@@ -1,0 +1,3357 @@
+{
+  "candidate_id": "fortress-r27",
+  "blend_sha256": "18b4bddf8e49f887fd345d461c4ed34d6439ea435c707441a4c9e41858369b55",
+  "source_freeze_sha256": "7836b86232229a1713a5ead364e60d722161e1bbfad3fec3b1e4538c3f96f8d5",
+  "palette_sha256": "0d8cb7ff6f087de2ca3377eb3061eb9f3566eebb41ddf9924e8c8163b0946f78",
+  "inherited_palette_sha256": "b2776998647326238e5209addb38dc33fac54f43232757ddca57baf91f0da6c7",
+  "semantic_training": {
+    "approach_merovar_neutral": {
+      "source_rgb_sha256": "2c2da73a7386c3ea9f4a74f0a4431027cde9477fb03150af72719c959de6d5d3",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/approach_merovar_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/stone.png",
+          "sha256": "951c6550c54323bc7ae7e03dc8f54f12fd12c465f9efc41ade4d7733e95d3359"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/paving.png",
+          "sha256": "d775a24e65431b69a7520d52834733db9cbfab881d9cda6c2496926620c6b450"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/metal.png",
+          "sha256": "436a3e92b1fca062aaff63a9ff8d5b130d4cc344dc9b3eacb697d2206262cb78"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/copper.png",
+          "sha256": "2b2369e67e8ca84c88e5be588345b7a58f2687dda586c1b13b63c0a0f0df846a"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/amber.png",
+          "sha256": "a1d7689dbdf9f20c94bd16a242653850e9744bff96cebd6c15e4b609ccddcba6"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/cloth.png",
+          "sha256": "4d44db51dd6b9afeeb050a679c49b4cd30b91886a1d71b184d787844b8c73428"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/warning.png",
+          "sha256": "9349898a33894984d60e463f8f29bb70333e75a6806a94be2de3d3a0b7cee67b"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_neutral/geometry.png",
+          "sha256": "c7d0a5b2ddde68054cece111400132a77ff2f24e1b9cf1e1f0835800f3e6ee7e"
+        }
+      }
+    },
+    "approach_damar_neutral": {
+      "source_rgb_sha256": "974e10c983aac6e42ac91166b2450107f58e2a4ca58ae8605e4cb95ea16b6869",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/approach_damar_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/stone.png",
+          "sha256": "c2c20c3c4cf69a117496f76b10ee23c3c74092b082cbddaef8ccd347b3da2091"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/paving.png",
+          "sha256": "c6619d8ac4793a4efaf4db3235c1a18396c076fbc58de947087a7e4f257ab1a9"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/metal.png",
+          "sha256": "3dd21d64e4268ea8207ea1e994d466d1e2d9ed763fc14e3b0597d00fe848cdb3"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/copper.png",
+          "sha256": "2b7b26d43ed903f1876b98b6ad2a427fd7c5686bbad2ef57a67bc4b0e797e897"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/amber.png",
+          "sha256": "c9c1d640200ab4aee5bf48e48065623eaa9c5d6058c69eeef95d43f135b89266"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/cloth.png",
+          "sha256": "b2f784df20bd269bca991e80dfced4be2422bfffdfb8d59a775889ad7de4bb5a"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/warning.png",
+          "sha256": "161f89a41395cf00e96e1aa0e7855f9937bb52298dec166b9eef3186f6786dd2"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_neutral/geometry.png",
+          "sha256": "80c44fe423867bd97f191df1c2cc54b4b4ac89f17658635c6ca77c0c69c05b0c"
+        }
+      }
+    },
+    "cast_calibration_neutral": {
+      "source_rgb_sha256": "aea228c03e9de21d342f6fe2d8a88f77e7f19649f93b784d7d5b5613d3edad5a",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/cast_calibration_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/stone.png",
+          "sha256": "ae75a36bf0f8454f8323fd9bdd2f87eca3051da929ed765b4f6a850ae2ef5a30"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/paving.png",
+          "sha256": "1d445feed922cb84ebd00f078e0a894df2aee46b3b80a0f92ab5487f2af4f545"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/metal.png",
+          "sha256": "105307220e8e4238a074f77775fa8fe51059327af73bdc94b7402ccc3cf91c61"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/copper.png",
+          "sha256": "de46e9027d2a302b6b7a77ac60cdef03daaa8f96d8b652f2995c90b7a573645f"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/amber.png",
+          "sha256": "19e8c07a19093a9fe7216a19975f5ae094625863cfdd23eda0b5df248b422ba7"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/cloth.png",
+          "sha256": "25e86b35a88626032e6dc1205066278e6d3545a61c81a6eec8e7256409f600e9"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/warning.png",
+          "sha256": "6c1fc109b7d3eac4158509b7795ea2bd25c268308cc14f6cf4ed97a98a6e5003"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_neutral/geometry.png",
+          "sha256": "73d5aa6e71292551736d4eb80fd50a2bd4d9986b4e10a289e94d537b1e9efeb9"
+        }
+      }
+    },
+    "approach_merovar_moonlit": {
+      "source_rgb_sha256": "cbca3055fb743bdee324ed6a6a52ebe3281be351c6ba92a8383ff3d479bd29a1",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/approach_merovar_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/stone.png",
+          "sha256": "5ff9ac3095d2914d601dd3137a0fb4b8bce6d359ec27dc6f346ff4301527647d"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/paving.png",
+          "sha256": "279f9476c3549aeef1e596edd80ace61a47e509bc907d2879e3b19056509d71e"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/metal.png",
+          "sha256": "31f98d97c3f9999cf593dadb01c77a1787c3e20c98480e9ef25a81fc87794314"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/copper.png",
+          "sha256": "981f84ecdee54dcf2a5134d62bf4b10477329c0cfb714c325a9c736c900651a1"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/amber.png",
+          "sha256": "15832f7cf1fcb7fd88c6dd019d93691331325ff1df10c77df1ea4742adeb5030"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/cloth.png",
+          "sha256": "7510aef031a67980daa73a464c778bcd162ab4e1b0fd2e447f16db3bdc9dadfa"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/warning.png",
+          "sha256": "64478254a575a7386756446356e92f40829662a113004dff5dc8ed44acf71232"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_merovar_moonlit/geometry.png",
+          "sha256": "6743fbaca809822b35378636fafd7a73ae06690332dd11c73f80374ac2e1e459"
+        }
+      }
+    },
+    "approach_damar_moonlit": {
+      "source_rgb_sha256": "e16caf8d11cc10ae9b0d6e7ac06c7e54cb296d26cf42e398ce8cb4324ec18f9c",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/approach_damar_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/stone.png",
+          "sha256": "afd85e9b3ad6eaf73d9848cc43bdd9ac999c7e9637d8adbfd155cbeb5c74098e"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/paving.png",
+          "sha256": "43c8f71201a16a3fb2a447dadfdf7b3bb895bd74c68c5c38a0a32694c21f922c"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/metal.png",
+          "sha256": "1a5189246a2476f19b2259ab8d368f5617d816deb7211b140c5aaeece0d2246b"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/copper.png",
+          "sha256": "3e23e3a0aa9f11422b3a5e16d0bd48456906531a0d5270bd40e41f2aad7dcebe"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/amber.png",
+          "sha256": "778f811ed7d42d2fa97cfb30aea96d551a575b87f5f4271eb4e9a13aa961ec09"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/cloth.png",
+          "sha256": "6f57b3aae59b99a4a12830725bb10be722038636e18ed7298eaeed1b6afd40e2"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/warning.png",
+          "sha256": "e2a95f2865232d1df171753f4fc33efc1da47eadadd9cc10fd5d06b682302d09"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/approach_damar_moonlit/geometry.png",
+          "sha256": "9cb200c54a9874f375f4928a37b59739dc2820ce17a612e37f165ac8cc51574f"
+        }
+      }
+    },
+    "cast_calibration_moonlit": {
+      "source_rgb_sha256": "e8ff2de811a287cf942d0b9f0a1b84cf7334885a53171dcd4824db7999cae409",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/cast_calibration_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/stone.png",
+          "sha256": "0f8a3c179249341eed37dd12551bdeda615a0c88ce43aa3d7bf62d84d864c57d"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/paving.png",
+          "sha256": "6f673686677624d325d4af17e51ceeec254df85c9c2886d5e55d6bbb1d2f448a"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/metal.png",
+          "sha256": "953aa1239bfbab154e513c5b62b6c657b328c7b77776bcefd1c0588e940e8712"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/copper.png",
+          "sha256": "12b5dda968020cf90a931fd8b42b6133e06fcbbb9e0e5344ddec5e1ebbd6a19f"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/amber.png",
+          "sha256": "a6e8e0e414a47dd2cc30a60bc25e3c2c57233cb422247776ba1c6aa6562d8aff"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/cloth.png",
+          "sha256": "5aa657e17b73e9423e9f20ef2310d822bf5060014dd5161c40b363e67e9d2b43"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/warning.png",
+          "sha256": "619fb092d0dbf6ea85948535c3fb10392b1d83b51f3ef9d5ba381698556931c1"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_calibration_moonlit/geometry.png",
+          "sha256": "6835f1c789317ca5b3fb88cb029ce133531cd15590bc92501aec17094b1454ea"
+        }
+      }
+    },
+    "compound_elevation_east": {
+      "source_rgb_sha256": "a7eae1d96e6ad7269aad3bce96c9d5c6d76b23c3df15618bd3da2ecbe12c27bd",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/compound_elevation_east.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/stone.png",
+          "sha256": "06a66604a0c4b1faa0610098ae78e591f4689e6267ac9d9d54e37b8af8feed72"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/paving.png",
+          "sha256": "b9c57d0792fcbc9061670ab6ee5bcdbf78d2221b95efb0c5411d087094dfdd11"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/metal.png",
+          "sha256": "3d4974ac7a392560efc154f8e513b3b053f0e5c5ed05104f15327a49c2255eda"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/copper.png",
+          "sha256": "0d959b22603aa95bcfaf6ede34a15336f3486e6013b4787a03cbe78638cfece3"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/amber.png",
+          "sha256": "ca377e1dac7b7b64de116476e9a87b37a50e894bb08b739b0d65cd1bddd28a15"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/cloth.png",
+          "sha256": "6497af2f0f91587a635200e0ed171a3ebea171f963a15a5b3aac01bed3071e67"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/warning.png",
+          "sha256": "20088e5a8784e8195379610d7a09d9d6c89ef18130ea07101df20f23da011e97"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_east/geometry.png",
+          "sha256": "471ffd059de38ad138b0c4ceceb02355efec3590fd6e8a27961ab4d2ce75adb1"
+        }
+      }
+    },
+    "compound_elevation_north": {
+      "source_rgb_sha256": "b4eb91f4ccc388b6b3e8ebf5a652485f91c9227df348418790db3195fe1f4f00",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/compound_elevation_north.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/stone.png",
+          "sha256": "eb237e3e8c0e6572d9589fa1e2e11e62a2ac04232f0d68f4de1172c5afe0d8f9"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/paving.png",
+          "sha256": "9ef5a9e70dea0b135814f109d5a1795ccfb14681e6208b946d874d3dcf5d3f51"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/metal.png",
+          "sha256": "3c888bb6fdfd2ea7fb886447a862e9580aafd4261fa7b669c763316bd05d457e"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/copper.png",
+          "sha256": "1a08c26381964f8c9e5862b460a5f5bc9cb8e31b711d8eca4248a3bfa60896a7"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/amber.png",
+          "sha256": "fcae2bdf004740d0d696453821d450d2dc36479950c4074872dc8872b2d34500"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/cloth.png",
+          "sha256": "792b7052daedab3cd9109e8ac94de78aaf93424f0ffc37d4866978a8968a72a6"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/warning.png",
+          "sha256": "4caa2d4145bc1d48353160737880cecd9c1545c9dc5a8041c5a05229067cc6e7"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_north/geometry.png",
+          "sha256": "f85520b13e517d67d25f0725b80e740d4dd1f6892d1609deddbd2726c231a761"
+        }
+      }
+    },
+    "compound_elevation_west": {
+      "source_rgb_sha256": "4d3b7d815b4d347c130fbb36561b7c40cf3c5931dcf618341810645645a94c6a",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/compound_elevation_west.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/stone.png",
+          "sha256": "c2c3f42270e002bb28a8ad6ca4d7b59fb9e6934ca163686245076fd503a20c8b"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/paving.png",
+          "sha256": "f950bbbc6dd05e524c49d64797d9aab2774b4e3473c10f572d5d81920e081106"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/metal.png",
+          "sha256": "2bb9eef40522e66daf3cf531820c4bd520ed4d44981f579769f2d01601f9bfa9"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/copper.png",
+          "sha256": "1a5586a1c9f6318185aaed5060455d4049ca9924a985ead4e6b76d7c2b959689"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/amber.png",
+          "sha256": "57c43de9859f6a0fb9ef5363b58f62a495c9c808fb65660ab2b50b5f9a3b40eb"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/cloth.png",
+          "sha256": "4f7e7f92cc6b31678b92c983045565636f919d3796527ac50867d944beb66ad7"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/warning.png",
+          "sha256": "806e064753b9f0bd352f95077560f70486258572a76b78f1d5c06fc1cda45290"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_west/geometry.png",
+          "sha256": "ede0f5f9e994eaa4c49d2d9c76e85213a267319a992c50a2de5ebe3703b56f8f"
+        }
+      }
+    },
+    "cast_middle_neutral": {
+      "source_rgb_sha256": "4c198df6ef8ed096741992cd23fe1af21ee45f528935712aacc138df93d8d63c",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/cast_middle_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/stone.png",
+          "sha256": "d7cce8486c65e0c2f5c3c1c6da4b4f4ca1c7f0046d80f05f0d08a10cf2b83f56"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/paving.png",
+          "sha256": "c20b6b7eb9e2cdf44ee78cbba73f18cb373681402a4de4d70adc27bfcd9f42ce"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/metal.png",
+          "sha256": "bd164eea46d0fc969ad14138c5c8cf6faf88ff84512716fd8da6447cad613aa1"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/copper.png",
+          "sha256": "b80a5256d3fc82ad0ec03b088de6d4fc856b663ceba491e88b48db540ba0d16e"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/amber.png",
+          "sha256": "84921c063548b28952c8d6e27050f358102d773bc1e3bb91628e1e8d8f02f67c"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/cloth.png",
+          "sha256": "5b4beebf3b425121687ad4d0012b2d8ecfa7e53b3e850f005791062553cc9202"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/warning.png",
+          "sha256": "8b43c90e66888acc0e4bd22d3d65049461624eb0d33360ba493e680755dc0d2c"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_neutral/geometry.png",
+          "sha256": "f66591b4a2ff886882b09ea293576221d1c7da658f22c99f352e87cfde4f2c69"
+        }
+      }
+    },
+    "cast_far_neutral": {
+      "source_rgb_sha256": "1e47c59c715f4b56829c3c3b67bee3bc56b50b9445dba3a88ce7830353bfcff9",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/cast_far_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/stone.png",
+          "sha256": "466d18a12486cc9db2a92fe9e30cd0c3261b55c9d8cd7529500e5959797d1694"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/paving.png",
+          "sha256": "1035c9c2202678a65bbbaaa3cac32afd03d7492ab57638e4964dcfa0c7b70481"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/metal.png",
+          "sha256": "8cbe89822b7ee6795ed9cb8464c69f8ad6779678752712584e53dfb5fca25aeb"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/copper.png",
+          "sha256": "a8dad33a3438223c36f9597b78db0a0ea209d4e5dbe7c18a8c88cfa05e25c772"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/amber.png",
+          "sha256": "f41b54822abb159720852d0952b1a0efbf7d7b87c4d57615001ac9f5eb86d0f6"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/cloth.png",
+          "sha256": "c993540fec441a62dc925e18634df5b34bd862af17e5a5469e54feac3345a0e8"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/warning.png",
+          "sha256": "60a28d30b822e0a93fe72c63c1a6704da17a8764b4d04dcb8f3cbd076c632067"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_neutral/geometry.png",
+          "sha256": "6bd260bfd999192718159642fcc2777ff3617ead3e0fa0e22ad2757a6087163a"
+        }
+      }
+    },
+    "cast_middle_moonlit": {
+      "source_rgb_sha256": "f849bbf417ce182b91199a76c10ff2c06242c3fe2d5fd7b228c41032ee30588e",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/cast_middle_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/stone.png",
+          "sha256": "fefe92e429abf0f02735f1799e7273cf4c1d4f42afb6965054ad580f6c38f17d"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/paving.png",
+          "sha256": "7de06212eb4f260da8589da82dd2fbb119cce57ab12cb977b3fe403f451e742c"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/metal.png",
+          "sha256": "e1e53b84c998b164b641790bdc5cf9b38b58454b408a1fec775d11453fda8c11"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/copper.png",
+          "sha256": "40c49230d83ddecee9b9fa5edab79437c14786b6917e0d56437d85f4b2477df3"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/amber.png",
+          "sha256": "764a51966e12944fc33f05777009fe02d6c93cdc66dd63f7576c882142105bc7"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/cloth.png",
+          "sha256": "abb68a90f8d3109877c5d5e3b36b9d0d771839bedcb04b3a4d7007698d1b1fbd"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/warning.png",
+          "sha256": "440696075364a522b582a3282aea1e8994335b7a5a4d109b0536f55f7495bf10"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_middle_moonlit/geometry.png",
+          "sha256": "f3edfe259654e6f562e27c50cac98cc4435178885664a80cb2c9decc02ca21b0"
+        }
+      }
+    },
+    "cast_far_moonlit": {
+      "source_rgb_sha256": "0b40aea0081dce596ec221b4f9900b997aa020c4f0bd9f0e53303e7c7e841ccd",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/cast_far_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/stone.png",
+          "sha256": "659b3a80c340a7e32efca34d04333fcd8b44639cb3366742d268305fbc6b604e"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/paving.png",
+          "sha256": "203c9ff0911ce6ae42d6e90f4d482c72c90458e92a7b1d3bb5f6e3787096ed91"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/metal.png",
+          "sha256": "6dfb91d2d6c03ec09855b3fa0ca01aa433c4df0ab6c86af461c36a036e12fa1f"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/copper.png",
+          "sha256": "34698cefaca56af9f074f42e68dd20ea8b673ff484bf402478ccc595f3552ba1"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/amber.png",
+          "sha256": "59b056dfa9531ac518c54a7986c2daff34491fad74eb163fee5d229cd6d31742"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/cloth.png",
+          "sha256": "1385fe7437e3dac25274da89871bf1c92c7b7f4d47f627d53a0c22e7b880442c"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/warning.png",
+          "sha256": "d26b50b1c275f69a61f996346249af8e4320b460b55f00f70d392aec6b4e75d4"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/cast_far_moonlit/geometry.png",
+          "sha256": "fb67909e5f08ef9bac8d179aeaabaeb9e8471f726ce5189274e0bef57ac42286"
+        }
+      }
+    },
+    "elevation_east": {
+      "source_rgb_sha256": "999aa8e05d1ceffb60dc3c9496e4b3de2bf592133e9e57a268d70ff670928508",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/elevation_east.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/stone.png",
+          "sha256": "93b59693993d18ff48d023e4751bbff260e3be63f43ede7db558da24b59c1c79"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/paving.png",
+          "sha256": "2be9867da67d545e18e05a647c038f68ebdd7fe2da88f737e0a20960436a7fd8"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/metal.png",
+          "sha256": "567046f5c4958178e01f0628058e1b0a7738628ae81af5bbde868ba56f91601b"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/copper.png",
+          "sha256": "df55c0a89a93237df2869f0559b86b575ad01639ee90626d5e7b72f3e7cbdb0d"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/amber.png",
+          "sha256": "2be9867da67d545e18e05a647c038f68ebdd7fe2da88f737e0a20960436a7fd8"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/cloth.png",
+          "sha256": "2be9867da67d545e18e05a647c038f68ebdd7fe2da88f737e0a20960436a7fd8"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/warning.png",
+          "sha256": "2be9867da67d545e18e05a647c038f68ebdd7fe2da88f737e0a20960436a7fd8"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_east/geometry.png",
+          "sha256": "3a15fc6ceab58be3b0c77b0f74cc14ca7e49e1692b3ba6cdfbacc8de763f5f3e"
+        }
+      }
+    },
+    "courtyard_overview_neutral": {
+      "source_rgb_sha256": "5943bb2f2dc3b53c201c5585d16e174211dbd55b1bd3089e94a5273e7570f5ad",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/courtyard_overview_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/stone.png",
+          "sha256": "86fb43cec69438c1b8efd96542ebd96a67ad156def3515673e7bdb589eab9ca2"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/paving.png",
+          "sha256": "da013c66c8604cbde5a4fb0109dd6f7ec1c1943241dbf31b6077a5a95a94171e"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/metal.png",
+          "sha256": "88ab5165c12d08a0664c5b60a59b5f835f9f6f636db2b698d1824a4126aa7de9"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/copper.png",
+          "sha256": "92432c6a48c09333ff7b0c997d83f2946d3d3b873a0ba5abab31edd5a839cc07"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/amber.png",
+          "sha256": "ec375492aad6f745f3cc0a7dc7cc29126a8ba01d4658ecb269170949e339ffd6"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/cloth.png",
+          "sha256": "863d2bd966e1b3e979392d418c7ccecfe3e410bff17e31f7b36f08c80cd7c7ee"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/warning.png",
+          "sha256": "71ce2d354fb8a3ac7bbe7208465a6425034dd50cc5ca897e543d65be3f49fd59"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_neutral/geometry.png",
+          "sha256": "dd18818fc67f2a4d7f024709b8d9941f477d12aec923db3b2efe10ffc19a9f7b"
+        }
+      }
+    },
+    "courtyard_neutral": {
+      "source_rgb_sha256": "13eb9a3846a65379ad0e565bda0e2e0b71e9efd13cf16f60367ba6f79553d73f",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/courtyard_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/stone.png",
+          "sha256": "878432e6708d7d976bd87db5f8e8837c3c238869c2a5d4de3619cb35023abc91"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/paving.png",
+          "sha256": "2a241d7b34bc82f379a6bcb04f38c223853595805cbe748283cd048749880ccb"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/metal.png",
+          "sha256": "2e9662ca4ecfff9634969f304d267f2bc7f6d53f42997296d99a6fdabc708e43"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/copper.png",
+          "sha256": "598b6c21b788bd7bf9e93500e6baf2fb1b5fa51e394103faddbfe274c726b485"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/amber.png",
+          "sha256": "80cc13132efba6b55bc0ce8422e8ae0b99eb643299e4e6dd772633e73ad9406b"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/cloth.png",
+          "sha256": "fb5eb60395564f14292d28b8ac0a33dce8065827c3f55cf4b4cf61d847e4c1b7"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/warning.png",
+          "sha256": "086ebf261a1765c1f366e7469d1cc12dc2b63fb98c5ac4222bec97550338e19b"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_neutral/geometry.png",
+          "sha256": "a13cff97b347e0d715e26882ff0f7b43904939baf55cd9656862ef4d76655c46"
+        }
+      }
+    },
+    "compound_gate_neutral": {
+      "source_rgb_sha256": "99573d4d7a44e77681b886e8e61a311bdc3bac899f4ae3021748d8e886732a37",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/compound_gate_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/stone.png",
+          "sha256": "c0b8f438184c9765998952ad77dce40fc26e3979bdca1eabdd150a331d8314e0"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/paving.png",
+          "sha256": "c316497f45055b08f3942ec93e3d5f400f732f1e73cf5c249857e2f2b2fda3ce"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/metal.png",
+          "sha256": "629ed0a86117f6fac1284bb1a2aeda8a56495ede361bf2299b98d0f48205997c"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/copper.png",
+          "sha256": "3a1fe381b6518d6d4a60cd813debc0458ee218a77d6ef00bd142ee8e3e52e2b4"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/amber.png",
+          "sha256": "60aa13180aea7db0123b89524c72ce5c7a4a262b2144dd4f20cd7108f72c099d"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/cloth.png",
+          "sha256": "0334f0ab07f73edf701f60821c04cacb9e491323216759ac9b77b5a2a4855819"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/warning.png",
+          "sha256": "8be8aa11938ae7c2e8a7c16808bac15acb9e9035304f4f284d2e48342a5eceb4"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_neutral/geometry.png",
+          "sha256": "8a34b7a6ed05838e10603225e1248c0eece4e01c187832a080fc81f4eaaa7395"
+        }
+      }
+    },
+    "courtyard_overview_moonlit": {
+      "source_rgb_sha256": "e803c6db78b93632eee2d3645b6b973e957b9f210977a21ad0d583dc0ea2a580",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/courtyard_overview_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/stone.png",
+          "sha256": "3af6cb2d5b77f872b233a35afe97f24e8577ac4d9bc0ac1dfb7c0f53d4d0f0cd"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/paving.png",
+          "sha256": "f9e029489a939ee1063726cc1220bc08601b6dfaf69c9d53d96bb68fb34e2672"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/metal.png",
+          "sha256": "b50b04ef6c25cbf6eac7c68d53d24fa8d4585ed4246ee7be35a7d02003c82813"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/copper.png",
+          "sha256": "8fc0675d4507a11b4e504fb38a88763c73317eb5ac6bbcffd40aa38181122c70"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/amber.png",
+          "sha256": "705cd742daa5d8b805c7aab4652e2f8933788f5bf0d70fc31e18358221d662c4"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/cloth.png",
+          "sha256": "5684991dc9433f8a9f2e85cfccef244c9334ebfbedd6a4565e64fb37341dfa3c"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/warning.png",
+          "sha256": "c351570cbbd2e09232a8b41dc8aec5ac3468e91dcc241279e2962b0bd311ba3e"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_overview_moonlit/geometry.png",
+          "sha256": "3e066a0b3e598d47742394177c81a7a57c6bfb802ebf2b3c67991804601637d6"
+        }
+      }
+    },
+    "courtyard_moonlit": {
+      "source_rgb_sha256": "d4de456a0748e6de84b7424c76ee9237b90d4f4b82aa35edd8924f364f949a45",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/courtyard_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/stone.png",
+          "sha256": "189870c882a02a5b311ee890a24c974701ddd4ff0ec694a5253ec29ef5b0dc2e"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/paving.png",
+          "sha256": "2ffbeb0af0dddcb91e585d460a80729d0a2d9799a9f4c9152e415991cb3d913b"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/metal.png",
+          "sha256": "2b3838ab3fef65be79b3588cb318a484eee0c999a7e38a163457e9b62e35a865"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/copper.png",
+          "sha256": "1e3f804d4c00dd60eaa789854e079d46bb673b38595bb3a98325301a840e1a0e"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/amber.png",
+          "sha256": "6dd198d432ca88ed1e5cbcfbe991e46fca2e7ca77686d0e9c4b722de8e62c54f"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/cloth.png",
+          "sha256": "f304f1da346f586022069d49b77d5450a45d01df6404d19d0aad09bc9114e829"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/warning.png",
+          "sha256": "84a46cea4ea50f0f01571df948d1b440bbe7bd8bb5057afd025a60988aacb21b"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/courtyard_moonlit/geometry.png",
+          "sha256": "dd350415bcef68713fd7aafc8e48e9cd39feaf50f3468f7612552d75c1395ba8"
+        }
+      }
+    },
+    "compound_gate_moonlit": {
+      "source_rgb_sha256": "c3419e7d58beecc27473cbbe637b0ddce46dbbdd3ec59a7110264915ae0c36d8",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/compound_gate_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/stone.png",
+          "sha256": "3a616eabba71d40cd83f1fc9bfcb54f65c104ea9826cecb8a5688e56dd774467"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/paving.png",
+          "sha256": "02604feee8abd6619504c2d8434bb2241120eaff2f63d86b5630082dc6231bc3"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/metal.png",
+          "sha256": "66b97edc3108e086d955f899f79e5f8ee74bc85f019eb6b461e5ae8e4ed1a07d"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/copper.png",
+          "sha256": "40f91f9da3131825417071b6a203dd7ee21f9fa040868a5a6cb8fa868da03bc4"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/amber.png",
+          "sha256": "98333d8a1e530d2a612be4393bac3dcafeab6b8da2ae4d7f5c323390ef232e6a"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/cloth.png",
+          "sha256": "1fa8030518b429af782b74d7f687bf4b760beb00e9a769d7e6878995d4226144"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/warning.png",
+          "sha256": "f82984ceadbcde423fa8c2b3ae4fcf0b014958362e7f3ceed73435d094896c70"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_gate_moonlit/geometry.png",
+          "sha256": "82e4fa88b948540bf5337a8e1c73d6542bc351b33c9dc8e61aab28b93efeea42"
+        }
+      }
+    },
+    "exterior_east_neutral": {
+      "source_rgb_sha256": "46ed087ef53c99154eef2e01dfe44688700f0755926270f43cfde3c57de4c02c",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_east_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/stone.png",
+          "sha256": "5206404c014dbad07432188b76d72c0c42f13318d13ca89b93a8681bf84c60d3"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/paving.png",
+          "sha256": "f20d98a780b6632555d8d49f0368858ff61aa652a6cfa7fd13a0236247b20bea"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/metal.png",
+          "sha256": "6f0116df58a9ff495ade86689711930eb1f8d7beaf7beea5155f0540b1397656"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/copper.png",
+          "sha256": "505b40d5b878fadead00a256fa59f0479d8596052da2785a1ea8cc41a57394cb"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/amber.png",
+          "sha256": "f921ef4d08101e396fc6faa658b27ab571ef28e0c89e89e34187ee137ae14464"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/cloth.png",
+          "sha256": "ca69614cf43eb44cfeab0b4c6ddd4119da6a2a6819f1f620bfff34b8a0589262"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/warning.png",
+          "sha256": "477c8ea2f170f8d3ad7803c557d6bb2e9ad0b8ba3c155b92846eedcc7a95d999"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_neutral/geometry.png",
+          "sha256": "aad922bfd68ac33f3bb57940ca5cf9ef9849599395d62372328314c43bf2350b"
+        }
+      }
+    },
+    "exterior_east_moonlit": {
+      "source_rgb_sha256": "5507ce6a82fa7f4bf4099deaa5d9c4b0bb107b6327ae2fe6b61818fa6e0fd8fe",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_east_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/stone.png",
+          "sha256": "7d08e22a4e9fe60ac9d3affd1e5d2fd43c50e8fc9318f65fca336861d2595deb"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/paving.png",
+          "sha256": "0c6082268c26b2893a7143144a92adab97191487f56ba1611b3cb1ade2fa283a"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/metal.png",
+          "sha256": "3626814e3adb99828add2239e99eb2a63190e5ea4529751a602bc44cb61d80c9"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/copper.png",
+          "sha256": "54127166bbc4a75ae8edad3288849b42bac6c3345a04f4159ca6885c37961e62"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/amber.png",
+          "sha256": "8ac379fdbb97ebe45ee8f6c462274e0ddd2880acc1999e8704c861194538d48e"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/cloth.png",
+          "sha256": "25398eb9327b4eedff2f0bafa13b781496303ea724e450e6d69f9c3fd829ff6b"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/warning.png",
+          "sha256": "5dd70b72c582028aa114a32882cd1f8c28c1b7377a19011feb2ac9b8f1afeac5"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_east_moonlit/geometry.png",
+          "sha256": "ad9886a46f9f8ae0caec646e76ead3519e1a7d337bae79e866e552254f63c0a0"
+        }
+      }
+    },
+    "exterior_north_neutral": {
+      "source_rgb_sha256": "e5f521b5743450bdd6ac643e0573a3a87b32afeaa0caac1eca2112d6c1f375ae",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_north_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/stone.png",
+          "sha256": "02cd27eb0d8274712323a4b512b857e3059c81441c3353fe87b4d31aa7295e15"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/paving.png",
+          "sha256": "5615f7af027c7ae4cfe240cd4e1f7ceaea44705ae4eeef1271a49d67bae7643e"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/metal.png",
+          "sha256": "ea22a6562f6eba0523c0b58a5d8a8c153bf01f8f8ffa43d9a85ce34aa36f491d"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/copper.png",
+          "sha256": "d0c3cb77c4e4933360d5caa31448f7b0b568d448425c579f0eed8dd86e2c5302"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/amber.png",
+          "sha256": "3454f53f540692dc704e47c0d4eb2ab14207f57bab161dab8069581cbdef0020"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/cloth.png",
+          "sha256": "db4aa61459f93709b7bf22602c0bce7b64c8bc65ea8fb61504d81b08cf090c73"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/warning.png",
+          "sha256": "6befd7113888c8bdfcc21478a65073abc72955a5f4726fa801b5e095f6399f75"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_neutral/geometry.png",
+          "sha256": "292ba657211cb03a59cbe11da31b04305e671aee5c13ed739630ae14baef17f9"
+        }
+      }
+    },
+    "exterior_north_moonlit": {
+      "source_rgb_sha256": "2ae9c02c6c6f24ddf5358eac07fd59aaf40a4f211d14b7f2017571af948b97b7",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_north_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/stone.png",
+          "sha256": "b7786fcf6491905593410ade2922a12765199fad0a9507ec8b096dc65592c7d0"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/paving.png",
+          "sha256": "0bfb0979140fdfbfa8cbdf476c502bf55da57994b9da4ba687594a0ebb4e30f7"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/metal.png",
+          "sha256": "05871a26f74fbf489d6460bddf3ce56ddf7288b200f60b79a601d744f32586dc"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/copper.png",
+          "sha256": "8141fecdca1ad17c74f7693c68ba8cffe921fb120fd1b22f8903b63f6297dcd7"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/amber.png",
+          "sha256": "927035cfc1017ce7cfe5c6ede727b890f12a625445d3cddb65e041eb1b7cab29"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/cloth.png",
+          "sha256": "3add0da080d6b37b808bc48831e67de6fda200dc40a387daa8eea74d10cb7bb0"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/warning.png",
+          "sha256": "50d6fd1604d1d99f6552b2f323977faf900b845f926a57e8b131e25327b43b8c"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_north_moonlit/geometry.png",
+          "sha256": "46bb206b50c4a1d7348a9b0039f245275dd9f01d0ac179529f5200afd44350fb"
+        }
+      }
+    },
+    "elevation_south": {
+      "source_rgb_sha256": "332aa33aa84a34edc92f2ffaaabd85ce78b9875d84073f7c075b7f806adc9887",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/elevation_south.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/stone.png",
+          "sha256": "9602ca7feb90ca855f8339ebbc728576c723cc7ba2223e19930c54a9778ca8a4"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/paving.png",
+          "sha256": "39d83edb658efc97759f0a4ecaffc0645e711c129c057b1aa6fc2e3a0dc2b875"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/metal.png",
+          "sha256": "a5ab0aad75c49752c39b8edccbf6f28768ac6c0649ee0c57c2ee729c9f24d93a"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/copper.png",
+          "sha256": "bddc3fb5a33ad0da0ac6e29af2c21cfe3ce25419c0171b024d781cbcba17de3b"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/amber.png",
+          "sha256": "0560656d9373a9ef5b66fa7669013517424a2ece4482a101203d3010f3c4e52d"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/cloth.png",
+          "sha256": "ffae8691e7dd47fdce19d56d069a4835ad8705f89f580e0e1d18e7f43d116b21"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/warning.png",
+          "sha256": "3d5309132ee2d3ba126fbd960572f11e2af322ab63e0b32116cdee04672518a3"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_south/geometry.png",
+          "sha256": "c72b3defc773ee75d26dde68eae34aa5fcd98a8ffd4e894344a37e5d74d64880"
+        }
+      }
+    },
+    "elevation_north": {
+      "source_rgb_sha256": "e7cd1240f36e650b2e199b4dd3b63af69c66765c567fc40934b7719409d1ca78",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/elevation_north.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/stone.png",
+          "sha256": "1c9121717b75569be640a17d8fbac21e5733fa2df0390cda6603cca02d21e776"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/paving.png",
+          "sha256": "9eed1164212c95ec0543f9a8ca4c84164c4b8bfebcc256cfca49edc429bb733d"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/metal.png",
+          "sha256": "1b21a5b270ceb3886c9c66944fd652fd018d11a5ff98dc105e74c07031c27bc0"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/copper.png",
+          "sha256": "717f4d4444fc09807b4a28c6c5f54f9f16311aa3b0031bdef0008e455c57450f"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/amber.png",
+          "sha256": "8e196fffc85a0859357a7cd9ce87bb0371718e6dff17353ddbe5a909633b270b"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/cloth.png",
+          "sha256": "2da449564ed29ab8963fdd1dd1ac4a2205a9e81fff9b223dd55602c15cbdfb7c"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/warning.png",
+          "sha256": "772ce2809fe5e8ddd20c01918d48a72b5227e33be8afc0eed513d21ea4249f39"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_north/geometry.png",
+          "sha256": "16b5c0bd367203811bbd4d738f95e20484baaf8e1aeeddb88011a43db0185166"
+        }
+      }
+    },
+    "elevation_west": {
+      "source_rgb_sha256": "46070e4d267487458fce20ecd0469b0378f32c84a8e62df1976795031979be91",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/elevation_west.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/stone.png",
+          "sha256": "d2b0757ad5fdc20f4bd611c7a58048e21286eccb28562d0ea664d3687e958f1a"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/paving.png",
+          "sha256": "b0dd5ad8543e1f79f2059fdd4e57c379be9ec984cc451f5e111c6fa55f18ffd0"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/metal.png",
+          "sha256": "e3dea63e8ce78b17b634ef9cfe4ff82f7e7f674fb15bb49d1e49ea5a11326ae4"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/copper.png",
+          "sha256": "8623bb04adcc3fe4e0068957b32816de4fb612578887cc4b74ff6c9c3484236f"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/amber.png",
+          "sha256": "c7e32a1770e6669d697b5e462323a41c5142f67b75cdcc96f159f0803db89ba8"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/cloth.png",
+          "sha256": "d8fe3d01e14694796918c3e5aafe7077c498f5048ea33df51930e5bbcce95889"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/warning.png",
+          "sha256": "df6b806a7b1c61b9176b71fd35939c0cca12815b756495b11e9ec2751551185b"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/elevation_west/geometry.png",
+          "sha256": "08abffd65d566015e649253b4e3e095a3f2430fe993fad8fdff3bcce82c7b2d4"
+        }
+      }
+    },
+    "exterior_south_neutral": {
+      "source_rgb_sha256": "f5c6fae801df3b2800fd677b94b077186f8c040e568a2e8731f8e54035b70434",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_south_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/stone.png",
+          "sha256": "c30d4556f90257a4b76db8ab823ce9e0f92007893b083919d36b66c73054bb77"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/paving.png",
+          "sha256": "b90dd07dcfeef213005bbda4307097ed01405a3209ef0d5b589f4037e47702a4"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/metal.png",
+          "sha256": "5387f4c072640ae62187c7d8167538d33aa8773c52a51acd685eb0569c6e55c0"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/copper.png",
+          "sha256": "a108ee2ad98cdffc6e68f7bb7648219a8c1a3e20da87f36d0d3a035fd1a34958"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/amber.png",
+          "sha256": "2144cfe0606172ea085261d0c413877b7ca83acfd278cdf11837d0e71ebcca78"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/cloth.png",
+          "sha256": "39c4e387b697d925793272dce40ab3169338667b94d1b15df5006349a94c039a"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/warning.png",
+          "sha256": "db4f1670d560f88ff80c4fa7e0eaff517defbf01b65fd965ef4a66153c00e7ff"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_neutral/geometry.png",
+          "sha256": "fa348cd36da44c836c31d794c6a2d0aede853de6cc61aaae955b9b7bfb0113ce"
+        }
+      }
+    },
+    "exterior_south_moonlit": {
+      "source_rgb_sha256": "4155deaabb3d5020ffe7ae8c6146d2ed3e149f74388d6e240e8d9a36a1e25302",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_south_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/stone.png",
+          "sha256": "871448713a0e71e0b3ae1b39f7cf80ea5d18177b89634b43d2afadb3b62487be"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/paving.png",
+          "sha256": "9cd9b08e73fd7034c99854272587b714516adc2533d02d267ddc33e5215140a7"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/metal.png",
+          "sha256": "fc7bee72318953fc3326e543725d3cca20b9403f4fdee55629cef3dc34f53b82"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/copper.png",
+          "sha256": "bdcb763e13da8f5491e104cbfe1aa99b6253c9d487efc90c3ac872cae5e19157"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/amber.png",
+          "sha256": "dd88c09cccd39c49fe8c1906cb0b4dd47a1615c32331e6dc3ada12caf6eec49b"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/cloth.png",
+          "sha256": "33c838a02d0c8ba197a5b862d93a7dfe7a60d5b3624abcd55a0bb2db91f7ecce"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/warning.png",
+          "sha256": "371166dfd4182cdfeec36b5ba39d9153b9b2b07234bc55359b201e3ace1dc19b"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_south_moonlit/geometry.png",
+          "sha256": "453696bb5d559ea6f0a8a39ec0f23846d20f3a3804427ae92f5d0f72b75523be"
+        }
+      }
+    },
+    "exterior_northeast_neutral": {
+      "source_rgb_sha256": "09a9183c294d92a01fce953be7f06172360dc5fa0aec26df02fc95a9c2351eac",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_northeast_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/stone.png",
+          "sha256": "b5aff1d5d551ad808c59eb8d15f62cdfa96bdf3a56dea4d0f895ec285f8909a8"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/paving.png",
+          "sha256": "9a17ae90a5d0c1d7166ce482bfddc3837be417ae095e97f447ddd64200bf4d3a"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/metal.png",
+          "sha256": "0f2919442ee45cc42f277cf47f061d972ef324843fe0a05deb41eaa53b858e89"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/copper.png",
+          "sha256": "254d29082bb1faac36ae7ce6232c9593da9aa2da8aa70ab914fa945747335996"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/amber.png",
+          "sha256": "e9ee4acd04025485800f0a433d87df93fbbed57f81da506a0e1816993ade2df0"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/cloth.png",
+          "sha256": "e3b520e56f472ca2716625b4d6de9eb32cef278ec238072a83eed0ef62ddbaa3"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/warning.png",
+          "sha256": "05bddf651ea402640c34aed6978b126ff19300b5cda30820a6ac37757b8110c0"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_neutral/geometry.png",
+          "sha256": "1587704e8bcfe1b8eda62c732978eff5e25a8e4a957c1edaf9d0a9d7fe66df7c"
+        }
+      }
+    },
+    "exterior_northeast_moonlit": {
+      "source_rgb_sha256": "be809d25025bfb77c014abb8c395f7e544e3bf051092d717b5be3a8a07a131a9",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_northeast_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/stone.png",
+          "sha256": "8d888c8482a4a0b3efbae625db10cd906e7c5014856277c562ba06be0c9f5b9e"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/paving.png",
+          "sha256": "0f8d6b3a3f03ceb8eac3c92b866c67628f67d8d82e7a2e92555c78b79bc8ccc2"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/metal.png",
+          "sha256": "6526c2c91f8a9889658215e29faf60271193637d3707a2d4d53f3fc898f181e7"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/copper.png",
+          "sha256": "0525727053a3694114e6145d18b4c0b995d141b1b45d5306493db87bb726a394"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/amber.png",
+          "sha256": "755c2b58e1d8d36f5934ccb1839dc3952224476b9874241d83b7f5e49815e143"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/cloth.png",
+          "sha256": "0c0d96f17746c2dba8142e8fcbcec4c4995429333430384207c96e3334bd517e"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/warning.png",
+          "sha256": "3216186f4f0f56a43728ab08c4f0f360f0dd1cd731580b014ee0b567670c5d77"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northeast_moonlit/geometry.png",
+          "sha256": "de70f5f5297f36fa5dda204fdef99e5321fb01ae35aeb5f7e9c0ea748611e80e"
+        }
+      }
+    },
+    "exterior_northwest_neutral": {
+      "source_rgb_sha256": "cfc5d54ab2fdf880f407a494d67fdc3a3393a2d3dd591c4fca56acee58efe84a",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_northwest_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/stone.png",
+          "sha256": "ac3a78359e065f38719448ea2bb28e9681afed9321935eb6843f2eb8427834c7"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/paving.png",
+          "sha256": "6341bd7d5832a901b853ba0463617c44624e75f2a3137f586e86efb45606487c"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/metal.png",
+          "sha256": "19fa40e28fd2715b5abb10c3f68bac67a3f070e92f6736a6f4bd4baf63cb523b"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/copper.png",
+          "sha256": "b9d1dbee7e2060132f4458928a7baed2fc3883798ac96624b82ed94f81873029"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/amber.png",
+          "sha256": "f122e2e62052512038f564855e1f58c247e35bf6bc9801566d4ec2e79a321c63"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/cloth.png",
+          "sha256": "871672f4d7e34683900ea8b726e1523131d71f800f6e7a785370d7f6954f87f5"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/warning.png",
+          "sha256": "c0cde8de4fa4a1c508cd5e295ec7d6c53ae80d2e57c56ede0459e8df36f5ad33"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_neutral/geometry.png",
+          "sha256": "7d9fc01d52a689714bd5c855d1e15d12d465ee547ef02cd1d050763ff968316e"
+        }
+      }
+    },
+    "exterior_northwest_moonlit": {
+      "source_rgb_sha256": "b09fa9d3bc88bb2d7b7baf4f5fe24f6f702a0c9f9aee05fb6613487655ca57c7",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_northwest_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/stone.png",
+          "sha256": "b5f397aac54905701f900ad123f2e82b134116688cba066b6ab543ed17fc42c0"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/paving.png",
+          "sha256": "9604892f8d9c28cb9cf1db9766d7470f5f207fef0705aaa2698824249410a761"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/metal.png",
+          "sha256": "0098e18722299ec082bfe72c0a0c5ce7c5f07c6e75fe7a26f6b8c7e5d593469e"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/copper.png",
+          "sha256": "5dfbb7d5855e85248d7aa348f053e8e8d6270a9ee81d5ac573ddfca90073e4b6"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/amber.png",
+          "sha256": "dd1696278aa674cdb824540326aa56419688a030c275f4fd16ebc24b76967d11"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/cloth.png",
+          "sha256": "f760a2df73e4f8d6d2cc141a29d34b4a65d25cf36a7eb9597ed3d97d1b9ca67f"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/warning.png",
+          "sha256": "2cf37a52fd8d4c58c7485460c7dd0fbdcf9159b9ec40d82ac91d2dd95459d953"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_northwest_moonlit/geometry.png",
+          "sha256": "66d6ccff606072a59bea24f596c5b2057d9b8b52f966f03fc3505647edc21384"
+        }
+      }
+    },
+    "exterior_southeast_neutral": {
+      "source_rgb_sha256": "75d4205f32e93130aae464e64f105b6c3eeceeff535caf05d181f6cdedb3ad03",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_southeast_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/stone.png",
+          "sha256": "bb9cecf721b60601e1f17eb73d4f89be61cda42c4a1bcfd53576dc8375aeae69"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/paving.png",
+          "sha256": "5a2649adf3bc7088534393cecf7f34978e72311bbfc756f394facf7ad8e03fcc"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/metal.png",
+          "sha256": "f6f91a9f7e8d8a591e8a0de97cee41ee62a2aa2dc9f1bfa92b9821a704f85b25"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/copper.png",
+          "sha256": "5103274dac0f45852041437616efd0c6109f70b5b92380664861cf22503e162c"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/amber.png",
+          "sha256": "dfb47522e631a1834804f483e2021dfb1d72f45a4c805587337c9b1f128ff64c"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/cloth.png",
+          "sha256": "d277eda6e40d7b4efe6a1958e3d0e1093de741083c8f20212ad7710deff84843"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/warning.png",
+          "sha256": "a73b41dca5a0916d82bd3cb645ba04170da0c3cbca81f2dae189867c24ed76b7"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_neutral/geometry.png",
+          "sha256": "88e821690532b1eda0659a6d6b647f60d9afb30ba5833ce770565bd36349a5c4"
+        }
+      }
+    },
+    "exterior_southeast_moonlit": {
+      "source_rgb_sha256": "3939506065686582cc7248b46f44082f94c2fc8ea41851be8102e9a0b0d75139",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_southeast_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/stone.png",
+          "sha256": "4782b91d60ea5fb37ba8142fcca65e40237d26de2297c53902111110bf13f002"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/paving.png",
+          "sha256": "8eac612dcfec78e30311d48faa7316990fb5723b8e0e08c5e051f676976069ce"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/metal.png",
+          "sha256": "01b579b7e3574bd0839a9f9a2e1079242fc10cc38d84854da3c87864d3714fa1"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/copper.png",
+          "sha256": "98de9403f3ee3e59cc9b3602c79161bcfda35199c860a2d6418c13ee83724c85"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/amber.png",
+          "sha256": "6736a54333803f4cc6a166e3dad00b01745015025a8d231ee85d28d6ae57b6a3"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/cloth.png",
+          "sha256": "3e617fd908d0c890e9eca8c0d8ef672b53ac6d03e1f589e3d755b3ebd50bdb41"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/warning.png",
+          "sha256": "ee2bda0af0080cd1bc39e5acddd2eefef5667fa8711255e50dd07054fced1e81"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southeast_moonlit/geometry.png",
+          "sha256": "924cd94e90aac87c2416f1d4bb300fa7bf5550ac261d866132ccefa3b63401ea"
+        }
+      }
+    },
+    "exterior_west_neutral": {
+      "source_rgb_sha256": "b382980ed7d9e85a97c2c9c68bf9b8d5f29c3290ba622753f798ca7f01725871",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_west_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/stone.png",
+          "sha256": "224b8dcefd675baacd8d8042363d1ef3a3e65690f55d85ffdf70fda81130ce0a"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/paving.png",
+          "sha256": "c11c6d858e86debb6fedbd9493f572620bf439ab29491cd2e25fe85a061016fd"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/metal.png",
+          "sha256": "86a0ae28167a0b97d1d89f1c2c1ef1c46efda83770c79f5cf20649c4f6559ced"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/copper.png",
+          "sha256": "9c6334ab603607ed25ca37799f865bcbb721d5a75da6cd0e223513b48ed40d1a"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/amber.png",
+          "sha256": "b593a440b3d0977dd5e5668e2626a94e492b7aa45c755cb5f0d76fd81d2c6879"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/cloth.png",
+          "sha256": "0729fc897adfcde26b1822f75e8c103ce725193f9ab8365ca0fb51af0550af6c"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/warning.png",
+          "sha256": "83498b4a30c94e2fb5d72ea06f8ff08666ed62cb9c0148adf276f43d6c237560"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_neutral/geometry.png",
+          "sha256": "04698bd551057dbf34aa113e02568ab98b646826d7c751e671cdfee2129182cc"
+        }
+      }
+    },
+    "exterior_west_moonlit": {
+      "source_rgb_sha256": "594ea58a77f418663e40686b03b90679b770caf1c7617683dc1da6ff2d89c764",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_west_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/stone.png",
+          "sha256": "b772edae3a4bf95f7a1894d61c2f96c6a98083216b2e85c4f55c74ae5975474d"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/paving.png",
+          "sha256": "adb629eddf2445fa28c2b67e4d928a4c5d06ea58f7923da5b7ef38900b29f1df"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/metal.png",
+          "sha256": "c8eed45f2ee38949a8de421e2315fa9b86b1a78b5f93d6db9b04623451c4da88"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/copper.png",
+          "sha256": "059f827a5d9159215c7c27e4396d5ff28f33b01369dfee40abedc4f384e31ce3"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/amber.png",
+          "sha256": "8116dea50c0ddcd4525340383b54c0dc3b0f353db45ddc441b26065e4e3b2d54"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/cloth.png",
+          "sha256": "29a00b34ab2fb8380ac6287c0fb8ca361431fc6ab5a0c30d1f1edb4939e26a49"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/warning.png",
+          "sha256": "55062bd87015b6a171c6aca568c5a3cb945dc1858e742f1fa9178c4867f577ba"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_west_moonlit/geometry.png",
+          "sha256": "27bddde117b680905b96f7bd4148a7f9acad6e2d61c0c07159c4f6aa1e39217c"
+        }
+      }
+    },
+    "exterior_southwest_neutral": {
+      "source_rgb_sha256": "6da163f617f16972ec0e3763a446833c3f1e3d1ff25262c37cdc5483cb49939a",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_southwest_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/stone.png",
+          "sha256": "5bdca820fa0251ebe769edb488292a1001d8b19045a63d248888a4f56af44c11"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/paving.png",
+          "sha256": "0c3b49401d7d62f82990cbb4b7667c2fa05dd4ce9ab9480ba08efcdbddcde6e4"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/metal.png",
+          "sha256": "a37b81b4fa4ec1922c664d068f880db086c9b7c9b24831630b8db37e59743664"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/copper.png",
+          "sha256": "4f801109a0a998106e879b5be399933414fada69faeb5444a9d7bfc2fcd4c672"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/amber.png",
+          "sha256": "0f7a68bc6de1e686c9516fee875f1ae76b903f6dd18d724eb6473923ff667c34"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/cloth.png",
+          "sha256": "579d0a6d4465ec1c935e556929e205164e892920463b05f4d785650ee0bf3caa"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/warning.png",
+          "sha256": "d1ffa37b8a2cb1fcc2fd78eb308cf1819cd35e0a92dcbef049731ce251b4094c"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_neutral/geometry.png",
+          "sha256": "1f230092b8b35b1c87b37f44273c52652e54c14bea479787e67cb36c61bf12b1"
+        }
+      }
+    },
+    "extraction_anchor_moonlit": {
+      "source_rgb_sha256": "fe04d499aaab694d585ba2dff4c372ee3e58834eef819852e22febeb68e745bd",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/extraction_anchor_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/stone.png",
+          "sha256": "5a1a0b979a3f8455cf6b0945387d5c0041636cc2d5dd177a6006ec427b2bb59c"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/paving.png",
+          "sha256": "7c207d55f31c647f65a2572e384ff78743ff8cae8afb372dc0afa8307c0fcfe5"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/metal.png",
+          "sha256": "3fdcbb86825c7e338bf69e8b9fa472a877f5cc3d719bc045a3688d73f0669df5"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/copper.png",
+          "sha256": "3f4a6f6cf8535333eef72b10ce398ac0c2ef9184e0195a8e2f7fed56062ee175"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/amber.png",
+          "sha256": "c5e4eb7198f572d27bd8462466bad6aae3cb22213fc45f1b9745e5e4a76c81d9"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/cloth.png",
+          "sha256": "01612caab8b875d8b3d7be94a0aba1b2148cf20de08095d5297890664105c36b"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/warning.png",
+          "sha256": "7c207d55f31c647f65a2572e384ff78743ff8cae8afb372dc0afa8307c0fcfe5"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_moonlit/geometry.png",
+          "sha256": "14c57a3eef4ae207e4d51015aad96038f38e12792ab0d2a509f3f90d4023323a"
+        }
+      }
+    },
+    "extraction_neutral": {
+      "source_rgb_sha256": "7d78cb1b16c91f64d7f2db701abedcaab80f090af7b865dd151abef5e528dc06",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/extraction_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/stone.png",
+          "sha256": "fd27a95f3175321cffba85a73feb45d95e7bba14d20a591b80744fc6642cd551"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/paving.png",
+          "sha256": "182369db24c165815ed629346f55cfe0e44db225f62d582ba6b5cabda9eda95b"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/metal.png",
+          "sha256": "357d46671e76525f1256e702ea57dd42030bbecc09f9287b499bf784287cbff7"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/copper.png",
+          "sha256": "d779485037a404576849a262ca727ec9a4915829a53dba96b8eda6522eabf49c"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/amber.png",
+          "sha256": "d6959c01fde99fb547e2fcf3123190f222070b499448e7a55fab3934620d2ada"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/cloth.png",
+          "sha256": "05a5481e004a069fe2b5608c6ebe81f6167ffebc6577d108d9c5fd5d8e22f202"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/warning.png",
+          "sha256": "182369db24c165815ed629346f55cfe0e44db225f62d582ba6b5cabda9eda95b"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_neutral/geometry.png",
+          "sha256": "718f888d9edeeb061a9d8ef2af8c40d48aae216e127a57bf9fd947c0ca53fa3f"
+        }
+      }
+    },
+    "extraction_context_neutral": {
+      "source_rgb_sha256": "63fb35cd5a9c883a723f789276b4223069959c0bd4e64e64e8892f03f25f02a6",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/extraction_context_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/stone.png",
+          "sha256": "030fbc9e088231d7a2faa47b2e621fe1262b4054a08f50027f0bc183cb8a2604"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/paving.png",
+          "sha256": "42d4d720a59033110805c18981ec6d92898a67d7a368710de467d15c44d9fae4"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/metal.png",
+          "sha256": "cfb3a2b51b0a58d895a13fbfe20d7297e1c527b6c161c64e524450fa8cf8f1eb"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/copper.png",
+          "sha256": "a0ea7598ba6e54d8d65c4243183d5fdc49ca0b4eb5553cf5a9903b62f52f4481"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/amber.png",
+          "sha256": "75979e1012f1b2f6b238cab0c6db16f4b443af6ad1588b9481de1f0a96f3a0c6"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/cloth.png",
+          "sha256": "ff01bcf5be209083d25edd4acc80ef81484e983222463fd3cb5f90e4753639db"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/warning.png",
+          "sha256": "42d4d720a59033110805c18981ec6d92898a67d7a368710de467d15c44d9fae4"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_neutral/geometry.png",
+          "sha256": "c4dbb700546cc05db058ecbe7659bc9b5a90a63b590035302f9ff7d8b192fdce"
+        }
+      }
+    },
+    "extraction_anchor_neutral": {
+      "source_rgb_sha256": "d5111b591b67db565fc32d05468171bdd73f6b78d66e80167974e5dda5f12fbf",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/extraction_anchor_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/stone.png",
+          "sha256": "6d48225c8f9ca433148dccf79124cfa642fb8570c823c147162fb9aca5e43dff"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/paving.png",
+          "sha256": "626097a926d6375d825f746fd803302f8057a8fdb40c656ee2917349f6ed5eb1"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/metal.png",
+          "sha256": "808b6ca9ce6acee996b27fa20c82c6c213ccb60e5e5276ca38f6bb90ddf974e9"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/copper.png",
+          "sha256": "91633ae2c422202bc0d89d1c95a698df76cde66bea36871415abadd95bc10db5"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/amber.png",
+          "sha256": "9503e6d1b46b94f36440092e869aef1d38c57d4cb2a6e98d736b8621cb884f67"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/cloth.png",
+          "sha256": "e4311b7a0498c5427f2d82b1bec001038a8c4b3c6b6a778b04c7337728234a3d"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/warning.png",
+          "sha256": "626097a926d6375d825f746fd803302f8057a8fdb40c656ee2917349f6ed5eb1"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_anchor_neutral/geometry.png",
+          "sha256": "1168bd7afcf41cb444f2d554b019f50411c971cc7c889b66280ecc0826cbe2f6"
+        }
+      }
+    },
+    "gate_damar_rear_moonlit": {
+      "source_rgb_sha256": "0bc1733f76d05682ab474fa21ea38ee07decc7e8c8d0da4aa0850ae6be8be9d6",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_damar_rear_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/stone.png",
+          "sha256": "36a7568ae00096e54b2fdc715df03fb6d24b65ca4c2bf94d6d131b9de0389499"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/paving.png",
+          "sha256": "d5b7a95e11caa093452b6288dd4ac54029eb87141a4088c9edf4f4eb8bab2f90"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/metal.png",
+          "sha256": "12bae23fedbd9929e5fdf10428a37d6838b6bc8626e8785662ec069cc9f1479e"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/copper.png",
+          "sha256": "5bc02ab898b84904e070273cccc31b57770d94106e08e61950b341fe3821137e"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/amber.png",
+          "sha256": "7e12de293651a60bdbdec7027621431709bbe4f17d91238528aefbdcf6e2dc61"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/cloth.png",
+          "sha256": "f7cbca4aca7c2fdca290b99ad881cd06df3ca64c0a79d038b0ebabdae9948ee7"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/warning.png",
+          "sha256": "4323153e47a906126f8174af44747a0d298c7d07dba55bc28ac76b8a65c59e03"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_moonlit/geometry.png",
+          "sha256": "8c5ed087abf352c4d15d7132d4430f5bb47c95142004e540c4dba4cbeb8aa9eb"
+        }
+      }
+    },
+    "extraction_moonlit": {
+      "source_rgb_sha256": "3a848dddc01aab26d36d73cd4b8bf47d5c658d78d5451f6c0f37b69af8f829ec",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/extraction_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/stone.png",
+          "sha256": "786cd31044b010cb5f54c48794a62279664ed9e9f02b1cfe313f3d372b44b950"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/paving.png",
+          "sha256": "8766f165ce5b58795f36e47027f5166df9d428d6c948755ed4fa097f1fff693a"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/metal.png",
+          "sha256": "aec88f69ec32acb3821b92583113bf8ffa72bf6227c0ed0b883907a86fbe3704"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/copper.png",
+          "sha256": "0f1a1f283506b4e36ff19207b4d3790a76d898ac440e75cfbb3a659197447200"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/amber.png",
+          "sha256": "07c11cdb8fa15230c53b9a94741fd12e8049dcae06c5ae767c35ada0b2502efc"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/cloth.png",
+          "sha256": "0bcf5f34d635207e5c9068c5e5fb6360320f9b41ac592456910f995f21e79238"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/warning.png",
+          "sha256": "8766f165ce5b58795f36e47027f5166df9d428d6c948755ed4fa097f1fff693a"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_moonlit/geometry.png",
+          "sha256": "90a4c171585a7431246a9071721417fb795d94019149e5ade851d99f4879a97d"
+        }
+      }
+    },
+    "extraction_context_moonlit": {
+      "source_rgb_sha256": "822e94e2860fa0c6a56946323bbee032f8caef2cc15af86626f555cf6a0efd68",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/extraction_context_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/stone.png",
+          "sha256": "123e9205d939b2c399809b3ee168772e509523afcf5ee95503245e722e59cfd3"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/paving.png",
+          "sha256": "663c169ea917834816707a78a22d6fb409972954bc3f3dfd5669d11d686ef846"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/metal.png",
+          "sha256": "aaafb9283f7a001e95272fda594df23a6291a75281f17607c18d8acc08834f7a"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/copper.png",
+          "sha256": "86eb7f246efd4f43d37c2d4c52506cdc4962e90f6e043fa697014ffa34ab76a4"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/amber.png",
+          "sha256": "394960543e23029bcce7b9b34d438f41058f38f1468ddb017ac0d38d1e3b9c3a"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/cloth.png",
+          "sha256": "b95da1fa243610705e5f18ba586c53bc579576402f32b526c2f31bf1eb202c92"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/warning.png",
+          "sha256": "663c169ea917834816707a78a22d6fb409972954bc3f3dfd5669d11d686ef846"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/extraction_context_moonlit/geometry.png",
+          "sha256": "9e3b03b093d68c084ea55961fea356e08b65a33ed8b323cc8fe51fdd3baa2d6a"
+        }
+      }
+    },
+    "gate_damar_side_neutral": {
+      "source_rgb_sha256": "15dbf52ba8efabb27a750f62ce70ef44d9c0e656f9332e4cbd8ba91634d5ec65",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_damar_side_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/stone.png",
+          "sha256": "13647f1b37a708cb7c6d952edaa447c784dbafb3212d77fdc416b164b4050049"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/paving.png",
+          "sha256": "b4ae1eeb59bf39381070753f1c9ed548f7b5571a78ce7a027891a7781a5eeee9"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/metal.png",
+          "sha256": "90d72c03b3fb3f3c80841b80c7adafdb94e10c76290bff63a924ca73ada1944a"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/copper.png",
+          "sha256": "df27fb1e275f14e61e9c9ceb156a7ec887c565e50702ad04fae3c107f91cea9c"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/amber.png",
+          "sha256": "67d184a6b096b71339074d294215efc6b8a294a1fa46ba358da1542dd577ecf3"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/cloth.png",
+          "sha256": "b4ae1eeb59bf39381070753f1c9ed548f7b5571a78ce7a027891a7781a5eeee9"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/warning.png",
+          "sha256": "15198c7aa1ddeaf3b2876dc9dae0e8fd61cd38a84c29d4696168dac33aa8f2d6"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_neutral/geometry.png",
+          "sha256": "242065eb9c4976d42eff3e8e1452e675576e25a9900ee44798e47e65aa6b2e84"
+        }
+      }
+    },
+    "gate_damar_rear_neutral": {
+      "source_rgb_sha256": "bdfe8fed153849c1f423cad2ed77854e7677c3c8088cf913295cdae671a58b2a",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_damar_rear_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/stone.png",
+          "sha256": "01a89c0c99c971cf8ccbcca204f4fd34a82059341744d2f07da2bbfd9031d8a5"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/paving.png",
+          "sha256": "36ae63f1ad675a0474e373daa0902919e18496ccfc634ab24ff81841eec43fdb"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/metal.png",
+          "sha256": "fdde3cd5bde03cdc13a69ad7c2d18346b5b2a9f46c4e8f074e6e1a48184295e8"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/copper.png",
+          "sha256": "406cb2d38d5daf0010f8d4ebeb652f1ae40629b0ce92d0a823197cf9bc0e57a5"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/amber.png",
+          "sha256": "d280eee3cd9e28f9a254cb76313b26a353157a6baca83dcf5dbce465eba7241b"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/cloth.png",
+          "sha256": "874d45fff61a4096a27ea6d766feb43bf5cee89d0c5c7b73b4f325e9ef8f35a4"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/warning.png",
+          "sha256": "ab1bf3e03675cbdef700a8f4a0f8b86ac5fadea3f9f244571a4ec782922a77a6"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_rear_neutral/geometry.png",
+          "sha256": "72032dc80a2ff3b47f7d28b4e8be399291fb7a97a4639cecc68a83c0d8579147"
+        }
+      }
+    },
+    "gate_damar_top_neutral": {
+      "source_rgb_sha256": "5a1642ba1279b96780d60d0b25ab3cca140143e75917bc7b37fd44b79920e61d",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_damar_top_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/stone.png",
+          "sha256": "ea72357b852177c1caae2c4bfa21e722c11dd836524d724823ad7fde659ff725"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/paving.png",
+          "sha256": "71c2d262c1530ca9fd24d9917ebb4878214920b285bf34788c0e35358cfb3381"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/metal.png",
+          "sha256": "0dced3e3a7eeb18af6c1df0e53cdddac21fba0dd511547a8d96b3fd006a90866"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/copper.png",
+          "sha256": "a861a11ac82a0cccc69f57d407525d16fe52c6d38afd1a3f5a0afbc70eccbc69"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/amber.png",
+          "sha256": "2a6992282d869658740f28c652ff88fb6b0b61ce31f4486ff10a806ed51b97ca"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/cloth.png",
+          "sha256": "71c2d262c1530ca9fd24d9917ebb4878214920b285bf34788c0e35358cfb3381"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/warning.png",
+          "sha256": "43664cd6fc58f613265310c5b89ff7f3bdf898c9fc1a484f219ceaccf9b4359d"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_neutral/geometry.png",
+          "sha256": "43f4ab3c5ce2fe71f4b7e1c73645d7bf25154c6b1dda43d5a79b192bcd089a71"
+        }
+      }
+    },
+    "gate_merovar_rear_moonlit": {
+      "source_rgb_sha256": "8c14ae30ea075e4ac995e369c7efe59ddb6039702016b76da77cddfd961b76e7",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_merovar_rear_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/stone.png",
+          "sha256": "8b0d1993c6835a26b9c204bec6e7a2c070d19629790815cb5c868f30d8d85ba4"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/paving.png",
+          "sha256": "1373b124c8e4aea8b35468d9149c7befdc54ff13eeb12a36726a5f9dbff4de4d"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/metal.png",
+          "sha256": "6ebc762675936de0c6af7af15e99d4a7e279434e05203514b20bb425fb66d27f"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/copper.png",
+          "sha256": "e25980253f2c7ffefdbd14a5d59c685c6c1bf12aa30ab4ccee6a52ecf8f57a07"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/amber.png",
+          "sha256": "7341522b3d98b2ee1a736fe6574c4562e819a3f9086e87c40d780349e1279343"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/cloth.png",
+          "sha256": "6f8d288574c27b17a84a193eeadceda40d359abd8cae2c758ef2f0af5a4ef48a"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/warning.png",
+          "sha256": "43ad79dc0fa96958cdf7df178f3aeeb0557bed395a508e67416afa935a996586"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_moonlit/geometry.png",
+          "sha256": "d5714cd8c80992b03f574bcafdf126d81e44f89d0d54f0977246c1dde916bcea"
+        }
+      }
+    },
+    "gate_damar_side_moonlit": {
+      "source_rgb_sha256": "82d46f8f87f16c781bd3eafaa5e0640da3972469f1a01feb37418f15b6dd6eee",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_damar_side_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/stone.png",
+          "sha256": "ad6f7c9b4fe5b3d661be8b6f63917dace8b820fc9e1528faa7a0060164b594d1"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/paving.png",
+          "sha256": "08180fc352a596cbed8fb2015339c3a5e304b31be75b47ad74af0eda963992ce"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/metal.png",
+          "sha256": "60b08df432acd10472708e6d08dbe9bd4e2421c91b4b71f197b9fd0232e53b5b"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/copper.png",
+          "sha256": "9bda730c8615fd2c62ef11200600ef50f292a1d42a01021ed2c728e60c3ce5ee"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/amber.png",
+          "sha256": "c19f96b3a636bd5c940de05cedcc5b7cf5e82d5b8bf71e2abd7d9a417abfa2cd"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/cloth.png",
+          "sha256": "08180fc352a596cbed8fb2015339c3a5e304b31be75b47ad74af0eda963992ce"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/warning.png",
+          "sha256": "076503f0bdea09a0865c182198fd55cac3a45f0ce19e43099e7f370f7eff3e39"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_side_moonlit/geometry.png",
+          "sha256": "5a9059b692c9beb8f8c521ff7eae20cbf4fc530ad53261eea74cd43627872f46"
+        }
+      }
+    },
+    "gate_damar_top_moonlit": {
+      "source_rgb_sha256": "a83f8a11b13e5980165eb1569e6c17f38ef9d2e873be8f9637c841a62da0ec89",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_damar_top_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/stone.png",
+          "sha256": "7a9d4d6c616c0e3a222572e20e5d20649ed3de4bc45477ef892db570e9b4b4ef"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/paving.png",
+          "sha256": "75f289876c19eebc42d509086e9cef7486000ef56f1033ffca1d368dfef4e70d"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/metal.png",
+          "sha256": "d0e7f38e5602b093f2f821481823ed1f1a279e84a89acb4ad2ac43a14021a310"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/copper.png",
+          "sha256": "678af8de340c906f468f361fc9ee94b32443cc391fa0f21a27fdbacb57a4347e"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/amber.png",
+          "sha256": "a8e64c40c9a02b7795ead6e0043ef4b4f3737398a0116886b631fc98e2308c3f"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/cloth.png",
+          "sha256": "75f289876c19eebc42d509086e9cef7486000ef56f1033ffca1d368dfef4e70d"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/warning.png",
+          "sha256": "84b4e45c538e12f6f275aacd772db356edb4563e34de223538fb01d7d64a2b65"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_damar_top_moonlit/geometry.png",
+          "sha256": "db9d8724c57fc5d73e6daa4ac0ae8a3cb8235c741359731418a1ef9c365950c5"
+        }
+      }
+    },
+    "gate_merovar_side_neutral": {
+      "source_rgb_sha256": "eb39bf2ba298a32fb0826bd28fda4c87a5c5200070775e99aa24c7814409ebd5",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_merovar_side_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/stone.png",
+          "sha256": "690edadd38aed25eefd8c327504a69c1070bf7bb969836051b6142c0e9153f47"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/paving.png",
+          "sha256": "8491a8437c6e2b40c408e8fe8133e4d048d41c1d9826bec1d42c82860ae5dd1f"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/metal.png",
+          "sha256": "f489886de71bc69d646405ce3b09f0ae3a5295083015bacf9d3f2aee7fa7e68c"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/copper.png",
+          "sha256": "c27301e1ddaf978d966bd746bc32ed9e5a192ed2d2d2b5ab646e655413962e62"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/amber.png",
+          "sha256": "105cccc31b59d20f3e3111ff558d332d6f29738c4b160f707d334428ce58cbda"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/cloth.png",
+          "sha256": "8491a8437c6e2b40c408e8fe8133e4d048d41c1d9826bec1d42c82860ae5dd1f"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/warning.png",
+          "sha256": "f131057b812b4fe8e925e9811584863996618530df429e6c31f44cbee796b019"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_neutral/geometry.png",
+          "sha256": "97cbffbd1bf7aaf541def6aa7a29b2f85b3a265b56b3f7294cd1ea73b4d62870"
+        }
+      }
+    },
+    "gate_merovar_rear_neutral": {
+      "source_rgb_sha256": "a6419ae07d50b7b796db470a2a8d199bb188cae44a33154e2037c5f23abe81c7",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_merovar_rear_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/stone.png",
+          "sha256": "214afa68ef092eac9732c1e9934a1a5d60358d5ec06d7c0d87ddcb7fb990c40d"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/paving.png",
+          "sha256": "45d6a38ec5a4ad1252de3becd28d3a3395c80f8d217efaa09f6c666afb3ee866"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/metal.png",
+          "sha256": "d70a24d575059bdc63aa1761ed6ab5c7f46042a0813b38cadc645df49b8166bf"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/copper.png",
+          "sha256": "2fa04d014b87a73a2d91de5852d48ef427ba57333119c2fa291b35b091c77351"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/amber.png",
+          "sha256": "71188b2836d86bb0c2dc7ced4b6b3e9a19a163466e53a09ab0da128682ae4298"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/cloth.png",
+          "sha256": "7fd8c1678711f7cdabf5149caaedd290d4b086773e62e98aae19bae96cd1f246"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/warning.png",
+          "sha256": "819e1a9bb41dad5acb5649a1d4e678555b004950fb78f30bf157704743b44b35"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_rear_neutral/geometry.png",
+          "sha256": "c56963224109a5b0f380e344562816c5b050b6cb31621229b551a868fe7d78d9"
+        }
+      }
+    },
+    "gate_merovar_side_moonlit": {
+      "source_rgb_sha256": "15af547b30f1866cfbad9082b2b1225c36e27a5988c2051cb210b690e36c7a3f",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_merovar_side_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/stone.png",
+          "sha256": "26d26795055ced76bd48a740988ea913154541a8fd5c2caf454f0173052f5f45"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/paving.png",
+          "sha256": "17721ca4c610ebc985bac71f57057181c00482a709cfedb7247a1b9c643cf7db"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/metal.png",
+          "sha256": "dbd3c8df8c7e5199cb189ff7197fd6b35671e2108292313ca561042f73da1ed1"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/copper.png",
+          "sha256": "a6fa3bbadc15e48f37688840d217509402dfd116e8ac7aeb8dbe0ade82c375b6"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/amber.png",
+          "sha256": "71ff34f64605abcd87814036fd9b131a3c00488d530fa069dd592e7053c1e49c"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/cloth.png",
+          "sha256": "17721ca4c610ebc985bac71f57057181c00482a709cfedb7247a1b9c643cf7db"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/warning.png",
+          "sha256": "a747665553d14f25f84c920ac43f3a5243b55d1b1900f02da31dda0403374604"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_side_moonlit/geometry.png",
+          "sha256": "0eac64d5ea4cea9acefa90ecf2eec301053c6d588bdc2f67c0276895f59b099a"
+        }
+      }
+    },
+    "gate_merovar_top_moonlit": {
+      "source_rgb_sha256": "007892a02934eb4c68b85894068fc13beea290b2702de5b199f09ef7454962eb",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_merovar_top_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/stone.png",
+          "sha256": "32ced41ba1fee94915e0fb0fe3adf4af10d68948e6a1b3bf5e4f326e43287e25"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/paving.png",
+          "sha256": "a1e55da3df7755770a0e765a4c07955c6c37ac215af0e020d3ee778d73754dc2"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/metal.png",
+          "sha256": "d1fdf72a2aba6dadac879141ce8e1ec83e467498390d86e9497a3ca85e8e25c4"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/copper.png",
+          "sha256": "64782dc34461c5be9ab78ebbc0b1249ef150eb927269ef3cc59ffaacffa04917"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/amber.png",
+          "sha256": "19c9e8c3fc65c2f50b35060e31edc54420617897f2c6dabc6d26c802bb41a369"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/cloth.png",
+          "sha256": "a1e55da3df7755770a0e765a4c07955c6c37ac215af0e020d3ee778d73754dc2"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/warning.png",
+          "sha256": "43e96f29ccb36a7361c384550567925dacb801b3287916f683f7ecc6a88cb81a"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_moonlit/geometry.png",
+          "sha256": "7f0b4553e9c46ef4fba38c92cf32c66c16d2c9bb4493c8d0d6804d80723d2813"
+        }
+      }
+    },
+    "heraldry_detail_moonlit": {
+      "source_rgb_sha256": "0283a7a8e2b557942130764128fe7a05920fbd6a0387034e6c68360e30eeae2e",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/heraldry_detail_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/stone.png",
+          "sha256": "3ef522e2df42600071f9eb006b5a7d956e3a1d5440569ad959cda687fdf315a9"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/paving.png",
+          "sha256": "dea62f7b3709144f00958aad9e39534a0a68a2622c4b2a14927975adafd995a9"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/metal.png",
+          "sha256": "765aef79095217d110fa12427af616813879437ee28dd01b0a897a5bf86ab6c7"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/copper.png",
+          "sha256": "b6bda1479dbc1152e4daab1e65bc97194ac2374f72f52e210f1f8ee5dc33db21"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/amber.png",
+          "sha256": "5ebb0a37f0e0200219d20d251757d6034b350c08227f76f66056479a3bc26b6d"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/cloth.png",
+          "sha256": "7159f5d244175174fd0dc68a77a879086cc320eca426493fd2e43cf30a09f743"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/warning.png",
+          "sha256": "dea62f7b3709144f00958aad9e39534a0a68a2622c4b2a14927975adafd995a9"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_moonlit/geometry.png",
+          "sha256": "4782eff5e0c978edb9e6cc2fc151fc4119a544a9fe1edf70fd1926c908c9ec93"
+        }
+      }
+    },
+    "island_context_moonlit": {
+      "source_rgb_sha256": "6329e9afc042f4d24e6813e89efab8a136059f17e32a54cfb565f497ea0acf89",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/island_context_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/stone.png",
+          "sha256": "8a606a9b31fc8a17a1a409a9c4f2b34943348e87941fd8c6575f7a0626100d33"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/paving.png",
+          "sha256": "3216542edc409af51f39144ef57062a981a23503e561d1594b0a25e8598b26fe"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/metal.png",
+          "sha256": "01a2f45c4adfd3440746d13944b331b19fc40a52f4e0352c6db1a4da43d3acf3"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/copper.png",
+          "sha256": "ddaed8b0518c245576f6a6b75d7c2c61269102e13fb6e915c7cbdbce25236e83"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/amber.png",
+          "sha256": "b5c1f274004535567bc644b56020cd9ab0fb0cf2f334d2ecd430a979f7a28ecc"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/cloth.png",
+          "sha256": "5558e980d94522df66c35e0e5723612974d0d64198875a04d8bb7f09ad59510a"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/warning.png",
+          "sha256": "b3cd221d8989469f18f92f77ada77036cb30516ee8f4fbc154fb21e6f05ddfa6"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_moonlit/geometry.png",
+          "sha256": "7a4c8cb3624ff9f1b6e52820cbe3c9b68ea2c9d0e1fbaa733bc21d0f9549a6af"
+        }
+      }
+    },
+    "exterior_southwest_moonlit": {
+      "source_rgb_sha256": "706cd0f183d6cb2e02ce92adfc229f3c374a207d94d066d5a1511ac5ef42cd85",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/exterior_southwest_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/stone.png",
+          "sha256": "17ee0afc4e6e6d753f431ac7c76172e5230385f40a7d9455b875b70f344ee656"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/paving.png",
+          "sha256": "bb7eda3cd9ca78cf8277763d3bc87861fefc85addcb334e18c581788035fc7f9"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/metal.png",
+          "sha256": "1aa52cd0bcd5f9624d3385583a2cb77c7450cf9079f2feba6ee38bfdc3649efd"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/copper.png",
+          "sha256": "b2df6dace0f3f93e6f73ae8f7c753d61aeda504ae071083b22af9082d48f3e6e"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/amber.png",
+          "sha256": "b02b8f106bddefb124d541c6dfab2a0efc4d27fd04cb842876248be6148ed8b8"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/cloth.png",
+          "sha256": "90a76a93af1527c08694bffbce91e1ea376992e4abe024129efc57649dba1b4c"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/warning.png",
+          "sha256": "652f517a76679e7cc319d96c09497937278ed69b801ab9557a0c79fd76a2d663"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/exterior_southwest_moonlit/geometry.png",
+          "sha256": "41ace6b8d6c76237bcbe06b2a105e5e281a814e13b7deecbc5a0b1b8e09df11b"
+        }
+      }
+    },
+    "compound_elevation_south": {
+      "source_rgb_sha256": "07999429e337f6aae6088e360048802397e71cfcad6816b7f1007b9403899694",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/compound_elevation_south.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/stone.png",
+          "sha256": "4924ca61e378a50d4378583ea5559a3c20c3ebf60ed92cdc7590b8d4da79124b"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/paving.png",
+          "sha256": "8fb8f3be23cea658f738a0cf8483f0cae12bac1f1b97917ef2c39d6cd6659a76"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/metal.png",
+          "sha256": "f56efdaba0d7e582eadaf7369fb652c14cd5e0ed234f8dc51e4fa136b18dd4e0"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/copper.png",
+          "sha256": "e6bb4b30d03202dac14a908f3562b0abba27f45d679d1bfabd69a444d8fad87d"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/amber.png",
+          "sha256": "e677d56f2e453d040ac38673855d2c08259b0914e23407906ab6a97d0486e255"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/cloth.png",
+          "sha256": "566e3012663f034e27101c8241a7ee8dec866c7fa72e2eea2a73c3bcfebd1332"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/warning.png",
+          "sha256": "03e5e49eec0e590c1bfebabe9fb29ce919cda430ac205b22c7c6abe29fbc9af9"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/compound_elevation_south/geometry.png",
+          "sha256": "010d5f738c99feffd8501f77cc26a2a09a95977b284e24478ce0c24841653e9b"
+        }
+      }
+    },
+    "gate_merovar_top_neutral": {
+      "source_rgb_sha256": "7d824ca8647a0f742cc11c79be214316143be3a537f9fbc0e519bebbd4cf2d61",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/gate_merovar_top_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/stone.png",
+          "sha256": "ef506fb95c373cd82d5f838af8ed9a402f014090bf1b17396141adb6f532c105"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/paving.png",
+          "sha256": "b46eaa09ae523a7ee118148e765caee1399a0b6004d7dbb11120e3e40442e759"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/metal.png",
+          "sha256": "65d7deb56a6429cec2866df775076b60849debb6a7ea9f23b303e0ccef629bc3"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/copper.png",
+          "sha256": "bea2902fa20c20d212274aa868dafbc6efe0058ca5f5a7d457f12de368333704"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/amber.png",
+          "sha256": "54c26b7442974eea1e597ac6e47ab47691df3e746d18b310d5eab029db69380e"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/cloth.png",
+          "sha256": "b46eaa09ae523a7ee118148e765caee1399a0b6004d7dbb11120e3e40442e759"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/warning.png",
+          "sha256": "ae6812d9618af551f94f8fecb8f6a32b48e58915e949c7c5952dd21841cb0a26"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/gate_merovar_top_neutral/geometry.png",
+          "sha256": "d79def376a4076ed7f42f2e8eaf7583c75d08d4927c056d3706ad9cb6317cf85"
+        }
+      }
+    },
+    "heraldry_detail_neutral": {
+      "source_rgb_sha256": "b75f8da462f874b2f6249c050d7301afc28c9ff92b6a3bbcf4e2d1fed1fa1680",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/heraldry_detail_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/stone.png",
+          "sha256": "109d839c630c72d8413d24a530fd1c38d3e04085b1a8d327a945944e635c3b3f"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/paving.png",
+          "sha256": "fdd8b6f4659c44823cd83e6e4932fc2909d86d72bbfcedc64e5c345d20d1f367"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/metal.png",
+          "sha256": "0a48be0bca7ca579b8528bf4cb561d81df41994d785f9567b2b1c99ca4b61401"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/copper.png",
+          "sha256": "461aa13f66f0eba3b7b3bdad793093a68feffe61572e581bab9bdb9eff39d288"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/amber.png",
+          "sha256": "3345cdd5d627468c03ac94cfced63185fcc38f37f7303da9a6c8ec3f667911b1"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/cloth.png",
+          "sha256": "6f2402a3c3f57e64607bdd6d7840882b2200fb142509933fe40bec0d4ae42a26"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/warning.png",
+          "sha256": "fdd8b6f4659c44823cd83e6e4932fc2909d86d72bbfcedc64e5c345d20d1f367"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/heraldry_detail_neutral/geometry.png",
+          "sha256": "9be6f63b788da822557fa7943d2e6cb9bb00acb469f9652abaa2f4301aeabaa3"
+        }
+      }
+    },
+    "pylon_detail_moonlit": {
+      "source_rgb_sha256": "66359ec953f50bed293f51c6eddbde48f09321316c8ff21f065d6af70ed08312",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/pylon_detail_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/stone.png",
+          "sha256": "10bb98ccebe31d6d8b0dce4224f6dfa5457a4a28d447cc059dcc913be7e0a733"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/paving.png",
+          "sha256": "7508583eaa433ecab687dc68ee863c957e474527359a778b49f2288963f6e924"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/metal.png",
+          "sha256": "51b99df6ffa768ec8bf39ad3f417569b123f69f711059be61f47c2341e43c36b"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/copper.png",
+          "sha256": "4ed03a436315a5a2ff03e0dec3fb8d53c47fdd4cbe892a88459389b872b056df"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/amber.png",
+          "sha256": "38d54867da68010b47419a93c9ab6b34250dcb44902adf0e6b5aa567c99f020f"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/cloth.png",
+          "sha256": "18956b5e5ae4806061c08a4f294ab723676ef9df158cec2f91f9e7e5a4404bd5"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/warning.png",
+          "sha256": "7508583eaa433ecab687dc68ee863c957e474527359a778b49f2288963f6e924"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_moonlit/geometry.png",
+          "sha256": "ea4a4626a7aae975c76b1a0ee035dc5151e0fdb2dfb4a6ef035417101f592520"
+        }
+      }
+    },
+    "moonlit_alert": {
+      "source_rgb_sha256": "9518059ffab9bfd7a317fd5972430f4c6b0d102939ac80a4d3964d43a2f6ee8a",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/moonlit_alert.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/stone.png",
+          "sha256": "65279276638602bc1b25728d079aef89e9e45b660f1111e77e98159d6938afe5"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/paving.png",
+          "sha256": "32f30bbae6fd8c71c7af0607d936b0da4adf36de676ef5def04e720e48fef33a"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/metal.png",
+          "sha256": "ed383c097840528e4df8755183c34965248ab8cc0fa351c23aa74126221f746f"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/copper.png",
+          "sha256": "2c25cf122ad127da4dc8d76df611720c15132db0773d9f662b0deaa8c501b74b"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/amber.png",
+          "sha256": "9e2bd20a358434718609dc1801aa0a3109aca4fd2e94f12c89794e1fbd8f2c17"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/cloth.png",
+          "sha256": "0887000277938d88553727ab7f5d4a8412737087fc6719961b5ed56ec4cf06a9"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/warning.png",
+          "sha256": "8ff894e76ad62fb34b887f97c6b0be2466a65df25505c592766755fd54274a13"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/moonlit_alert/geometry.png",
+          "sha256": "9e5577529e04e17d44f4dbec23c0de26facad8d8fdc3ef3bc1156a1d9dfb8bdf"
+        }
+      }
+    },
+    "warning_detail": {
+      "source_rgb_sha256": "dda4d53a4eb45b6b13d09f3f3d77490bf32f95d24e2820dac348ac06bbf2c4e3",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/warning_detail.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/stone.png",
+          "sha256": "35d0f57f07ea107c322f4573ca9bda0021278dea1dd16b1b7c6edc6518f74811"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/paving.png",
+          "sha256": "e7f04dad3b558a64a30e21e0d93062aeb995191d75f02010550e13323cdb3bac"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/metal.png",
+          "sha256": "de6b4ecd3085dbdfe0fd8c25771258f390b65ca93ec20490fef7c67145931eb1"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/copper.png",
+          "sha256": "c96bf8cbb209bddabb0ecdfdd4b53d4d6f7142b16688fba269d263bfb1ba3e70"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/amber.png",
+          "sha256": "5e12ee6f6f5ff466f2712adfc4f70cdcf16dfd2f4430838de4f54ec5a783dc1e"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/cloth.png",
+          "sha256": "0d8759b236a095cbde53558abe7e58527ea664ccc69e8db8ee37eac2561c20de"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/warning.png",
+          "sha256": "f7b77894061d5a15b369b68372c9ea72a004d8aa44a709377e9284a4b98828fa"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/warning_detail/geometry.png",
+          "sha256": "5751cdb5b2f2bb50c69dc34c12b14d148db6713fccf8a998de8b81977996a2a8"
+        }
+      }
+    },
+    "plan": {
+      "source_rgb_sha256": "b1996e424fa71e52c7867d2bf69a98d027837fc2b420783f5abfd9be25e56138",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/plan.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/stone.png",
+          "sha256": "414792e78dc729d7fba2c8c74368899677fcb349997d4ba1bf7487d43a72825e"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/paving.png",
+          "sha256": "8624f810dc68e5e5141f2da85ec89e85051bf9a4fcfb9f3ef37fb8fbeb89b793"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/metal.png",
+          "sha256": "8e79d395633ef69929c9186e8e48b31712e6af496cb7995730ed8a15b2feb14d"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/copper.png",
+          "sha256": "fd06aaae31c6049a5fdd3368186809d6531a3833e71dd118331cafcec2bd4545"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/amber.png",
+          "sha256": "3cf9d774f7466217d2a2a34352b679821dd3c1bd65998785ce926080772381ae"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/cloth.png",
+          "sha256": "7b46424b6342decb731793ea5434e527422c9f2212c83a1d8080572dc0cc9017"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/warning.png",
+          "sha256": "e8345c2d7e1f46a675a82cb0507f1b3ec9e789d02b4d27bd32782119d0f6bd15"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/plan/geometry.png",
+          "sha256": "963560d6a0aff6bd8f2d100c40d844147e1c0f4e7f4d698fc23aed0b3a17bfac"
+        }
+      }
+    },
+    "reservoir_exterior_neutral": {
+      "source_rgb_sha256": "8377ab91eb8a5696f18b09fc378daab2aba0a2a9588433377939022dfee77ade",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_exterior_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/stone.png",
+          "sha256": "7d0eff15fa74af441bf66b1fba2b52889305e44d2d0983ee6b04ec5404af8de0"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/paving.png",
+          "sha256": "85c50f0d676da993116da32fb8bf730fe5d8db67f78853ffe6899717fd1cd1aa"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/metal.png",
+          "sha256": "8abb0df7d862d28da01040733fb02c396bdf4b858d5df1b97ad942f5b0434402"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/copper.png",
+          "sha256": "f36988f0b0b851c7ed36e10852a3021c21bc2627a35ae16d801f9873349339d5"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/amber.png",
+          "sha256": "f2e9dd34ec0dd6208067586d0d464a28ab717eaef8fd0dd02325d71546d787a8"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/cloth.png",
+          "sha256": "b16a9c2433220831878b83f08b12a36bbf727a0825d3d5542cc96bdbd36f4c70"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/warning.png",
+          "sha256": "749b63950723b167e440b38cbf131444c65da0ed809aa5924bf2ff9e2b29c04e"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_neutral/geometry.png",
+          "sha256": "d65d1e27eef51e5f2c2e2b8ebd7bd7b7922f43a89f200bfb22d8036865593c25"
+        }
+      }
+    },
+    "pylon_detail_neutral": {
+      "source_rgb_sha256": "efdce135959908191abb822393d222da53366e369faada92970e9c9fbc22263c",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/pylon_detail_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/stone.png",
+          "sha256": "f991301c71a87aa12573b88e38e65285f321af2e284547460f8d0598930467e5"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/paving.png",
+          "sha256": "0b958fd60bbbd2509f0af35a14a169bdf2b3e098b243b392440986cef75ff018"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/metal.png",
+          "sha256": "6eb4e9f57f0e048a060ea7867cc1eb5e89b1392547e3b7eb4499d931ab3ad059"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/copper.png",
+          "sha256": "4c029972736731774c5d330bbc13e1ca655daf0fcc45584683086d8d852aab40"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/amber.png",
+          "sha256": "b914686d821876bc53b41ba622a13aef8890de9860e77a5c373959151587bea7"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/cloth.png",
+          "sha256": "d1d01a81dc4aac90e1e5cc47bff2669fa4e860ccdd38e7747fb2fa30057c33de"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/warning.png",
+          "sha256": "0b958fd60bbbd2509f0af35a14a169bdf2b3e098b243b392440986cef75ff018"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/pylon_detail_neutral/geometry.png",
+          "sha256": "14923457fd3dc85fd415a2f26f687f6638c37f91e81f5650205caa9d4083f475"
+        }
+      }
+    },
+    "keep_detail_neutral": {
+      "source_rgb_sha256": "c0cae416ae9b7fc805638de9096eaa31e6c1c969e6fb14c2a30ca44f28ebfe08",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/keep_detail_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/stone.png",
+          "sha256": "d14d53760d0f581bf8317fea21402eab218f4681fb3f99fe9ee25730c7daec0d"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/paving.png",
+          "sha256": "8a0152a32b1552f73b58432fd4741f32724de613ffdec319b15c3eef4f32445d"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/metal.png",
+          "sha256": "205744731eb34a9c0da3ec32d5c55c5a395148c38e3e0dfde070e9b602f53dff"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/copper.png",
+          "sha256": "7eeb536d82067cccecb3a558f1af68328d5e943fafc252e0314d1954c508412a"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/amber.png",
+          "sha256": "5f5bdada46b1a8cd7ca9532c4211c0153fb0a1f1107f692571cc6df2214722e5"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/cloth.png",
+          "sha256": "6d4bdbcc28c419b8e9aa4ac22eed4ddcecc8f15328279132bea91485e90eb74e"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/warning.png",
+          "sha256": "c229b22e14dc61faa1c20ed970c2d656c15f03a26735fa658c50939743723a33"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_neutral/geometry.png",
+          "sha256": "d53486cb619d72fdc4e69f3a64634a35a83d8d5f51ee968a78986c971a37babb"
+        }
+      }
+    },
+    "island_context_neutral": {
+      "source_rgb_sha256": "05be83946e0f0f124a8656318f10110d45c4d24dbf76fc5c35bba759f7f95569",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/island_context_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/stone.png",
+          "sha256": "b7ae0e86b2385491295449ec399b10121131e3f57fc09ebc452bf07a84295f2b"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/paving.png",
+          "sha256": "b78aeb183bf52fbf372b912af4dfa11f32d786cf791be025fd95a289a40b989a"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/metal.png",
+          "sha256": "cbe19f15548a839371e98706d534c679a1907de6b45128858ab97bf4e6f9133b"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/copper.png",
+          "sha256": "0d9b28975f020d3354f7d9c648ea8deb8acc4e2e25428f322bbe391065f07539"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/amber.png",
+          "sha256": "17dc56ee9e4bd033b27bc38e32b483bee0ef2d335980fe5a55bc19a9168a6af1"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/cloth.png",
+          "sha256": "335fe4009a597a37ea70b552c87d2a6c93124db5a0fc011d1f0aa211ac2cb12b"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/warning.png",
+          "sha256": "8edec7ba7e3c403bbb421058b85ed4a22d06bd56a6f2c75d9ff25f081ce47604"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/island_context_neutral/geometry.png",
+          "sha256": "7b23c52fdeaa09176c7a575f7efc60d4ef366827d9ee840e69fe5464b19c87e8"
+        }
+      }
+    },
+    "reservoir_exterior_moonlit": {
+      "source_rgb_sha256": "36c4b4edab4f30724fe0db447ecbc4a660d5fc5ecf42155f3c981dfcf501967c",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_exterior_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/stone.png",
+          "sha256": "fa500d16e7bc212a38e379947d9af23c6c9913ddc6c71dbced1aefdd9646e0b0"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/paving.png",
+          "sha256": "a3e0e2a2e701603a8515e78c534b5b982067917cce6fbee6291b3b7f36903088"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/metal.png",
+          "sha256": "92aef8d844711d4986b4db0a63a94d77e160a30d1c838724c9a58d8c5f74467a"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/copper.png",
+          "sha256": "4842018a651b97ee5843903a149ffe4b2cafbc96ea0e2da8840df8b23fd8d219"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/amber.png",
+          "sha256": "dbfefbab74970bce73135e8634eb597a80424baf27487cd9e726c513356534ec"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/cloth.png",
+          "sha256": "f698ad2fa46a1217b4175a3a6d82bff5e0d677932cbc515d7599dd97321a1d55"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/warning.png",
+          "sha256": "f37d4b89a4d78efa9eb45845f8f01121a75682a2a663f7afe66e3cbd3d6de4ca"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_exterior_moonlit/geometry.png",
+          "sha256": "a886c177891ced5e616e07e369a2c5f953fb5c8abc8d5958ce6e24c67b480552"
+        }
+      }
+    },
+    "keep_detail_moonlit": {
+      "source_rgb_sha256": "76e1878c7be249f47d22259ecc9448dcee8c4f998fc1c57655921e4fdb4d16b0",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/keep_detail_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/stone.png",
+          "sha256": "c294259f26068591672a99333aad40ed81d6007591485bd82984807f832d30d2"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/paving.png",
+          "sha256": "70ec167d494aa215a7e1e0d966aa8af4f0b96172b1589a0b0e446275955f67d8"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/metal.png",
+          "sha256": "23ba539114c74e82817a1eb1f24702a46fac369f15c5125dd526776e58caefd9"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/copper.png",
+          "sha256": "626d66b9474c5d10f524cec0c49baf2e4fefb76b2886afadc1dd9fe6706ff82f"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/amber.png",
+          "sha256": "4fc517030084b63baffda434dd81d8fd274477800b97977241844137bc184d4d"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/cloth.png",
+          "sha256": "a64bd8488a722b848afd0d3aec134c6bf60aab35d7f95bffa3020827b67431e4"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/warning.png",
+          "sha256": "33a43a7ab7294113fce675a7880a7cd497afa6fab2eb835cd026ec9afb546be5"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/keep_detail_moonlit/geometry.png",
+          "sha256": "e39d7031c425f7dacbe58bc419fb307883a5563de9f72a56d3aba8a9e53949a3"
+        }
+      }
+    },
+    "reservoir_interior_neutral": {
+      "source_rgb_sha256": "458994e7aa4e868eab370d51217b25d093519898e3cc76d2b2560e01a43b60c5",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_interior_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/stone.png",
+          "sha256": "3457da36fc3fe08c815c79a8774d7fb228ffcdbbb1cf4518eb3efc40be15e708"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/paving.png",
+          "sha256": "7a3c33814b7dd9f8012ab9f999841d3012ce0d77995f1dc663dc536652971da9"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/metal.png",
+          "sha256": "6aeeae0dadad7443b74116e3f04a010a331f61051ea10e35e9aca37df0a58253"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/copper.png",
+          "sha256": "f8076ccca789b2a7768ef03cdaae11dbe799adb165217524cfc3da9a559a86a1"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/amber.png",
+          "sha256": "30458f152c27ce63edf62c7eaf64825793c3ebb2f0412de894d8fdf3447477b1"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/cloth.png",
+          "sha256": "1a4e33e9e60bf19cef29e8c4503d3afdccdf735aeb35e37571b8af1cf519e88e"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/warning.png",
+          "sha256": "224017a9572522af17d4dd2bcfeb86b46de99721bbf34eb32829c0496c806ea7"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_neutral/geometry.png",
+          "sha256": "7d56eb1568212db678e46e045814ab3bd2e3c7de99e7b6c65e77fbf4c7e12e5c"
+        }
+      }
+    },
+    "reservoir_floor_neutral": {
+      "source_rgb_sha256": "159ad71ce616eb7bdd131ad7e21032d873933e61ea543f0fa8f91dff3882ed9c",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_floor_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/stone.png",
+          "sha256": "92a2d1800964fc839af76cb3f61222e8f92a22b7692ff476a8aca36a336eeaf1"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/paving.png",
+          "sha256": "f067e9c7d426d65b0028a1350cd7149369d5e04d6b18cf1031a2c0221a41717d"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/metal.png",
+          "sha256": "5a63ec38021c47b8f947041a09a38795a60033c62a863ccfbffdfe00de160269"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/copper.png",
+          "sha256": "f4c44e458fb4945327b91f61deb189bc18975f4fcf4dffcd7d98cce9dea981bb"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/amber.png",
+          "sha256": "1e1361f0e3b0426d46cadd4239597b8d055481aa92dda765e542f9c8966616dc"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/cloth.png",
+          "sha256": "f067e9c7d426d65b0028a1350cd7149369d5e04d6b18cf1031a2c0221a41717d"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/warning.png",
+          "sha256": "f067e9c7d426d65b0028a1350cd7149369d5e04d6b18cf1031a2c0221a41717d"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_neutral/geometry.png",
+          "sha256": "027801f5252b6334a797a572832f5b8abb97cc3d78aebdd2b8d52a16c12ea3c6"
+        }
+      }
+    },
+    "reservoir_inlet_neutral": {
+      "source_rgb_sha256": "df404eb7b249243bd22587b8dc5769d14dc56632277f3462100e661df05a3620",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_inlet_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/stone.png",
+          "sha256": "4dbe23991c2371ce68f64bc74f774e31742ffe8f3644768d880e972d6dd15037"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/paving.png",
+          "sha256": "aee8cda56ccebf5a71260a6d11f5c5fcf5689b8e24ba52e56d64256ff74d9020"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/metal.png",
+          "sha256": "fe45df0d7f5a8cbb0f5675d90de796b2c4094f1ec6e042b8129a4eb0e109fef8"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/copper.png",
+          "sha256": "2162b834b2b691ab54fc0684153428592eee8dbf725fdac0bc3ae294358339be"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/amber.png",
+          "sha256": "fc92ee4089cf6fd9f41247e3846f7c4f3c823861c1a64c24085a72ff03ef915e"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/cloth.png",
+          "sha256": "1dd4992d6b8a7234985825583188e6e3227969259c4909a72bd59062e579679f"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/warning.png",
+          "sha256": "dda14ae9dbd2d56d58b628b2d801b094274488c8974397e706bb7fbe9b4dbf18"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_neutral/geometry.png",
+          "sha256": "47829ed2c3bdcc17d86fb839b848005c550334f590b6881230bd2f5e1e123868"
+        }
+      }
+    },
+    "reservoir_interior_moonlit": {
+      "source_rgb_sha256": "3fef59d7e2147c1a8899acc070253b0e6db1ebb47d620611de5ca627ccc942dd",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_interior_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/stone.png",
+          "sha256": "1febcc5bdf3d01f642435030e07c97a9eabfa533cbf652c02cac1f75b1c639c1"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/paving.png",
+          "sha256": "c3666139a5421ff3f345a4c33e747aab96e9057f5761f8d12509968c998e4204"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/metal.png",
+          "sha256": "a3b55ef0da92a4a3bd7bc956da365488fce70e352dfb6570efa1cfdb84bd1327"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/copper.png",
+          "sha256": "e7d779d7d40364c04046648f450b111806ece0bdbd59927efff4fff1e76e84bf"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/amber.png",
+          "sha256": "5ddbcc937123e88999492fe2490746764d727f4b13329f72725e9d54d684dd53"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/cloth.png",
+          "sha256": "4e7c60dc5e6a7bab720a2f581b95331685a836568cb4d1d34f160a53704f3353"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/warning.png",
+          "sha256": "c0addf1dcc98c482415c32b59b2501cbc0c673c7cb86961ae33f18670a377fbd"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_interior_moonlit/geometry.png",
+          "sha256": "f457412c25dee1c81a3b04875671e56aaee968e5247549b439edbec5fa8ba850"
+        }
+      }
+    },
+    "reservoir_floor_moonlit": {
+      "source_rgb_sha256": "e6ec16f3074122ae9524bd34c6fdd478738bb392d7c39730001301a93f6565a8",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_floor_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/stone.png",
+          "sha256": "a39b55fc8b04a7039e8104f5c274e46e75a03e51c461ab8848995189fdab070a"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/paving.png",
+          "sha256": "6fc848f81f2b1478cc751b94c8df98210eb031b46fe3086d0b0d82093f419ccd"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/metal.png",
+          "sha256": "f798a033cdc38ecc8814e7077fee0e50b8617bbf148edd7152ced8e3d2f1bb53"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/copper.png",
+          "sha256": "f21b133336ac9c56c8d7ba962abfa564cae03b588edcc3b9769d3e8870e500b8"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/amber.png",
+          "sha256": "76baa05e6acab5d4758ab20428878580aef623b42a17b6e6331c47633fade050"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/cloth.png",
+          "sha256": "6fc848f81f2b1478cc751b94c8df98210eb031b46fe3086d0b0d82093f419ccd"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/warning.png",
+          "sha256": "6fc848f81f2b1478cc751b94c8df98210eb031b46fe3086d0b0d82093f419ccd"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_floor_moonlit/geometry.png",
+          "sha256": "03330b9fc2ca5e81814a36f0c88f75e90fe01cc7ffc941d659315d9b4effdcc6"
+        }
+      }
+    },
+    "reservoir_inlet_moonlit": {
+      "source_rgb_sha256": "50b11e8a923adf9affe8be33fa588c498e52970f553da9da9ccce856914f8ee2",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/reservoir_inlet_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/stone.png",
+          "sha256": "e9005858f3afa0b3aca9c21a1cbc7aced568cd92d4d7bc17d3b5957dbacc11d7"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/paving.png",
+          "sha256": "e3175a80f49c7b606c25f7027318122a58a228b0b7944d1a84c4fa6194ae24b6"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/metal.png",
+          "sha256": "9c8a80b2ea962eaad0d733d7bdcf2aecb23fa06622a7fc160f244a5984fbdc9f"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/copper.png",
+          "sha256": "ead1b981ebd2ac513e613beb9347205439784e08a1c7287241b0484aa5090a6b"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/amber.png",
+          "sha256": "c9d0223bec2909b7fd86ac08db955e8582c19153574186051d5a982ae5ce7221"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/cloth.png",
+          "sha256": "8cd54ac8e6f162b386d5b7ffb432d3cb2611c4ef84d57c16887c14771892dfb3"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/warning.png",
+          "sha256": "929f07a90fee742ff8898f089686248a5b95ca7d3698b8969bb16278b541a085"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/reservoir_inlet_moonlit/geometry.png",
+          "sha256": "a2d0e279d23b4c3e9bb1720f52c8881ff5b68e54c7c1156efdd4d4b5568bcfd5"
+        }
+      }
+    },
+    "trestle_neutral": {
+      "source_rgb_sha256": "14ba0d580873c26d0e71a7a6980700886f595e7ebd6aa3bb59a255484705fb45",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/trestle_neutral.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/stone.png",
+          "sha256": "65bcd24a5e8f88b1266dab0d98c4d4fa65fe1bf17fe982627aa4755be5623feb"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/paving.png",
+          "sha256": "8db5c4e7c3d12e8aebd5676d490149a41565140f51b4efc1da9b25a0c9f7ec40"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/metal.png",
+          "sha256": "84bd6691343c2d0a0505140c6a6b2701130c109a8b5a6e04ec9bf1f3617f071a"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/copper.png",
+          "sha256": "aaa7cff5c15854f436127494191b6bd3d0613b4200e447e47dbc29d7a655828f"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/amber.png",
+          "sha256": "5ed465ce3b3682b884c6928216388cb8dd8e35473f4b0faf506ffcc24f44f5f8"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/cloth.png",
+          "sha256": "0aa9d7be3e3dfc877e47f94f2fcbd05a0f983675fda9e812618648031343b1ea"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/warning.png",
+          "sha256": "3f4270377992fa93c3c7c42e05cd60def090b6372fde02b283cc055fe859ee04"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_neutral/geometry.png",
+          "sha256": "a628b4165af2d24e6de65bf7c07239ffa8715652a0091b32d1813c42b3d4cc23"
+        }
+      }
+    },
+    "trestle_moonlit": {
+      "source_rgb_sha256": "63a9f74578c34a771c5e1f6f4bab4b90cb72a1d5457f3d69479296d707118323",
+      "retained_raw_proof": "docs/reviews/fire_veinhold_fortress/raw_proof/trestle_moonlit.png",
+      "groups": {
+        "stone": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/stone.png",
+          "sha256": "f1b81af6328ee2489b543e563a1a8e601e579381d776b4cff030a4ad2ef3ce17"
+        },
+        "paving": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/paving.png",
+          "sha256": "08c8424cdff8961a28e342278da8c2f98f25e446cba113d6fb1298d6da782d95"
+        },
+        "metal": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/metal.png",
+          "sha256": "744d49bf850d4b530e984a0115a8a4b4354e8dbdf1568560f2eda1fc3be20d7e"
+        },
+        "copper": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/copper.png",
+          "sha256": "243e56aa71696fd5ebbe0239b30ef9c7e253f126dc65a56f0d9bc2730608a6f3"
+        },
+        "amber": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/amber.png",
+          "sha256": "74776fa576ba0920164b65d32050fb7eeffd5cfaaf91b15fe9e1de0299624c2a"
+        },
+        "cloth": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/cloth.png",
+          "sha256": "ebbcdb9ca743ad933199f889d6e6e32c4c2014ca3eedf88455738daa5c5fe6c1"
+        },
+        "warning": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/warning.png",
+          "sha256": "d7a95964e5491fd60090032bd5e098a018cb700349b1cf716b5e70967cb9e76f"
+        },
+        "geometry": {
+          "path": "docs/reviews/fire_veinhold_fortress/palette_masks/trestle_moonlit/geometry.png",
+          "sha256": "f97bd008bfc31426f7b1172123e9017856bba193defcd748039b36650b117ed3"
+        }
+      }
+    }
+  },
+  "ramp_policy": {
+    "protected_inherited_entries": 128,
+    "semantic_ramp_slots": {
+      "stone": 18,
+      "paving": 16,
+      "metal": 14,
+      "copper": 18,
+      "amber": 16,
+      "cloth": 8,
+      "warning": 6
+    },
+    "neutral_reserved_slots": 10,
+    "warm_shadow_reserved_slots": 12,
+    "warm_shadow_luma_range": 112,
+    "warning_state_slots": {
+      "bright_core": 1,
+      "active_red_face": 3,
+      "unlit": 2
+    },
+    "cool_reserved_slots": 10,
+    "cool_luma_range": 160,
+    "cool_actual_colors": [
+      [
+        7,
+        14,
+        32
+      ],
+      [
+        21,
+        28,
+        48
+      ],
+      [
+        34,
+        43,
+        63
+      ],
+      [
+        44,
+        54,
+        83
+      ],
+      [
+        61,
+        73,
+        96
+      ],
+      [
+        70,
+        85,
+        115
+      ],
+      [
+        87,
+        102,
+        130
+      ],
+      [
+        101,
+        117,
+        146
+      ],
+      [
+        122,
+        136,
+        155
+      ],
+      [
+        132,
+        151,
+        167
+      ]
+    ],
+    "neutral_actual_colors": [
+      [
+        15,
+        18,
+        27
+      ],
+      [
+        39,
+        42,
+        49
+      ],
+      [
+        59,
+        60,
+        70
+      ],
+      [
+        79,
+        80,
+        84
+      ],
+      [
+        105,
+        108,
+        114
+      ],
+      [
+        133,
+        136,
+        148
+      ],
+      [
+        153,
+        162,
+        169
+      ],
+      [
+        255,
+        255,
+        255
+      ]
+    ],
+    "warm_shadow_actual_colors": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        25,
+        12,
+        7
+      ],
+      [
+        42,
+        20,
+        12
+      ],
+      [
+        56,
+        26,
+        17
+      ],
+      [
+        70,
+        36,
+        24
+      ],
+      [
+        84,
+        43,
+        29
+      ],
+      [
+        96,
+        54,
+        35
+      ],
+      [
+        111,
+        63,
+        45
+      ],
+      [
+        119,
+        68,
+        49
+      ],
+      [
+        136,
+        78,
+        50
+      ],
+      [
+        150,
+        87,
+        52
+      ],
+      [
+        158,
+        94,
+        57
+      ]
+    ],
+    "unused_guard_slots_reassigned": 2,
+    "muted_scene_shadow_colors": [
+      [
+        73,
+        59,
+        63
+      ],
+      [
+        48,
+        34,
+        37
+      ]
+    ],
+    "mandatory_unique_entries": 254,
+    "targeted_shadow_fill_colors": [
+      [
+        70,
+        53,
+        56
+      ],
+      [
+        81,
+        68,
+        72
+      ]
+    ],
+    "known_color_checks": [
+      {
+        "role": "cool_neutral_slate",
+        "source_rgb": [
+          100,
+          105,
+          113
+        ],
+        "mapped_rgb": [
+          105,
+          108,
+          114
+        ],
+        "maximum_channel_error": 5,
+        "allowed_maximum_error": 12
+      },
+      {
+        "role": "cool_slate_dark",
+        "source_rgb": [
+          76,
+          93,
+          123
+        ],
+        "mapped_rgb": [
+          70,
+          85,
+          115
+        ],
+        "maximum_channel_error": 8,
+        "allowed_maximum_error": 10
+      },
+      {
+        "role": "cool_slate_middle",
+        "source_rgb": [
+          80,
+          99,
+          132
+        ],
+        "mapped_rgb": [
+          87,
+          102,
+          130
+        ],
+        "maximum_channel_error": 7,
+        "allowed_maximum_error": 10
+      },
+      {
+        "role": "cool_slate_light",
+        "source_rgb": [
+          83,
+          104,
+          137
+        ],
+        "mapped_rgb": [
+          87,
+          102,
+          130
+        ],
+        "maximum_channel_error": 7,
+        "allowed_maximum_error": 10
+      },
+      {
+        "role": "warm_inlet_shadow",
+        "source_rgb": [
+          63,
+          32,
+          18
+        ],
+        "mapped_rgb": [
+          56,
+          26,
+          17
+        ],
+        "maximum_channel_error": 7,
+        "allowed_maximum_error": 12
+      },
+      {
+        "role": "muted_ground_light",
+        "source_rgb": [
+          71,
+          56,
+          62
+        ],
+        "mapped_rgb": [
+          73,
+          59,
+          63
+        ],
+        "maximum_channel_error": 3,
+        "allowed_maximum_error": 4
+      },
+      {
+        "role": "muted_ground_dark",
+        "source_rgb": [
+          66,
+          50,
+          54
+        ],
+        "mapped_rgb": [
+          70,
+          53,
+          56
+        ],
+        "maximum_channel_error": 4,
+        "allowed_maximum_error": 4
+      },
+      {
+        "role": "warning_red_face",
+        "source_rgb": [
+          235,
+          51,
+          31
+        ],
+        "mapped_rgb": [
+          235,
+          52,
+          32
+        ],
+        "maximum_channel_error": 1,
+        "allowed_maximum_error": 12
+      },
+      {
+        "role": "warning_bright_core",
+        "source_rgb": [
+          255,
+          91,
+          59
+        ],
+        "mapped_rgb": [
+          255,
+          89,
+          58
+        ],
+        "maximum_channel_error": 2,
+        "allowed_maximum_error": 12,
+        "core_minus_face_luma": 32.5916
+      }
+    ],
+    "note": "Measured gray/cool-blue/brown and muted shadow ramps supplement material training. Warning core/face/unlit pools stay distinct; deduplication vacancies prioritize underrepresented shadow clusters."
+  },
+  "palette_policy_sha256": "120084accf008380eec4aa82d92a9a60ba291a07a61086a7184a067fda85f1d1",
+  "pass": true,
+  "note": "Fixed exact nearest256-color mapping,128 unchanged inherited entries, dedicated paving and measured gray/brown shadow coverage; native independent review still required."
+}
