@@ -13,8 +13,8 @@ unchanged from phase two.
 ## Review media
 
 - [Four directions and walk poses](directions.png)
-- [Workshop cycle](workshop.gif)
-- [Cinematic equipment study](cinematic.gif)
+- [Workshop cycle](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_rig_continuity/workshop.gif)
+- [Cinematic equipment study](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_rig_continuity/cinematic.gif)
 - [Current live combat review](../mira_rig_combat/README.md)
 
 These images use the production renderers in a disposable, nonpersistent
