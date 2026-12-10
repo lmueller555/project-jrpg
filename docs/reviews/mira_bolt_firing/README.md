@@ -4,10 +4,10 @@ This change authors the mechanical release, not the flight/contact upgrade reser
 
 ## Production previews
 
-- [Normal, with event-triggered clack audio](normal.mp4)
-- [Reduced Motion, with event-triggered clack audio](reduced_motion.mp4)
-- [Normal 25 fps GIF](normal.gif) and [4× slow](normal_slow.gif)
-- [Reduced Motion 25 fps GIF](reduced_motion.gif) and [4× slow](reduced_motion_slow.gif)
+- [Normal, with event-triggered clack audio](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_bolt_firing/normal.mp4)
+- [Reduced Motion, with event-triggered clack audio](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_bolt_firing/reduced_motion.mp4)
+- [Normal 25 fps GIF](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_bolt_firing/normal.gif) and [4× slow](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_bolt_firing/normal_slow.gif)
+- [Reduced Motion 25 fps GIF](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_bolt_firing/reduced_motion.gif) and [4× slow](https://raw.githubusercontent.com/lmueller555/project-jrpg/d973742c756b080851d83d8764661370b1a4dbb2/docs/reviews/mira_bolt_firing/reduced_motion_slow.gif)
 - [Numbered native drawings](native_frames.png)
 - [Normal production contact sheet](normal_sheet.png)
 - [Reduced Motion production contact sheet](reduced_motion_sheet.png)
