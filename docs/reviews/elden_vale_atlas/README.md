@@ -37,7 +37,7 @@ Additional accessibility views: [native small window](atlas_small_large_text.png
 map and the new default overview. The framing intentionally changes to give
 the useful region more screen space.
 
-![Real atlas navigation](atlas_navigation.gif)
+[Real atlas navigation](https://raw.githubusercontent.com/lmueller555/project-jrpg/17e4b6ed5c6946c73c23614a9b1af7982a560a4c/docs/reviews/elden_vale_atlas/atlas_navigation.gif)
 
 ## Minimap and HUD
 
@@ -49,7 +49,7 @@ the useful region more screen space.
 | --- | --- |
 | ![Bridge minimap](minimap_bridge.png) | ![Checkpoint minimap](minimap_checkpoint.png) |
 
-![Minimap tracking during movement](minimap_tracking.gif)
+[Minimap tracking during movement](https://raw.githubusercontent.com/lmueller555/project-jrpg/17e4b6ed5c6946c73c23614a9b1af7982a560a4c/docs/reviews/elden_vale_atlas/minimap_tracking.gif)
 
 The minimap stays north-up, follows Caelan and uses his facing direction. It
 shares chart tiles and cache with the atlas. Clicking it opens the full map.
@@ -89,3 +89,6 @@ legacy mouse-wheel fixes. Both artwork exporters passed byte-for-byte checks.
 All **81 capture input hashes**, **10,433 original PNGs** and the source region
 JSON are unchanged from their verified inputs. Independent review checked 600
 layout states and found no unresolved blocker.
+
+Historical recordings linked above are byte-identical copies pinned to their
+original Git revision. Local stills, capture instructions, and evidence remain.
