@@ -15,8 +15,8 @@ poses. The arm equipment is worn over her intact limb.
 
 ## Animation and effect studies
 
-- [Silent complete animation video](mira_arm_rig_study.mp4)
-- [Selected animation GIF](mira_arm_rig_study.gif)
+- [Silent complete animation video](https://raw.githubusercontent.com/lmueller555/project-jrpg/17e4b6ed5c6946c73c23614a9b1af7982a560a4c/docs/reviews/mira_arm_rig/mira_arm_rig_study.mp4)
+- [Selected animation GIF](https://raw.githubusercontent.com/lmueller555/project-jrpg/17e4b6ed5c6946c73c23614a9b1af7982a560a4c/docs/reviews/mira_arm_rig/mira_arm_rig_study.gif)
 - [Pose contact sheet](pose_contact_sheet.png)
 - [Bolt Shot](attack.png)
 - [Charged Bolt](charged_bolt.png)
@@ -60,3 +60,6 @@ one representative drawing per pose with static illustrative effects.
 Reproduce with `python tools/capture_mira_arm_rig.py` in the configured Pygame
 environment. The tool writes only this review folder and the Gallery thumbnail;
 the Game instance is non-persistent and uses no user save or settings path.
+
+Historical recordings linked above are byte-identical copies pinned to their
+original Git revision. Local stills, capture instructions, and evidence remain.
