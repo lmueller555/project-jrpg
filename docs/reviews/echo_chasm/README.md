@@ -11,7 +11,7 @@ production world and combat renderers in a disposable, nonpersistent fixture.
 These are visual studies, not a played quest or boss-victory claim.
 
 - [Exploration](exploration.png)
-- [Rising aether](exploration.gif)
+- [Rising aether](https://raw.githubusercontent.com/lmueller555/project-jrpg/17e4b6ed5c6946c73c23614a9b1af7982a560a4c/docs/reviews/echo_chasm/exploration.gif)
 - [Reduced Motion](reduced_motion.png)
 - [Boss combat composition](combat.png)
 - [Reduced Motion intro reveal](intro_reduced.png)
@@ -26,3 +26,6 @@ blocked running, old checkpoint recovery, pending/awarded boss continuation,
 effect pause/Reduced Motion, audio lifecycle and cave music. Module exports
 rebuild byte-identically; map and battlefield reproducibility checks pass.
 See [validation details](validation.json).
+
+Historical recordings linked above are byte-identical copies pinned to their
+original Git revision. Local stills, capture instructions, and evidence remain.
