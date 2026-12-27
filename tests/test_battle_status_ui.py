@@ -133,6 +133,32 @@ class BattleStatusUITests(unittest.TestCase):
                 self.assertLessEqual(self.scene.atb_rect.bottom,
                                      self.scene.party_rows['player']['hp_text'].top)
 
+    def test_atb_status_colors_frozen_particles_and_reduced_motion(self):
+        self.model.player.atb=.5
+        self.model.apply_status('player','haste');self.draw()
+        self.assertIn(pygame.Color('#ef5350')[:3],self.row(self.scene.atb_rect))
+        self.model.apply_status('player','slow');self.draw()
+        self.assertIn(pygame.Color(GOLD)[:3],self.row(self.scene.atb_rect))
+        self.model.apply_status('player','slow');self.draw()
+        self.assertIn(pygame.Color('#5da9e9')[:3],self.row(self.scene.atb_rect))
+        self.model.apply_status('player','frozen')
+        self.model.apply_status('enemy','frozen')
+        self.draw()
+        self.assertIn(pygame.Color('#f8fbff')[:3],self.row(self.scene.atb_rect))
+        painter=self.game.ui.painter(self.game.ui_surface)
+        rect=self.scene.atb_rect
+        def pixels():
+            return tuple(self.game.ui_surface.get_at(painter.point((x,y)))[:3]
+                         for x in range(rect.left,rect.right)
+                         for y in range(rect.top,rect.bottom))
+        first=pixels()
+        self.scene.update(.25);self.draw()
+        self.assertNotEqual(first,pixels())
+        self.game.audio.set_reduced_motion(True);self.draw()
+        reduced=pixels()
+        self.scene.update(.25);self.draw()
+        self.assertEqual(reduced,pixels())
+
     def test_single_character_column_keeps_status_above_gear_and_commands_on_right(self):
         for learned in ((), ('aether_dart',)):
             self.model = BattleModel(self.game.attributes, learned, rng=random.Random(4))

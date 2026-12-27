@@ -87,19 +87,19 @@ def test_wait_atb_lifecycle_both_sides_charge_only_and_no_persistence():
     attributes = CharacterAttributes()
     original = attributes.to_dict()
     model = BattleModel(attributes)
-    assert model.apply_status('player', 'frozen')
-    assert model.apply_status('enemy', 'poison', duration=2, source_id='player')
+    assert model.apply_status('enemy', 'frozen')
+    assert model.apply_status('player', 'poison', duration=2, source_id='enemy')
     model.update(1.25)
-    assert model.player.statuses.get('frozen').remaining == pytest.approx(18.75)
-    assert model.enemy.statuses.get('poison').remaining == 2
+    assert model.enemy.statuses.get('frozen').remaining == pytest.approx(18.75)
+    assert model.player.statuses.get('poison').remaining == 2
     model.update(100)
     assert model.waiting_for_player
-    remaining = model.player.statuses.get('frozen').remaining
+    remaining = model.enemy.statuses.get('frozen').remaining
     model.update(50)
-    assert model.player.statuses.get('frozen').remaining == remaining
+    assert model.enemy.statuses.get('frozen').remaining == remaining
     assert model.choose_action('guard')
     model.update(model.current_action.duration / 2)
-    assert model.player.statuses.get('frozen').remaining == remaining
+    assert model.enemy.statuses.get('frozen').remaining == remaining
     assert attributes.to_dict() == original
     model._result('fled')
     assert not model.player.statuses.active() and not model.enemy.statuses.active()

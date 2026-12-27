@@ -26,6 +26,7 @@ from combat_probabilities import critical_chance
 from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
 from combat_reactions import CounterReaction, counterattack_damage_percent
 from combat_stagger import STAGGER_ACTIONS, roll_stagger, reduce_atb
+from combat_atb_status import atb_status_multiplier
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -723,7 +724,7 @@ class BattleModel:
     @staticmethod
     def atb_rate(combatant):
         rate = .12+.004*combatant.value('speed')
-        return rate
+        return rate*atb_status_multiplier(combatant.statuses)
 
     def combatant(self, identifier):
         return next((member for member in (*self.party,
@@ -823,7 +824,7 @@ class BattleModel:
     @property
     def ready_members(self):
         return tuple(member.identifier for member in self.party
-                     if member.hp and member.atb+EPSILON >= 1
+                     if member.hp and 'frozen' not in member.statuses and member.atb+EPSILON >= 1
                      and (not self.lesson_guided or member.identifier == 'player'))
 
     def select_ready(self, identifier):
@@ -909,7 +910,7 @@ class BattleModel:
                 return 'Guard against the charge first.'
         if self.aqua_edge_guided and actor.identifier != 'player':return 'Mira is covering Caelan.'
         if (self.phase != 'ready' or not actor.hp
-                or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
+                or 'frozen' in actor.statuses or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
         if actor.identifier == 'player' and not self.weapon_equipped:
             return 'Requires a weapon.'
         if not self.skill_actions(actor.identifier):return 'No skills learned.'
@@ -929,7 +930,7 @@ class BattleModel:
             return 'Cannot flee this boss battle.'
         if self.aqua_edge_guided and actor.identifier != 'player':return 'Mira is covering Caelan.'
         if (self.phase != 'ready' or not actor.hp
-                or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
+                or 'frozen' in actor.statuses or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
         if self.spellblade_guided:
             if actor.identifier != 'player':return 'Mira is covering Caelan.'
             expected = ('guard',) if self.spellblade_stage == 'guard' else ELEMENTAL_EDGE_ATTEMPTS
@@ -1009,7 +1010,7 @@ class BattleModel:
         if not item.get('effect'):return 'Rest Kit use is not available yet.'
         if not self.item_counts[item_id]:return 'None remaining.'
         if self.lesson_guided:return 'Finish the guided action first.'
-        if self.phase != 'ready' or actor is None or not actor.hp or actor.atb+EPSILON < 1:
+        if self.phase != 'ready' or actor is None or not actor.hp or 'frozen' in actor.statuses or actor.atb+EPSILON < 1:
             return 'This character is not ready.'
         if item['effect']['kind'] == 'escape':return '' if self.flee_allowed else 'Cannot flee this boss battle.'
         if target_id is None:
@@ -1494,9 +1495,22 @@ class BattleModel:
         if self.ended or target is None or not target.hp:return False
         if source_id is not None and self.combatant(source_id) is None:
             raise ValueError('Invalid battle status source')
+        target.statuses.validate_application(status_id, duration=duration,
+                                             source_id=source_id, parameters=parameters)
+        opposite = {'haste':'slow', 'slow':'haste'}.get(status_id)
+        if opposite is not None and opposite in target.statuses:
+            self._status_changes(target, (target.statuses.remove(opposite, reason='opposed'),))
+            self.events.append({'type':'status_cancelled','target':target.identifier,
+                                'status':status_id,'opposed':opposite})
+            return True
         self._status_changes(target, (target.statuses.apply(
             status_id, duration=duration, source_id=source_id,
             parameters=parameters, creating_action=self.current_action),))
+        if (status_id == 'frozen' and self.waiting_for_player
+                and target.identifier == self._active_actor):
+            ready = self.ready_members
+            if ready:self._active_actor = ready[0]
+            else:self.phase = 'charging'
         return True
 
     def attempt_status_application(self, target_id, status_id, *, source_chance=100,
@@ -1528,6 +1542,9 @@ class BattleModel:
             return False
         return self.apply_status(target_id, status_id, duration=duration,
                                  source_id=source_id, parameters=parameters)
+
+    def _thaw_on_fire(self, target):
+        self._status_changes(target, (target.statuses.remove('frozen', reason='fire'),))
 
     def _clear_statuses(self, target, reason):
         target.staggered_since_turn = False
@@ -1799,6 +1816,8 @@ class BattleModel:
                 state.vulnerable = False
                 self.selected_target = self._living_target()
                 if not self.living_enemies:self._pending_outcome = 'victory'
+        if target.hp and element == 'fire' and affinity and not absorbed and before_hp > target.hp:
+            self._thaw_on_fire(target)
         self._try_stagger(action, actor, target, max(0, before_hp-target.hp))
         self._queue_counterattack(action, actor, target)
         return damage
@@ -1828,10 +1847,10 @@ class BattleModel:
     def _advance_gauges(self, seconds, atb_multiplier=1.0):
         scaled_seconds = seconds*atb_multiplier
         for combatant in (*self.party, *self.enemies):
-            if combatant.hp and atb_multiplier:
-                self._status_changes(combatant, combatant.statuses.advance_charging(seconds))
             if combatant.hp and (not self.aqua_edge_guided or combatant.identifier == 'player'):
                 combatant.atb = min(1.0, combatant.atb+self.atb_rate(combatant)*scaled_seconds)
+            if combatant.hp and atb_multiplier:
+                self._status_changes(combatant, combatant.statuses.advance_charging(seconds))
     def _sync_party_activity(self):
         # A lesson cannot keep ordering an incapacitated character to act.
         # Release the companions without treating survival as a skill discovery.
@@ -1858,6 +1877,24 @@ class BattleModel:
             self.events.append({'type': 'aqua_edge_interrupted' if was_aqua else 'spellblade_interrupted',
                                 'actor': 'player'})
 
+    def _charging_candidates(self):
+        return [*(member for member in self.party if member.hp
+                  and (not self.aqua_edge_guided or member.identifier == 'player')),
+                *(enemy for enemy in self.living_enemies if not self.aqua_edge_guided
+                  and not self._enemy_response_pending(enemy.identifier))]
+
+    def _time_to_ready(self, actor, atb_multiplier):
+        if 'frozen' in actor.statuses:return math.inf
+        if actor.atb+EPSILON >= 1:return 0.0
+        rate = self.atb_rate(actor)*atb_multiplier
+        return max(0., (1-actor.atb)/rate) if rate else math.inf
+
+    def _next_freeze_expiry(self, atb_multiplier):
+        if not atb_multiplier:return math.inf
+        frozen = (actor.statuses.get('frozen') for actor in (*self.party,*self.enemies)
+                  if actor.hp and 'frozen' in actor.statuses)
+        return min((status.remaining for status in frozen), default=math.inf)
+
     def charging_boundary_seconds(self, atb_multiplier=1.0):
         """Read the next charging cutoff without advancing any battle state.
 
@@ -1869,15 +1906,9 @@ class BattleModel:
         if not math.isfinite(atb_multiplier) or atb_multiplier < 0:
             raise ValueError('Invalid ATB multiplier')
         if self.phase != 'charging':return math.inf
-        candidates = [*(member for member in self.party if member.hp
-                        and (not self.aqua_edge_guided or member.identifier == 'player')),
-                      *(enemy for enemy in self.living_enemies
-                        if not self.aqua_edge_guided
-                        and not self._enemy_response_pending(enemy.identifier))]
-        return min((max(0.,(1-actor.atb)/self.atb_rate(actor)/atb_multiplier)
-                    if atb_multiplier else 0. if actor.atb+EPSILON >= 1 else math.inf
-                    for actor in candidates),
-                   default=math.inf)
+        readiness = min((self._time_to_ready(actor,atb_multiplier)
+                         for actor in self._charging_candidates()), default=math.inf)
+        return min(readiness,self._next_freeze_expiry(atb_multiplier))
 
     def update(self, seconds, *, atb_multiplier=1.0):
         """Consume wall time through exact boundaries; choice time is free.
@@ -1903,24 +1934,20 @@ class BattleModel:
                 if not self.living_enemies:
                     self._result('victory')
                     return
-                candidates = [*(member for member in living
-                                if not self.aqua_edge_guided or member.identifier == 'player'),
-                              *(enemy for enemy in self.living_enemies
-                                if not self.aqua_edge_guided and not self._enemy_response_pending(enemy.identifier))]
-                times = [(actor, max(0.0, ((1-actor.atb)/self.atb_rate(actor))/atb_multiplier)
-                          if atb_multiplier else 0.0 if actor.atb+EPSILON >= 1 else math.inf)
-                         for actor in candidates]
-                earliest = min(time for actor, time in times)
-                if math.isinf(earliest):
-                    self._advance_gauges(remaining, atb_multiplier)
+                times = [(actor,self._time_to_ready(actor,atb_multiplier))
+                         for actor in self._charging_candidates()]
+                earliest = min((time for actor,time in times),default=math.inf)
+                expiry = self._next_freeze_expiry(atb_multiplier)
+                boundary = min(earliest,expiry)
+                if math.isinf(boundary) or remaining+EPSILON < boundary:
+                    self._advance_gauges(remaining,atb_multiplier)
                     return
-                member, boundary = next((actor, time) for actor, time in times
-                                        if time <= earliest+EPSILON)
-                if remaining+EPSILON < boundary:
-                    self._advance_gauges(remaining, atb_multiplier)
-                    return
-                self._advance_gauges(boundary, atb_multiplier)
-                remaining = max(0.0, remaining-boundary)
+                self._advance_gauges(boundary,atb_multiplier)
+                remaining = max(0.,remaining-boundary)
+                # A Frozen timer is a charge boundary, including when every
+                # gauge is stopped. Recompute readiness with the thawed rates.
+                if expiry <= earliest:continue
+                member = next(actor for actor,time in times if time <= earliest+EPSILON)
                 if member in living:
                     member.atb = 1.0
                     self.gear_settling = False

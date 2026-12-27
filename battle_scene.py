@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pygame
 
+from combat_atb_status import ATB_STATUS_COLORS, atb_status
+
 from gear_widget import GearWidget
 from gear_state import GEM_NAMES, GEM_COLORS
 from gearblade_fx import GearbladeEffects
@@ -2161,6 +2163,23 @@ class BattleScene:
         painter.rect(BRASS, rect, 1)
 
     @staticmethod
+    def _atb_color(member):
+        return ATB_STATUS_COLORS.get(atb_status(member.statuses), ATB_YELLOW)
+
+    def _ice_atb_particles(self, painter, rect, member):
+        frozen = member.statuses.get('frozen')
+        if frozen is None:return
+        phase = 0 if self.reduced_motion else int(frozen.remaining*12)
+        painter.rect('#f8fbff', rect, 1)
+        span = max(1, rect.width-4)
+        for index in range(max(2, min(6, rect.width//8))):
+            x = rect.left+2+(index*11+phase)%span
+            y = rect.top if index%2==0 else rect.bottom-1
+            painter.rect('#a8e9fa', pygame.Rect(x,y,1,1))
+            if rect.height>=5:
+                painter.rect('#d9f8ff', pygame.Rect(x,min(rect.bottom-2,max(rect.top+1,y)),1,1))
+
+    @staticmethod
     def _health_color(current, maximum):
         if current*4 <= maximum:return HP_RED
         if current*2 <= maximum:return HP_YELLOW
@@ -2177,7 +2196,8 @@ class BattleScene:
                              anchor='midbottom',bold=True)
                 painter.text(enemy.name,(240,114),role='name',anchor='midbottom',bold=True)
                 self._bar(painter,pygame.Rect(165,117,150,5),enemy.hp/enemy.value('hp'),'#9ab46b')
-                self._enemy_atb(painter,pygame.Rect(165,124,150,2),enemy.atb)
+                self._enemy_atb(painter, pygame.Rect(165,124,150,2), enemy.atb, self._atb_color(enemy))
+                self._ice_atb_particles(painter, pygame.Rect(165,124,150,2), enemy)
                 return
             enemy_x = 119 if len(model.party) > 1 else 126
             painter.text(enemy.name, (enemy_x+1, 44), role='name', color=FOREST_DARK, anchor='center', bold=True)
@@ -2185,7 +2205,8 @@ class BattleScene:
             enemy_bar = pygame.Rect(45, 57, 150, 6) if len(model.party) > 1 else pygame.Rect(86, 57, 80, 6)
             self._bar(painter, enemy_bar, enemy.hp/enemy.value('hp'), '#9ab46b')
             if self._cave_field is not None:
-                self._enemy_atb(painter, pygame.Rect(enemy_bar.x, 65, enemy_bar.width, 2), enemy.atb)
+                self._enemy_atb(painter, pygame.Rect(enemy_bar.x, 65, enemy_bar.width, 2), enemy.atb, self._atb_color(enemy))
+                self._ice_atb_particles(painter, pygame.Rect(enemy_bar.x, 65, enemy_bar.width, 2), enemy)
             return
         action = model.current_action
         if action is not None and action.kind in ('physical', 'spellblade'):
@@ -2197,7 +2218,8 @@ class BattleScene:
                 enemy = model.combatant(identifier)
                 painter.text(self._enemy_name(identifier), (14, 36), role='small', color=GOLD, bold=True)
                 self._bar(painter, pygame.Rect(14, 51, 246, 4), enemy.hp/enemy.max_hp, '#9ab46b')
-                self._enemy_atb(painter, pygame.Rect(14, 57, 246, 2), enemy.atb)
+                self._enemy_atb(painter, pygame.Rect(14, 57, 246, 2), enemy.atb, self._atb_color(enemy))
+                self._ice_atb_particles(painter, pygame.Rect(14, 57, 246, 2), enemy)
             return
         selected = getattr(model, 'selected_target', None)
         for enemy in self._enemy_members():
@@ -2213,7 +2235,8 @@ class BattleScene:
             painter.text(label, row['name'].topleft, role='small', bold=True,
                          color=GOLD if enemy.hp else MUTED)
             self._bar(painter, row['hp'], enemy.hp/enemy.max_hp, '#9ab46b')
-            self._enemy_atb(painter, row['atb'], enemy.atb)
+            self._enemy_atb(painter, row['atb'], enemy.atb, self._atb_color(enemy))
+            self._ice_atb_particles(painter, row['atb'], enemy)
             if selected == identifier and enemy.hp and model.phase == 'ready':
                 painter.rect(GOLD, row['row'], 1)
 
@@ -2267,11 +2290,11 @@ class BattleScene:
             self.support_badges[actor]=badge
 
     @staticmethod
-    def _enemy_atb(painter, rect, value):
+    def _enemy_atb(painter, rect, value, color=ATB_YELLOW):
         painter.rect(FOREST, rect)
         fill = pygame.Rect(rect)
         fill.width = round(fill.width*max(0., min(1., value)))
-        if fill.width:painter.rect(ATB_YELLOW, fill)
+        if fill.width:painter.rect(color, fill)
 
     def _draw_announcement(self, painter):
         message = self.announcements.current
@@ -2393,7 +2416,8 @@ class BattleScene:
                 painter.rect(GOLD, row['row'], 1)
             painter.text(member.name, row['name'].topleft, role='small',
                          color=GOLD if member.hp else MUTED, bold=True)
-            self._bar(painter, row['atb'], member.atb, ATB_YELLOW)
+            self._bar(painter, row['atb'], member.atb, self._atb_color(member))
+            self._ice_atb_particles(painter, row['atb'], member)
             for label, value, maximum, key, color in (
                     ('HP', member.hp, member.max_hp, 'hp', self._health_color(member.hp, member.max_hp)),
                     ('MP', member.mp, member.max_mp, 'mp', MP_BLUE)):
