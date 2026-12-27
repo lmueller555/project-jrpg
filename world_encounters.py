@@ -166,7 +166,7 @@ class CombatEncounters:
                     ('player' if key == 'caelan' else key): equipment_capabilities(
                         equipment(key) if callable(equipment) else None)
                     for key in party.active_ids},
-                'random_outcomes': True}
+                'random_outcomes': True, 'status_sources_enabled': True}
 
     def _rig_snapshot(self):
         owner = getattr(self.game, 'mira_rig', None)

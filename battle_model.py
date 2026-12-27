@@ -33,6 +33,7 @@ from combat_damage_statuses import incoming_damage_multiplier
 from combat_elemental_statuses import validate_elemental_status, elemental_status_multiplier
 from combat_status_modifiers import effective_primary_rating
 from combat_secondary_statuses import effective_secondary_stats, incoming_stagger_scale
+from combat_status_sources import load_status_sources
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
                            roll_variance)
@@ -294,6 +295,7 @@ class BattleAction:
     potency_percent: int = 100
     hp_damage_total: int = 0
     reflected_from: str | None = None
+    status_source_checks: tuple = ()
 
 
 @dataclass
@@ -500,7 +502,8 @@ class BattleModel:
                  elemental_tutorial=False,
                  active_gem=DEFAULT_GEM, owned_gems=GEM_ORDER, party_members=None, initial_atb=False,
                  initial_atb_seed=None, rig_allocation=None,
-                 random_outcomes=False, party_levels=None, party_outcome_capabilities=None):
+                 random_outcomes=False, party_levels=None, party_outcome_capabilities=None,
+                 status_sources_enabled=False):
         if (type(initial_atb) is not bool or initial_atb_seed is not None
                 and not _integer(initial_atb_seed, maximum=2**63-1)):
             raise ValueError('Invalid initial ATB configuration')
@@ -593,6 +596,9 @@ class BattleModel:
                        for values in equipped.values())):
             raise ValueError('Invalid party outcome capabilities')
         self.party_outcome_capabilities = {key: frozenset(values) for key, values in equipped.items()}
+        if type(status_sources_enabled) is not bool or status_sources_enabled and not random_outcomes:
+            raise ValueError('Authored status sources require live random outcomes')
+        self.status_sources = load_status_sources(self.actions) if status_sources_enabled else ()
         self.random_outcomes = random_outcomes
         self.outcome_profiles = load_outcome_profiles() if random_outcomes else None
         self.guest_abilities = self._guest_ability_map(guest_abilities)
@@ -1297,6 +1303,22 @@ class BattleModel:
                 return False
         self._start_action(enemy_actor, identifier)
 
+    def _apply_authored_statuses(self,action,actor,target,trigger,amount):
+        if (not self.status_sources or amount<=0 or not actor.hp or not target.hp
+                or action.reaction or action.reflected_from is not None
+                or self.lesson_guided or self.elemental_tutorial):return
+        enemy=self.is_enemy(actor.identifier)
+        record=self.enemy_records.get(actor.identifier)
+        actor_key=(record['id'] if record is not None else self.enemy_id) if enemy else actor.identifier
+        side='enemy' if enemy else 'party'
+        for source in self.status_sources:
+            if (source.side,source.actor,source.action,source.trigger)!=(side,actor_key,action.action,trigger):continue
+            check=(target.identifier,source.status,trigger)
+            if check in action.status_source_checks:continue
+            action.status_source_checks+=(check,)
+            self.attempt_status_application(target.identifier,source.status,source_chance=source.chance,
+                source_id=actor.identifier,duration=source.duration,parameters=source.parameters)
+
     def _resolve_siphon(self,action,actor):
         if not actor.hp or 'siphon' not in actor.statuses or action.hp_damage_total<=0:return
         recovery = round_half_up(Fraction(action.hp_damage_total*self._healing_received_percent(actor),500))
@@ -1331,6 +1353,8 @@ class BattleModel:
             action.targets = tuple(member.identifier for member in recipients)
             action.refreshed_buffs = tuple((member.identifier, skill) for member in recipients)
             for member in recipients:
+                self.attempt_status_application(member.identifier,skill,guaranteed=True,duration=5,source_id=action.actor,
+                                                parameters={'legacy_rounding':True})
                 member.buffs[skill] = 5
                 self.events.append({'type': 'buff_applied', 'actor': action.actor,
                     'target': member.identifier, 'action': skill, 'turns': 5,
@@ -1344,13 +1368,8 @@ class BattleModel:
                     self.events.append({'type': 'provoke_immune', 'actor': action.actor,
                         'target': enemy.identifier, 'action': 'provoke'})
                     continue
-                state = self._enemy_states[enemy.identifier]
-                self._status_changes(enemy,(enemy.statuses.remove('provoked',reason='replaced'),))
-                state.provoked_by = action.actor
-                state.provoke_turns = 3 if 'tenacity' in enemy.statuses else 5
-                self.events.append({'type': 'provoke_applied', 'actor': action.actor,
-                    'target': enemy.identifier, 'action': 'provoke', 'turns': state.provoke_turns})
-                self._redirect_preparation(enemy.identifier, action.actor)
+                self.attempt_status_application(enemy.identifier,'provoked',guaranteed=True,
+                                                duration=5,source_id=action.actor)
             self.message = actor.name+' challenges the enemies.'
         elif action.kind == 'guard':
             actor.guarded = True
@@ -1377,6 +1396,7 @@ class BattleModel:
                 if self.random_outcomes:event['critical'] = critical
                 self.events.append(event)
                 self.message = target.name+' recovers '+str(amount)+' HP.'
+                self._apply_authored_statuses(action,actor,target,'hp_heal',amount)
         elif action.kind == 'item':
             from consumables import restore, target_reason
             item_id = action.action.split(':', 1)[1]
@@ -1579,6 +1599,14 @@ class BattleModel:
                      'status': change.status_id, 'remaining': change.remaining}
             if change.reason is not None:event['reason'] = change.reason
             self.events.append(event)
+            if change.kind in ('removed','expired'):
+                if change.status_id in target.buffs:
+                    del target.buffs[change.status_id]
+                    self.events.append({'type':'buff_expired','actor':target.identifier,
+                        'target':target.identifier,'action':change.status_id,
+                        'stat':LUCAN_BUFF_STATS[change.status_id],'turns':0,'reason':change.reason})
+                if change.status_id=='provoked' and self.is_enemy(target.identifier):
+                    self._clear_provoke(target.identifier,change.reason)
 
     def apply_status(self, target_id, status_id, *, duration=None, source_id=None, parameters=None):
         """Record an already-authorized application; resistance/effects come later."""
@@ -1605,6 +1633,7 @@ class BattleModel:
         self._status_changes(target, (target.statuses.apply(
             status_id, duration=duration, source_id=source_id,
             parameters=parameters, creating_action=self.current_action),))
+        if status_id in target.buffs:target.buffs[status_id]=target.statuses.get(status_id).remaining
         if status_id=='mana_shield':self._consume_empty_mana_shield(target)
         if status_id=='barrier':
             previous=target.barrier
@@ -1616,6 +1645,11 @@ class BattleModel:
         if status_id=='provoked':
             if self.is_enemy(target_id):
                 self._clear_provoke(target_id,'replaced')
+                state=self._enemy_states[target_id]
+                state.provoked_by=source_id
+                state.provoke_turns=target.statuses.get('provoked').remaining
+                self.events.append({'type':'provoke_applied','actor':source_id,'target':target_id,
+                                    'action':'provoke','turns':state.provoke_turns})
                 self._redirect_preparation(target_id,source_id)
             elif self.waiting_for_player and self._active_actor==target_id:
                 self.selected_target = source_id
@@ -1785,11 +1819,17 @@ class BattleModel:
                     else:actor.barrier_turns=barrier.remaining
         if self.is_enemy(action.actor):
             state = self._enemy_states[action.actor]
-            if state.provoke_turns:
+            shared=actor.statuses.get('provoked')
+            if shared is not None:state.provoke_turns=shared.remaining
+            elif state.provoke_turns:
                 state.provoke_turns -= 1
                 if state.provoke_turns == 0:self._clear_provoke(action.actor, 'duration')
             return
         for skill in tuple(actor.buffs):
+            shared=actor.statuses.get(skill)
+            if shared is not None:
+                actor.buffs[skill]=shared.remaining
+                continue
             if (actor.identifier, skill) in action.refreshed_buffs:continue
             actor.buffs[skill] -= 1
             if actor.buffs[skill] == 0:
@@ -2097,6 +2137,8 @@ class BattleModel:
             if (element == 'fire' and affinity and not absorbed
                     or imbuement=='fire' and imbuement_damage):self._thaw_on_fire(target)
         self._try_stagger(action, actor, target, actual_hp_damage)
+        self._apply_authored_statuses(action,actor,target,'hp_damage',
+                                      actual_hp_damage if not element or affinity and not absorbed else 0)
         self._queue_counterattack(action, actor, target)
         return damage
 
