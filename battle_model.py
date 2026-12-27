@@ -27,7 +27,7 @@ from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
 from combat_reactions import CounterReaction, counterattack_damage_percent
 from combat_stagger import STAGGER_ACTIONS, roll_stagger, reduce_atb
 from combat_atb_status import atb_status_multiplier
-from combat_periodic import periodic_damage_amount, OFFENSIVE_KINDS
+from combat_periodic import periodic_damage_amount, periodic_resource_amount, OFFENSIVE_KINDS
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -1595,6 +1595,20 @@ class BattleModel:
             self._wake_on_damage(actor)
             if status_id=='burn':self._thaw_on_fire(actor)
 
+    def _periodic_resources(self, actor, status):
+        status_id = status.status_id
+        if status_id not in ('regen','refresh','aether_leak'):return
+        before_hp,before_mp = actor.hp,actor.mp
+        if status_id == 'regen':
+            actor.hp = min(actor.max_hp,actor.hp+periodic_resource_amount(actor.max_hp))
+        else:
+            amount = periodic_resource_amount(actor.max_mp)
+            actor.mp = max(0,min(actor.max_mp,actor.mp+(-amount if status_id=='aether_leak' else amount)))
+        self.events.append({'type':'status_tick','actor':status.source_id,'target':actor.identifier,
+                            'status':status_id,'damage':0,'healing':actor.hp-before_hp,
+                            'mp_change':actor.mp-before_mp,
+                            'remaining_hp':actor.hp,'remaining_mp':actor.mp})
+
     def _complete_status_turn(self, action):
         if action.kind == 'channel':return
         actor = self.combatant(action.actor)
@@ -1603,6 +1617,7 @@ class BattleModel:
             for status in actor.statuses.due_this_turn(action):
                 if not actor.hp:break
                 self._periodic_damage(actor,status,action)
+                if actor.hp:self._periodic_resources(actor,status)
             if actor.hp:self._status_changes(actor, actor.statuses.complete_turn(action))
         if self.is_enemy(action.actor):
             state = self._enemy_states[action.actor]
