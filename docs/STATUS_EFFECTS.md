@@ -12,6 +12,16 @@ rules. [Character abilities](CHARACTER_ABILITIES.md) owns skills and unlocks.
 Status effects do not by themselves grant any character a new skill, item,
 elemental affinity or equipment capability.
 
+## Shared lifecycle foundation
+
+The [status registry](../assets/combat/status_catalog.json) assigns stable
+IDs, polarity and default turn/charging-time duration to all 65 definitions.
+[StatusBook](../combat_statuses.py) stores battle-local applications, refreshes,
+expiry, and removal; the battle owner advances that clock and clears it at KO
+or battle end. No status obtains a gameplay effect or a useable ability
+source from this lifecycle foundation alone. Existing Mira/Lucan behavior
+remains separate until its scoped migration.
+
 ## Shared rules
 
 - The roster contains 30 harmful and 35 beneficial status effects. Effects may

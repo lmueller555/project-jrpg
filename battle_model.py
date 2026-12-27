@@ -16,6 +16,7 @@ import random
 
 from character_attributes import ATTRIBUTE_IDS, ATTRIBUTE_CAPS
 from character_abilities import starting_abilities
+from combat_statuses import StatusBook
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
                            roll_variance)
@@ -230,6 +231,7 @@ class Combatant:
     barrier: int = 0
     barrier_turns: int = 0
     buffs: dict = field(default_factory=dict)
+    statuses: StatusBook = field(default_factory=StatusBook, repr=False, compare=False)
 
     def value(self, identifier):
         value = self.attributes[identifier]
@@ -1427,9 +1429,32 @@ class BattleModel:
         self.events.append({'type': 'provoke_expired', 'actor': source,
             'target': enemy_actor, 'action': 'provoke', 'turns': 0, 'reason': reason})
 
+    def _status_changes(self, target, changes):
+        for change in changes:
+            if change is None:continue
+            event = {'type': 'status_'+change.kind, 'target': target.identifier,
+                     'status': change.status_id, 'remaining': change.remaining}
+            if change.reason is not None:event['reason'] = change.reason
+            self.events.append(event)
+
+    def apply_status(self, target_id, status_id, *, duration=None, source_id=None, parameters=None):
+        """Record an already-authorized application; resistance/effects come later."""
+        target = self.combatant(target_id)
+        if self.ended or target is None or not target.hp:return False
+        if source_id is not None and self.combatant(source_id) is None:
+            raise ValueError('Invalid battle status source')
+        self._status_changes(target, (target.statuses.apply(
+            status_id, duration=duration, source_id=source_id,
+            parameters=parameters, creating_action=self.current_action),))
+        return True
+
+    def _clear_statuses(self, target, reason):
+        self._status_changes(target, target.statuses.clear(reason=reason))
+
     def _complete_status_turn(self, action):
         if action.kind == 'channel':return
         actor = self.combatant(action.actor)
+        if actor.hp:self._status_changes(actor, actor.statuses.complete_turn(action))
         if self.is_enemy(action.actor):
             state = self._enemy_states[action.actor]
             if state.provoke_turns:
@@ -1502,6 +1527,7 @@ class BattleModel:
             target.atb = 0.0
             self._clear_barrier(target, 'ko')
             self._clear_buffs(target, 'ko')
+            self._clear_statuses(target, 'ko')
             for identifier, state in self._enemy_states.items():
                 if state.provoked_by == target.identifier:
                     self._clear_provoke(identifier, 'source_ko')
@@ -1527,6 +1553,7 @@ class BattleModel:
             actor.aether_edge_hits = 0
             self._clear_barrier(actor, 'battle_end')
             self._clear_buffs(actor, 'battle_end')
+            self._clear_statuses(actor, 'battle_end')
         for identifier in self._enemy_states:self._clear_provoke(identifier, 'battle_end')
         self.phase = outcome
         defeat = ('The party has fallen.' if len(self.party) > 1
@@ -1538,6 +1565,8 @@ class BattleModel:
     def _advance_gauges(self, seconds, atb_multiplier=1.0):
         scaled_seconds = seconds*atb_multiplier
         for combatant in (*self.party, *self.enemies):
+            if combatant.hp and atb_multiplier:
+                self._status_changes(combatant, combatant.statuses.advance_charging(seconds))
             if combatant.hp and (not self.aqua_edge_guided or combatant.identifier == 'player'):
                 combatant.atb = min(1.0, combatant.atb+self.atb_rate(combatant)*scaled_seconds)
     def _sync_party_activity(self):
@@ -1547,6 +1576,9 @@ class BattleModel:
             if not member.hp:
                 self._clear_barrier(member, 'ko')
                 self._clear_buffs(member, 'ko')
+                self._clear_statuses(member, 'ko')
+        for enemy in self.enemies:
+            if not enemy.hp:self._clear_statuses(enemy, 'ko')
         for identifier, state in self._enemy_states.items():
             provoker = self._party_actor(state.provoked_by) if state.provoked_by else None
             if state.provoked_by and (provoker is None or not provoker.hp):

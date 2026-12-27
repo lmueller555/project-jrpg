@@ -228,7 +228,7 @@ class BestiaryBattleTests(unittest.TestCase):
             BattleModel(player(), enemy_data=catalog)
 
     def test_factory_rejects_invalid_level_and_unsupported_future_style(self):
-        for level in (None, True, 1, 4, 2.0, '2'):
+        for level in (None, True, 1, 6, 2.0, '2'):
             with self.subTest(level=level), self.assertRaises((TypeError, ValueError)):
                 self.model(level, source=player())
         with self.assertRaises(ValueError):
