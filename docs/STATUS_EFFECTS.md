@@ -58,7 +58,10 @@ and is not a substitute for evaluating an ordinary new ability source.
   Bleed use direct HP deltas, bypassing Guard and damage barriers; Fire
   immunity/absorption still applies to Burn. Boss-tier enemies take 20% of
   the normal percentage-based tick. Round half-up, with at least one point
-  for positive damage. Final-party KO takes precedence over simultaneous
+  for positive damage. Regen, Refresh and Aether Leak use 5% of maximum
+  HP/MP without a minimum and clamp to the actual resource bounds. They
+  resolve in registry order with other ticks, cannot crit, and Regen cannot
+  revive someone who was KO’d by an earlier tick. Final-party KO takes precedence over simultaneous
   enemy KO at this boundary. A
   newly applied status must not accidentally tick or expire twice.
 - Frozen instead uses active charging time. Its base duration is 20 charging
