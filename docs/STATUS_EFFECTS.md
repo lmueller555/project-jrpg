@@ -174,8 +174,8 @@ gauges without requiring an enemy ATB HUD.
 | Shell | Reduces incoming magical damage by 50%, including the magical component of hybrid hits; does not reduce elemental absorption. |
 | Counterstance | Automatically retaliate against a landed physical attack with a half-potency physical strike, without spending ATB. |
 | Reflect | Redirects the next single-target, purely magical damaging attack back at its caster before hit resolution; consumed once, with no recursive reflection. Hybrid and area attacks do not trigger it. |
-| Tenacity | Halves the duration of newly applied harmful statuses. |
-| Renewal | Removes one harmful status at the end of each turn. |
+| Tenacity | Halves the duration of newly applied or refreshed harmful statuses; round recipient turns upward to a minimum of one (3→2, 1→1), charging seconds exactly in half. Existing effects remain unchanged. |
+| Renewal | Removes one harmful status at the end of each subsequent recipient turn, after prior periodic effects and before duration decrement. Select the first active harmful effect in registry order; legacy Provoke is eligible if no registry harmful effect remains. |
 | Mana Shield | Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. Odd damage spends one MP for the final point, and depletion consumes the status. |
 | Elemental Imbuement | Normal basic attacks deal an additional magical component of a specified element at 0.5 potency, sharing the original hit outcome and damage cap. Elemental affinity, Ward/Fracture and magical protection apply to this component. Does not apply to free counters or Spellblade Edges. |
 | Overcharge | Increases all damaging components of the next normal offensive action by 50%; consumed when the action starts, including if it misses. A free counterattack or Guard does not consume it. |
