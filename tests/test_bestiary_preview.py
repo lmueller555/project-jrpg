@@ -31,15 +31,15 @@ class BestiaryPreviewTests(unittest.TestCase):
         self.assertEqual(rows['bat']['kind'], 'fixed')
         self.assertEqual(rows['ridgeback_tusker']['levels'], '1–1')
         self.assertEqual(rows['cave_bat']['kind'], 'species')
-        self.assertEqual(rows['cave_bat']['levels'], '2–3')
+        self.assertEqual(rows['cave_bat']['levels'], '2–5')
         self.assertEqual(rows['cave_bat']['stat_profile'], 'hybrid')
         self.assertEqual(rows['cave_bat']['element'], 'non_elemental')
         self.assertEqual(rows['bat']['element'], 'unassigned')
         self.assertEqual(rows['ridgeback_tusker']['element'], 'non_elemental')
-        self.assertEqual(rows['lithrusk']['levels'], '2–3')
+        self.assertEqual(rows['lithrusk']['levels'], '2–5')
         self.assertEqual(rows['lithrusk']['stat_profile'], 'armored')
         self.assertEqual(rows['lithrusk']['element'], 'ground')
-        self.assertEqual(rows['veylume']['levels'], '3–4')
+        self.assertEqual(rows['veylume']['levels'], '2–5')
         self.assertEqual(rows['veylume']['stat_profile'], 'caster')
         self.assertEqual(rows['veylume']['element'], 'electric')
         self.assertFalse(rows['bat']['presentation_pending'])
@@ -47,14 +47,14 @@ class BestiaryPreviewTests(unittest.TestCase):
         self.assertFalse(rows['lithrusk']['presentation_pending'])
         self.assertFalse(rows['veylume']['presentation_pending'])
         for identifier, profile, element in (('embravyr', 'armored', 'fire'), ('nivareth', 'warded', 'ice')):
-            self.assertEqual(rows[identifier]['levels'], '4–4')
+            self.assertEqual(rows[identifier]['levels'], '4–5')
             self.assertEqual(rows[identifier]['stat_profile'], profile)
             self.assertEqual(rows[identifier]['element'], element)
             self.assertFalse(rows[identifier]['presentation_pending'])
 
     def test_ready_species_preview_in_all_formats_without_side_effects(self):
-        designs = (('lithrusk', [2, 3], 'ground', 'water', 150),
-                   ('veylume', [3, 4], 'electric', 'ground', 200))
+        designs = (('lithrusk', [2, 3, 4, 5], 'ground', 'water', 150),
+                   ('veylume', [2, 3, 4, 5], 'electric', 'ground', 200))
         with tempfile.TemporaryDirectory(prefix='pending-bestiary-') as directory:
             for identifier, levels, element, weakness, percentage in designs:
                 with self.subTest(enemy=identifier):
@@ -103,9 +103,9 @@ class BestiaryPreviewTests(unittest.TestCase):
             self.assertEqual(list(Path(directory).iterdir()), [])
         self.assertEqual(result.returncode, 0, result.stderr)
         records = json.loads(result.stdout)
-        self.assertEqual([record['level'] for record in records], [2, 3])
-        self.assertEqual([record['combat']['attributes']['hp'] for record in records], [73, 85])
-        self.assertEqual([record['xp_reward'] for record in records], [32, 37])
+        self.assertEqual([record['level'] for record in records], [2, 3, 4, 5])
+        self.assertEqual([record['combat']['attributes']['hp'] for record in records], [73, 85, 103, 127])
+        self.assertEqual([record['xp_reward'] for record in records], [32, 37, 42, 46])
         self.assertEqual(records[0]['behavior']['sequence'],
                          ['cave_bat_bite', 'cave_bat_wing_gust'])
         self.assertFalse(records[0]['metadata']['drops_pending'])
@@ -187,7 +187,7 @@ class BestiaryPreviewTests(unittest.TestCase):
     def test_invalid_id_level_or_mode_exits_cleanly(self):
         for args in (('--enemy', 'missing'), ('--levels', '2'),
                      ('--enemy', 'cave_bat', '--levels', '1'),
-                     ('--enemy', 'cave_bat', '--levels', '4'),
+                     ('--enemy', 'cave_bat', '--levels', '6'),
                      ('--enemy', 'cave_bat', '--levels', '2.5'),
                      ('--enemy', 'bat', '--levels', '2'),
                      ('--list', '--enemy', 'cave_bat')):

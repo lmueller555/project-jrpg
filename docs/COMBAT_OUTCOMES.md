@@ -1,8 +1,9 @@
 # Combat RNG outcomes
 
-**Status:** Approved balance targets for future implementation (2026-12-27).
-These are design rules, not a statement that the game already rolls these
-outcomes. This document owns the outcome values, caps and eligibility rules.
+**Status:** First-pass runtime implementation (2026-12-27). These are the
+canonical outcome values, caps, and eligibility rules. The world encounter
+factory enables them in live combat; explicit deterministic model fixtures
+can retain their historical behavior.
 The [combat guide](COMBAT.md) describes the live Wait-ATB runtime; the
 [damage formula](DAMAGE_FORMULA.md) describes today's damage arithmetic;
 the [status roster](STATUS_EFFECTS.md) owns named temporary effects.
@@ -48,10 +49,12 @@ baselines and bounds. The [outcome profile catalog](../assets/combat/outcome_pro
 is a companion dictionary covering exactly the character and Bestiary rosters.
 It provides sparse baseline overrides and explicit passive parry/counterattack
 capabilities without changing eleven-attribute growth, fixed enemy records,
-ability unlocks or saves. All current entries inherit the approved defaults;
-individual balance tuning and actual ability/equipment eligibility are later
-integration work. Shield block still requires shield equipment and stagger
-requires an eligible action. The loader is not a live combat roll.
+ability unlocks or saves. Current profiles inherit the approved defaults and explicitly identify boss
+status immunities. Live rolls consume these profiles, effective ratings, and
+actual capability/ability eligibility. Shield block still requires shield
+equipment (none authored yet), the equipped gearblade can parry, and stagger
+requires an eligible action. Ordinary counterattack needs an explicit passive;
+Counterstance is its own automatic reaction.
 
 ## Resolution rules
 
@@ -66,8 +69,7 @@ requires an eligible action. The loader is not a live combat roll.
   target, 5% Miss plus 5% Dodge yields 90% landed hits. Treat these as
   percentages of attempts, not two successive conditional 5% rolls.
   If both chances together exceed the cap, preserve the combined cap and
-  the hit floor; exact allocation between the two outcomes is an
-  implementation decision.
+  the hit floor; scale both probabilities proportionately to sum to 50%.
 - Dodge is only available against attacks that can physically be evaded.
   Ability-specific eligibility, guaranteed/scripted outcomes, elemental
   immunity and absorption are separate from ordinary random avoidance.
@@ -84,8 +86,8 @@ requires an eligible action. The loader is not a live combat roll.
 - Luck influences critical hit and critical healing chances. Normalize its
   contribution against expected level-appropriate values using the
   [existing progression curves](LEVELING.md) so that natural leveling alone
-  does not automatically reach the chance cap. Exact rating-to-chance
-  mappings remain to be designed.
+  does not automatically reach the chance cap. The implemented level-normalized formula is in
+  [combat probability rules](COMBAT_IMPLEMENTATION.md).
 
 ### Parry and shield block
 

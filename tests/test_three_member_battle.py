@@ -121,8 +121,8 @@ class ThreeMemberBattleTests(unittest.TestCase):
         self.assertFalse(model.select_ready('unknown_actor'))
         model = self.model(profiles('player', 'lucan', 'edran'))
         self.assertFalse(hasattr(model, 'bots'))
-        for identifier in ('lucan', 'edran'):
-            self.assertEqual(model.available_actions(identifier), ['attack', 'guard', 'flee'])
+        self.assertEqual(model.available_actions('lucan'), ['attack', 'guard', 'flee', 'inspire', 'bolster', 'provoke'])
+        self.assertEqual(model.available_actions('edran'), ['attack', 'guard', 'flee'])
 
     def test_guided_lesson_accepts_snapshot_and_third_member_covers_automatically(self):
         model = self.model(enemy_id='ridgeback_tusker', weapon_equipped=True,

@@ -13,7 +13,7 @@ import pygame
 from main import Game
 from quests import MILL_QUEST, OPENING_QUEST
 import test_battle_gameplay as battle_fixture
-from test_mill_battle_gameplay import acknowledge_battle_result, click, key, wait_for_spoils
+from test_mill_battle_gameplay import acknowledge_battle_result, click, key, wait_for_spoils, finish_spoils_presentation
 
 
 class BatContactEncounterTests(unittest.TestCase):
@@ -190,6 +190,7 @@ class BatContactEncounterTests(unittest.TestCase):
                 self.assertEqual(restored.quests.to_dict(), quests)
                 self.assertEqual(restored.mill_quest.to_dict(), mill)
                 self.assertFalse(restored.music.playing)
+                finish_spoils_presentation(restored)
                 restored.draw()
                 click(restored, spoils.continue_rect.center)
                 self.assertFalse(restored.combat.active)

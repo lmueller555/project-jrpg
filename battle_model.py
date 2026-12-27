@@ -2201,7 +2201,10 @@ class BattleModel:
                 self._clear_buffs(member, 'ko')
                 self._clear_statuses(member, 'ko')
         for enemy in self.enemies:
-            if not enemy.hp:self._clear_statuses(enemy, 'ko')
+            if not enemy.hp:
+                self._clear_barrier(enemy,'ko')
+                self._clear_buffs(enemy,'ko')
+                self._clear_statuses(enemy, 'ko')
         for member in (*self.party,*self.enemies):
             if 'provoked' in member.statuses and self._status_provoker(member) is None:
                 self._status_changes(member,(member.statuses.remove('provoked',reason='source_ko'),))
@@ -2229,9 +2232,9 @@ class BattleModel:
 
     def _time_to_ready(self, actor, atb_multiplier):
         if 'frozen' in actor.statuses:return math.inf
-        if actor.atb+EPSILON >= 1:return 0.0
         rate = self.atb_rate(actor)*atb_multiplier
-        return max(0., (1-actor.atb)/rate) if rate else math.inf
+        if rate:return max(0., (1-actor.atb)/rate)
+        return 0.0 if actor.atb+EPSILON>=1 else math.inf
 
     def _next_freeze_expiry(self, atb_multiplier):
         if not atb_multiplier:return math.inf
