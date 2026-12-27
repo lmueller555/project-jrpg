@@ -127,7 +127,7 @@ gauges without requiring an enemy ATB HUD.
 | Stun | Forfeit the next ATB turn. |
 | Sleep | Unable to act for up to two turns; taking actual HP damage wakes the target, not a fully absorbed hit. |
 | Frozen | ATB stops charging for 20 active charging seconds; Fire damage can thaw the target early. |
-| Silence | Prevents magicks and magical hybrid techniques such as Aqua Edge; physical attacks remain available. |
+| Silence | Prevents magical, spellblade and failed elemental techniques such as Aqua Edge; physical attacks remain available. Silenced enemies cancel held magical preparations and use a physical fallback or Guard. |
 | Jammed | Prevents changing character-specific combat configuration, such as Caelan's gem focus or Mira's rig allocation. Existing applied configuration remains usable. |
 | Weakened | Strength reduced by 50%. |
 | Dulled Aether | Magick reduced by 50%. |
@@ -139,7 +139,7 @@ gauges without requiring an enemy ATB HUD.
 | Exposed | Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; do not double-count the same exposure. |
 | Elemental Fracture | Increases damage received from one specified element without turning an existing immunity or absorption response into damage. |
 | Guardbreak | Prevents the use of Guard. Existing barriers still function. |
-| Provoked | Directs single-target hostile actions toward the provoking combatant, consistent with Lucan's existing skill and its immunity rules. |
+| Provoked | Directs single-target hostile actions toward a living opposing source, consistent with Lucan's existing skill and its immunity rules. The newest application replaces a legacy Provoke; source KO releases the target. |
 | Blinded | Accuracy reduced by 50%. |
 | Hindered | Evasion reduced by 50%. |
 | Jinxed | Luck reduced by 50%, decreasing critical hit and critical healing chances. |

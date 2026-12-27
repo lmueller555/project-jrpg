@@ -696,6 +696,8 @@ class BattleModel:
         actor = self._party_actor(actor_id)
         if actor is None:return 'This character is not in the combat party.'
         if not actor.hp:return actor.name+' is incapacitated.'
+        if 'jammed' in actor.statuses:return 'Configuration is jammed.'
+        if self._turn_prevented(actor):return 'Character cannot act.'
         if self.ended:return 'The battle has ended.'
         if actor.atb+EPSILON >= 1:return actor.name+' is ready; configuration is locked.'
         if self.phase != 'charging' or self.current_action is not None:
@@ -832,6 +834,8 @@ class BattleModel:
         if (not self.waiting_for_player or not isinstance(identifier, str)
                 or identifier not in self.ready_members):return False
         self._active_actor = identifier
+        provoker=self._status_provoker(self.combatant(identifier))
+        if provoker is not None:self.selected_target=provoker.identifier
         return True
 
     def _party_actor(self, actor_id=None):
@@ -945,6 +949,14 @@ class BattleModel:
             gem = REQUIRED_GEMS[identifier]
             if gem not in self.owned_gems:return 'Requires the '+GEM_NAMES[gem]+' gem.'
             if self.active_gem != gem:return 'Requires the '+GEM_NAMES[gem]+' gem.'
+        action_id = self._action_id(identifier,actor)
+        record = self.actions[action_id]
+        if self._silenced_action(actor,action_id):return 'Silenced: magicks are unavailable.'
+        if identifier=='guard' and 'guardbreak' in actor.statuses:return 'Guard is broken.'
+        provoker = self._status_provoker(actor)
+        if (provoker is not None and record['target']=='opponent'
+                and target_id is not None and target_id!=provoker.identifier):
+            return 'Provoked: target '+provoker.name+'.'
         if identifier == 'provoke' and all(self._provoke_immune(enemy.identifier)
                                            for enemy in self.living_enemies):
             return 'Minibosses and bosses are immune to Provoke.'
@@ -983,6 +995,8 @@ class BattleModel:
                   self.spellblade_stage == 'first_edge' and identifier == 'aqua_edge'
                   else self._action_id(identifier, actor))
         if self.actions[action]['target'] == 'opponent':
+            provoker = self._status_provoker(actor)
+            if provoker is not None:target_id=provoker.identifier
             if target_id is not None and not self.select_target(target_id):return False
             target_id = self._living_target(target_id)
             if target_id is None:return False
@@ -1047,7 +1061,8 @@ class BattleModel:
                        and self.current_action.actor == enemy.identifier
                        and self.current_action.action == spell)
             if (not enemy.hp or not living or self.ended
-                    or not casting and enemy.mp < self.actions[spell]['mp_cost']):
+                    or not casting and (enemy.mp < self.actions[spell]['mp_cost']
+                                        or self._silenced_action(enemy,spell))):
                 state.prepared_action = state.telegraphed_target = None
                 continue
             if not any(member.identifier == state.telegraphed_target for member in living):
@@ -1091,10 +1106,30 @@ class BattleModel:
                 and state.prepared_action == next_action
                 and state.response_actions < windup['minimum_target_actions'])
 
+    def _status_provoker(self, actor):
+        status = actor.statuses.get('provoked')
+        if status is None:return None
+        source = self.combatant(status.source_id)
+        if source is None or not source.hp or self.is_enemy(source.identifier)==self.is_enemy(actor.identifier):
+            return None
+        return source
+
+    def _valid_provoke_source(self, target, source_id):
+        source = self.combatant(source_id)
+        return (source is not None and source.hp
+                and self.is_enemy(source.identifier)!=self.is_enemy(target.identifier))
+
+    def _silenced_action(self, actor, identifier):
+        return ('silence' in actor.statuses
+                and self.actions[identifier]['kind'] in ('magical','spellblade','failed_edge'))
+
     def _enemy_target(self, identifier, enemy_actor='enemy'):
         living = [member for member in self.party if member.hp]
         if not living:return None
         state = self._enemy_states[enemy_actor]
+        status_provoker = self._status_provoker(self.combatant(enemy_actor))
+        if status_provoker is not None and self.actions[identifier]['target']=='opponent':
+            return status_provoker.identifier
         provoker = next((member for member in living if member.identifier == state.provoked_by), None)
         if (state.provoke_turns > 0 and provoker is not None
                 and self.actions.get(identifier, {}).get('target') == 'opponent'):
@@ -1225,6 +1260,18 @@ class BattleModel:
             if state.style == 'magical_offense':
                 state.action_index = 0
                 state.prepared_action = state.telegraphed_target = None
+        planned_spell = state.preparations.get(identifier)
+        if (self._silenced_action(enemy,identifier)
+                or planned_spell is not None and self._silenced_action(enemy,planned_spell)
+                or identifier=='guard' and 'guardbreak' in enemy.statuses):
+            state.prepared_action = state.telegraphed_target = None
+            state.response_actions = 0
+            candidates = [key for key in choices if self.actions[key]['kind']=='physical'
+                          and enemy.mp>=self.action_mp_cost(key,enemy_actor)]
+            identifier = candidates[0] if candidates else 'guard'
+            if identifier=='guard' and 'guardbreak' in enemy.statuses:
+                self._forfeit_turn(enemy,'restricted')
+                return False
         self._start_action(enemy_actor, identifier)
 
     def _resolve_action(self):
@@ -1265,6 +1312,7 @@ class BattleModel:
                         'target': enemy.identifier, 'action': 'provoke'})
                     continue
                 state = self._enemy_states[enemy.identifier]
+                self._status_changes(enemy,(enemy.statuses.remove('provoked',reason='replaced'),))
                 state.provoked_by = action.actor
                 state.provoke_turns = 5
                 self.events.append({'type': 'provoke_applied', 'actor': action.actor,
@@ -1498,6 +1546,7 @@ class BattleModel:
             raise ValueError('Invalid battle status source')
         target.statuses.validate_application(status_id, duration=duration,
                                              source_id=source_id, parameters=parameters)
+        if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
         opposite = {'haste':'slow', 'slow':'haste'}.get(status_id)
         if opposite is not None and opposite in target.statuses:
             self._status_changes(target, (target.statuses.remove(opposite, reason='opposed'),))
@@ -1507,6 +1556,12 @@ class BattleModel:
         self._status_changes(target, (target.statuses.apply(
             status_id, duration=duration, source_id=source_id,
             parameters=parameters, creating_action=self.current_action),))
+        if status_id=='provoked':
+            if self.is_enemy(target_id):
+                self._clear_provoke(target_id,'replaced')
+                self._redirect_preparation(target_id,source_id)
+            elif self.waiting_for_player and self._active_actor==target_id:
+                self.selected_target = source_id
         if (status_id in ('frozen','stun','sleep') and self.waiting_for_player
                 and target.identifier == self._active_actor):
             ready = self.ready_members
@@ -1524,6 +1579,7 @@ class BattleModel:
                                              source_id=source_id, parameters=parameters)
         if source_id is not None and self.combatant(source_id) is None:
             raise ValueError('Invalid battle status source')
+        if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
         harmful = STATUS_DEFINITIONS[status_id].polarity == 'harmful'
         profile = self.outcome_profile(target)
         immune = (status_id in profile.status_immunities
@@ -1553,14 +1609,18 @@ class BattleModel:
         # enemy sequence advancement. Stun wins the presentation tie.
         if 'stun' not in actor.statuses and 'sleep' not in actor.statuses:return False
         reason = 'stun' if 'stun' in actor.statuses else 'sleep'
+        self._forfeit_turn(actor,reason)
+        return True
+
+    def _forfeit_turn(self,actor,reason):
         actor.atb = 0.0
         token = BattleAction(actor.identifier,'skip',None,'Skipped turn','skip','idle',0.,0.)
         self.events.append({'type':'turn_skipped','actor':actor.identifier,
                             'target':actor.identifier,'status':reason})
-        self.message = actor.name+(' is stunned.' if reason=='stun' else ' is asleep.')
+        self.message = actor.name+{'stun':' is stunned.','sleep':' is asleep.',
+                                  'restricted':' cannot use an action.'}[reason]
         self._complete_rig_turn(token)
         self._complete_status_turn(token)
-        return True
 
     def _wake_on_damage(self, target):
         self._status_changes(target, (target.statuses.remove('sleep', reason='hp_damage'),))
@@ -1877,6 +1937,10 @@ class BattleModel:
         self._clear_barrier(target, 'ko')
         self._clear_buffs(target, 'ko')
         self._clear_statuses(target, 'ko')
+        for member in (*self.party,*self.enemies):
+            status=member.statuses.get('provoked')
+            if status is not None and status.source_id==target.identifier:
+                self._status_changes(member,(member.statuses.remove('provoked',reason='source_ko'),))
         for identifier, state in self._enemy_states.items():
             if state.provoked_by == target.identifier:
                 self._clear_provoke(identifier, 'source_ko')
@@ -1928,6 +1992,9 @@ class BattleModel:
                 self._clear_statuses(member, 'ko')
         for enemy in self.enemies:
             if not enemy.hp:self._clear_statuses(enemy, 'ko')
+        for member in (*self.party,*self.enemies):
+            if 'provoked' in member.statuses and self._status_provoker(member) is None:
+                self._status_changes(member,(member.statuses.remove('provoked',reason='source_ko'),))
         for identifier, state in self._enemy_states.items():
             provoker = self._party_actor(state.provoked_by) if state.provoked_by else None
             if state.provoked_by and (provoker is None or not provoker.hp):
@@ -2023,6 +2090,8 @@ class BattleModel:
                         self._start_action(member.identifier, 'guard')
                         continue
                     self._active_actor = member.identifier
+                    provoker=self._status_provoker(member)
+                    if provoker is not None:self.selected_target=provoker.identifier
                     self.phase = 'ready'
                     self.message = 'Choose an action.'
                     self.events.append({'type': 'player_ready', 'actor': member.identifier})

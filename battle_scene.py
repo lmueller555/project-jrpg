@@ -1258,7 +1258,7 @@ class BattleScene:
                 if not event['remaining_hp']:self._defeat_times[event['target']]=self._elapsed
             elif event['type'] == 'turn_skipped':
                 self._popups.append({'target':event['target'], 'age':0.,
-                    'text':'Stunned' if event['status']=='stun' else 'Asleep'})
+                    'text':{'stun':'Stunned','sleep':'Asleep','restricted':'No available action'}[event['status']]})
             elif event['type'] == 'stagger':
                 removed = round(event['removed_percent'], 1)
                 self._popups.append({'target':event['target'],
