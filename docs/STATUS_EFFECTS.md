@@ -168,7 +168,7 @@ gauges without requiring an enemy ATB HUD.
 | Elemental Ward | Reduces damage received from one specified element by 50%; cancels a matching Elemental Fracture additively. Both modify the matching component only, including Burn. Immunity and absorption are unchanged. |
 | Clarity | Skill/spell MP costs reduced by 50%. |
 | Siphon | Restore HP equal to 20% of actual HP damage dealt. |
-| Resolve | Survive one otherwise fatal hit with 1 HP; consumed when activated. |
+| Resolve | Survive one otherwise fatal HP loss with 1 HP (including a periodic tick); consumed after barriers and Mana Shield when activated. |
 | Purity | Prevents the next harmful status application; consumed on activation. |
 | Protect | Reduces incoming physical damage by 50%, including the physical component of hybrid hits. |
 | Shell | Reduces incoming magical damage by 50%, including the magical component of hybrid hits; does not reduce elemental absorption. |
@@ -179,7 +179,7 @@ gauges without requiring an enemy ATB HUD.
 | Mana Shield | Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. Odd damage spends one MP for the final point, and depletion consumes the status. |
 | Elemental Imbuement | Basic attacks deal an additional magical hit of a specified element at 0.5 potency. This is distinct from the existing immediate-hit Spellblade Edges. |
 | Overcharge | Increases potency of the next offensive action by 50%; consumed on use. |
-| Second Wind | When HP first drops below 25%, restore 20% of maximum HP if the character survived the hit; consumed on activation. |
+| Second Wind | When HP crosses from at least 25% to below 25%, restore 20% of maximum HP if the character survived the loss; consumed on activation. Wither reduces this heal. Resolve can save the target before Second Wind triggers. |
 | Precision | Accuracy increased by 50%. |
 | Nimble | Evasion increased by 50%. |
 | Fortune | Luck increased by 50%, improving critical hit and critical healing chances. |
