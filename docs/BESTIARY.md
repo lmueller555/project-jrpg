@@ -401,7 +401,7 @@ selection are documented in [Random encounters](CAVE_RANDOM_ENCOUNTERS.md).
 The canonical roster is **Non-Elemental, Fire, Electric, Water, Ice, Nature,
 Wind, Holy and Ground**. Nature replaces the proposed Poison element and keeps
 Caelan’s planned Nature focus within the roster; the opening gift installs
-only Blue Water. Poison status, if introduced, is separate from an elemental
+only Blue Water. Poison status is separate from an elemental
 damage type.
 
 Every computed species includes an `elemental_profile` with:
@@ -616,3 +616,14 @@ it does not make the data visible during play.
 
 The [Cave Bat review](reviews/cave_bat/README.md) records
 the generated entry, combat verification and retained presentation.
+
+
+## Live status-effect sources
+
+The validated action-source catalog at assets/combat/status_sources.json
+defines the initial harmful statuses applied by existing enemy attacks.
+See [Status effects — Bestiary sources](STATUS_EFFECTS.md#initial-bestiary-status-application-sources)
+for the current per-species chances, triggers and durations. Enemy growth,
+authored action sequences, affinity and encounter conditions remain owned
+by this Bestiary. Outcome immunity and resistance remain in the shared
+combat outcome profiles; no species gains a new active ability implicitly.

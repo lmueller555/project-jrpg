@@ -41,6 +41,12 @@ def load_status_sources(actions,path=CATALOG_PATH):
                 or row['status'] not in STATUS_DEFINITIONS
                 or type(row['chance']) is not int or not 0<row['chance']<=100):
             raise ValueError('Invalid authored status source')
+        if row['side']=='enemy':
+            species=enemies[row['actor']]
+            behavior=species.get('behavior',{})
+            allowed=set(species.get('abilities',()))|set(behavior.get('sequence',()))
+            if behavior.get('fallback'):allowed.add(behavior['fallback'])
+            if row['action'] not in allowed:raise ValueError('Enemy source action not in Bestiary behavior')
         kind=actions[row['action']]['kind']
         if (row['trigger']=='hp_damage' and kind not in DAMAGE_KINDS
                 or row['trigger']=='hp_heal' and kind!='heal'):

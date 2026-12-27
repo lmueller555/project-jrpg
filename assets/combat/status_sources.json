@@ -1,9 +1,118 @@
 {
   "version": 1,
   "sources": [
-    {"side":"party","actor":"player","action":"flame_edge","trigger":"hp_damage","status":"burn","chance":30},
-    {"side":"party","actor":"player","action":"ice_edge","trigger":"hp_damage","status":"frozen","chance":15},
-    {"side":"party","actor":"mira","action":"arc_discharge","trigger":"hp_damage","status":"stun","chance":15},
-    {"side":"party","actor":"mira","action":"repair_pulse","trigger":"hp_heal","status":"regen","chance":25}
+    {
+      "side": "party",
+      "actor": "player",
+      "action": "flame_edge",
+      "trigger": "hp_damage",
+      "status": "burn",
+      "chance": 30
+    },
+    {
+      "side": "party",
+      "actor": "player",
+      "action": "ice_edge",
+      "trigger": "hp_damage",
+      "status": "frozen",
+      "chance": 15
+    },
+    {
+      "side": "party",
+      "actor": "mira",
+      "action": "arc_discharge",
+      "trigger": "hp_damage",
+      "status": "stun",
+      "chance": 15
+    },
+    {
+      "side": "party",
+      "actor": "mira",
+      "action": "repair_pulse",
+      "trigger": "hp_heal",
+      "status": "regen",
+      "chance": 25
+    },
+    {
+      "side": "enemy",
+      "actor": "bat",
+      "action": "bite",
+      "trigger": "hp_damage",
+      "status": "bleed",
+      "chance": 12,
+      "duration": 3
+    },
+    {
+      "side": "enemy",
+      "actor": "ridgeback_tusker",
+      "action": "tusker_charge",
+      "trigger": "hp_damage",
+      "status": "weakened",
+      "chance": 15,
+      "duration": 2
+    },
+    {
+      "side": "enemy",
+      "actor": "cave_bat",
+      "action": "cave_bat_wing_gust",
+      "trigger": "hp_damage",
+      "status": "slow",
+      "chance": 15,
+      "duration": 3
+    },
+    {
+      "side": "enemy",
+      "actor": "lithrusk",
+      "action": "lithrusk_shell_bash",
+      "trigger": "hp_damage",
+      "status": "sundered",
+      "chance": 20,
+      "duration": 2
+    },
+    {
+      "side": "enemy",
+      "actor": "veylume",
+      "action": "veylume_veinflash",
+      "trigger": "hp_damage",
+      "status": "aether_leak",
+      "chance": 25,
+      "duration": 3
+    },
+    {
+      "side": "enemy",
+      "actor": "vespermaw",
+      "action": "vespermaw_ruinous_pounce",
+      "trigger": "hp_damage",
+      "status": "exposed",
+      "chance": 20,
+      "duration": 2
+    },
+    {
+      "side": "enemy",
+      "actor": "embravyr",
+      "action": "embravyr_emberwash",
+      "trigger": "hp_damage",
+      "status": "burn",
+      "chance": 30,
+      "duration": 3
+    },
+    {
+      "side": "enemy",
+      "actor": "nivareth",
+      "action": "nivareth_rime_needle",
+      "trigger": "hp_damage",
+      "status": "slow",
+      "chance": 20,
+      "duration": 3
+    },
+    {
+      "side": "enemy",
+      "actor": "nivareth",
+      "action": "nivareth_glassfall",
+      "trigger": "hp_damage",
+      "status": "frozen",
+      "chance": 15,
+      "duration": 20
+    }
   ]
 }
