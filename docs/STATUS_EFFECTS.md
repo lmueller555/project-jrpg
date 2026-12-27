@@ -133,9 +133,9 @@ gauges without requiring an enemy ATB HUD.
 | Dulled Aether | Magick reduced by 50%. |
 | Sundered | Physical Defense reduced by 50%. |
 | Unraveled | Magick Defense reduced by 50%. |
-| Wither | Healing received reduced by 50%. |
+| Wither | Healing received reduced by 50%, including direct heals, healing items, Regen and elemental absorption. Apply before the missing-HP clamp; MP recovery is unchanged. |
 | Aether Leak | Lose 5% of maximum MP at the end of each turn. |
-| Curse | Skill/spell MP costs increased by 50%. |
+| Curse | Skill/spell MP costs increased by 50%; cancels numerically with Clarity. |
 | Exposed | Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; do not double-count the same exposure. |
 | Elemental Fracture | Increases damage received from one specified element without turning an existing immunity or absorption response into damage. |
 | Guardbreak | Prevents the use of Guard. Existing barriers still function. |
