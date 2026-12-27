@@ -8,6 +8,8 @@ from pathlib import Path
 import pygame
 
 from combat_atb_status import ATB_STATUS_COLORS, atb_status
+from battle_status_ui import BattleStatusUI
+from combat_statuses import STATUS_DEFINITIONS
 
 from gear_widget import GearWidget
 from gear_state import GEM_NAMES, GEM_COLORS
@@ -150,6 +152,7 @@ class BattleScene:
         if battlefield not in ('eldenmere', 'millrace', *CAVE_BATTLEFIELDS):
             raise ValueError('Unknown battlefield')
         self.game, self.model = game, model
+        self.status_ui = BattleStatusUI(model)
         model.set_item_inventory(getattr(game, 'inventory', None))
         self.battlefield = battlefield
         self._cave_field = CaveBattlefield(battlefield) if battlefield in CAVE_BATTLEFIELDS else None
@@ -1042,6 +1045,11 @@ class BattleScene:
                         self.advance_tutorial()
             elif event.type == pygame.MOUSEBUTTONUP and event.button == 1:self._held = False
             return True
+        if self.status_ui.handle(event,point,enabled=self.focused and not self.paused and not self.model.ended):
+            self._cancel_gear();self._cancel_rig()
+            self._held=False
+            self.action_audio.stop();self.channel_audio.pause()
+            return True
         if self.rig is not None:
             if (event.type == pygame.KEYDOWN and not getattr(event, 'repeat', False)
                     and event.key == pygame.K_m and self.rig_enabled):
@@ -1154,7 +1162,7 @@ class BattleScene:
 
     def update(self, seconds):
         self._sync_interactable_locks()
-        if self.dismissed or self.paused or not self.focused or self.tutorial_active:
+        if self.dismissed or self.paused or not self.focused or self.tutorial_active or self.status_ui.open:
             self.channel_audio.sync(self.model.current_action,paused=True)
             return
         if type(seconds) not in (int, float):raise TypeError('Scene time must be numeric')
@@ -1181,7 +1189,16 @@ class BattleScene:
         self._phase_elapsed = (0.0 if self.model.phase != self._last_phase
                                else self._phase_elapsed+seconds)
         roar_impact_cued = False
+        status_sound_cued=False
         for event in self.model.drain_events():
+            if event['type'] in ('status_applied','status_refreshed') and event['status'] not in ('barrier','inspire','bolster','provoked'):
+                definition=STATUS_DEFINITIONS[event['status']]
+                if event['type']=='status_applied':
+                    self._popups.append({'target':event['target'],'text':definition.name,
+                                        'age':event.get('frame_age',0.),'healing':definition.polarity=='beneficial'})
+                    if not status_sound_cued and event.get('frame_age',0.)<.12:
+                        self.action_audio.play('focus' if definition.polarity=='beneficial' else 'guard_hit')
+                        status_sound_cued=True
             if event['type'] == 'provoke_immune':
                 self._popups.append({'target':event['target'],'text':'Immune',
                     'age':event.get('frame_age',0.),'immune':True})
@@ -2498,6 +2515,8 @@ class BattleScene:
                 painter.panel(box)
                 for index, line in enumerate(lines):
                     painter.text(line, (box.x+5, box.y+4+index*small), role='small', color=IVORY)
+        self.status_ui.draw_badges(painter,self)
+        if self.status_ui.open and not self.paused:self.status_ui.draw_inspector(painter)
         if self.tutorial_active:self._draw_tutorial(painter)
         if self.paused:
             painter.veil(150)
