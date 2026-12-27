@@ -1237,6 +1237,11 @@ class BattleScene:
                         'text': '+'+str(event['healing']), 'age': age,
                         'healing': True, 'offset': 14})
                 if not event['remaining_hp']:self._defeat_times[event['target']] = self._elapsed-age
+            elif event['type'] == 'stagger':
+                removed = round(event['removed_percent'], 1)
+                self._popups.append({'target':event['target'],
+                    'text':f'Stagger -{removed:g}% ATB', 'age':event.get('frame_age',0.),
+                    'offset':14})
             elif event['type'] == 'guard':
                 self._popups.append({'target': event.get('actor', 'player'), 'text': 'Guard', 'age': 0.0})
             elif event['type'] == 'enchant':

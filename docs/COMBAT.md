@@ -427,7 +427,8 @@ A marked Furnace Lunge or Frostspire Thrust guarantees the target an action
 opportunity before impact. The following recovery exposes **+50% incoming
 damage**; Vespermaw's post-Pounce exhaustion now uses that same multiplier.
 The bonus begins at the heavy hit and ends before the next basic action, with
-ordinary Guard and per-hit caps preserved. This does not implement Stagger.
+ordinary Guard and per-hit caps preserved. This authored recovery is separate
+from the new random [Stagger outcome](COMBAT_OUTCOMES.md#counterattack-and-stagger).
 
 Each victory guarantees its focus item, owned gem and learned Edge even if
 Caelan is KO, while EXP still goes only to living active members. Installation
@@ -468,7 +469,8 @@ The Cave Bat is distinct from the fixed test Bat below and appears in the
 continuous Sanctuary cave. Its complete elemental profile specifies
 Non-Elemental identity, Fire damage received at 200% and all other types at
 100%, with no absorption. Aqua Edge now reads its Water response during actual
-combat. Stagger remains future work; [supply drop tables](CONSUMABLES.md) now feed victory loot.
+combat. Its low Stagger susceptibility is now used by eligible attacks;
+[supply drop tables](CONSUMABLES.md) feed victory loot.
 
 The Bestiary's [elemental design](BESTIARY.md#elemental-identity-and-relationships)
 uses Non-Elemental, Fire, Electric, Water, Ice, Nature, Wind, Holy and Ground.

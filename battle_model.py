@@ -24,6 +24,7 @@ from combat_outcome_stats import clamp_outcome_stat
 from combat_probabilities import critical_chance
 from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
 from combat_reactions import CounterReaction, counterattack_damage_percent
+from combat_stagger import STAGGER_ACTIONS, roll_stagger, reduce_atb
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -241,6 +242,7 @@ class Combatant:
     barrier_turns: int = 0
     buffs: dict = field(default_factory=dict)
     statuses: StatusBook = field(default_factory=StatusBook, repr=False, compare=False)
+    staggered_since_turn: bool = False
 
     def value(self, identifier):
         legacy = (skill for skill, turns in self.buffs.items() if turns > 0)
@@ -281,6 +283,7 @@ class BattleAction:
     refreshed_buffs: tuple = ()
     reaction: bool = False
     counterattack_percent: int | float = 0
+    stagger_checked: tuple[str, ...] = ()
 
 
 @dataclass
@@ -1496,11 +1499,13 @@ class BattleModel:
         return True
 
     def _clear_statuses(self, target, reason):
+        target.staggered_since_turn = False
         self._status_changes(target, target.statuses.clear(reason=reason))
 
     def _complete_status_turn(self, action):
         if action.kind == 'channel':return
         actor = self.combatant(action.actor)
+        actor.staggered_since_turn = False
         if actor.hp:self._status_changes(actor, actor.statuses.complete_turn(action))
         if self.is_enemy(action.actor):
             state = self._enemy_states[action.actor]
@@ -1649,6 +1654,29 @@ class BattleModel:
             return True
         return False
 
+    def _stagger_resistance(self, target):
+        record = self.enemy_records.get(target.identifier) if self.is_enemy(target.identifier) else None
+        if record is None:return 'normal'
+        return record['metadata'].get('planned_mechanics', {}).get('stagger', {}).get('resistance', 'normal')
+
+    def _try_stagger(self, action, actor, target, actual_hp_damage):
+        if (not self.random_outcomes or self.lesson_guided or self.elemental_tutorial
+                or action.reaction or action.action not in STAGGER_ACTIONS
+                or not target.hp or actual_hp_damage <= 0 or target.atb <= 0
+                or target.staggered_since_turn or target.identifier in action.stagger_checked):
+            return
+        action.stagger_checked += (target.identifier,)
+        magnitude = roll_stagger(self.rng, self.outcome_profile(actor).stats,
+                                 self._stagger_resistance(target))
+        if magnitude is None:return
+        before = target.atb
+        target.atb = reduce_atb(before, magnitude)
+        target.staggered_since_turn = True
+        self.events.append({'type':'stagger', 'actor': actor.identifier,
+                            'target': target.identifier, 'action': action.action,
+                            'percent': magnitude, 'removed_percent': (before-target.atb)*100,
+                            'before_atb': before, 'after_atb': target.atb})
+
     def _damage_target(self, action, actor, target):
         """Resolve one hit; vulnerability modifies the complete hit once."""
         outcome = self._roll_hit_outcome(action, actor, target)
@@ -1740,6 +1768,7 @@ class BattleModel:
                 state.vulnerable = False
                 self.selected_target = self._living_target()
                 if not self.living_enemies:self._pending_outcome = 'victory'
+        self._try_stagger(action, actor, target, max(0, before_hp-target.hp))
         self._queue_counterattack(action, actor, target)
         return damage
 
@@ -1883,7 +1912,7 @@ class BattleModel:
                     # Presentation clocks advance by the caller's full frame,
                     # including time left unused at a ready/result boundary.
                     for event in self.events[event_start:]:
-                        if (event['type'] in ('impact', 'skill_heal', 'barrier_applied', 'barrier_absorbed',
+                        if (event['type'] in ('impact', 'stagger', 'skill_heal', 'barrier_applied', 'barrier_absorbed',
                                               'buff_applied', 'provoke_applied', 'provoke_immune')
                                 or event['type'] == 'telegraph'
                                 and event.get('prepared_action')):
