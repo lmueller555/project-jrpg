@@ -1228,7 +1228,8 @@ class BattleScene:
                                            'bolt_impact' if event['action'] == 'bolt_shot' else 'impact')
                     if group_spell:roar_impact_cued = True
                 self._popups.append({'target': event['target'],
-                                     'text': ('Critical ' if event.get('critical') else '')+str(event['damage']), 'age': age,
+                                     'text': (event['defense_outcome'].capitalize()+' ' if event.get('defense_outcome') else '')+
+                                             ('Critical ' if event.get('critical') else '')+str(event['damage']), 'age': age,
                                      'guarded': event.get('guarded', False)})
                 if event.get('healing'):
                     self._popups.append({'target': event['target'],

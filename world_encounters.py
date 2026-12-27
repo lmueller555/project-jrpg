@@ -9,6 +9,7 @@ from uuid import uuid4
 
 import pygame
 
+from combat_defense import equipment_capabilities
 from battle_model import BattleModel
 from battle_scene import BattleScene
 from battle_transition import BattleTransition
@@ -154,12 +155,17 @@ class CombatEncounters:
         party = getattr(self.game, 'party', None)
         if party is None:return {}
         progression = getattr(self.game, 'character_progression', None)
+        equipment = getattr(self.game.character_abilities, 'equipped_weapon_id', None)
         return {'party_members': party.battle_members(),
                 'guest_abilities': {identifier: self.game.character_abilities.known_abilities(identifier)
                                     for identifier in party.active_ids if identifier != 'caelan'},
                 'party_levels': {('player' if key == 'caelan' else key):
                                  progression.level(key) if progression is not None else 1
                                  for key in party.active_ids},
+                'party_outcome_capabilities': {
+                    ('player' if key == 'caelan' else key): equipment_capabilities(
+                        equipment(key) if callable(equipment) else None)
+                    for key in party.active_ids},
                 'random_outcomes': True}
 
     def _rig_snapshot(self):

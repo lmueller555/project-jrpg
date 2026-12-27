@@ -218,6 +218,10 @@ class CharacterAbilities:
         return (self._known_character(character_id)
                 and self._owned_weapon(self._characters[character_id]['equipped_weapon']))
 
+    def equipped_weapon_id(self, character_id='caelan'):
+        """Return the actually owned, equipped weapon ID, or None."""
+        return self._characters[character_id]['equipped_weapon'] if self.has_weapon(character_id) else None
+
     def _available_weapon(self, character_id, item_id, additional_copies=0):
         if not self._known_character(character_id) or not self._weapon(item_id):return False
         self.reconcile_equipment()

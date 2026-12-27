@@ -159,6 +159,47 @@ class BattleGameplayTests(unittest.TestCase):
         self.assertTrue(any(p['text'] == 'Critical '+str(lost) for p in scene._popups))
         game.draw()
 
+    def test_equipped_story_blade_grants_parry_but_not_shield_block_in_live_entry(self):
+        game = self.game()
+        owner = game.character_abilities
+        if not owner.has_weapon():
+            if game.inventory.quantity('caelan_gearblade') == 0:
+                self.assertTrue(owner.acquire_weapon('caelan', 'caelan_gearblade'))
+            else:
+                self.assertTrue(owner.equip_weapon('caelan', 'caelan_gearblade'))
+        scene = self.start(game)
+        self.assertEqual(scene.model.outcome_capabilities(scene.model.player), {'parry'})
+
+    def test_real_parry_popup_uses_mitigated_damage(self):
+        game = self.game()
+        owner = game.character_abilities
+        if not owner.has_weapon():
+            if game.inventory.quantity('caelan_gearblade') == 0:
+                self.assertTrue(owner.acquire_weapon('caelan', 'caelan_gearblade'))
+            else:
+                self.assertTrue(owner.equip_weapon('caelan', 'caelan_gearblade'))
+        scene = self.start(game)
+        self.ready(game, scene)
+        class ParryRNG:
+            def __init__(self):self.draws = iter((.99, .99, 0.0))
+            def random(self):return next(self.draws)
+            def randint(self, low, high):return 100
+        scene.model.phase = 'charging'
+        for actor in scene.model.party:actor.atb = 0
+        scene.model.enemy.atb = 1
+        scene.model._enemy_action_index = 0
+        scene.model._enemy_target_index = 0
+        scene.model.rng = ParryRNG()
+        before = scene.model.player.hp
+        scene.update(0)
+        self.assertEqual(scene.model.current_action.actor, 'enemy')
+        self.assertEqual(scene.model.current_action.action, 'bite')
+        scene.update(scene.model.current_action.impact_at)
+        lost = before-scene.model.player.hp
+        self.assertGreater(lost, 0)
+        self.assertTrue(any(p['text'] == 'Parry '+str(lost) for p in scene._popups))
+        game.draw()
+
     def test_opening_and_menus_block_an_encounter_without_consuming_resources(self):
         game = self.game()
         self.place_by_bat(game)
