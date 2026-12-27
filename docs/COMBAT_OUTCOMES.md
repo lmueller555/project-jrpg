@@ -172,7 +172,14 @@ through the [equipment capability catalog](../assets/combat/equipment_outcome_ca
 No existing authored shield item or shield slot is available in the game;
 Block is supported by the outcome resolver and a trusted equipped-shield
 snapshot, but is not granted by ordinary armor, Guard or Mira’s barrier.
-Counterattack and stagger rolls remain future work.
+Counterattack now resolves the separately queued, normal-ATB-free physical
+reaction at its own authored impact. An eligible equipped/passive source may
+roll the 5% baseline / 20% cap with 50% baseline / 100% damage cap; the existing
+Counterstance status gives its separate guaranteed half-potency reaction
+instead. No reaction consumes an ordinary turn, recursively counters, or
+retargets to an unrelated combatant. No new equipment grants a random counter
+yet; actual source assignments remain a later integration task. Stagger
+rolls remain future work.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 
