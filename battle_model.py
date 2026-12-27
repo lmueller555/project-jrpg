@@ -290,6 +290,8 @@ class BattleAction:
     counterattack_percent: int | float = 0
     stagger_checked: tuple[str, ...] = ()
     mp_spent: int = 0
+    potency_percent: int = 100
+    hp_damage_total: int = 0
 
 
 @dataclass
@@ -1207,6 +1209,11 @@ class BattleModel:
                                           choreography=choreography if timing else None,
                                           weapon_equipped=self.weapon_equipped if actor_id == 'player' else False)
         self.current_action.mp_spent = spent
+        if record['kind'] in OFFENSIVE_KINDS and 'overcharge' in actor.statuses:
+            self.current_action.potency_percent=150
+            self._status_changes(actor,(actor.statuses.remove('overcharge',reason='consumed'),))
+            self.events.append({'type':'status_triggered','target':actor_id,
+                                'status':'overcharge','healing':0})
         self.current_action.element = (self._enemy_states[actor_id].element
             if enemy_actor and identifier == 'vespermaw_confluence_roar'
             else record.get('element'))
@@ -1288,6 +1295,15 @@ class BattleModel:
                 return False
         self._start_action(enemy_actor, identifier)
 
+    def _resolve_siphon(self,action,actor):
+        if not actor.hp or 'siphon' not in actor.statuses or action.hp_damage_total<=0:return
+        recovery = round_half_up(Fraction(action.hp_damage_total*self._healing_received_percent(actor),500))
+        actual=min(actor.max_hp-actor.hp,recovery)
+        actor.hp+=actual
+        if actual:
+            self.events.append({'type':'status_triggered','target':actor.identifier,
+                                'status':'siphon','healing':actual,'remaining_hp':actor.hp})
+
     def _resolve_action(self):
         action = self.current_action
         actor = self.combatant(action.actor)
@@ -1295,6 +1311,7 @@ class BattleModel:
             target = self.combatant(action.target)
             if actor is not None and actor.hp and target is not None and target.hp:
                 action.damage = self._damage_target(action, actor, target)
+                self._resolve_siphon(action,actor)
             if not any(member.hp for member in self.party):self._pending_outcome = 'defeat'
             self._sync_party_activity()
             self._sync_enemy_preparation()
@@ -1436,6 +1453,7 @@ class BattleModel:
                     action.resolved = True
                     return
                 action.damage = self._damage_target(action, actor, target)
+            self._resolve_siphon(action,actor)
             if action.action == 'impact_bolt' and actor.hp:
                 self._grant_barrier(actor, self.actions[action.action]['barrier_percent'], action)
             if self.is_enemy(action.actor):
@@ -1931,7 +1949,7 @@ class BattleModel:
         calculator = physical_damage if action.kind in ('physical', 'spellblade') else magical_damage
         source = actor
         record = self.actions[action.action]
-        potency = record['potency']
+        potency = Fraction(str(record['potency']))*Fraction(action.potency_percent,100)
         if action.reaction:potency = Fraction(str(potency))*Fraction(str(action.counterattack_percent))/100
         element = action.element or record.get('element')
         affinity, absorbed = self._elemental_response(target, element)
@@ -1954,7 +1972,7 @@ class BattleModel:
         healing = damage if absorbed and action.kind != 'spellblade' else 0
         if healing:damage = 0
         if action.kind == 'spellblade':
-            bonus = magical_damage(source, target, Fraction(str(record['magical_potency']))*elemental_factor*
+            bonus = magical_damage(source, target, Fraction(str(record['magical_potency']))*Fraction(action.potency_percent,100)*elemental_factor*
                                    incoming_damage_multiplier(target.statuses,physical=False,absorbed=absorbed,
                                                                legacy_exposed=legacy_exposed),
                                    affinity=affinity, protected=protected, variance_percent=variance,
@@ -1964,7 +1982,7 @@ class BattleModel:
         enchanted = (not action.reaction and action.actor == 'player' and self.weapon_equipped
                      and action.kind == 'physical' and actor.aether_edge_hits > 0)
         if enchanted:
-            bonus = magical_damage(actor, target, Fraction(str(self.actions['aether_edge']['potency']))*
+            bonus = magical_damage(actor, target, Fraction(str(self.actions['aether_edge']['potency']))*Fraction(action.potency_percent,100)*
                                    incoming_damage_multiplier(target.statuses,physical=False,
                                                                legacy_exposed=legacy_exposed),
                                    protected=protected, variance_percent=variance,
@@ -1999,6 +2017,7 @@ class BattleModel:
             self._consume_empty_mana_shield(target)
         healing = round_half_up(Fraction(healing*self._healing_received_percent(target),100))
         actual_hp_damage,restored = self._apply_hp_damage(target,damage,healing)
+        if target.identifier!=actor.identifier:action.hp_damage_total += actual_hp_damage
         target.guarded = False
         self.message = target.name+' takes '+str(damage)+' damage.'
         if restored:self.message += ' The element restores '+str(restored)+' HP.'
