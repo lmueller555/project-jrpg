@@ -136,7 +136,7 @@ gauges without requiring an enemy ATB HUD.
 | Wither | Healing received reduced by 50%, including direct heals, healing items, Regen and elemental absorption. Apply before the missing-HP clamp; MP recovery is unchanged. |
 | Aether Leak | Lose 5% of maximum MP at the end of each turn. |
 | Curse | Skill/spell MP costs increased by 50%; cancels numerically with Clarity. |
-| Exposed | Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; do not double-count the same exposure. |
+| Exposed | Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; if exhaustion is already active, use its existing factor only. Independent Guard, Guarded and applicable Protect/Shell multiply together before rounding. |
 | Elemental Fracture | Increases damage received from one specified element without turning an existing immunity or absorption response into damage. |
 | Guardbreak | Prevents the use of Guard. Existing barriers still function. |
 | Provoked | Directs single-target hostile actions toward a living opposing source, consistent with Lucan's existing skill and its immunity rules. The newest application replaces a legacy Provoke; source KO releases the target. |
@@ -164,14 +164,14 @@ gauges without requiring an enemy ATB HUD.
 | Aether Ward | Magick Defense increased by 50%. |
 | Grace | Spirit increased by 50%, improving Spirit-based healing. |
 | Barrier | Absorbs incoming damage up to a specified HP pool, as in Mira's Bulwark. |
-| Guarded | Halves damage from the next incoming damaging action, preserving the current Guard mechanic. |
+| Guarded | Halves damage from the next landed damaging action before barriers, then consumes itself once. Independent from the existing Guard command; misses, dodges, immunity and pure absorption do not consume it. |
 | Elemental Ward | Reduces damage received from one specified element by 50%. |
 | Clarity | Skill/spell MP costs reduced by 50%. |
 | Siphon | Restore HP equal to 20% of actual HP damage dealt. |
 | Resolve | Survive one otherwise fatal hit with 1 HP; consumed when activated. |
 | Purity | Prevents the next harmful status application; consumed on activation. |
-| Protect | Reduces incoming physical damage by 50%. |
-| Shell | Reduces incoming magical damage by 50%. |
+| Protect | Reduces incoming physical damage by 50%, including the physical component of hybrid hits. |
+| Shell | Reduces incoming magical damage by 50%, including the magical component of hybrid hits; does not reduce elemental absorption. |
 | Counterstance | Automatically retaliate against a landed physical attack with a half-potency physical strike, without spending ATB. |
 | Reflect | Redirects the next single-target, purely magical damaging attack back at its caster. |
 | Tenacity | Halves the duration of newly applied harmful statuses. |
