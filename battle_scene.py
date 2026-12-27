@@ -1248,6 +1248,10 @@ class BattleScene:
                         'text': '+'+str(event['healing']), 'age': age,
                         'healing': True, 'offset': 14})
                 if not event['remaining_hp']:self._defeat_times[event['target']] = self._elapsed-age
+            elif event['type'] == 'status_triggered':
+                label='Resolve · 1 HP' if event['status']=='resolve' else 'Second Wind +'+str(event['healing'])
+                self._popups.append({'target':event['target'],'text':label,
+                    'age':event.get('frame_age',0.),'healing':True,'offset':14})
             elif event['type'] == 'status_tick':
                 amount = event.get('healing',0) or event.get('damage',0)
                 if amount:

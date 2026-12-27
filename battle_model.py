@@ -1670,6 +1670,27 @@ class BattleModel:
         target.staggered_since_turn = False
         self._status_changes(target, target.statuses.clear(reason=reason))
 
+    def _apply_hp_damage(self,target,damage,healing=0):
+        """Resolve actual HP loss before one-use threshold healing and KO."""
+        before = target.hp
+        target.hp = max(0,min(target.max_hp,before-damage+healing))
+        restored = max(0,target.hp-max(0,before-damage))
+        if before and not target.hp and damage and 'resolve' in target.statuses:
+            self._status_changes(target,(target.statuses.remove('resolve',reason='consumed'),))
+            target.hp=1
+            self.events.append({'type':'status_triggered','target':target.identifier,
+                                'status':'resolve','remaining_hp':1,'healing':0})
+        loss=max(0,before-target.hp)
+        if (loss and target.hp and 'second_wind' in target.statuses
+                and before*4>=target.max_hp and target.hp*4<target.max_hp):
+            self._status_changes(target,(target.statuses.remove('second_wind',reason='consumed'),))
+            recovery=round_half_up(Fraction(target.max_hp*self._healing_received_percent(target),500))
+            actual=min(target.max_hp-target.hp,recovery)
+            target.hp+=actual
+            self.events.append({'type':'status_triggered','target':target.identifier,
+                                'status':'second_wind','remaining_hp':target.hp,'healing':actual})
+        return loss,restored
+
     def _periodic_damage(self, actor, status, action):
         status_id = status.status_id
         if status_id not in ('poison','burn','bleed'):return
@@ -1682,10 +1703,10 @@ class BattleModel:
         before = actor.hp
         if absorbed:
             actor.hp = min(actor.max_hp,actor.hp+round_half_up(Fraction(amount*self._healing_received_percent(actor),100)))
+            actual_damage=0
+            actual_heal=actor.hp-before
         else:
-            actor.hp = max(0,actor.hp-amount)
-        actual_damage = max(0,before-actor.hp)
-        actual_heal = max(0,actor.hp-before)
+            actual_damage,actual_heal=self._apply_hp_damage(actor,amount)
         self.events.append({'type':'status_tick','actor':status.source_id,'target':actor.identifier,
                             'status':status_id,'damage':actual_damage,'healing':actual_heal,
                             'remaining_hp':actor.hp})
@@ -1976,16 +1997,14 @@ class BattleModel:
                     'actor':action.actor,'action':action.action,'amount':mana_absorbed,
                     'mp_spent':spent,'remaining_mp':target.mp})
             self._consume_empty_mana_shield(target)
-        before_hp = target.hp
         healing = round_half_up(Fraction(healing*self._healing_received_percent(target),100))
-        target.hp = max(0, min(target.max_hp, target.hp-damage+healing))
-        restored = max(0, target.hp-max(0, before_hp-damage))
+        actual_hp_damage,restored = self._apply_hp_damage(target,damage,healing)
         target.guarded = False
         self.message = target.name+' takes '+str(damage)+' damage.'
         if restored:self.message += ' The element restores '+str(restored)+' HP.'
         event = {'type': 'impact', 'actor': action.actor, 'action': action.action,
                  'target': target.identifier, 'damage': damage,
-                 'remaining_hp': target.hp, 'guarded': protected}
+                 'remaining_hp': target.hp, 'guarded': protected, 'actual_hp_damage':actual_hp_damage}
         if self.random_outcomes:event.update(hit=True, outcome='landed', critical=critical,
                                              variance_percent=variance)
         if action.reaction:event.update(counterattack=True)
@@ -1997,10 +2016,10 @@ class BattleModel:
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)
         self.events.append(event)
         if not target.hp:self._handle_ko(target)
-        if target.hp and before_hp > target.hp:
+        if target.hp and actual_hp_damage:
             self._wake_on_damage(target)
             if element == 'fire' and affinity and not absorbed:self._thaw_on_fire(target)
-        self._try_stagger(action, actor, target, max(0, before_hp-target.hp))
+        self._try_stagger(action, actor, target, actual_hp_damage)
         self._queue_counterattack(action, actor, target)
         return damage
 
@@ -2179,7 +2198,7 @@ class BattleModel:
                     # Presentation clocks advance by the caller's full frame,
                     # including time left unused at a ready/result boundary.
                     for event in self.events[event_start:]:
-                        if (event['type'] in ('impact', 'stagger', 'skill_heal', 'barrier_applied', 'barrier_absorbed', 'mana_shield_absorbed',
+                        if (event['type'] in ('impact', 'stagger', 'skill_heal', 'barrier_applied', 'barrier_absorbed', 'mana_shield_absorbed', 'status_triggered',
                                               'buff_applied', 'provoke_applied', 'provoke_immune')
                                 or event['type'] == 'telegraph'
                                 and event.get('prepared_action')):
