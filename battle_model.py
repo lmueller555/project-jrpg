@@ -32,6 +32,7 @@ from combat_healing import direct_healing_amount
 from combat_damage_statuses import incoming_damage_multiplier
 from combat_elemental_statuses import validate_elemental_status, elemental_status_multiplier
 from combat_status_modifiers import effective_primary_rating
+from combat_secondary_statuses import effective_secondary_stats
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
                            roll_variance)
@@ -1813,6 +1814,9 @@ class BattleModel:
             kind = 'characters'
         return get_outcome_profile(kind, key, profiles=self.outcome_profiles)
 
+    def effective_outcome_stats(self,combatant):
+        return effective_secondary_stats(self.outcome_profile(combatant).stats,combatant.statuses)
+
     def _roll_hit_outcome(self, action, actor, target):
         if not self.random_outcomes or self.lesson_guided or self.elemental_tutorial:
             return 'landed'
@@ -1843,7 +1847,7 @@ class BattleModel:
                 or not CRITICAL_ELIGIBILITY.get(action.action, False)
                 or action.kind != 'spellblade' and (absorbed or not affinity)):
             return False, 150
-        stats = self.outcome_profile(actor).stats
+        stats = self.effective_outcome_stats(actor)
         chance = critical_chance(actor.value('lck'), self.combat_level(actor),
                                  base=stats['critical_chance_percent'])
         return (roll_chance(self.rng, chance),
@@ -1869,7 +1873,7 @@ class BattleModel:
         capabilities = self.outcome_capabilities(target)
         if not capabilities.intersection(('parry', 'shield')):
             return DefensiveOutcome()
-        return roll_defense(self.rng, self.outcome_profile(target).stats,
+        return roll_defense(self.rng, self.effective_outcome_stats(target),
                             parry_eligible='parry' in capabilities,
                             block_eligible='shield' in capabilities)
 
@@ -1897,7 +1901,7 @@ class BattleModel:
         else:
             eligible = 'counterattack' in self.outcome_capabilities(defender)
             if not eligible:return
-            percent = counterattack_damage_percent(self.rng, self.outcome_profile(defender).stats,
+            percent = counterattack_damage_percent(self.rng, self.effective_outcome_stats(defender),
                                                    eligible=True)
         if percent is None:return
         self._counter_queue.append(CounterReaction(defender.identifier, actor.identifier, basic, percent))
