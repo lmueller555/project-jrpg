@@ -1181,6 +1181,7 @@ class BattleModel:
                 self.events.append({'type': 'recovery_ended', 'actor': actor_id, 'action': identifier})
         spent = self.action_mp_cost(identifier, actor_id)
         actor.mp -= spent
+        self._consume_empty_mana_shield(actor)
         actor.atb = 0.0
         target = (self._enemy_target(identifier, actor_id) if enemy_actor
                   else self._living_target(target_id))
@@ -1483,23 +1484,27 @@ class BattleModel:
         return Fraction(str(profile['damage_percentages'][element]))/100, False
 
     def _grant_barrier(self, target, percent, action):
-        previous = target.barrier
-        target.barrier = max(previous, barrier_amount(target.max_hp, percent))
-        target.barrier_turns = 2
         action.barrier_granted = True
-        self.events.append({'type': 'barrier_applied', 'actor': action.actor,
-            'target': target.identifier, 'action': action.action, 'amount': target.barrier,
-            'previous': previous, 'turns': target.barrier_turns})
+        self.apply_status(target.identifier,'barrier',duration=2,source_id=action.actor,
+                          parameters={'hp':barrier_amount(target.max_hp,percent)})
+
+    def _consume_empty_mana_shield(self,target):
+        if not target.mp:
+            self._status_changes(target,(target.statuses.remove('mana_shield',reason='depleted'),))
 
     def _clear_barrier(self, target, reason):
+        self._status_changes(target,(target.statuses.remove('barrier',reason=reason),))
         if target.barrier or target.barrier_turns:
             target.barrier = target.barrier_turns = 0
             self.events.append({'type': 'barrier_expired', 'actor': target.identifier,
                                 'target': target.identifier, 'reason': reason})
 
     def _complete_rig_turn(self, action):
+        # Legacy direct-fixture pools retain old behavior; authored pools use
+        # the same status lifecycle as generic Barrier and never tick twice.
         target = self._party_actor(action.actor)
-        if target is None or target.identifier != 'mira' or not target.hp:return
+        if (target is None or target.identifier != 'mira' or not target.hp
+                or 'barrier' in target.statuses):return
         if target.barrier_turns and not action.barrier_granted:
             target.barrier_turns -= 1
             if not target.barrier_turns:self._clear_barrier(target, 'duration')
@@ -1564,6 +1569,9 @@ class BattleModel:
         target.statuses.validate_application(status_id, duration=duration,
                                              source_id=source_id, parameters=parameters)
         validate_elemental_status(status_id,parameters)
+        if status_id=='barrier' and (not isinstance(parameters,dict) or set(parameters)!={'hp'}
+                or not _integer(parameters['hp'],1,MAX_ENEMY_RESOURCE)):
+            raise ValueError('Barrier requires a positive integer HP pool')
         if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
         opposite = {'haste':'slow', 'slow':'haste'}.get(status_id)
         if opposite is not None and opposite in target.statuses:
@@ -1574,6 +1582,14 @@ class BattleModel:
         self._status_changes(target, (target.statuses.apply(
             status_id, duration=duration, source_id=source_id,
             parameters=parameters, creating_action=self.current_action),))
+        if status_id=='mana_shield':self._consume_empty_mana_shield(target)
+        if status_id=='barrier':
+            previous=target.barrier
+            target.barrier=max(previous,parameters['hp'])
+            target.barrier_turns=target.statuses.get('barrier').remaining
+            self.events.append({'type':'barrier_applied','actor':source_id,'target':target_id,
+                'action':self.current_action.action if self.current_action is not None else 'barrier',
+                'amount':target.barrier,'previous':previous,'turns':target.barrier_turns})
         if status_id=='provoked':
             if self.is_enemy(target_id):
                 self._clear_provoke(target_id,'replaced')
@@ -1596,6 +1612,9 @@ class BattleModel:
         target.statuses.validate_application(status_id, duration=duration,
                                              source_id=source_id, parameters=parameters)
         validate_elemental_status(status_id,parameters)
+        if status_id=='barrier' and (not isinstance(parameters,dict) or set(parameters)!={'hp'}
+                or not _integer(parameters['hp'],1,MAX_ENEMY_RESOURCE)):
+            raise ValueError('Barrier requires a positive integer HP pool')
         if source_id is not None and self.combatant(source_id) is None:
             raise ValueError('Invalid battle status source')
         if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
@@ -1684,6 +1703,7 @@ class BattleModel:
         else:
             amount = periodic_resource_amount(actor.max_mp)
             actor.mp = max(0,min(actor.max_mp,actor.mp+(-amount if status_id=='aether_leak' else amount)))
+        self._consume_empty_mana_shield(actor)
         self.events.append({'type':'status_tick','actor':status.source_id,'target':actor.identifier,
                             'status':status_id,'damage':0,'healing':actor.hp-before_hp,
                             'mp_change':actor.mp-before_mp,
@@ -1698,7 +1718,13 @@ class BattleModel:
                 if not actor.hp:break
                 self._periodic_damage(actor,status,action)
                 if actor.hp:self._periodic_resources(actor,status)
-            if actor.hp:self._status_changes(actor, actor.statuses.complete_turn(action))
+            if actor.hp:
+                had_barrier='barrier' in actor.statuses
+                self._status_changes(actor, actor.statuses.complete_turn(action))
+                if had_barrier:
+                    barrier=actor.statuses.get('barrier')
+                    if barrier is None:self._clear_barrier(actor,'duration')
+                    else:actor.barrier_turns=barrier.remaining
         if self.is_enemy(action.actor):
             state = self._enemy_states[action.actor]
             if state.provoke_turns:
@@ -1939,6 +1965,17 @@ class BattleModel:
                 'target': target.identifier, 'action': action.action,
                 'amount': blocked, 'remaining': target.barrier})
             if not target.barrier:self._clear_barrier(target, 'depleted')
+        mana_absorbed = 0
+        if damage and 'mana_shield' in target.statuses:
+            mana_absorbed = min(damage,target.mp*2)
+            spent = (mana_absorbed+1)//2
+            target.mp -= spent
+            damage -= mana_absorbed
+            if mana_absorbed:
+                self.events.append({'type':'mana_shield_absorbed','target':target.identifier,
+                    'actor':action.actor,'action':action.action,'amount':mana_absorbed,
+                    'mp_spent':spent,'remaining_mp':target.mp})
+            self._consume_empty_mana_shield(target)
         before_hp = target.hp
         healing = round_half_up(Fraction(healing*self._healing_received_percent(target),100))
         target.hp = max(0, min(target.max_hp, target.hp-damage+healing))
@@ -1956,6 +1993,7 @@ class BattleModel:
                                              defense_mitigation_percent=defense.mitigation_percent)
         if absorbed:event.update(healing=restored, element=element, absorbed=True)
         if blocked:event['barrier_absorbed'] = blocked
+        if mana_absorbed:event['mana_shield_absorbed'] = mana_absorbed
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)
         self.events.append(event)
         if not target.hp:self._handle_ko(target)
@@ -2141,7 +2179,7 @@ class BattleModel:
                     # Presentation clocks advance by the caller's full frame,
                     # including time left unused at a ready/result boundary.
                     for event in self.events[event_start:]:
-                        if (event['type'] in ('impact', 'stagger', 'skill_heal', 'barrier_applied', 'barrier_absorbed',
+                        if (event['type'] in ('impact', 'stagger', 'skill_heal', 'barrier_applied', 'barrier_absorbed', 'mana_shield_absorbed',
                                               'buff_applied', 'provoke_applied', 'provoke_immune')
                                 or event['type'] == 'telegraph'
                                 and event.get('prepared_action')):
