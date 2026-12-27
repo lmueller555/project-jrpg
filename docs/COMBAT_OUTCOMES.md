@@ -147,8 +147,9 @@ ineligible outcomes and still obey final caps.
 
 ## Implementation boundaries and acceptance
 
-Today the damage backend supplies 95–105% variance, supports a caller-selected
-1.5× crit and zero damage on a miss, and does not itself choose outcomes.
+The damage backend accepts capped 90–110% variance (ordinary roll 95–105),
+caller-selected 100–200% critical multipliers (150% default) and zero damage
+on misses; it does not itself choose outcomes.
 The live action path uses the existing variance and now resolves Miss/Dodge
 for ordinary eligible attacks using the [level-normalized formulas](../combat_probabilities.py)
 and [authored action eligibility](../assets/combat/avoidance_eligibility.json).
@@ -157,8 +158,12 @@ magicks may miss but are not physically dodged. Existing telegraphed heavy
 strikes, party-wide attacks and active guided lessons preserve guaranteed
 resolution. The real world encounter owner enables random outcomes and
 supplies party levels; direct BattleModel construction defaults to the legacy
-deterministic outcome mode for historical fixtures. No crit, block, parry,
-counterattack or stagger rolls are live yet.
+deterministic outcome mode for historical fixtures. Eligible landed hits also
+roll Luck-based critical damage using the independent
+[critical eligibility catalog](../assets/combat/critical_eligibility.json).
+A hybrid shares one critical and variance outcome; absorbed components do
+not receive critical damage amplification. Critical healing, block, parry,
+counterattack and stagger rolls remain future work.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 

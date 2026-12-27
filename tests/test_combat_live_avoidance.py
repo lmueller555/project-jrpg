@@ -41,7 +41,7 @@ def test_live_attempt_distinct_outcomes_and_single_draw(draw, outcome):
     hp = model.enemy.hp
     event = start_attack(model)
     assert event['outcome'] == outcome
-    assert rng.rolls == 1
+    assert rng.rolls == (2 if outcome == "landed" else 1)
     if outcome != 'landed':
         assert event['damage'] == 0 and event['hit'] is False
         assert model.enemy.hp == hp and model.enemy.guarded
@@ -59,7 +59,7 @@ def test_magical_hit_not_dodge_eligible_and_scripted_action_metadata():
                         random_outcomes=True)
     event = start_attack(model, 'aether_dart')
     assert event['outcome'] == 'landed'
-    assert rng.rolls == 1 and rng.variance == 1
+    assert rng.rolls == 2 and rng.variance == 1
     actions = load_actions()
     assert set(AVOIDANCE_ELIGIBILITY) == {
         key for key, action in actions.items()

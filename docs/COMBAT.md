@@ -300,8 +300,9 @@ independent 95–105% variance from the battle's own RNG. Ordinary live
 encounters now resolve one categorical Miss/Dodge/landed roll for eligible
 attacks, using Accuracy, Evasion and actual participant levels. Guided
 lessons, authored guaranteed actions and direct deterministic model fixtures
-remain exempt. Critical hits are still disabled until their focused
-implementation. No damage-limit break is granted by the encounter.
+remain exempt. Eligible landed damaging actions can now crit using Luck;
+ordinary variance remains ±5%, capped at ±10%, with critical damage 150%
+baseline and 200% cap. No damage-limit break is granted by the encounter.
 
 ## Lucan's cave guest combat
 
