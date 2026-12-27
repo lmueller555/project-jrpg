@@ -1346,9 +1346,9 @@ class BattleModel:
                 state = self._enemy_states[enemy.identifier]
                 self._status_changes(enemy,(enemy.statuses.remove('provoked',reason='replaced'),))
                 state.provoked_by = action.actor
-                state.provoke_turns = 5
+                state.provoke_turns = 3 if 'tenacity' in enemy.statuses else 5
                 self.events.append({'type': 'provoke_applied', 'actor': action.actor,
-                    'target': enemy.identifier, 'action': 'provoke', 'turns': 5})
+                    'target': enemy.identifier, 'action': 'provoke', 'turns': state.provoke_turns})
                 self._redirect_preparation(enemy.identifier, action.actor)
             self.message = actor.name+' challenges the enemies.'
         elif action.kind == 'guard':
@@ -1585,13 +1585,16 @@ class BattleModel:
         if self.ended or target is None or not target.hp:return False
         if source_id is not None and self.combatant(source_id) is None:
             raise ValueError('Invalid battle status source')
-        target.statuses.validate_application(status_id, duration=duration,
+        duration=target.statuses.validate_application(status_id, duration=duration,
                                              source_id=source_id, parameters=parameters)
         validate_elemental_status(status_id,parameters)
         if status_id=='barrier' and (not isinstance(parameters,dict) or set(parameters)!={'hp'}
                 or not _integer(parameters['hp'],1,MAX_ENEMY_RESOURCE)):
             raise ValueError('Barrier requires a positive integer HP pool')
         if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
+        definition=STATUS_DEFINITIONS[status_id]
+        if definition.polarity=='harmful' and 'tenacity' in target.statuses:
+            duration=(max(1,(duration+1)//2) if definition.duration_unit=='turns' else duration/2)
         opposite = {'haste':'slow', 'slow':'haste'}.get(status_id)
         if opposite is not None and opposite in target.statuses:
             self._status_changes(target, (target.statuses.remove(opposite, reason='opposed'),))
@@ -1749,6 +1752,19 @@ class BattleModel:
                             'mp_change':actor.mp-before_mp,
                             'remaining_hp':actor.hp,'remaining_mp':actor.mp})
 
+    def _renewal_cleanse(self,actor):
+        for candidate in actor.statuses.active():
+            if STATUS_DEFINITIONS[candidate.status_id].polarity=='harmful':
+                self._status_changes(actor,(actor.statuses.remove(candidate.status_id,reason='renewal'),))
+                self.events.append({'type':'status_triggered','target':actor.identifier,
+                                    'status':'renewal','cleansed':candidate.status_id,'healing':0})
+                return
+        # Legacy Lucan Provoke shares the one cleanse allowance.
+        if self.is_enemy(actor.identifier) and self._enemy_states[actor.identifier].provoke_turns>0:
+            self._clear_provoke(actor.identifier,'renewal')
+            self.events.append({'type':'status_triggered','target':actor.identifier,
+                                'status':'renewal','cleansed':'provoked','healing':0})
+
     def _complete_status_turn(self, action):
         if action.kind == 'channel':return
         actor = self.combatant(action.actor)
@@ -1758,6 +1774,7 @@ class BattleModel:
                 if not actor.hp:break
                 self._periodic_damage(actor,status,action)
                 if actor.hp:self._periodic_resources(actor,status)
+                if actor.hp and status.status_id=='renewal':self._renewal_cleanse(actor)
             if actor.hp:
                 had_barrier='barrier' in actor.statuses
                 self._status_changes(actor, actor.statuses.complete_turn(action))

@@ -1251,7 +1251,7 @@ class BattleScene:
             elif event['type'] == 'status_triggered':
                 label={'resolve':'Resolve · 1 HP','second_wind':'Second Wind +'+str(event['healing']),
                        'siphon':'Siphon +'+str(event['healing']),
-                       'overcharge':'Overcharge','reflect':'Reflect'}[event['status']]
+                       'overcharge':'Overcharge','reflect':'Reflect','renewal':'Renewal · '+event.get('cleansed','').replace('_',' ').title()}[event['status']]
                 self._popups.append({'target':event['target'],'text':label,
                     'age':event.get('frame_age',0.),'healing':event['status'] not in ('overcharge','reflect'),'offset':14})
             elif event['type'] == 'status_tick':
