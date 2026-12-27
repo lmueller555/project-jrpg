@@ -292,6 +292,7 @@ class BattleAction:
     mp_spent: int = 0
     potency_percent: int = 100
     hp_damage_total: int = 0
+    reflected_from: str | None = None
 
 
 @dataclass
@@ -1934,8 +1935,23 @@ class BattleModel:
                             'percent': magnitude, 'removed_percent': (before-target.atb)*100,
                             'before_atb': before, 'after_atb': target.atb})
 
+    def _imbuement_element(self,action,actor):
+        if action.reaction or action.kind!='physical':return None
+        basic=self._counter_basic_action(actor) if self.is_enemy(actor.identifier) else self._action_id('attack',actor)
+        if action.action!=basic:return None
+        status=actor.statuses.get('elemental_imbuement')
+        return status.parameters['element'] if status is not None else None
+
     def _damage_target(self, action, actor, target):
         """Resolve one hit; vulnerability modifies the complete hit once."""
+        if (action.kind=='magical' and self.actions[action.action]['target']=='opponent'
+                and action.reflected_from is None and actor.identifier!=target.identifier
+                and 'reflect' in target.statuses):
+            action.reflected_from=target.identifier
+            self._status_changes(target,(target.statuses.remove('reflect',reason='consumed'),))
+            self.events.append({'type':'status_triggered','target':target.identifier,
+                                'status':'reflect','healing':0,'redirected_to':actor.identifier})
+            target=actor
         outcome = self._roll_hit_outcome(action, actor, target)
         if outcome != 'landed':
             self.message = (actor.name+' misses '+target.name+'.' if outcome == 'miss'
@@ -1943,7 +1959,7 @@ class BattleModel:
             self.events.append({'type': 'impact', 'actor': action.actor,
                 'action': action.action, 'target': target.identifier, 'damage': 0,
                 'remaining_hp': target.hp, 'guarded': False, 'hit': False,
-                'outcome': outcome, **({'counterattack': True} if action.reaction else {})})
+                'outcome': outcome, **({'reflected_from':action.reflected_from} if action.reflected_from else {}), **({'counterattack': True} if action.reaction else {})})
             return 0
         protected = target.guarded
         calculator = physical_damage if action.kind in ('physical', 'spellblade') else magical_damage
@@ -1989,6 +2005,21 @@ class BattleModel:
                                    critical=critical, critical_percent=crit_percent)
             damage = min(NORMAL_DAMAGE_CAP, damage+bonus)
             actor.aether_edge_hits -= 1
+        imbuement=self._imbuement_element(action,actor)
+        imbuement_damage=0
+        imbuement_absorbed=False
+        if imbuement is not None:
+            imb_affinity,imbuement_absorbed=self._elemental_response(target,imbuement)
+            imb_factor=elemental_status_multiplier(target.statuses,imbuement,absorbed=imbuement_absorbed)
+            imb_power=Fraction(1,2)*Fraction(action.potency_percent,100)*imb_factor*incoming_damage_multiplier(
+                target.statuses,physical=False,absorbed=imbuement_absorbed,legacy_exposed=legacy_exposed)
+            bonus=magical_damage(actor,target,imb_power,affinity=imb_affinity,protected=protected,
+                                variance_percent=variance,critical=critical and not imbuement_absorbed,
+                                critical_percent=crit_percent)
+            if imbuement_absorbed:healing+=bonus
+            else:
+                imbuement_damage=bonus
+                damage=min(NORMAL_DAMAGE_CAP,damage+bonus)
         if self.is_enemy(target.identifier):
             state = self._enemy_states[target.identifier]
             if state.design is not None and state.vulnerable:
@@ -2030,6 +2061,10 @@ class BattleModel:
         if defense.kind != 'none':event.update(defense_outcome=defense.kind,
                                              defense_mitigation_percent=defense.mitigation_percent)
         if absorbed:event.update(healing=restored, element=element, absorbed=True)
+        if imbuement is not None:
+            event.update(imbuement_element=imbuement,imbuement_damage=imbuement_damage)
+            if imbuement_absorbed:event.update(healing=restored,imbuement_absorbed=True)
+        if action.reflected_from is not None:event['reflected_from']=action.reflected_from
         if blocked:event['barrier_absorbed'] = blocked
         if mana_absorbed:event['mana_shield_absorbed'] = mana_absorbed
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)
@@ -2037,7 +2072,8 @@ class BattleModel:
         if not target.hp:self._handle_ko(target)
         if target.hp and actual_hp_damage:
             self._wake_on_damage(target)
-            if element == 'fire' and affinity and not absorbed:self._thaw_on_fire(target)
+            if (element == 'fire' and affinity and not absorbed
+                    or imbuement=='fire' and imbuement_damage):self._thaw_on_fire(target)
         self._try_stagger(action, actor, target, actual_hp_damage)
         self._queue_counterattack(action, actor, target)
         return damage
