@@ -181,7 +181,7 @@ class BattleGameplayTests(unittest.TestCase):
         scene = self.start(game)
         self.ready(game, scene)
         class ParryRNG:
-            def __init__(self):self.draws = iter((.99, .99, 0.0))
+            def __init__(self):self.draws = iter((.99, .99, 0.0, .99))  # Avoid, crit, parry, then authored Bleed failure.
             def random(self):return next(self.draws)
             def randint(self, low, high):return 100
         scene.model.phase = 'charging'

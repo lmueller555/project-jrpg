@@ -272,3 +272,31 @@ The Lucan skills use the shared status owner and maintain their existing
 presentation and rounding. No new techniques are auto-learned and no
 previously learned abilities change. Other effects remain supported for
 future authored abilities/items rather than being assigned arbitrarily.
+
+
+## Initial Bestiary status application sources
+
+Each currently defined species has at least one deliberate, conservative
+source on an existing attack. The authored action sequence, elemental
+identity, MP costs, level ranges and encounter rewards are unchanged.
+Chance is per eligible damaged recipient, including independent rolls on
+an area attack, not a roll against the entire party at once. Forced
+teaching encounters retain their original choreography and outcomes.
+
+| Bestiary species | Existing attack | Status | Source chance | Duration |
+| --- | --- | --- | ---: | --- |
+| Bat | Bite | Bleed | 12% | 3 turns |
+| Ridgeback Tusker | Bankbreaker Charge | Weakened | 15% | 2 turns |
+| Cave Bat | Wing Gust | Slow | 15% | 3 turns |
+| Lithrusk | Shell Bash | Sundered | 20% | 2 turns |
+| Veylume | Veinflash | Aether Leak | 25% | 3 turns |
+| Vespermaw | Ruinous Pounce | Exposed | 20% | 2 turns |
+| Embravyr | Emberwash | Burn | 30% | 3 turns |
+| Nivareth | Rime Needle | Slow | 20% | 3 turns |
+| Nivareth | Glassfall | Frozen | 15% | 20 active charging seconds |
+
+All values are initial gameplay tuning, not a claim of final encounter
+balance. assets/combat/status_sources.json is the canonical executable
+source table. Its loader rejects unrecognized species, duplicate sources,
+mismatched trigger types, and attacks not owned by that species in the
+Bestiary.
