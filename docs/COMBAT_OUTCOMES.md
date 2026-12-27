@@ -162,8 +162,11 @@ deterministic outcome mode for historical fixtures. Eligible landed hits also
 roll Luck-based critical damage using the independent
 [critical eligibility catalog](../assets/combat/critical_eligibility.json).
 A hybrid shares one critical and variance outcome; absorbed components do
-not receive critical damage amplification. Critical healing, block, parry,
-counterattack and stagger rolls remain future work.
+not receive critical damage amplification. Eligible direct healing (Repair
+Pulse) now rolls Luck-based healing crits, applies 150% baseline / 200% cap
+before missing-HP clamping, and skips zero-restoration, periodic, item and
+absorption events. Block, parry, counterattack and stagger rolls remain
+future work.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 

@@ -22,6 +22,7 @@ from combat_avoidance import (AVOIDANCE_ELIGIBILITY, CRITICAL_ELIGIBILITY,
 from combat_outcome_profiles import get_outcome_profile, load_outcome_profiles
 from combat_outcome_stats import clamp_outcome_stat
 from combat_probabilities import critical_chance
+from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
@@ -1254,11 +1255,17 @@ class BattleModel:
         elif action.kind == 'heal':
             target = self._party_actor(action.target)
             if target is not None and target.hp:
-                amount = min(target.max_hp-target.hp, healing_amount(actor.value('spr'), target.max_hp))
+                nominal = healing_amount(actor.value('spr'), target.max_hp)
+                missing = target.max_hp - target.hp
+                critical, crit_percent = self._roll_heal_critical(action, actor, nominal, missing)
+                amount = direct_healing_amount(nominal, missing, critical=critical,
+                                               critical_percent=crit_percent)
                 target.hp += amount
                 if amount:self.rig_healing[target.identifier] = self.rig_healing.get(target.identifier, 0)+amount
-                self.events.append({'type': 'skill_heal', 'actor': actor.identifier,
-                    'target': target.identifier, 'action': action.action, 'amount': amount, 'resource': 'hp'})
+                event = {'type': 'skill_heal', 'actor': actor.identifier,
+                    'target': target.identifier, 'action': action.action, 'amount': amount, 'resource': 'hp'}
+                if self.random_outcomes:event['critical'] = critical
+                self.events.append(event)
                 self.message = target.name+' recovers '+str(amount)+' HP.'
         elif action.kind == 'item':
             from consumables import restore, target_reason
@@ -1515,6 +1522,17 @@ class BattleModel:
             self.combat_level(target), miss_eligible=miss, dodge_eligible=dodge,
             miss_base=attack_stats['miss_chance_percent'],
             dodge_base=target_stats['dodge_chance_percent'])
+
+    def _roll_heal_critical(self, action, actor, nominal, missing):
+        if (not self.random_outcomes or self.lesson_guided or self.elemental_tutorial
+                or action.kind != 'heal' or action.action != 'repair_pulse'
+                or nominal <= 0 or missing <= 0):
+            return False, 150
+        stats = self.outcome_profile(actor).stats
+        chance = critical_chance(actor.value('lck'), self.combat_level(actor), healing=True,
+                                 base=stats['critical_healing_chance_percent'])
+        return (roll_chance(self.rng, chance),
+                clamp_outcome_stat('critical_healing_percent', stats['critical_healing_percent']))
 
     def _roll_damage_critical(self, action, actor, affinity, absorbed):
         # Crit eligibility is independent from hit/avoidance eligibility.
