@@ -200,6 +200,13 @@ class LucanSupportModelTests(unittest.TestCase):
         # Exercise a future susceptible normal enemy with the existing held
         # strike/response mechanism; actual Vespermaw remains immune above.
         model.enemy_records['enemy']['metadata']['tier']='normal'
+        # The normal-enemy fixture must also opt out of the now-explicit
+        # Bestiary profile immunity; the real Vespermaw stays immune.
+        from combat_outcome_profiles import load_outcome_profiles,OutcomeProfile
+        model.outcome_profiles={kind:dict(values) for kind,values in load_outcome_profiles().items()}
+        profile=model.outcome_profiles['enemies']['vespermaw']
+        model.outcome_profiles['enemies']['vespermaw']=OutcomeProfile(profile.stats,
+            profile.passive_capabilities,profile.status_immunities-{'provoked'})
         state=model._enemy_states['enemy']
         state.action_index=2
         self.enemy_turn(model)

@@ -248,3 +248,27 @@ Motion, exact impact resolution and preservation of existing learned skills,
 items, entry checkpoints and rewards. Validate through the real battle entry
 point once behavior is implemented. No gameplay or art assets are changed by
 this design record.
+
+
+## Initial playable-character application sources
+
+These sources operate in live encounters, not forced teaching sequences.
+A damaging source rolls once per recipient after actual opposing HP loss;
+a healing source requires actual HP restoration. Misses, absorption,
+fully shielded hits, immune/absorbed elemental components, reflection, counterattacks and KO recipients do not
+apply new statuses. Listed chances are prototype source chances before
+harmful resistance; Purity and explicit immunity still apply.
+
+| Existing ability | Condition | Status | Source chance |
+| --- | --- | --- | ---: |
+| Flame Edge | Actual HP damage | Burn | 30% |
+| Ice Edge | Actual HP damage | Frozen | 15% |
+| Mira Arc Discharge | Actual HP damage | Stun | 15% |
+| Mira Repair Pulse | Actual HP restored | Regen | 25% |
+| Lucan Inspire / Bolster | Existing skill | Inspire / Bolster (five recipient turns) | Guaranteed |
+| Lucan Provoke | Existing target eligibility | Provoked (five recipient turns) | Guaranteed |
+
+The Lucan skills use the shared status owner and maintain their existing
+presentation and rounding. No new techniques are auto-learned and no
+previously learned abilities change. Other effects remain supported for
+future authored abilities/items rather than being assigned arbitrarily.
