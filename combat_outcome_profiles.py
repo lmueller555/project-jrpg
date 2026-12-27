@@ -16,6 +16,7 @@ from combat_outcome_stats import (
     _unique_object, _valid_number,
 )
 from leveling import character_ids
+from combat_statuses import STATUS_DEFINITIONS
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / 'assets/combat/outcome_profiles.json'
@@ -34,7 +35,8 @@ def _enemy_ids():
 
 def _decode_profile(record):
     if (not isinstance(record, dict)
-            or set(record) != {'overrides', 'passive_capabilities'}
+            or set(record) not in ({'overrides', 'passive_capabilities'},
+                                   {'overrides', 'passive_capabilities', 'status_immunities'})
             or not isinstance(record['overrides'], dict)
             or not isinstance(record['passive_capabilities'], list)):
         raise ValueError('Invalid outcome profile')
@@ -48,8 +50,14 @@ def _decode_profile(record):
             for value in capabilities)
             or len(set(capabilities)) != len(capabilities)):
         raise ValueError('Invalid passive capability')
+    immunities = record.get('status_immunities', [])
+    if (not isinstance(immunities, list)
+            or any(not isinstance(value, str) or value not in STATUS_DEFINITIONS
+                   or STATUS_DEFINITIONS[value].polarity != 'harmful' for value in immunities)
+            or len(set(immunities)) != len(immunities)):
+        raise ValueError('Invalid status immunity')
     return OutcomeProfile(MappingProxyType({**OUTCOME_BASELINES, **overrides}),
-                          frozenset(capabilities))
+                          frozenset(capabilities), frozenset(immunities))
 
 
 @dataclass(frozen=True)
@@ -57,6 +65,7 @@ class OutcomeProfile:
     """Resolved baseline percentages before equipment and status modifiers."""
     stats: Mapping[str, int | float]
     passive_capabilities: frozenset[str]
+    status_immunities: frozenset[str] = frozenset()
 
 
 def load_outcome_profiles(path=CATALOG_PATH, *, known_character_ids=None,

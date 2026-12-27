@@ -186,7 +186,11 @@ chance as initial tuning, with the final 15% chance cap. The original
 action can attempt at most once per target, and a successfully staggered
 target is protected from repeated stagger until its next completed/forfeited
 turn. Guided lessons, reactions, misses, full absorption and empty gauges
-do not roll. The popup reports the actual amount of gauge removed.
+do not roll. The popup reports the actual amount of gauge removed. Harmful
+status application now uses a single source/resistance draw with a 5% normal
+resistance baseline and 50% cap. Explicit immunity wins; Purity only consumes
+after an otherwise successful harmful application. New ability sources use
+this gate; source-specific abilities are authored later.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 

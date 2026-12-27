@@ -228,6 +228,24 @@ class BattleGameplayTests(unittest.TestCase):
                             for p in scene._popups))
         game.draw()
 
+    def test_real_status_resistance_and_purity_feedback(self):
+        game = self.game()
+        scene = self.start(game)
+        self.ready(game, scene)
+        class ResistantRNG:
+            def random(self):return .99
+            def randint(self, low, high):return 100
+        scene.model.rng = ResistantRNG()
+        self.assertFalse(scene.model.attempt_status_application('player','poison'))
+        scene.update(0)
+        self.assertTrue(any(p['text']=='Resist' for p in scene._popups))
+        scene.model.apply_status('player','purity')
+        self.assertFalse(scene.model.attempt_status_application('player','poison',guaranteed=True))
+        scene.update(0)
+        self.assertTrue(any(p['text']=='Purity' for p in scene._popups))
+        self.assertNotIn('poison',scene.model.player.statuses)
+        game.draw()
+
     def test_opening_and_menus_block_an_encounter_without_consuming_resources(self):
         game = self.game()
         self.place_by_bat(game)

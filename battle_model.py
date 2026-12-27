@@ -16,7 +16,8 @@ import random
 
 from character_attributes import ATTRIBUTE_IDS, ATTRIBUTE_CAPS
 from character_abilities import starting_abilities
-from combat_statuses import StatusBook
+from combat_statuses import STATUS_DEFINITIONS, StatusBook
+from combat_status_application import resolve_status_application
 from combat_avoidance import (AVOIDANCE_ELIGIBILITY, CRITICAL_ELIGIBILITY,
                              roll_avoidance, roll_chance)
 from combat_outcome_profiles import get_outcome_profile, load_outcome_profiles
@@ -1497,6 +1498,36 @@ class BattleModel:
             status_id, duration=duration, source_id=source_id,
             parameters=parameters, creating_action=self.current_action),))
         return True
+
+    def attempt_status_application(self, target_id, status_id, *, source_chance=100,
+                                   guaranteed=False, duration=None, source_id=None,
+                                   parameters=None):
+        """Apply authored status sources through immunity/resistance/Purity."""
+        target = self.combatant(target_id)
+        if self.ended or target is None or not target.hp:return False
+        target.statuses.validate_application(status_id, duration=duration,
+                                             source_id=source_id, parameters=parameters)
+        if source_id is not None and self.combatant(source_id) is None:
+            raise ValueError('Invalid battle status source')
+        harmful = STATUS_DEFINITIONS[status_id].polarity == 'harmful'
+        profile = self.outcome_profile(target)
+        immune = (status_id in profile.status_immunities
+                  or status_id == 'provoked' and self.is_enemy(target_id)
+                  and self._provoke_immune(target_id))
+        result = resolve_status_application(self.rng, source_chance,
+            harmful=harmful, resistance=profile.stats['status_resistance_chance_percent'],
+            immune=immune, guaranteed=guaranteed)
+        if result.outcome != 'applied':
+            self.events.append({'type':'status_'+result.outcome, 'actor':source_id,
+                                'target':target_id, 'status':status_id})
+            return False
+        if harmful and 'purity' in target.statuses:
+            self._status_changes(target, (target.statuses.remove('purity', reason='prevented'),))
+            self.events.append({'type':'status_prevented', 'actor':source_id,
+                                'target':target_id, 'status':status_id, 'reason':'purity'})
+            return False
+        return self.apply_status(target_id, status_id, duration=duration,
+                                 source_id=source_id, parameters=parameters)
 
     def _clear_statuses(self, target, reason):
         target.staggered_since_turn = False

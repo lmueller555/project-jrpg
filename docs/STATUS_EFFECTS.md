@@ -20,7 +20,14 @@ IDs, polarity and default turn/charging-time duration to all 65 definitions.
 expiry, and removal; the battle owner advances that clock and clears it at KO
 or battle end. No status obtains a gameplay effect or a useable ability
 source from this lifecycle foundation alone. Existing Mira/Lucan behavior
-remains separate until its scoped migration.
+remains separate until its scoped migration. New authored sources call the
+battle owner’s `attempt_status_application`: it resolves one combined chance
+(source chance × (1 − capped resistance)), respects explicit immunities, and
+consumes Purity only when an otherwise successful harmful status would land.
+The four existing bosses explicitly resist Stun, Sleep, Frozen and Provoked
+via immunity; other ordinary harmful applications use the resistance roll.
+The lower-level `apply_status` registers an already authorized application
+and is not a substitute for evaluating an ordinary new ability source.
 
 ## Shared rules
 
