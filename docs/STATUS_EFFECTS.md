@@ -51,7 +51,10 @@ and is not a substitute for evaluating an ordinary new ability source.
   applied status does not consume a turn from its own creating action.
   Subsequent completed actions and forced skips advance that recipient's
   duration; other combatants' turns, configuration edits and UI navigation
-  do not. End-of-turn effects are evaluated once per applicable turn. A
+  do not. Stun and Sleep consume a full gauge as a forced skip without spending MP
+  or advancing an enemy action sequence; simultaneous Stun and Sleep count the
+  same skipped turn. Frozen, Stun and Sleep prevent counterattacks.
+  End-of-turn effects are evaluated once per applicable turn. A
   newly applied status must not accidentally tick or expire twice.
 - Frozen instead uses active charging time. Its base duration is 20 charging
   seconds; menus, action animations, explicit pause, focus loss and results
@@ -114,7 +117,7 @@ gauges without requiring an enemy ATB HUD.
 | Bleed | Lose HP whenever performing an offensive action; Guard and healing do not trigger it. |
 | Slow | ATB charges 30% slower (×0.70). |
 | Stun | Forfeit the next ATB turn. |
-| Sleep | Unable to act for up to two turns; taking HP damage wakes the target. |
+| Sleep | Unable to act for up to two turns; taking actual HP damage wakes the target, not a fully absorbed hit. |
 | Frozen | ATB stops charging for 20 active charging seconds; Fire damage can thaw the target early. |
 | Silence | Prevents magicks and magical hybrid techniques such as Aqua Edge; physical attacks remain available. |
 | Jammed | Prevents changing character-specific combat configuration, such as Caelan's gem focus or Mira's rig allocation. Existing applied configuration remains usable. |

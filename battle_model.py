@@ -824,7 +824,7 @@ class BattleModel:
     @property
     def ready_members(self):
         return tuple(member.identifier for member in self.party
-                     if member.hp and 'frozen' not in member.statuses and member.atb+EPSILON >= 1
+                     if member.hp and not self._turn_prevented(member) and member.atb+EPSILON >= 1
                      and (not self.lesson_guided or member.identifier == 'player'))
 
     def select_ready(self, identifier):
@@ -910,7 +910,7 @@ class BattleModel:
                 return 'Guard against the charge first.'
         if self.aqua_edge_guided and actor.identifier != 'player':return 'Mira is covering Caelan.'
         if (self.phase != 'ready' or not actor.hp
-                or 'frozen' in actor.statuses or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
+                or self._turn_prevented(actor) or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
         if actor.identifier == 'player' and not self.weapon_equipped:
             return 'Requires a weapon.'
         if not self.skill_actions(actor.identifier):return 'No skills learned.'
@@ -930,7 +930,7 @@ class BattleModel:
             return 'Cannot flee this boss battle.'
         if self.aqua_edge_guided and actor.identifier != 'player':return 'Mira is covering Caelan.'
         if (self.phase != 'ready' or not actor.hp
-                or 'frozen' in actor.statuses or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
+                or self._turn_prevented(actor) or actor.atb+EPSILON < 1):return actor.name+' is not ready.'
         if self.spellblade_guided:
             if actor.identifier != 'player':return 'Mira is covering Caelan.'
             expected = ('guard',) if self.spellblade_stage == 'guard' else ELEMENTAL_EDGE_ATTEMPTS
@@ -1010,7 +1010,7 @@ class BattleModel:
         if not item.get('effect'):return 'Rest Kit use is not available yet.'
         if not self.item_counts[item_id]:return 'None remaining.'
         if self.lesson_guided:return 'Finish the guided action first.'
-        if self.phase != 'ready' or actor is None or not actor.hp or 'frozen' in actor.statuses or actor.atb+EPSILON < 1:
+        if self.phase != 'ready' or actor is None or not actor.hp or self._turn_prevented(actor) or actor.atb+EPSILON < 1:
             return 'This character is not ready.'
         if item['effect']['kind'] == 'escape':return '' if self.flee_allowed else 'Cannot flee this boss battle.'
         if target_id is None:
@@ -1506,7 +1506,7 @@ class BattleModel:
         self._status_changes(target, (target.statuses.apply(
             status_id, duration=duration, source_id=source_id,
             parameters=parameters, creating_action=self.current_action),))
-        if (status_id == 'frozen' and self.waiting_for_player
+        if (status_id in ('frozen','stun','sleep') and self.waiting_for_player
                 and target.identifier == self._active_actor):
             ready = self.ready_members
             if ready:self._active_actor = ready[0]
@@ -1542,6 +1542,27 @@ class BattleModel:
             return False
         return self.apply_status(target_id, status_id, duration=duration,
                                  source_id=source_id, parameters=parameters)
+
+    @staticmethod
+    def _turn_prevented(actor):
+        return any(status in actor.statuses for status in ('frozen','stun','sleep'))
+
+    def _skip_disabled_turn(self, actor):
+        # Both conditions count the same forfeited turn; no action, MP, or
+        # enemy sequence advancement. Stun wins the presentation tie.
+        if 'stun' not in actor.statuses and 'sleep' not in actor.statuses:return False
+        reason = 'stun' if 'stun' in actor.statuses else 'sleep'
+        actor.atb = 0.0
+        token = BattleAction(actor.identifier,'skip',None,'Skipped turn','skip','idle',0.,0.)
+        self.events.append({'type':'turn_skipped','actor':actor.identifier,
+                            'target':actor.identifier,'status':reason})
+        self.message = actor.name+(' is stunned.' if reason=='stun' else ' is asleep.')
+        self._complete_rig_turn(token)
+        self._complete_status_turn(token)
+        return True
+
+    def _wake_on_damage(self, target):
+        self._status_changes(target, (target.statuses.remove('sleep', reason='hp_damage'),))
 
     def _thaw_on_fire(self, target):
         self._status_changes(target, (target.statuses.remove('frozen', reason='fire'),))
@@ -1657,7 +1678,7 @@ class BattleModel:
 
     def _queue_counterattack(self, action, actor, defender):
         if (action.reaction or action.kind not in ('physical', 'spellblade')
-                or not actor.hp or not defender.hp or self.lesson_guided
+                or not actor.hp or not defender.hp or self._turn_prevented(defender) or self.lesson_guided
                 or self.elemental_tutorial or self._pending_outcome is not None
                 or any(reaction.actor == defender.identifier for reaction in self._counter_queue)):
             return
@@ -1682,7 +1703,7 @@ class BattleModel:
             reaction = self._counter_queue.pop(0)
             actor = self.combatant(reaction.actor)
             target = self.combatant(reaction.target)
-            if actor is None or not actor.hp or target is None or not target.hp:
+            if actor is None or not actor.hp or self._turn_prevented(actor) or target is None or not target.hp:
                 continue
             record = self.actions[reaction.action_id]
             timing = (timing_override(reaction.action_id, record['duration'], record['impact_at'])
@@ -1816,8 +1837,9 @@ class BattleModel:
                 state.vulnerable = False
                 self.selected_target = self._living_target()
                 if not self.living_enemies:self._pending_outcome = 'victory'
-        if target.hp and element == 'fire' and affinity and not absorbed and before_hp > target.hp:
-            self._thaw_on_fire(target)
+        if target.hp and before_hp > target.hp:
+            self._wake_on_damage(target)
+            if element == 'fire' and affinity and not absorbed:self._thaw_on_fire(target)
         self._try_stagger(action, actor, target, max(0, before_hp-target.hp))
         self._queue_counterattack(action, actor, target)
         return damage
@@ -1948,6 +1970,7 @@ class BattleModel:
                 # gauge is stopped. Recompute readiness with the thawed rates.
                 if expiry <= earliest:continue
                 member = next(actor for actor,time in times if time <= earliest+EPSILON)
+                if self._skip_disabled_turn(member):continue
                 if member in living:
                     member.atb = 1.0
                     self.gear_settling = False
