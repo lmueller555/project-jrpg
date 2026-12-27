@@ -124,11 +124,14 @@ Large updates and smaller time steps follow the same readiness boundaries.
 ## Battle controls and interface
 
 The bottom panel has one column per participating character and a narrower
-shared Commands column on the right. Character columns contain name and yellow
+shared Commands column on the right. Character columns contain name and normally yellow
 ATB on the same row, followed by HP and MP bars with their labels and values to
 the right. These three compact rows use the top third; the individual mechanic
 area uses the bottom two-thirds. HP is green above 50%, yellow above 25% through 50%,
-and red at 25% or below. MP is blue.
+and red at 25% or below. MP is blue. Haste changes ATB to red (+50% charge rate),
+Slow to blue (−30%), and Frozen to white with ice particles (no charging).
+Frozen expires after 20 active charging seconds, even when every gauge is frozen;
+actual Fire HP damage can thaw it sooner. Reduced Motion retains static ice.
 
 Caelan’s lower section contains his rotating gear. Mira’s lower section is
 her live six-unit Weapons/Protection/Support allocation console. Apply commits
