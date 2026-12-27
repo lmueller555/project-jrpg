@@ -29,6 +29,7 @@ from combat_stagger import STAGGER_ACTIONS, roll_stagger, reduce_atb
 from combat_atb_status import atb_status_multiplier
 from combat_periodic import periodic_damage_amount, periodic_resource_amount, round_half_up, OFFENSIVE_KINDS
 from combat_healing import direct_healing_amount
+from combat_damage_statuses import incoming_damage_multiplier
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
@@ -1887,7 +1888,12 @@ class BattleModel:
         variance = self._roll_damage_variance(actor)
         defense = self._roll_defense_outcome(action, target)
         # A spellblade's element belongs only to its magical component.
-        damage = calculator(source, target, potency,
+        recovery = self._enemy_states.get(target.identifier)
+        legacy_exposed = bool(recovery is not None and recovery.design is not None and recovery.vulnerable)
+        physical = action.kind in ('physical','spellblade')
+        damage_factor = incoming_damage_multiplier(target.statuses,physical=physical,
+            absorbed=absorbed and action.kind!='spellblade',legacy_exposed=legacy_exposed)
+        damage = calculator(source, target, Fraction(str(potency))*damage_factor,
                             affinity=1 if action.kind == 'spellblade' else affinity,
                             protected=protected, variance_percent=variance,
                             critical=critical, critical_percent=crit_percent,
@@ -1895,7 +1901,9 @@ class BattleModel:
         healing = damage if absorbed and action.kind != 'spellblade' else 0
         if healing:damage = 0
         if action.kind == 'spellblade':
-            bonus = magical_damage(source, target, record['magical_potency'],
+            bonus = magical_damage(source, target, Fraction(str(record['magical_potency']))*
+                                   incoming_damage_multiplier(target.statuses,physical=False,absorbed=absorbed,
+                                                               legacy_exposed=legacy_exposed),
                                    affinity=affinity, protected=protected, variance_percent=variance,
                                    critical=critical and not absorbed, critical_percent=crit_percent)
             if absorbed:healing = bonus
@@ -1903,7 +1911,9 @@ class BattleModel:
         enchanted = (not action.reaction and action.actor == 'player' and self.weapon_equipped
                      and action.kind == 'physical' and actor.aether_edge_hits > 0)
         if enchanted:
-            bonus = magical_damage(actor, target, self.actions['aether_edge']['potency'],
+            bonus = magical_damage(actor, target, Fraction(str(self.actions['aether_edge']['potency']))*
+                                   incoming_damage_multiplier(target.statuses,physical=False,
+                                                               legacy_exposed=legacy_exposed),
                                    protected=protected, variance_percent=variance,
                                    critical=critical, critical_percent=crit_percent)
             damage = min(NORMAL_DAMAGE_CAP, damage+bonus)
@@ -1913,6 +1923,8 @@ class BattleModel:
             if state.design is not None and state.vulnerable:
                 factor = Fraction(str(state.design['recovery']['damage_taken_multiplier']))
                 damage = min(NORMAL_DAMAGE_CAP, damage*factor.numerator//factor.denominator)
+        if damage and 'guarded' in target.statuses:
+            self._status_changes(target,(target.statuses.remove('guarded',reason='consumed'),))
         blocked = min(target.barrier, damage)
         if blocked:
             target.barrier -= blocked
