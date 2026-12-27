@@ -60,7 +60,7 @@ def calculate_damage(
         offense: int, defense: int, potency: Scalar = 1, *,
         critical: bool = False, critical_percent: Scalar = 150,
         affinity: Scalar = 1, protected: bool = False,
-        variance_percent: int = 100, hit: bool = True, immune: bool = False,
+        mitigation_percent: Scalar = 0, variance_percent: int = 100, hit: bool = True, immune: bool = False,
         break_damage_limit: bool = False) -> int:
     """Calculate one damaging hit without changing any character or resource.
 
@@ -87,6 +87,9 @@ def calculate_damage(
     crit_factor = _fraction(critical_percent, 'critical_percent')
     if not 100 <= crit_factor <= 200:
         raise ValueError('critical_percent must be between 100 and 200')
+    mitigation = _fraction(mitigation_percent, 'mitigation_percent')
+    if not 0 <= mitigation <= 65:
+        raise ValueError('mitigation_percent must be between 0 and 65')
     if type(variance_percent) is not int:
         raise TypeError('variance_percent must be an integer')
     if not MIN_VARIANCE_PERCENT <= variance_percent <= MAX_VARIANCE_PERCENT:
@@ -104,6 +107,7 @@ def calculate_damage(
         damage *= crit_factor / 100
     if protected:
         damage *= Fraction(1, 2)
+    damage *= (100 - mitigation) / 100
     damage *= Fraction(variance_percent, 100)
     rounded = max(1, damage.numerator//damage.denominator)
     cap = BREAK_DAMAGE_CAP if break_damage_limit else NORMAL_DAMAGE_CAP

@@ -43,6 +43,7 @@ named abilities.
 | `affinity=1.5` | Intermediate response, ×1.5; any finite multiplier from 0 through 2 is accepted |
 | `affinity=0` or `immune=True` | Zero damage |
 | `protected=True` | Appropriate physical/magical protection, ×0.5 |
+| `mitigation_percent` | Separate eligible physical Parry/Block reduction, 0–65%, before cap |
 | `variance_percent` | Integer 90–110 (default roll 95–105), converted to a percentage multiplier |
 | `hit=False` | Miss: zero damage |
 | `break_damage_limit=True` | Raise the per-hit ceiling from 9,999 to 99,999 |
@@ -79,7 +80,7 @@ variance = roll_variance(battle_rng)
 physical_damage(attacker, defender, variance_percent=variance)
 ```
 
-`calculate_damage` accepts keyword-only `critical`, `critical_percent`, `affinity`, `protected`,
+`calculate_damage` accepts keyword-only `critical`, `critical_percent`, `affinity`, `protected`, `mitigation_percent`,
 `variance_percent`, `hit`, `immune` and `break_damage_limit` options. Its default
 variance is 100%, making explicit calculations deterministic. `roll_variance`
 uses the supplied object's `randint(95, 105)` by default (an optional spread widens or narrows the symmetric range to at most 90–110); it never accesses global random

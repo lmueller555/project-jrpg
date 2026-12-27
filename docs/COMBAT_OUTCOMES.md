@@ -165,8 +165,14 @@ A hybrid shares one critical and variance outcome; absorbed components do
 not receive critical damage amplification. Eligible direct healing (Repair
 Pulse) now rolls Luck-based healing crits, applies 150% baseline / 200% cap
 before missing-HP clamping, and skips zero-restoration, periodic, item and
-absorption events. Block, parry, counterattack and stagger rolls remain
-future work.
+absorption events. Eligible landed physical/hybrid components now resolve
+Parry ahead of conditional shield Block; mitigation precedes rounding, caps
+and barriers. An equipped Mira’s Blade (Caelan’s gearblade) grants Parry
+through the [equipment capability catalog](../assets/combat/equipment_outcome_capabilities.json).
+No existing authored shield item or shield slot is available in the game;
+Block is supported by the outcome resolver and a trusted equipped-shield
+snapshot, but is not granted by ordinary armor, Guard or Mira’s barrier.
+Counterattack and stagger rolls remain future work.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 

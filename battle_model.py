@@ -22,6 +22,7 @@ from combat_avoidance import (AVOIDANCE_ELIGIBILITY, CRITICAL_ELIGIBILITY,
 from combat_outcome_profiles import get_outcome_profile, load_outcome_profiles
 from combat_outcome_stats import clamp_outcome_stat
 from combat_probabilities import critical_chance
+from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -483,7 +484,7 @@ class BattleModel:
                  elemental_tutorial=False,
                  active_gem=DEFAULT_GEM, owned_gems=GEM_ORDER, party_members=None, initial_atb=False,
                  initial_atb_seed=None, rig_allocation=None,
-                 random_outcomes=False, party_levels=None):
+                 random_outcomes=False, party_levels=None, party_outcome_capabilities=None):
         if (type(initial_atb) is not bool or initial_atb_seed is not None
                 and not _integer(initial_atb_seed, maximum=2**63-1)):
             raise ValueError('Invalid initial ATB configuration')
@@ -568,6 +569,14 @@ class BattleModel:
             raise ValueError('Invalid party combat levels')
         self.party_levels = {member.identifier: levels.get(member.identifier, 1)
                              for member in self.party}
+        equipped = {} if party_outcome_capabilities is None else party_outcome_capabilities
+        if (not isinstance(equipped, dict)
+                or not set(equipped) <= set(self.party_levels)
+                or any(not isinstance(values, (list, tuple, set, frozenset))
+                       or any(not isinstance(value, str) or value not in CAPABILITIES for value in values)
+                       for values in equipped.values())):
+            raise ValueError('Invalid party outcome capabilities')
+        self.party_outcome_capabilities = {key: frozenset(values) for key, values in equipped.items()}
         self.random_outcomes = random_outcomes
         self.outcome_profiles = load_outcome_profiles() if random_outcomes else None
         self.guest_abilities = self._guest_ability_map(guest_abilities)
@@ -1555,6 +1564,22 @@ class BattleModel:
                                        stats['damage_variance_percent']))
         return roll_variance(self.rng, spread)
 
+    def outcome_capabilities(self, combatant):
+        profile = self.outcome_profile(combatant)
+        return profile.passive_capabilities | self.party_outcome_capabilities.get(
+            combatant.identifier, frozenset())
+
+    def _roll_defense_outcome(self, action, target):
+        if (not self.random_outcomes or self.lesson_guided or self.elemental_tutorial
+                or action.kind not in ('physical', 'spellblade')):
+            return DefensiveOutcome()
+        capabilities = self.outcome_capabilities(target)
+        if not capabilities.intersection(('parry', 'shield')):
+            return DefensiveOutcome()
+        return roll_defense(self.rng, self.outcome_profile(target).stats,
+                            parry_eligible='parry' in capabilities,
+                            block_eligible='shield' in capabilities)
+
     def _damage_target(self, action, actor, target):
         """Resolve one hit; vulnerability modifies the complete hit once."""
         outcome = self._roll_hit_outcome(action, actor, target)
@@ -1574,11 +1599,13 @@ class BattleModel:
         affinity, absorbed = self._elemental_response(target, element)
         critical, crit_percent = self._roll_damage_critical(action, actor, affinity, absorbed)
         variance = self._roll_damage_variance(actor)
+        defense = self._roll_defense_outcome(action, target)
         # A spellblade's element belongs only to its magical component.
         damage = calculator(source, target, record['potency'],
                             affinity=1 if action.kind == 'spellblade' else affinity,
                             protected=protected, variance_percent=variance,
-                            critical=critical, critical_percent=crit_percent)
+                            critical=critical, critical_percent=crit_percent,
+                            mitigation_percent=defense.mitigation_percent)
         healing = damage if absorbed and action.kind != 'spellblade' else 0
         if healing:damage = 0
         if action.kind == 'spellblade':
@@ -1619,6 +1646,8 @@ class BattleModel:
                  'remaining_hp': target.hp, 'guarded': protected}
         if self.random_outcomes:event.update(hit=True, outcome='landed', critical=critical,
                                              variance_percent=variance)
+        if defense.kind != 'none':event.update(defense_outcome=defense.kind,
+                                             defense_mitigation_percent=defense.mitigation_percent)
         if absorbed:event.update(healing=restored, element=element, absorbed=True)
         if blocked:event['barrier_absorbed'] = blocked
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)
