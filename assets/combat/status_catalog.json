@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "statuses": {
+    "poison": {
+      "name": "Poison",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "burn": {
+      "name": "Burn",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "bleed": {
+      "name": "Bleed",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "slow": {
+      "name": "Slow",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "stun": {
+      "name": "Stun",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 1
+    },
+    "sleep": {
+      "name": "Sleep",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 2
+    },
+    "frozen": {
+      "name": "Frozen",
+      "polarity": "harmful",
+      "duration_unit": "charging_seconds",
+      "duration": 20
+    },
+    "silence": {
+      "name": "Silence",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "jammed": {
+      "name": "Jammed",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "weakened": {
+      "name": "Weakened",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "dulled_aether": {
+      "name": "Dulled Aether",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "sundered": {
+      "name": "Sundered",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "unraveled": {
+      "name": "Unraveled",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "wither": {
+      "name": "Wither",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "aether_leak": {
+      "name": "Aether Leak",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "curse": {
+      "name": "Curse",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "exposed": {
+      "name": "Exposed",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "elemental_fracture": {
+      "name": "Elemental Fracture",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "guardbreak": {
+      "name": "Guardbreak",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "provoked": {
+      "name": "Provoked",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "blinded": {
+      "name": "Blinded",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "hindered": {
+      "name": "Hindered",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "jinxed": {
+      "name": "Jinxed",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "blunted": {
+      "name": "Blunted",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "compromised": {
+      "name": "Compromised",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "battered_shield": {
+      "name": "Battered Shield",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "off_balance": {
+      "name": "Off-Balance",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "hesitant": {
+      "name": "Hesitant",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "unsteady": {
+      "name": "Unsteady",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "susceptible": {
+      "name": "Susceptible",
+      "polarity": "harmful",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "regen": {
+      "name": "Regen",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "refresh": {
+      "name": "Refresh",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "haste": {
+      "name": "Haste",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "inspire": {
+      "name": "Inspire",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "bolster": {
+      "name": "Bolster",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "attunement": {
+      "name": "Attunement",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "aether_ward": {
+      "name": "Aether Ward",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "grace": {
+      "name": "Grace",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "barrier": {
+      "name": "Barrier",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 2
+    },
+    "guarded": {
+      "name": "Guarded",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "elemental_ward": {
+      "name": "Elemental Ward",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "clarity": {
+      "name": "Clarity",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "siphon": {
+      "name": "Siphon",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "resolve": {
+      "name": "Resolve",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "purity": {
+      "name": "Purity",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "protect": {
+      "name": "Protect",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "shell": {
+      "name": "Shell",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "counterstance": {
+      "name": "Counterstance",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "reflect": {
+      "name": "Reflect",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "tenacity": {
+      "name": "Tenacity",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "renewal": {
+      "name": "Renewal",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "mana_shield": {
+      "name": "Mana Shield",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "elemental_imbuement": {
+      "name": "Elemental Imbuement",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "overcharge": {
+      "name": "Overcharge",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "second_wind": {
+      "name": "Second Wind",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "precision": {
+      "name": "Precision",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "nimble": {
+      "name": "Nimble",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "fortune": {
+      "name": "Fortune",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "keen_edge": {
+      "name": "Keen Edge",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "shield_mastery": {
+      "name": "Shield Mastery",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "reinforced": {
+      "name": "Reinforced",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "deflection": {
+      "name": "Deflection",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "riposte": {
+      "name": "Riposte",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "unshakable": {
+      "name": "Unshakable",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    },
+    "resilient": {
+      "name": "Resilient",
+      "polarity": "beneficial",
+      "duration_unit": "turns",
+      "duration": 3
+    }
+  }
+}
