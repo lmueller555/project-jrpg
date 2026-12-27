@@ -54,7 +54,12 @@ and is not a substitute for evaluating an ordinary new ability source.
   do not. Stun and Sleep consume a full gauge as a forced skip without spending MP
   or advancing an enemy action sequence; simultaneous Stun and Sleep count the
   same skipped turn. Frozen, Stun and Sleep prevent counterattacks.
-  End-of-turn effects are evaluated once per applicable turn. A
+  End-of-turn effects are evaluated once per applicable turn. Poison, Burn and
+  Bleed use direct HP deltas, bypassing Guard and damage barriers; Fire
+  immunity/absorption still applies to Burn. Boss-tier enemies take 20% of
+  the normal percentage-based tick. Round half-up, with at least one point
+  for positive damage. Final-party KO takes precedence over simultaneous
+  enemy KO at this boundary. A
   newly applied status must not accidentally tick or expire twice.
 - Frozen instead uses active charging time. Its base duration is 20 charging
   seconds; menus, action animations, explicit pause, focus loss and results
@@ -113,8 +118,8 @@ gauges without requiring an enemy ATB HUD.
 | Status | Intended effect |
 | --- | --- |
 | Poison | Lose 5% of maximum HP at the end of each turn. |
-| Burn | Take periodic Fire damage at the end of each turn, respecting elemental affinities. |
-| Bleed | Lose HP whenever performing an offensive action; Guard and healing do not trigger it. |
+| Burn | Take 3% maximum HP as periodic Fire damage at the end of each turn, respecting elemental affinities (initial tuning). |
+| Bleed | Lose 3% maximum HP on each completed offensive turn (initial tuning); Guard, healing, forced skips and free counterattacks do not trigger it. |
 | Slow | ATB charges 30% slower (×0.70). |
 | Stun | Forfeit the next ATB turn. |
 | Sleep | Unable to act for up to two turns; taking actual HP damage wakes the target, not a fully absorbed hit. |
@@ -203,7 +208,7 @@ ordering require explicit definitions before implementation.
 
 Open decisions for the implementation pass:
 
-- Exact Burn and Bleed tick values, Elemental Fracture strength, default
+- Further Burn and Bleed balance tuning, Elemental Fracture strength, default
   durations, application chances, exact immunity/resistance interaction,
   cleanse categories,
   boss ticks and skill/item/enemy sources.

@@ -163,6 +163,16 @@ class StatusBook:
         entry.view = ActiveStatus(key, remaining, view.source_id, view.parameters)
         return None
 
+    def due_this_turn(self, action_token):
+        """Snapshot effects due before completion; skip creating/duplicate turns."""
+        if action_token is None:
+            raise ValueError('A completed turn requires an action token')
+        if action_token is self._last_completed_action:return ()
+        return tuple(self.get(key) for key in STATUS_DEFINITIONS
+                     if key in self._entries
+                     and STATUS_DEFINITIONS[key].duration_unit == 'turns'
+                     and self._entries[key].creating_action is not action_token)
+
     def complete_turn(self, action_token):
         """Complete a recipient's normal or forfeited turn exactly once.
 
