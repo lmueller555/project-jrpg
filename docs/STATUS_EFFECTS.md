@@ -191,6 +191,8 @@ gauges without requiring an enemy ATB HUD.
 | Unshakable | Incoming stagger chance and ATB loss reduced by 50%. |
 | Resilient | Harmful status resistance chance increased by 50%. |
 
+Keen Edge/Blunted modify only the critical bonus above 100%; Shield Mastery/Compromised, Reinforced/Battered Shield, Deflection/Off-Balance and Riposte/Hesitant modify their matching pre-status outcome percentage. Opposite statuses cancel additively, final caps apply once, and none of these effects grant a missing shield/parry/counterattack capability. Counterstance still supplies its explicit automatic half-potency reaction.
+
 ## Integration boundaries and remaining decisions
 
 Existing Lucan Inspire/Bolster and Provoke, Guard, Mira's barrier pool and the
