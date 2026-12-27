@@ -17,6 +17,7 @@ import random
 from character_attributes import ATTRIBUTE_IDS, ATTRIBUTE_CAPS
 from character_abilities import starting_abilities
 from combat_statuses import StatusBook
+from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
                            roll_variance)
@@ -234,11 +235,9 @@ class Combatant:
     statuses: StatusBook = field(default_factory=StatusBook, repr=False, compare=False)
 
     def value(self, identifier):
-        value = self.attributes[identifier]
-        if any(stat == identifier and self.buffs.get(skill, 0) > 0
-               for skill, stat in LUCAN_BUFF_STATS.items()):
-            return min(ATTRIBUTE_CAPS[identifier], value*3//2)
-        return value
+        legacy = (skill for skill, turns in self.buffs.items() if turns > 0)
+        return effective_primary_rating(identifier, self.attributes[identifier],
+                                        self.statuses, set(legacy))
 
     @property
     def max_hp(self):return self.value('hp')
