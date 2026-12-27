@@ -137,7 +137,7 @@ gauges without requiring an enemy ATB HUD.
 | Aether Leak | Lose 5% of maximum MP at the end of each turn. |
 | Curse | Skill/spell MP costs increased by 50%; cancels numerically with Clarity. |
 | Exposed | Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; if exhaustion is already active, use its existing factor only. Independent Guard, Guarded and applicable Protect/Shell multiply together before rounding. |
-| Elemental Fracture | Increases damage received from one specified element without turning an existing immunity or absorption response into damage. |
+| Elemental Fracture | Increases damage received from one specified element by 50% (initial tuning) without turning an existing immunity or absorption into damage. |
 | Guardbreak | Prevents the use of Guard. Existing barriers still function. |
 | Provoked | Directs single-target hostile actions toward a living opposing source, consistent with Lucan's existing skill and its immunity rules. The newest application replaces a legacy Provoke; source KO releases the target. |
 | Blinded | Accuracy reduced by 50%. |
@@ -165,7 +165,7 @@ gauges without requiring an enemy ATB HUD.
 | Grace | Spirit increased by 50%, improving Spirit-based healing. |
 | Barrier | Absorbs incoming damage up to a specified HP pool, as in Mira's Bulwark. |
 | Guarded | Halves damage from the next landed damaging action before barriers, then consumes itself once. Independent from the existing Guard command; misses, dodges, immunity and pure absorption do not consume it. |
-| Elemental Ward | Reduces damage received from one specified element by 50%. |
+| Elemental Ward | Reduces damage received from one specified element by 50%; cancels a matching Elemental Fracture additively. Both modify the matching component only, including Burn. Immunity and absorption are unchanged. |
 | Clarity | Skill/spell MP costs reduced by 50%. |
 | Siphon | Restore HP equal to 20% of actual HP damage dealt. |
 | Resolve | Survive one otherwise fatal hit with 1 HP; consumed when activated. |
