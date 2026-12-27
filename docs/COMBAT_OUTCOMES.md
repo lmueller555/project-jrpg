@@ -179,7 +179,14 @@ Counterstance status gives its separate guaranteed half-potency reaction
 instead. No reaction consumes an ordinary turn, recursively counters, or
 retargets to an unrelated combatant. No new equipment grants a random counter
 yet; actual source assignments remain a later integration task. Stagger
-rolls remain future work.
+is live for [explicitly capable actions](../assets/combat/stagger_eligibility.json)
+when an eligible landed hit causes actual HP loss to a charging, surviving
+target. Low / normal / high Bestiary resistance maps to ×1.5 / ×1 / ×0.5
+chance as initial tuning, with the final 15% chance cap. The original
+action can attempt at most once per target, and a successfully staggered
+target is protected from repeated stagger until its next completed/forfeited
+turn. Guided lessons, reactions, misses, full absorption and empty gauges
+do not roll. The popup reports the actual amount of gauge removed.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 

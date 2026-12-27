@@ -94,8 +94,7 @@ Caelan and pairs after the combat party expands; this guidance does not place
 or spawn encounters.
 
 The Cave Bat’s elemental profile is authored below. Aqua Edge now reads its
-Water response in battle. Its planned low Stagger resistance remains future
-work. Its authored `rewards.drop_table` supplies independent Potion (15%),
+Water response in battle. Its low Stagger resistance now maps to ×1.5 eligible stagger chance. Its authored `rewards.drop_table` supplies independent Potion (15%),
 Revival Salts (10%), Ether (5%) and Rest Kit (5%) rolls. Lithrusk, Veylume and
 all three cave bosses use the same supply table. [Consumable rules](CONSUMABLES.md)
 cover live settlement; resolving a Bestiary profile alone never rolls or grants
@@ -292,7 +291,8 @@ attacks stay viable in every form.
 The new form commits at the channeling sequence's **1.65-second cue**, synchronized
 with the fur and crystal change. ATB and other action playback are frozen during
 the sequence. Confluence Roar uses the current element; Raking Claw and Ruinous
-Pounce retain their Non-Elemental physical damage. Stagger remains future work.
+Pounce retain their Non-Elemental physical damage. Pounce is now an eligible
+stagger-capable hit outside guided lessons.
 
 `combat_design.status` is `ready` and `metadata['combat_pending']` is false.
 Party-wide damage, the recovery vulnerability and the guaranteed marked-character
@@ -477,7 +477,9 @@ The three elemental Edges apply these data to their magical component. This does
 Study or add automatic HUD affinity labels.
 
 The old partial `planned_mechanics.elemental_affinities` map has been replaced
-by this complete profile. `planned_mechanics` now contains only Stagger design.
+by this complete profile. `planned_mechanics` now contains only Stagger design; its existing resistance
+labels are consumed by the live outcome adapter without changing the version-one
+Bestiary schema.
 Fixed prototype encounters have unassigned elemental data; the loader does not
 invent affinities for them.
 

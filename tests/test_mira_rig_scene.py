@@ -136,6 +136,23 @@ class MiraRigSceneTests(unittest.TestCase):
         self.assertTrue(any(p['text'] == 'Critical +'+str(restored) for p in self.scene._popups))
         self.draw()
 
+    def test_stagger_popup_reflects_real_gauge_reduction(self):
+        class StaggerRNG:
+            def __init__(self):self.draws = iter((.99,.99,0.0))
+            def random(self):return next(self.draws)
+            def randint(self, low, high):return 100
+        self.model = BattleModel(self.game.attributes, guest_id='mira',
+                                 enemy_id='ridgeback_tusker', random_outcomes=True,
+                                 rng=StaggerRNG())
+        self.scene = BattleScene(self.game, self.model, battlefield='millrace')
+        self.ready()
+        self.model.enemy.atb = .6
+        self.assertTrue(self.model.choose_action('impact_bolt'))
+        self.scene.update(self.model.current_action.impact_at)
+        self.assertAlmostEqual(self.model.enemy.atb, .35)
+        self.assertTrue(any(p['text'] == 'Stagger -25% ATB' for p in self.scene._popups))
+        self.draw()
+
     def test_item_recipient_flow_remains_independent_from_ally_skill_selection(self):
         self.ready();self.model.player.hp = 20
         self.command('items');self.command('item:potion')
