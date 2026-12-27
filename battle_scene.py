@@ -1185,7 +1185,8 @@ class BattleScene:
                     'age':event.get('frame_age',0.),'immune':True})
             if event['type'] == 'skill_heal':
                 if event['amount']:
-                    self._popups.append({'target': event['target'], 'text': '+'+str(event['amount']),
+                    self._popups.append({'target': event['target'],
+                        'text': ('Critical ' if event.get('critical') else '')+'+'+str(event['amount']),
                         'age': event.get('frame_age', 0.), 'healing': True})
                 self.action_audio.play('focus')
             elif event['type'] == 'barrier_applied':

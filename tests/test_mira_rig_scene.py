@@ -118,6 +118,24 @@ class MiraRigSceneTests(unittest.TestCase):
         self.assertTrue(any(popup.get('healing') and popup['target'] == 'player'
                             for popup in self.scene._popups))
 
+    def test_critical_repair_popup_uses_actual_restored_hp(self):
+        class CriticalRNG:
+            def random(self):return 0.0
+            def randint(self, low, high):return 100
+        self.model = BattleModel(self.game.attributes, guest_id='mira',
+                                 enemy_id='ridgeback_tusker', random_outcomes=True,
+                                 rng=CriticalRNG(),
+                                 rig_allocation={'weapons':0,'protection':3,'support':3})
+        self.scene = BattleScene(self.game, self.model, battlefield='millrace')
+        self.model.player.hp = 20
+        self.ready()
+        self.assertTrue(self.model.choose_action('repair_pulse', target_id='player'))
+        self.scene.update(self.model.current_action.impact_at)
+        restored = self.model.player.hp - 20
+        self.assertGreater(restored, 0)
+        self.assertTrue(any(p['text'] == 'Critical +'+str(restored) for p in self.scene._popups))
+        self.draw()
+
     def test_item_recipient_flow_remains_independent_from_ally_skill_selection(self):
         self.ready();self.model.player.hp = 20
         self.command('items');self.command('item:potion')
