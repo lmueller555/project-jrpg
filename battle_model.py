@@ -23,6 +23,7 @@ from combat_outcome_profiles import get_outcome_profile, load_outcome_profiles
 from combat_outcome_stats import clamp_outcome_stat
 from combat_probabilities import critical_chance
 from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
+from combat_reactions import CounterReaction, counterattack_damage_percent
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -278,6 +279,8 @@ class BattleAction:
     channel_from: str | None = None
     channel_to: str | None = None
     refreshed_buffs: tuple = ()
+    reaction: bool = False
+    counterattack_percent: int | float = 0
 
 
 @dataclass
@@ -618,6 +621,7 @@ class BattleModel:
             raise TypeError('Random outcomes require battle RNG random()')
         self.phase = 'charging' if any(member.hp for member in self.party) else 'defeat'
         self.current_action = self.last_action = None
+        self._counter_queue = []
         self.events = []
         self.message = 'A Bat approaches!' if enemy_id == 'bat' else self.enemy.name+' approaches!'
         self._pending_outcome = None
@@ -1220,6 +1224,15 @@ class BattleModel:
     def _resolve_action(self):
         action = self.current_action
         actor = self.combatant(action.actor)
+        if action.reaction:
+            target = self.combatant(action.target)
+            if actor is not None and actor.hp and target is not None and target.hp:
+                action.damage = self._damage_target(action, actor, target)
+            if not any(member.hp for member in self.party):self._pending_outcome = 'defeat'
+            self._sync_party_activity()
+            self._sync_enemy_preparation()
+            action.resolved = True
+            return
         if action.kind == 'channel':
             state = self._enemy_states[action.actor]
             state.element = action.channel_to
@@ -1580,6 +1593,62 @@ class BattleModel:
                             parry_eligible='parry' in capabilities,
                             block_eligible='shield' in capabilities)
 
+    def _counter_basic_action(self, actor):
+        if self.is_enemy(actor.identifier):
+            candidates = self.enemy_definitions[actor.identifier]['abilities']
+        else:
+            candidates = (self._action_id('attack', actor),)
+        return next((key for key in candidates if self.actions[key]['kind'] == 'physical'
+                     and self.actions[key]['target'] == 'opponent'
+                     and self.actions[key]['mp_cost'] == 0), None)
+
+    def _queue_counterattack(self, action, actor, defender):
+        if (action.reaction or action.kind not in ('physical', 'spellblade')
+                or not actor.hp or not defender.hp or self.lesson_guided
+                or self.elemental_tutorial or self._pending_outcome is not None
+                or any(reaction.actor == defender.identifier for reaction in self._counter_queue)):
+            return
+        automatic = 'counterstance' in defender.statuses
+        if not self.random_outcomes and not automatic:return
+        basic = self._counter_basic_action(defender)
+        if basic is None:return
+        if automatic:
+            percent = 50
+        else:
+            eligible = 'counterattack' in self.outcome_capabilities(defender)
+            if not eligible:return
+            percent = counterattack_damage_percent(self.rng, self.outcome_profile(defender).stats,
+                                                   eligible=True)
+        if percent is None:return
+        self._counter_queue.append(CounterReaction(defender.identifier, actor.identifier, basic, percent))
+        self.events.append({'type': 'counterattack_queued', 'actor': defender.identifier,
+                            'target': actor.identifier, 'action': basic})
+
+    def _start_next_counterattack(self):
+        while self._counter_queue:
+            reaction = self._counter_queue.pop(0)
+            actor = self.combatant(reaction.actor)
+            target = self.combatant(reaction.target)
+            if actor is None or not actor.hp or target is None or not target.hp:
+                continue
+            record = self.actions[reaction.action_id]
+            timing = (timing_override(reaction.action_id, record['duration'], record['impact_at'])
+                      if reaction.actor == 'player' else None)
+            duration, impact_at = timing or (record['duration'], record['impact_at'])
+            self.current_action = BattleAction(reaction.actor, reaction.action_id, reaction.target,
+                'Counterattack', 'physical', record['animation'], duration, impact_at,
+                active_gem=self.active_gem if reaction.actor == 'player' else None,
+                choreography=reaction.action_id if timing else None,
+                weapon_equipped=self.weapon_equipped if reaction.actor == 'player' else False,
+                reaction=True, counterattack_percent=reaction.damage_percent)
+            self.phase = 'acting'
+            self.message = actor.name+' counterattacks!'
+            self.events.append({'type': 'action_started', 'actor': reaction.actor,
+                                'action': reaction.action_id, 'target': reaction.target,
+                                'name': 'Counterattack', 'reaction': True})
+            return True
+        return False
+
     def _damage_target(self, action, actor, target):
         """Resolve one hit; vulnerability modifies the complete hit once."""
         outcome = self._roll_hit_outcome(action, actor, target)
@@ -1589,19 +1658,21 @@ class BattleModel:
             self.events.append({'type': 'impact', 'actor': action.actor,
                 'action': action.action, 'target': target.identifier, 'damage': 0,
                 'remaining_hp': target.hp, 'guarded': False, 'hit': False,
-                'outcome': outcome})
+                'outcome': outcome, **({'counterattack': True} if action.reaction else {})})
             return 0
         protected = target.guarded
         calculator = physical_damage if action.kind in ('physical', 'spellblade') else magical_damage
         source = actor
         record = self.actions[action.action]
+        potency = record['potency']
+        if action.reaction:potency = Fraction(str(potency))*Fraction(str(action.counterattack_percent))/100
         element = action.element or record.get('element')
         affinity, absorbed = self._elemental_response(target, element)
         critical, crit_percent = self._roll_damage_critical(action, actor, affinity, absorbed)
         variance = self._roll_damage_variance(actor)
         defense = self._roll_defense_outcome(action, target)
         # A spellblade's element belongs only to its magical component.
-        damage = calculator(source, target, record['potency'],
+        damage = calculator(source, target, potency,
                             affinity=1 if action.kind == 'spellblade' else affinity,
                             protected=protected, variance_percent=variance,
                             critical=critical, critical_percent=crit_percent,
@@ -1614,7 +1685,7 @@ class BattleModel:
                                    critical=critical and not absorbed, critical_percent=crit_percent)
             if absorbed:healing = bonus
             else:damage = min(NORMAL_DAMAGE_CAP, damage+bonus)
-        enchanted = (action.actor == 'player' and self.weapon_equipped
+        enchanted = (not action.reaction and action.actor == 'player' and self.weapon_equipped
                      and action.kind == 'physical' and actor.aether_edge_hits > 0)
         if enchanted:
             bonus = magical_damage(actor, target, self.actions['aether_edge']['potency'],
@@ -1646,6 +1717,7 @@ class BattleModel:
                  'remaining_hp': target.hp, 'guarded': protected}
         if self.random_outcomes:event.update(hit=True, outcome='landed', critical=critical,
                                              variance_percent=variance)
+        if action.reaction:event.update(counterattack=True)
         if defense.kind != 'none':event.update(defense_outcome=defense.kind,
                                              defense_mitigation_percent=defense.mitigation_percent)
         if absorbed:event.update(healing=restored, element=element, absorbed=True)
@@ -1668,9 +1740,11 @@ class BattleModel:
                 state.vulnerable = False
                 self.selected_target = self._living_target()
                 if not self.living_enemies:self._pending_outcome = 'victory'
+        self._queue_counterattack(action, actor, target)
         return damage
 
     def _result(self, outcome):
+        self._counter_queue.clear()
         if self.current_action is not None and self.current_action.kind == 'channel':
             self.last_action, self.current_action = self.current_action, None
         for state in self._enemy_states.values():
@@ -1816,8 +1890,9 @@ class BattleModel:
                             event['frame_age'] = remaining
                 if action.elapsed+EPSILON >= action.duration:
                     action.elapsed = action.duration
-                    self._complete_rig_turn(action)
-                    self._complete_status_turn(action)
+                    if not action.reaction:
+                        self._complete_rig_turn(action)
+                        self._complete_status_turn(action)
                     self.last_action, self.current_action = action, None
                     if self._pending_outcome is not None:
                         self._result(self._pending_outcome)
@@ -1826,12 +1901,12 @@ class BattleModel:
                         self.phase = 'charging'
                         self._start_enemy_action(action.actor)
                         continue
-                    if self.is_enemy(action.actor):
+                    if self.is_enemy(action.actor) and not action.reaction:
                         self._enemy_states[action.actor].turns += 1
                     if (action.action == 'aqua_edge_attempt' and self.spellblade_stage == 'second_edge'
                             and self.player.hp):
                         self._start_action('player', 'aether_edge')
-                    else:self.phase = 'charging'
+                    elif not self._start_next_counterattack():self.phase = 'charging'
                     continue
                 boundary = action.duration if action.resolved else action.impact_at
                 wait = max(0.0, boundary-action.elapsed)

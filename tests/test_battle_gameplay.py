@@ -200,6 +200,34 @@ class BattleGameplayTests(unittest.TestCase):
         self.assertTrue(any(p['text'] == 'Parry '+str(lost) for p in scene._popups))
         game.draw()
 
+    def test_real_counterstance_runs_separate_counter_animation_and_popup(self):
+        game = self.game()
+        game.character_abilities.equip_weapon('caelan', None)
+        scene = self.start(game)
+        self.ready(game, scene)
+        class CounterRNG:
+            def random(self):return .99
+            def randint(self, low, high):return 100
+        scene.model.phase = 'charging'
+        for actor in scene.model.party:actor.atb = 0
+        scene.model.enemy.atb = 1
+        scene.model._enemy_action_index = 0
+        scene.model._enemy_target_index = 0
+        scene.model.rng = CounterRNG()
+        self.assertTrue(scene.model.apply_status('player', 'counterstance'))
+        scene.update(0)
+        original = scene.model.current_action
+        self.assertEqual(original.action, 'bite')
+        scene.update(original.duration)
+        reaction = scene.model.current_action
+        self.assertTrue(reaction.reaction)
+        self.assertEqual(reaction.actor, 'player')
+        before = scene.model.enemy.hp
+        scene.update(reaction.impact_at)
+        self.assertTrue(any(p['text'] == 'Counter '+str(before-scene.model.enemy.hp)
+                            for p in scene._popups))
+        game.draw()
+
     def test_opening_and_menus_block_an_encounter_without_consuming_resources(self):
         game = self.game()
         self.place_by_bat(game)
