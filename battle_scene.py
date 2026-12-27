@@ -1183,6 +1183,11 @@ class BattleScene:
             if event['type'] == 'provoke_immune':
                 self._popups.append({'target':event['target'],'text':'Immune',
                     'age':event.get('frame_age',0.),'immune':True})
+            if event['type'] in ('status_immune','status_resisted','status_prevented'):
+                label={'status_immune':'Immune','status_resisted':'Resist',
+                       'status_prevented':'Purity'}[event['type']]
+                self._popups.append({'target':event['target'],'text':label,
+                    'age':event.get('frame_age',0.),'immune':True})
             if event['type'] == 'skill_heal':
                 if event['amount']:
                     self._popups.append({'target': event['target'],

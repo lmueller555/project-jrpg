@@ -115,8 +115,8 @@ class StatusBook:
     def active(self):
         return tuple(self.get(key) for key in STATUS_DEFINITIONS if key in self._entries)
 
-    def apply(self, status_id, *, duration=None, source_id=None,
-              parameters=None, creating_action=None):
+    @staticmethod
+    def validate_application(status_id, *, duration=None, source_id=None, parameters=None):
         if status_id not in STATUS_DEFINITIONS:
             raise ValueError('Unknown status ID')
         definition = STATUS_DEFINITIONS[status_id]
@@ -126,6 +126,12 @@ class StatusBook:
             raise ValueError('Invalid status source')
         if parameters is not None and not isinstance(parameters, dict):
             raise ValueError('Status parameters must be a dictionary')
+        return duration
+
+    def apply(self, status_id, *, duration=None, source_id=None,
+              parameters=None, creating_action=None):
+        duration = self.validate_application(status_id, duration=duration,
+                                             source_id=source_id, parameters=parameters)
         kind = 'refreshed' if status_id in self._entries else 'applied'
         self._entries[status_id] = _Entry(
             ActiveStatus(status_id, duration, source_id, deepcopy(parameters or {})),

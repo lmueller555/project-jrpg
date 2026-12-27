@@ -9,12 +9,12 @@
   },
   "enemies": {
     "bat": {"overrides": {}, "passive_capabilities": []},
-    "ridgeback_tusker": {"overrides": {}, "passive_capabilities": []},
+    "ridgeback_tusker": {"overrides": {}, "passive_capabilities": [], "status_immunities": ["stun", "sleep", "frozen", "provoked"]},
     "cave_bat": {"overrides": {}, "passive_capabilities": []},
     "lithrusk": {"overrides": {}, "passive_capabilities": []},
     "veylume": {"overrides": {}, "passive_capabilities": []},
-    "vespermaw": {"overrides": {}, "passive_capabilities": []},
-    "embravyr": {"overrides": {}, "passive_capabilities": []},
-    "nivareth": {"overrides": {}, "passive_capabilities": []}
+    "vespermaw": {"overrides": {}, "passive_capabilities": [], "status_immunities": ["stun", "sleep", "frozen", "provoked"]},
+    "embravyr": {"overrides": {}, "passive_capabilities": [], "status_immunities": ["stun", "sleep", "frozen", "provoked"]},
+    "nivareth": {"overrides": {}, "passive_capabilities": [], "status_immunities": ["stun", "sleep", "frozen", "provoked"]}
   }
 }
