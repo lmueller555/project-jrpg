@@ -148,7 +148,7 @@ gauges without requiring an enemy ATB HUD.
 | Battered Shield | Block damage mitigation reduced by 50%. |
 | Off-Balance | Parry chance reduced by 50%. |
 | Hesitant | Counterattack chance reduced by 50%. |
-| Unsteady | Incoming stagger chance and ATB loss increased by 50%. |
+| Unsteady | Incoming stagger chance and full-gauge ATB loss increased by 50%, before final caps; cancels Unshakable. |
 | Susceptible | Harmful status resistance chance reduced by 50%. |
 
 ## Beneficial statuses (35)
@@ -188,8 +188,8 @@ gauges without requiring an enemy ATB HUD.
 | Reinforced | Block damage mitigation increased by 50%. |
 | Deflection | Parry chance increased by 50%. |
 | Riposte | Counterattack chance increased by 50%. |
-| Unshakable | Incoming stagger chance and ATB loss reduced by 50%. |
-| Resilient | Harmful status resistance chance increased by 50%. |
+| Unshakable | Incoming stagger chance and full-gauge ATB loss reduced by 50%, before final caps; cancels Unsteady. |
+| Resilient | Harmful status resistance chance increased by 50%; cancels Susceptible before the 50% cap. Immunity, guaranteed sources and Purity retain precedence. |
 
 Keen Edge/Blunted modify only the critical bonus above 100%; Shield Mastery/Compromised, Reinforced/Battered Shield, Deflection/Off-Balance and Riposte/Hesitant modify their matching pre-status outcome percentage. Opposite statuses cancel additively, final caps apply once, and none of these effects grant a missing shield/parry/counterattack capability. Counterstance still supplies its explicit automatic half-potency reaction.
 
