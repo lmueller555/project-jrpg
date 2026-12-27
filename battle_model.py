@@ -30,6 +30,7 @@ from combat_atb_status import atb_status_multiplier
 from combat_periodic import periodic_damage_amount, periodic_resource_amount, round_half_up, OFFENSIVE_KINDS
 from combat_healing import direct_healing_amount
 from combat_damage_statuses import incoming_damage_multiplier
+from combat_elemental_statuses import validate_elemental_status, elemental_status_multiplier
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
@@ -1562,6 +1563,7 @@ class BattleModel:
             raise ValueError('Invalid battle status source')
         target.statuses.validate_application(status_id, duration=duration,
                                              source_id=source_id, parameters=parameters)
+        validate_elemental_status(status_id,parameters)
         if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
         opposite = {'haste':'slow', 'slow':'haste'}.get(status_id)
         if opposite is not None and opposite in target.statuses:
@@ -1593,6 +1595,7 @@ class BattleModel:
         if self.ended or target is None or not target.hp:return False
         target.statuses.validate_application(status_id, duration=duration,
                                              source_id=source_id, parameters=parameters)
+        validate_elemental_status(status_id,parameters)
         if source_id is not None and self.combatant(source_id) is None:
             raise ValueError('Invalid battle status source')
         if status_id=='provoked' and not self._valid_provoke_source(target,source_id):return False
@@ -1655,6 +1658,7 @@ class BattleModel:
         record = self.enemy_records.get(actor.identifier)
         tier = record['metadata'].get('tier','normal') if record is not None else 'normal'
         affinity, absorbed = self._elemental_response(actor, 'fire') if status_id=='burn' else (1,False)
+        if status_id=='burn':affinity*=elemental_status_multiplier(actor.statuses,'fire',absorbed=absorbed)
         amount = periodic_damage_amount(actor.max_hp,status_id, tier=tier, affinity=affinity)
         before = actor.hp
         if absorbed:
@@ -1893,6 +1897,8 @@ class BattleModel:
         physical = action.kind in ('physical','spellblade')
         damage_factor = incoming_damage_multiplier(target.statuses,physical=physical,
             absorbed=absorbed and action.kind!='spellblade',legacy_exposed=legacy_exposed)
+        elemental_factor = elemental_status_multiplier(target.statuses,element,absorbed=absorbed)
+        if action.kind!='spellblade':damage_factor*=elemental_factor
         damage = calculator(source, target, Fraction(str(potency))*damage_factor,
                             affinity=1 if action.kind == 'spellblade' else affinity,
                             protected=protected, variance_percent=variance,
@@ -1901,7 +1907,7 @@ class BattleModel:
         healing = damage if absorbed and action.kind != 'spellblade' else 0
         if healing:damage = 0
         if action.kind == 'spellblade':
-            bonus = magical_damage(source, target, Fraction(str(record['magical_potency']))*
+            bonus = magical_damage(source, target, Fraction(str(record['magical_potency']))*elemental_factor*
                                    incoming_damage_multiplier(target.statuses,physical=False,absorbed=absorbed,
                                                                legacy_exposed=legacy_exposed),
                                    affinity=affinity, protected=protected, variance_percent=variance,
