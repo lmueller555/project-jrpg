@@ -163,7 +163,7 @@ gauges without requiring an enemy ATB HUD.
 | Attunement | Magick increased by 50%. |
 | Aether Ward | Magick Defense increased by 50%. |
 | Grace | Spirit increased by 50%, improving Spirit-based healing. |
-| Barrier | Absorbs incoming damage up to a specified HP pool, as in Mira's Bulwark. |
+| Barrier | Absorbs incoming damage up to a specified positive HP pool, sharing Mira's Bulwark pool. Reapply to refresh duration and keep the stronger remaining pool rather than stacking. |
 | Guarded | Halves damage from the next landed damaging action before barriers, then consumes itself once. Independent from the existing Guard command; misses, dodges, immunity and pure absorption do not consume it. |
 | Elemental Ward | Reduces damage received from one specified element by 50%; cancels a matching Elemental Fracture additively. Both modify the matching component only, including Burn. Immunity and absorption are unchanged. |
 | Clarity | Skill/spell MP costs reduced by 50%. |
@@ -176,7 +176,7 @@ gauges without requiring an enemy ATB HUD.
 | Reflect | Redirects the next single-target, purely magical damaging attack back at its caster. |
 | Tenacity | Halves the duration of newly applied harmful statuses. |
 | Renewal | Removes one harmful status at the end of each turn. |
-| Mana Shield | Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. |
+| Mana Shield | Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. Odd damage spends one MP for the final point, and depletion consumes the status. |
 | Elemental Imbuement | Basic attacks deal an additional magical hit of a specified element at 0.5 potency. This is distinct from the existing immediate-hit Spellblade Edges. |
 | Overcharge | Increases potency of the next offensive action by 50%; consumed on use. |
 | Second Wind | When HP first drops below 25%, restore 20% of maximum HP if the character survived the hit; consumed on activation. |

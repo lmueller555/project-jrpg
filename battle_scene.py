@@ -1202,6 +1202,10 @@ class BattleScene:
             elif event['type'] == 'barrier_absorbed':
                 self._popups.append({'target': event['target'], 'text': 'Blocked '+str(event['amount']),
                     'age': event.get('frame_age', 0.), 'shield': True, 'offset': 14})
+            elif event['type'] == 'mana_shield_absorbed':
+                self._popups.append({'target':event['target'],
+                    'text':f"Mana Shield {event['amount']} · −{event['mp_spent']} MP",
+                    'age':event.get('frame_age',0.),'shield':True,'offset':14})
             if event['type'] == 'item_effect':
                 if event['amount']:
                     self._popups.append({'target': event['target'], 'text': '+'+str(event['amount'])+
