@@ -1204,6 +1204,10 @@ class BattleScene:
             self._tutorial_event(event)
             if event['type'] == 'impact':
                 age = max(0., event.get('frame_age', 0.))
+                if event.get('outcome') in ('miss', 'dodge'):
+                    self._popups.append({'target': event['target'],
+                        'text': event['outcome'].capitalize(), 'age': age})
+                    continue
                 self._reactions[event['target']] = {'age': age, 'guarded': event.get('guarded', False),
                     'lethal': not event['remaining_hp'], 'action': event['action']}
                 if event['action'] == 'bolt_shot' and event.get('actor') == 'mira':

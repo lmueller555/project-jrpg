@@ -149,13 +149,22 @@ ineligible outcomes and still obey final caps.
 
 Today the damage backend supplies 95–105% variance, supports a caller-selected
 1.5× crit and zero damage on a miss, and does not itself choose outcomes.
-The live action path uses the existing variance but does not yet perform
-random crit, miss, dodge, block, parry, counterattack or stagger rolls.
+The live action path uses the existing variance and now resolves Miss/Dodge
+for ordinary eligible attacks using the [level-normalized formulas](../combat_probabilities.py)
+and [authored action eligibility](../assets/combat/avoidance_eligibility.json).
+Ordinary targeted physical and hybrid attacks may miss or be dodged; targeted
+magicks may miss but are not physically dodged. Existing telegraphed heavy
+strikes, party-wide attacks and active guided lessons preserve guaranteed
+resolution. The real world encounter owner enables random outcomes and
+supplies party levels; direct BattleModel construction defaults to the legacy
+deterministic outcome mode for historical fixtures. No crit, block, parry,
+counterattack or stagger rolls are live yet.
 Retain the deterministic guided encounters, existing Guard and Mira barrier
 behavior until their planned integrations are tested.
 
-Open decisions include exact Accuracy/Evasion/Luck scaling; equipment and
-enemy probability sources; which spells, heals and abilities are eligible;
+The [implementation contract](COMBAT_IMPLEMENTATION.md) resolves the initial
+Accuracy/Evasion/Luck scaling. Open decisions include equipment and enemy
+probability tuning; eligibility for additional spells, heals and abilities;
 the complete roll order beyond the precedence rules above; final status
 opposition/rounding; application chances, resistance math, explicit boss
 rules and whether specific effect triggers require actual HP damage rather

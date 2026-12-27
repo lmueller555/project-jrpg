@@ -296,9 +296,12 @@ learned unlocks. Other catalog abilities will receive battle implementations in
 later passes; their ownership and descriptions are preserved.
 
 This slice uses the [approved per-hit damage backend](DAMAGE_FORMULA.md), with
-independent 95–105% variance from the battle's own RNG. Attack accuracy is
-currently guaranteed and critical hits are disabled while those probability
-rules await design. No damage-limit break is granted by the encounter.
+independent 95–105% variance from the battle's own RNG. Ordinary live
+encounters now resolve one categorical Miss/Dodge/landed roll for eligible
+attacks, using Accuracy, Evasion and actual participant levels. Guided
+lessons, authored guaranteed actions and direct deterministic model fixtures
+remain exempt. Critical hits are still disabled until their focused
+implementation. No damage-limit break is granted by the encounter.
 
 ## Lucan's cave guest combat
 
