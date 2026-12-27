@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "stats": {
+    "damage_variance_percent": {"baseline": 5, "minimum": 0, "cap": 10},
+    "miss_chance_percent": {"baseline": 5, "minimum": 0, "cap": 50},
+    "dodge_chance_percent": {"baseline": 5, "minimum": 0, "cap": 50},
+    "critical_chance_percent": {"baseline": 5, "minimum": 0, "cap": 35},
+    "critical_damage_percent": {"baseline": 150, "minimum": 100, "cap": 200},
+    "block_chance_percent": {"baseline": 25, "minimum": 0, "cap": 75},
+    "block_mitigation_percent": {"baseline": 30, "minimum": 0, "cap": 65},
+    "parry_chance_percent": {"baseline": 3, "minimum": 0, "cap": 50},
+    "parry_mitigation_percent": {"baseline": 50, "minimum": 0, "cap": 50},
+    "counterattack_chance_percent": {"baseline": 5, "minimum": 0, "cap": 20},
+    "counterattack_damage_percent": {"baseline": 50, "minimum": 0, "cap": 100},
+    "stagger_chance_percent": {"baseline": 3, "minimum": 0, "cap": 15},
+    "stagger_atb_reduction_percent": {"baseline": 25, "minimum": 0, "cap": 75},
+    "critical_healing_chance_percent": {"baseline": 5, "minimum": 0, "cap": 35},
+    "critical_healing_percent": {"baseline": 150, "minimum": 100, "cap": 200},
+    "status_resistance_chance_percent": {"baseline": 5, "minimum": 0, "cap": 50}
+  },
+  "combined_avoidance_cap_percent": 50
+}
