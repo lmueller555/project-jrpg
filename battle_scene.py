@@ -1244,6 +1244,13 @@ class BattleScene:
                         'text': '+'+str(event['healing']), 'age': age,
                         'healing': True, 'offset': 14})
                 if not event['remaining_hp']:self._defeat_times[event['target']] = self._elapsed-age
+            elif event['type'] == 'status_tick':
+                amount = event.get('healing',0) or event.get('damage',0)
+                if amount:
+                    self._popups.append({'target':event['target'],'age':0.,
+                        'text':event['status'].capitalize()+' '+('+' if event.get('healing') else '−')+str(amount),
+                        'healing':bool(event.get('healing'))})
+                if not event['remaining_hp']:self._defeat_times[event['target']]=self._elapsed
             elif event['type'] == 'turn_skipped':
                 self._popups.append({'target':event['target'], 'age':0.,
                     'text':'Stunned' if event['status']=='stun' else 'Asleep'})

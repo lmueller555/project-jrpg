@@ -27,6 +27,7 @@ from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
 from combat_reactions import CounterReaction, counterattack_damage_percent
 from combat_stagger import STAGGER_ACTIONS, roll_stagger, reduce_atb
 from combat_atb_status import atb_status_multiplier
+from combat_periodic import periodic_damage_amount, OFFENSIVE_KINDS
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -1571,11 +1572,38 @@ class BattleModel:
         target.staggered_since_turn = False
         self._status_changes(target, target.statuses.clear(reason=reason))
 
+    def _periodic_damage(self, actor, status, action):
+        status_id = status.status_id
+        if status_id not in ('poison','burn','bleed'):return
+        if status_id == 'bleed' and action.kind not in OFFENSIVE_KINDS:return
+        record = self.enemy_records.get(actor.identifier)
+        tier = record['metadata'].get('tier','normal') if record is not None else 'normal'
+        affinity, absorbed = self._elemental_response(actor, 'fire') if status_id=='burn' else (1,False)
+        amount = periodic_damage_amount(actor.max_hp,status_id, tier=tier, affinity=affinity)
+        before = actor.hp
+        if absorbed:
+            actor.hp = min(actor.max_hp,actor.hp+amount)
+        else:
+            actor.hp = max(0,actor.hp-amount)
+        actual_damage = max(0,before-actor.hp)
+        actual_heal = max(0,actor.hp-before)
+        self.events.append({'type':'status_tick','actor':status.source_id,'target':actor.identifier,
+                            'status':status_id,'damage':actual_damage,'healing':actual_heal,
+                            'remaining_hp':actor.hp})
+        if not actor.hp:self._handle_ko(actor)
+        elif actual_damage:
+            self._wake_on_damage(actor)
+            if status_id=='burn':self._thaw_on_fire(actor)
+
     def _complete_status_turn(self, action):
         if action.kind == 'channel':return
         actor = self.combatant(action.actor)
         actor.staggered_since_turn = False
-        if actor.hp:self._status_changes(actor, actor.statuses.complete_turn(action))
+        if actor.hp:
+            for status in actor.statuses.due_this_turn(action):
+                if not actor.hp:break
+                self._periodic_damage(actor,status,action)
+            if actor.hp:self._status_changes(actor, actor.statuses.complete_turn(action))
         if self.is_enemy(action.actor):
             state = self._enemy_states[action.actor]
             if state.provoke_turns:
@@ -1821,28 +1849,30 @@ class BattleModel:
         if blocked:event['barrier_absorbed'] = blocked
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)
         self.events.append(event)
-        if not target.hp:
-            target.atb = 0.0
-            self._clear_barrier(target, 'ko')
-            self._clear_buffs(target, 'ko')
-            self._clear_statuses(target, 'ko')
-            for identifier, state in self._enemy_states.items():
-                if state.provoked_by == target.identifier:
-                    self._clear_provoke(identifier, 'source_ko')
-            if self.is_enemy(target.identifier):
-                self._clear_provoke(target.identifier, 'ko')
-                state = self._enemy_states[target.identifier]
-                state.prepared_action = state.telegraphed_target = None
-                state.response_actions = 0
-                state.vulnerable = False
-                self.selected_target = self._living_target()
-                if not self.living_enemies:self._pending_outcome = 'victory'
+        if not target.hp:self._handle_ko(target)
         if target.hp and before_hp > target.hp:
             self._wake_on_damage(target)
             if element == 'fire' and affinity and not absorbed:self._thaw_on_fire(target)
         self._try_stagger(action, actor, target, max(0, before_hp-target.hp))
         self._queue_counterattack(action, actor, target)
         return damage
+
+    def _handle_ko(self, target):
+        target.atb = 0.0
+        self._clear_barrier(target, 'ko')
+        self._clear_buffs(target, 'ko')
+        self._clear_statuses(target, 'ko')
+        for identifier, state in self._enemy_states.items():
+            if state.provoked_by == target.identifier:
+                self._clear_provoke(identifier, 'source_ko')
+        if self.is_enemy(target.identifier):
+            self._clear_provoke(target.identifier, 'ko')
+            state = self._enemy_states[target.identifier]
+            state.prepared_action = state.telegraphed_target = None
+            state.response_actions = 0
+            state.vulnerable = False
+            self.selected_target = self._living_target()
+            if not self.living_enemies:self._pending_outcome = 'victory'
 
     def _result(self, outcome):
         self._counter_queue.clear()
@@ -2004,6 +2034,8 @@ class BattleModel:
                         self._complete_rig_turn(action)
                         self._complete_status_turn(action)
                     self.last_action, self.current_action = action, None
+                    if not any(member.hp for member in self.party):
+                        self._pending_outcome = 'defeat'
                     if self._pending_outcome is not None:
                         self._result(self._pending_outcome)
                         return
