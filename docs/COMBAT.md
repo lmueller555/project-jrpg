@@ -132,6 +132,13 @@ and red at 25% or below. MP is blue. Haste changes ATB to red (+50% charge rate)
 Slow to blue (−30%), and Frozen to white with ice particles (no charging).
 Frozen expires after 20 active charging seconds, even when every gauge is frozen;
 actual Fire HP damage can thaw it sooner. Reduced Motion retains static ice.
+Active effects appear in compact coded chips above each party column or near an
+enemy gauge; positive effects use a plus and harmful effects a diamond. An
+overflow count keeps the HUD clear. Hover for the name/duration, or click a chip
+or press I to inspect any combatant’s full status list and descriptions.
+The inspector pauses battle time; use Left/Right to change combatants, Up/Down
+to select an effect, Page Up/Down to page long descriptions, and I/Escape to
+close. Large text and Reduced Motion remain supported.
 
 Caelan’s lower section contains his rotating gear. Mira’s lower section is
 her live six-unit Weapons/Protection/Support allocation console. Apply commits

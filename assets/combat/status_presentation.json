@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "statuses": {
+    "poison": {
+      "code": "PSN",
+      "description": "Lose 5% of maximum HP at the end of each turn."
+    },
+    "burn": {
+      "code": "BRN",
+      "description": "Take 3% maximum HP as periodic Fire damage at the end of each turn, respecting elemental affinities (initial tuning)."
+    },
+    "bleed": {
+      "code": "BLD",
+      "description": "Lose 3% maximum HP on each completed offensive turn (initial tuning); Guard, healing, forced skips and free counterattacks do not trigger it."
+    },
+    "slow": {
+      "code": "SLO",
+      "description": "ATB charges 30% slower (×0.70)."
+    },
+    "stun": {
+      "code": "STN",
+      "description": "Forfeit the next ATB turn."
+    },
+    "sleep": {
+      "code": "SLP",
+      "description": "Unable to act for up to two turns; taking actual HP damage wakes the target, not a fully absorbed hit."
+    },
+    "frozen": {
+      "code": "FRZ",
+      "description": "ATB stops charging for 20 active charging seconds; Fire damage can thaw the target early."
+    },
+    "silence": {
+      "code": "SIL",
+      "description": "Prevents magical, spellblade and failed elemental techniques such as Aqua Edge; physical attacks remain available. Silenced enemies cancel held magical preparations and use a physical fallback or Guard."
+    },
+    "jammed": {
+      "code": "JAM",
+      "description": "Prevents changing character-specific combat configuration, such as Caelan's gem focus or Mira's rig allocation. Existing applied configuration remains usable."
+    },
+    "weakened": {
+      "code": "WEK",
+      "description": "Strength reduced by 50%."
+    },
+    "dulled_aether": {
+      "code": "DAL",
+      "description": "Magick reduced by 50%."
+    },
+    "sundered": {
+      "code": "SUN",
+      "description": "Physical Defense reduced by 50%."
+    },
+    "unraveled": {
+      "code": "UNR",
+      "description": "Magick Defense reduced by 50%."
+    },
+    "wither": {
+      "code": "WTH",
+      "description": "Healing received reduced by 50%, including direct heals, healing items, Regen and elemental absorption. Apply before the missing-HP clamp; MP recovery is unchanged."
+    },
+    "aether_leak": {
+      "code": "ALK",
+      "description": "Lose 5% of maximum MP at the end of each turn."
+    },
+    "curse": {
+      "code": "CRS",
+      "description": "Skill/spell MP costs increased by 50%; cancels numerically with Clarity."
+    },
+    "exposed": {
+      "code": "EXP",
+      "description": "Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; if exhaustion is already active, use its existing factor only. Independent Guard, Guarded and applicable Protect/Shell multiply together before rounding."
+    },
+    "elemental_fracture": {
+      "code": "EFR",
+      "description": "Increases damage received from one specified element by 50% (initial tuning) without turning an existing immunity or absorption into damage."
+    },
+    "guardbreak": {
+      "code": "GBK",
+      "description": "Prevents the use of Guard. Existing barriers still function."
+    },
+    "provoked": {
+      "code": "PRV",
+      "description": "Directs single-target hostile actions toward a living opposing source, consistent with Lucan's existing skill and its immunity rules. The newest application replaces a legacy Provoke; source KO releases the target."
+    },
+    "blinded": {
+      "code": "BLDN",
+      "description": "Accuracy reduced by 50%."
+    },
+    "hindered": {
+      "code": "HND",
+      "description": "Evasion reduced by 50%."
+    },
+    "jinxed": {
+      "code": "JNX",
+      "description": "Luck reduced by 50%, decreasing critical hit and critical healing chances."
+    },
+    "blunted": {
+      "code": "BLT",
+      "description": "Critical damage bonus above the normal 100% hit reduced by 50%."
+    },
+    "compromised": {
+      "code": "CMP",
+      "description": "Block chance reduced by 50%."
+    },
+    "battered_shield": {
+      "code": "BSH",
+      "description": "Block damage mitigation reduced by 50%."
+    },
+    "off_balance": {
+      "code": "OFF",
+      "description": "Parry chance reduced by 50%."
+    },
+    "hesitant": {
+      "code": "HES",
+      "description": "Counterattack chance reduced by 50%."
+    },
+    "unsteady": {
+      "code": "UNS",
+      "description": "Incoming stagger chance and full-gauge ATB loss increased by 50%, before final caps; cancels Unshakable."
+    },
+    "susceptible": {
+      "code": "SUS",
+      "description": "Harmful status resistance chance reduced by 50%."
+    },
+    "regen": {
+      "code": "REG",
+      "description": "Restore 5% of maximum HP at the end of each turn."
+    },
+    "refresh": {
+      "code": "RFS",
+      "description": "Restore 5% of maximum MP at the end of each turn."
+    },
+    "haste": {
+      "code": "HST",
+      "description": "ATB charges 50% faster (×1.50)."
+    },
+    "inspire": {
+      "code": "INS",
+      "description": "Strength increased by 50%; already supported by Lucan's skill."
+    },
+    "bolster": {
+      "code": "BOL",
+      "description": "Physical Defense increased by 50%; already supported by Lucan's skill."
+    },
+    "attunement": {
+      "code": "ATN",
+      "description": "Magick increased by 50%."
+    },
+    "aether_ward": {
+      "code": "AWD",
+      "description": "Magick Defense increased by 50%."
+    },
+    "grace": {
+      "code": "GRC",
+      "description": "Spirit increased by 50%, improving Spirit-based healing."
+    },
+    "barrier": {
+      "code": "BAR",
+      "description": "Absorbs incoming damage up to a specified positive HP pool, sharing Mira's Bulwark pool. Reapply to refresh duration and keep the stronger remaining pool rather than stacking."
+    },
+    "guarded": {
+      "code": "GRD",
+      "description": "Halves damage from the next landed damaging action before barriers, then consumes itself once. Independent from the existing Guard command; misses, dodges, immunity and pure absorption do not consume it."
+    },
+    "elemental_ward": {
+      "code": "EWD",
+      "description": "Reduces damage received from one specified element by 50%; cancels a matching Elemental Fracture additively. Both modify the matching component only, including Burn. Immunity and absorption are unchanged."
+    },
+    "clarity": {
+      "code": "CLR",
+      "description": "Skill/spell MP costs reduced by 50%."
+    },
+    "siphon": {
+      "code": "SIP",
+      "description": "Restore HP equal to 20% of the actual opposing HP damage dealt by an action, including a counterattack. Sum all recipients before rounding; no healing for overkill, barriers, missed hits, self-damage or periodic ticks. Wither reduces the heal."
+    },
+    "resolve": {
+      "code": "RSV",
+      "description": "Survive one otherwise fatal HP loss with 1 HP (including a periodic tick); consumed after barriers and Mana Shield when activated."
+    },
+    "purity": {
+      "code": "PUR",
+      "description": "Prevents the next harmful status application; consumed on activation."
+    },
+    "protect": {
+      "code": "PRT",
+      "description": "Reduces incoming physical damage by 50%, including the physical component of hybrid hits."
+    },
+    "shell": {
+      "code": "SHL",
+      "description": "Reduces incoming magical damage by 50%, including the magical component of hybrid hits; does not reduce elemental absorption."
+    },
+    "counterstance": {
+      "code": "CNT",
+      "description": "Automatically retaliate against a landed physical attack with a half-potency physical strike, without spending ATB."
+    },
+    "reflect": {
+      "code": "RFL",
+      "description": "Redirects the next single-target, purely magical damaging attack back at its caster before hit resolution; consumed once, with no recursive reflection. Hybrid and area attacks do not trigger it."
+    },
+    "tenacity": {
+      "code": "TEN",
+      "description": "Halves the duration of newly applied or refreshed harmful statuses; round recipient turns upward to a minimum of one (3→2, 1→1), charging seconds exactly in half. Existing effects remain unchanged."
+    },
+    "renewal": {
+      "code": "RNW",
+      "description": "Removes one harmful status at the end of each subsequent recipient turn, after prior periodic effects and before duration decrement. Select the first active harmful effect in registry order; legacy Provoke is eligible if no registry harmful effect remains."
+    },
+    "mana_shield": {
+      "code": "MSH",
+      "description": "Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. Odd damage spends one MP for the final point, and depletion consumes the status."
+    },
+    "elemental_imbuement": {
+      "code": "EMB",
+      "description": "Normal basic attacks deal an additional magical component of a specified element at 0.5 potency, sharing the original hit outcome and damage cap. Elemental affinity, Ward/Fracture and magical protection apply to this component. Does not apply to free counters or Spellblade Edges."
+    },
+    "overcharge": {
+      "code": "OVC",
+      "description": "Increases all damaging components of the next normal offensive action by 50%; consumed when the action starts, including if it misses. A free counterattack or Guard does not consume it."
+    },
+    "second_wind": {
+      "code": "SWD",
+      "description": "When HP crosses from at least 25% to below 25%, restore 20% of maximum HP if the character survived the loss; consumed on activation. Wither reduces this heal. Resolve can save the target before Second Wind triggers."
+    },
+    "precision": {
+      "code": "PRC",
+      "description": "Accuracy increased by 50%."
+    },
+    "nimble": {
+      "code": "NMB",
+      "description": "Evasion increased by 50%."
+    },
+    "fortune": {
+      "code": "FRT",
+      "description": "Luck increased by 50%, improving critical hit and critical healing chances."
+    },
+    "keen_edge": {
+      "code": "KNE",
+      "description": "Critical damage bonus above the normal 100% hit increased by 50%."
+    },
+    "shield_mastery": {
+      "code": "SMT",
+      "description": "Block chance increased by 50%."
+    },
+    "reinforced": {
+      "code": "RNF",
+      "description": "Block damage mitigation increased by 50%."
+    },
+    "deflection": {
+      "code": "DFL",
+      "description": "Parry chance increased by 50%."
+    },
+    "riposte": {
+      "code": "RIP",
+      "description": "Counterattack chance increased by 50%."
+    },
+    "unshakable": {
+      "code": "USH",
+      "description": "Incoming stagger chance and full-gauge ATB loss reduced by 50%, before final caps; cancels Unsteady."
+    },
+    "resilient": {
+      "code": "RSL",
+      "description": "Harmful status resistance chance increased by 50%; cancels Susceptible before the 50% cap. Immunity, guaranteed sources and Purity retain precedence."
+    }
+  }
+}

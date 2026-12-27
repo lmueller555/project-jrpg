@@ -190,7 +190,7 @@ class BattleStatusUITests(unittest.TestCase):
                     self.assertFalse(any('ally' in text.lower() or text.upper() in ('BARRIER', 'LIMIT')
                                          for text in labels))
                     actions = self.scene._command_actions()
-                    self.assertEqual(len(actions), 5 if learned else 4)
+                    self.assertEqual(len(actions), 6 if learned else 5)
                     reached = set()
                     for _ in actions:
                         selected = actions[self.scene.selected]
@@ -248,7 +248,7 @@ class BattleStatusUITests(unittest.TestCase):
                         if index:
                             self.assertEqual(command.left, commands[index-1][1].left)
                             self.assertGreaterEqual(command.top, commands[index-1][1].bottom)
-                        label = {'attack': 'Attack', 'skills': 'Skills', 'guard': 'Guard', 'flee': 'Flee',
+                        label = {'attack': 'Attack', 'skills': 'Skills', 'items': 'Items', 'guard': 'Guard', 'flee': 'Flee',
                                  'aether_dart': 'Dart · 4 MP'}[identifier]
                         painter = self.game.ui.painter(self.game.ui_surface)
                         for line in painter.wrap(label, command.width-4, role='small'):
