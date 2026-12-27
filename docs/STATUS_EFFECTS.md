@@ -1,8 +1,9 @@
 # Combat status effects
 
-**Status:** Approved design roster for future implementation (2026-12-27).
-This document defines the intended status system, not a claim that all 65
-effects are implemented. This change is documentation only.
+**Status:** First-pass battle behavior implemented for all 65 registered effects
+(2026-12-27). The playable source catalog deliberately assigns a subset to
+existing abilities; effects without a source are available for later authored
+abilities or items, not automatically obtainable in current gameplay.
 
 The [combat guide](COMBAT.md) owns the current Wait-ATB runtime, including
 charging, command decisions, impact and action completion. The
@@ -18,9 +19,8 @@ The [status registry](../assets/combat/status_catalog.json) assigns stable
 IDs, polarity and default turn/charging-time duration to all 65 definitions.
 [StatusBook](../combat_statuses.py) stores battle-local applications, refreshes,
 expiry, and removal; the battle owner advances that clock and clears it at KO
-or battle end. No status obtains a gameplay effect or a useable ability
-source from this lifecycle foundation alone. Existing Mira/Lucan behavior
-remains separate until its scoped migration. New authored sources call the
+or battle end. Mira’s barrier and Lucan’s support skills now share this lifecycle while
+retaining their existing behavior and compatible UI. New authored sources call the
 battle owner’s `attempt_status_application`: it resolves one combined chance
 (source chance × (1 − capped resistance)), respects explicit immunities, and
 consumes Purity only when an otherwise successful harmful status would land.
@@ -113,8 +113,8 @@ effect descriptions/tooltips. Draw ice particles around the white ATB gauge
 without obscuring its fill or nearby HP/MP values. Pause particles with battle
 time; Reduced Motion should retain the white icy appearance with restrained
 or static particles. Preserve current party-column and text-size behavior.
-Enemy ATB is not currently displayed; these gauge visuals apply to displayed
-gauges without requiring an enemy ATB HUD.
+Displayed enemy ATB gauges (group and selected cave encounters) use the same
+visuals; other encounters retain their original enemy readouts.
 
 ## Harmful statuses (30)
 
@@ -193,62 +193,24 @@ gauges without requiring an enemy ATB HUD.
 
 Keen Edge/Blunted modify only the critical bonus above 100%; Shield Mastery/Compromised, Reinforced/Battered Shield, Deflection/Off-Balance and Riposte/Hesitant modify their matching pre-status outcome percentage. Opposite statuses cancel additively, final caps apply once, and none of these effects grant a missing shield/parry/counterattack capability. Counterstance still supplies its explicit automatic half-potency reaction.
 
-## Integration boundaries and remaining decisions
+## Integration boundaries and remaining tuning
 
-Existing Lucan Inspire/Bolster and Provoke, Guard, Mira's barrier pool and the
-cave bosses' authored exhaustion are the relevant current-runtime precedents.
-Keep their documented behavior until a migration into the shared model is
-implemented and tested. In particular Mira's barrier currently absorbs
-damage after Guard and expires after her second subsequent action, refreshes
-without stacking and retains the stronger remaining pool.
+The shared model implements the roster, lifecycle, probability and interaction
+rules. Mira’s pool, Lucan’s support skills, Guard and boss exhaustion retain
+their existing behavior; the status versions do not stack duplicate effects.
+The runtime keeps elemental affinities, absorption and immunity separate from
+physical/magical components, and resolves protection, absorption, prevention
+and actual HP loss in the documented order. Status effects are battle-local
+and never change persistent progression or saved equipment.
 
-Do not assume an automatic conversion from a named skill to an application
-source for the new statuses. Keep the current elemental roster and physical/
-magical component distinction: spells that absorb an element, ordinary
-physical components of hybrid Edges, and immunity must not inadvertently
-become damage through a new modifier. Aether Edge remains non-elemental and
-does not imbue subsequent attacks. Each new damage event uses the existing
-per-hit cap; periodic/resource/status arithmetic and component modifier
-ordering require explicit definitions before implementation.
-
-Open decisions for the implementation pass:
-
-- Further Burn and Bleed balance tuning, Elemental Fracture strength, default
-  durations, application chances, exact immunity/resistance interaction,
-  cleanse categories,
-  boss ticks and skill/item/enemy sources.
-- Rounding of percentage HP/MP deltas and costs, combination of opposing
-  stat modifiers, status priority at simultaneous boundaries and duration
-  rounding (particularly one-turn effects under Tenacity).
-- Guard/Protect/Shell, elemental modifiers, damage caps, barrier, Mana Shield,
-  healing/absorption, lethal-hit prevention and the exact ordering of
-  reactions/consumption. No uncapped positive damage or resource values.
-- Define what counts as a landed hit versus HP damage for each trigger,
-  counter and reflection trigger ordering (without reaction recursion), target loss, multi-hit
-  resolution, and whether blocked/immune attempts consume one-use statuses.
-- Define Silence per ability metadata (not just MP cost), Jammed availability
-  for characters without configuration, Provoke targeting/expiry, and
-  cleanse selection when several harmful statuses coexist.
-- Status icons, tooltips, telegraphs, particles, combat logs/popups and
-  animation/audio feedback should reflect authoritative application and
-  expiration, not visual-only timers. Respect Reduced Motion and
-  deterministic pause/large-update vs small-update behavior.
-
-## Future implementation and acceptance
-
-Use small, focused changes. First introduce a battle-local shared status
-model and lifecycle tests, then effective-stat and ATB modifiers with the
-approved gauge presentation; migrate existing behavior deliberately. Follow
-with periodic/resource effects, control/targeting restrictions, damage and
-healing/reaction effects, and finally authored application sources and
-encounter-specific balance. Tests must cover both player and enemy recipients,
-refresh/non-stacking, forced skipped turns, KO/end cleanup, immunity,
-time-bound Frozen expiry, expected gauge color/particles including Reduced
-Motion, exact impact resolution and preservation of existing learned skills,
-items, entry checkpoints and rewards. Validate through the real battle entry
-point once behavior is implemented. No gameplay or art assets are changed by
-this design record.
-
+The current source assignments and periodic values are first-pass tuning.
+Additional abilities, items, shield equipment, passive counterattack sources
+and encounter-specific immunity/resistance should be designed deliberately.
+No shield item or slot is implicitly created by Shield Mastery; no ordinary
+counterattack capability is granted by Riposte. Future work should refine
+late-game encounter health/damage/ability pacing using the balance findings
+in [Combat implementation and acceptance](COMBAT_IMPLEMENTATION.md#integrated-balance-witness).
+The runtime inspector shows effects even when no source is currently assigned.
 
 ## Initial playable-character application sources
 

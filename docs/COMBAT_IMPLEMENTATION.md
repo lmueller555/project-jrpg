@@ -1,6 +1,6 @@
 # Combat overhaul implementation backlog
 
-Status: 2026-12-27 implementation plan. The approved balance targets in
+Status: first-pass implementation and acceptance contract, 2026-12-27. The approved balance targets in
 [combat outcomes](COMBAT_OUTCOMES.md) and [status effects](STATUS_EFFECTS.md)
 remain authoritative. The following operational defaults resolve the formulas
 for the first implementation pass; they are reversible balance choices, not
@@ -152,3 +152,72 @@ For every implementation PR, verify the changed behavior with focused tests,
 check integration and any applicable visual evidence, inspect the final diff,
 merge via PR only, and verify the resulting main. Stop if a required check
 fails; resume from the exact branch rather than abandoning the work.
+
+
+## Integrated balance witness
+
+These reproducible fixtures compare natural Caelan against an unmodified
+equal-level Balanced enemy profile; Mira supplies her nominal direct heal.
+All damage is neutral, potency 1, 100% variance, no protection or critical
+hit, and no equipment or status bonus. The existing Bestiary's authored
+encounters only reach level 7; levels 25–100 below are synthetic growth and
+formula witnesses, **not** new live enemy encounters.
+
+| Level | Caelan HP | Balanced enemy HP | Physical hit | Magical hit | Enemy physical reply | Mira heal | Miss | Dodge | Crit | Empty-to-ready sec |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 140 | 180 | 17 | 17 | 22 | 41 | 5.00% | 6.11% | 5.10% | 6.25 |
+| 25 | 1,137 | 4,067 | 475 | 475 | 461 | 276 | 4.75% | 5.98% | 5.16% | 3.85 |
+| 50 | 2,488 | 14,228 | 1,438 | 1,432 | 1,411 | 589 | 4.71% | 5.90% | 5.22% | 2.72 |
+| 75 | 3,990 | 29,684 | 2,667 | 2,650 | 2,661 | 932 | 4.71% | 5.88% | 5.21% | 2.12 |
+| 100 | 5,600 | 50,000 | 4,041 | 4,020 | 4,064 | 1,300 | 4.70% | 5.88% | 5.21% | 1.72 |
+
+The chance normalization behaves as intended: natural leveling does not
+drive Crit or avoidance toward their caps. However, the existing growth
+curves make a normal enemy's baseline reply substantially more dangerous
+relative to player HP at high levels (about 16% at level 1 and 73% at level
+100). A level-100 base critical reply (150%) can exceed unprotected Caelan's
+entire natural HP pool. A same-level normal enemy also requires about
+13 unmodified Caelan basic attacks without assistance at level 100, versus
+11 at level 1. This is a design tuning finding, not a formula or cap failure. A seeded
+three-character scripted stress fight (seed 771, initial Haste/Regen/Resolve
+and enemy Protect; Flame Edge, attacks, occasional Repair Pulse and Bolster)
+finished at every milestone: victory in 14 player decisions at level 1,
+defeat in 15/10/9/10 decisions at levels 25/50/75/100 respectively. This
+is one deterministic stress policy, not a win-rate or a claim about optimal
+play; it reinforces the need for late-game tuning.
+Do not flatten established curves or silently reduce approved outcomes.
+Before authoring later regions, explicitly balance enemy potency, player
+equipment/HP, mitigation and party composition, and evaluate ATB animation
+pacing at the high levels.
+
+The executable witness in tests/test_combat_integrated_balance.py checks
+all five rows, capped outcomes, seeded full model battles with live sources,
+deterministic replays, and status/KO/result cleanup without persistent stat
+changes. These tests supplement the focused phase tests, real world entry,
+reward, inventory, save, and UI regression suites. The initial playable
+source assignments are deliberately limited to existing abilities. All
+65 effects are supported by the runtime, but effects without an authored
+source remain future design content.
+
+### Regression scope and inherited cave-art block
+
+The integrated suite covers combat models, status/secondary formulas, real
+entry and reward/save paths, items, progression, party composition, Bestiary
+tools, UI, and combat art integration. The final audit repaired a charging
+boundary regression for gauges infinitesimally below full: the read-only
+boundary remains positive during active charging, while a full gauge or
+epsilon-ready gauge under a zero multiplier retains the intended behavior.
+It also brought stale test fixtures for existing Items, current enemy level
+ranges, Lucan's existing skills, Spoils presentation, and hit-reaction
+records into alignment with unchanged gameplay.
+
+A separate inherited Sanctuary Cave art issue remains outside this mechanics
+workstream. On the exact pre-overhaul main commit 22b53b92 (#702), the cave
+map route already differed from the retained authoring recipe, and seven
+cave battlefield manifests referenced an older map hash. The same six
+asset-test assertions reproduce after restoring the retained source art and
+on the final mechanics branch; no map, recipe, or battlefield export has
+changed in this workstream. Do not re-stamp provenance or revert the approved
+map geometry just to pass these assertions. Reconcile the source recipe,
+current map, and generated battlefield metadata in a separate visually
+validated art maintenance task.

@@ -127,6 +127,6 @@ class VespermawArtSceneTests(unittest.TestCase):
         scene.model.telegraphed_target = None
         self.assertEqual(scene._pose('enemy'), ('idle', 0))
         reaction_duration = target_reaction('vespermaw', 0)['duration']
-        scene._reactions['enemy'] = {'age': reaction_duration/2, 'guarded': False, 'lethal': False}
+        scene._reactions['enemy'] = {'age': reaction_duration/2, 'guarded': False, 'lethal': False, 'action': 'attack'}
         hurt_duration = sum(frame['duration_ms'] for frame in self.manifest['animations']['hurt']['frames'])
         self.assertEqual(scene._pose('enemy'), ('hurt', hurt_duration/2))

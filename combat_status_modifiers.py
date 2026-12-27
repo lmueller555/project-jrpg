@@ -50,8 +50,8 @@ def effective_primary_rating(attribute_id, base, statuses, legacy_buffs=()):
                if stat == attribute_id and key in statuses}
     legacy = {key for key in _LEGACY_BUFF_IDS if key in legacy_buffs
               and PRIMARY_MODIFIERS[key][0] == attribute_id}
-    legacy_only=bool(current) and current<=legacy and all(
-        statuses.get(key).parameters.get('legacy_rounding') is True for key in current)
+    legacy_only=bool(current) and current<=legacy and callable(getattr(statuses,'get',None)) and all(
+        getattr(statuses.get(key),'parameters',{}).get('legacy_rounding') is True for key in current)
     if not current or legacy_only:
         if legacy:
             return min(ATTRIBUTE_CAPS[attribute_id], base * 3 // 2)
