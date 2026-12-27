@@ -17,6 +17,8 @@ import random
 from character_attributes import ATTRIBUTE_IDS, ATTRIBUTE_CAPS
 from character_abilities import starting_abilities
 from combat_statuses import StatusBook
+from combat_avoidance import AVOIDANCE_ELIGIBILITY, roll_avoidance
+from combat_outcome_profiles import get_outcome_profile, load_outcome_profiles
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
@@ -476,7 +478,8 @@ class BattleModel:
                  guest_abilities=None, spellblade_tutorial=False, aqua_edge_tutorial=False,
                  elemental_tutorial=False,
                  active_gem=DEFAULT_GEM, owned_gems=GEM_ORDER, party_members=None, initial_atb=False,
-                 initial_atb_seed=None, rig_allocation=None):
+                 initial_atb_seed=None, rig_allocation=None,
+                 random_outcomes=False, party_levels=None):
         if (type(initial_atb) is not bool or initial_atb_seed is not None
                 and not _integer(initial_atb_seed, maximum=2**63-1)):
             raise ValueError('Invalid initial ATB configuration')
@@ -552,6 +555,17 @@ class BattleModel:
             # An explicitly supplied catalog must be valid even without a guest.
             load_guests(self.actions, guest_data)
         self.party = tuple(members)
+        if type(random_outcomes) is not bool:
+            raise ValueError('Random outcomes flag must be boolean')
+        levels = {} if party_levels is None else party_levels
+        if (not isinstance(levels, dict)
+                or not set(levels) <= {member.identifier for member in self.party}
+                or any(not _integer(value, 1, 100) for value in levels.values())):
+            raise ValueError('Invalid party combat levels')
+        self.party_levels = {member.identifier: levels.get(member.identifier, 1)
+                             for member in self.party}
+        self.random_outcomes = random_outcomes
+        self.outcome_profiles = load_outcome_profiles() if random_outcomes else None
         self.guest_abilities = self._guest_ability_map(guest_abilities)
         self._active_actor = 'player'
         self._enemy_states = {'enemy': EnemyState(preparations={})}
@@ -587,6 +601,8 @@ class BattleModel:
         self.rng = random.Random() if rng is None else rng
         if not callable(getattr(self.rng, 'randint', None)):
             raise TypeError('Battle RNG must expose randint')
+        if random_outcomes and not callable(getattr(self.rng, 'random', None)):
+            raise TypeError('Random outcomes require battle RNG random()')
         self.phase = 'charging' if any(member.hp for member in self.party) else 'defeat'
         self.current_action = self.last_action = None
         self.events = []
@@ -1469,8 +1485,45 @@ class BattleModel:
                     'target': actor.identifier, 'action': skill, 'stat': LUCAN_BUFF_STATS[skill],
                     'turns': 0, 'reason': 'duration'})
 
+    def combat_level(self, combatant):
+        if self.is_enemy(combatant.identifier):
+            record = self.enemy_records.get(combatant.identifier)
+            return (record.get('level') if record else None) or 1
+        return self.party_levels[combatant.identifier]
+
+    def outcome_profile(self, combatant):
+        if self.is_enemy(combatant.identifier):
+            record = self.enemy_records.get(combatant.identifier)
+            key = record['id'] if record else self.enemy_id
+            kind = 'enemies'
+        else:
+            key = 'caelan' if combatant.identifier == 'player' else combatant.identifier
+            kind = 'characters'
+        return get_outcome_profile(kind, key, profiles=self.outcome_profiles)
+
+    def _roll_hit_outcome(self, action, actor, target):
+        if not self.random_outcomes or self.lesson_guided or self.elemental_tutorial:
+            return 'landed'
+        miss, dodge = AVOIDANCE_ELIGIBILITY.get(action.action, (False, False))
+        if not miss and not dodge:return 'landed'
+        attack_stats = self.outcome_profile(actor).stats
+        target_stats = self.outcome_profile(target).stats
+        return roll_avoidance(self.rng, actor.value('acc'), target.value('eva'),
+            self.combat_level(target), miss_eligible=miss, dodge_eligible=dodge,
+            miss_base=attack_stats['miss_chance_percent'],
+            dodge_base=target_stats['dodge_chance_percent'])
+
     def _damage_target(self, action, actor, target):
         """Resolve one hit; vulnerability modifies the complete hit once."""
+        outcome = self._roll_hit_outcome(action, actor, target)
+        if outcome != 'landed':
+            self.message = (actor.name+' misses '+target.name+'.' if outcome == 'miss'
+                            else target.name+' dodges the attack.')
+            self.events.append({'type': 'impact', 'actor': action.actor,
+                'action': action.action, 'target': target.identifier, 'damage': 0,
+                'remaining_hp': target.hp, 'guarded': False, 'hit': False,
+                'outcome': outcome})
+            return 0
         protected = target.guarded
         calculator = physical_damage if action.kind in ('physical', 'spellblade') else magical_damage
         variance = roll_variance(self.rng)
@@ -1518,6 +1571,7 @@ class BattleModel:
         event = {'type': 'impact', 'actor': action.actor, 'action': action.action,
                  'target': target.identifier, 'damage': damage,
                  'remaining_hp': target.hp, 'guarded': protected}
+        if self.random_outcomes:event.update(hit=True, outcome='landed')
         if absorbed:event.update(healing=restored, element=element, absorbed=True)
         if blocked:event['barrier_absorbed'] = blocked
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)

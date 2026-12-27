@@ -123,6 +123,24 @@ class BattleGameplayTests(unittest.TestCase):
         game.update(.1, (0, 0), False)
         self.assertTrue(game.combat.active)
         self.assertEqual(game.combat.scene.model.enemy.name, 'Bat')
+        self.assertTrue(game.combat.scene.model.random_outcomes)
+        self.assertEqual(game.combat.scene.model.party_levels['player'], game.character_progression.level('caelan'))
+
+    def test_real_battle_miss_displays_distinct_feedback_without_inflicting_damage(self):
+        game = self.game()
+        scene = self.start(game)
+        self.ready(game, scene)
+        class MissRNG:
+            def random(self):return 0.0
+            def randint(self, low, high):return 100
+        scene.model.rng = MissRNG()
+        before = scene.model.enemy.hp
+        self.action(game, scene, 'attack')
+        scene.update(scene.model.current_action.impact_at)
+        self.assertEqual(scene.model.enemy.hp, before)
+        self.assertTrue(any(p['text'] == 'Miss' for p in scene._popups))
+        self.assertFalse(any(p['text'] == '0' for p in scene._popups))
+        game.draw()
 
     def test_opening_and_menus_block_an_encounter_without_consuming_resources(self):
         game = self.game()

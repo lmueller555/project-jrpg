@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "actions": {
+    "attack": {
+      "miss": true,
+      "dodge": true
+    },
+    "aether_dart": {
+      "miss": true,
+      "dodge": false
+    },
+    "aether_edge": {
+      "miss": true,
+      "dodge": true
+    },
+    "bite": {
+      "miss": true,
+      "dodge": true
+    },
+    "wing_gust": {
+      "miss": true,
+      "dodge": false
+    },
+    "cave_bat_bite": {
+      "miss": true,
+      "dodge": true
+    },
+    "cave_bat_wing_gust": {
+      "miss": true,
+      "dodge": false
+    },
+    "bolt_shot": {
+      "miss": true,
+      "dodge": true
+    },
+    "tusk_strike": {
+      "miss": true,
+      "dodge": true
+    },
+    "tusker_charge": {
+      "miss": false,
+      "dodge": false
+    },
+    "aqua_edge": {
+      "miss": true,
+      "dodge": true
+    },
+    "flame_edge": {
+      "miss": true,
+      "dodge": true
+    },
+    "lithrusk_claw_clamp": {
+      "miss": true,
+      "dodge": true
+    },
+    "lithrusk_shell_bash": {
+      "miss": true,
+      "dodge": true
+    },
+    "veylume_static_spark": {
+      "miss": true,
+      "dodge": false
+    },
+    "veylume_veinflash": {
+      "miss": false,
+      "dodge": false
+    },
+    "vespermaw_raking_claw": {
+      "miss": true,
+      "dodge": true
+    },
+    "vespermaw_confluence_roar": {
+      "miss": false,
+      "dodge": false
+    },
+    "vespermaw_ruinous_pounce": {
+      "miss": false,
+      "dodge": false
+    },
+    "ice_edge": {
+      "miss": true,
+      "dodge": true
+    },
+    "embravyr_cinder_lash": {
+      "miss": true,
+      "dodge": true
+    },
+    "embravyr_emberwash": {
+      "miss": false,
+      "dodge": false
+    },
+    "embravyr_furnace_lunge": {
+      "miss": false,
+      "dodge": false
+    },
+    "nivareth_rime_needle": {
+      "miss": true,
+      "dodge": false
+    },
+    "nivareth_glassfall": {
+      "miss": false,
+      "dodge": false
+    },
+    "nivareth_frostspire_thrust": {
+      "miss": false,
+      "dodge": false
+    },
+    "charged_bolt": {
+      "miss": true,
+      "dodge": true
+    },
+    "impact_bolt": {
+      "miss": true,
+      "dodge": true
+    },
+    "arc_discharge": {
+      "miss": true,
+      "dodge": false
+    }
+  }
+}

@@ -153,9 +153,14 @@ class CombatEncounters:
     def _party_options(self):
         party = getattr(self.game, 'party', None)
         if party is None:return {}
+        progression = getattr(self.game, 'character_progression', None)
         return {'party_members': party.battle_members(),
                 'guest_abilities': {identifier: self.game.character_abilities.known_abilities(identifier)
-                                    for identifier in party.active_ids if identifier != 'caelan'}}
+                                    for identifier in party.active_ids if identifier != 'caelan'},
+                'party_levels': {('player' if key == 'caelan' else key):
+                                 progression.level(key) if progression is not None else 1
+                                 for key in party.active_ids},
+                'random_outcomes': True}
 
     def _rig_snapshot(self):
         owner = getattr(self.game, 'mira_rig', None)
