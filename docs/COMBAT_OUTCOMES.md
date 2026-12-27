@@ -6,6 +6,8 @@ outcomes. This document owns the outcome values, caps and eligibility rules.
 The [combat guide](COMBAT.md) describes the live Wait-ATB runtime; the
 [damage formula](DAMAGE_FORMULA.md) describes today's damage arithmetic;
 the [status roster](STATUS_EFFECTS.md) owns named temporary effects.
+The [implementation backlog](COMBAT_IMPLEMENTATION.md) records the first-pass
+formula and interaction contract and the 32 dependency-ordered PRs.
 
 ## Baselines and hard caps
 
