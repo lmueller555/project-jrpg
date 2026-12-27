@@ -1,0 +1,193 @@
+# Combat status effects
+
+**Status:** Approved design roster for future implementation (2026-12-27).
+This document defines the intended status system, not a claim that all 45
+effects are implemented. This change is documentation only.
+
+The [combat guide](COMBAT.md) owns the current Wait-ATB runtime, including
+charging, command decisions, impact and action completion. The
+[damage formula](DAMAGE_FORMULA.md) owns per-hit arithmetic and caps; the
+[rig guide](MIRA_RIG_COMBAT.md) owns Mira's existing barrier and allocation
+rules. [Character abilities](CHARACTER_ABILITIES.md) owns skills and unlocks.
+Status effects do not by themselves grant any character a new skill, item,
+elemental affinity or equipment capability.
+
+## Shared rules
+
+- The roster contains 20 harmful and 25 beneficial status effects. Effects may
+  be assigned to party members and enemies as appropriate; application sources,
+  chances, durations not specified below, resistance tables and encounter
+  tuning are still implementation/design work.
+- Direct attribute modifiers use a standard 50% increase or decrease for
+  Strength (`str`), Defense (`def`), Magick, Magick Defense and Spirit. They
+  modify effective battle ratings, not saved base growth or equipment.
+  Retain the existing integer rounding and rating caps. The damage formula
+  squares offense, so +50% Strength/Magick implies about 2.25 times damage
+  before other modifiers, while −50% implies about one quarter. Do not
+  silently replace the approved stat percentages with damage percentages.
+- Haste and Slow change ATB charging rate directly, not the Speed rating.
+  Haste and Slow are mutually exclusive and cancel one another; Frozen
+  overrides charging and appearance while active. The exact resolution of
+  simultaneous applications is still to be specified.
+- Most durations are measured in the affected combatant's turns. A newly
+  applied status does not consume a turn from its own creating action.
+  Subsequent completed actions and forced skips advance that recipient's
+  duration; other combatants' turns, configuration edits and UI navigation
+  do not. End-of-turn effects are evaluated once per applicable turn. A
+  newly applied status must not accidentally tick or expire twice.
+- Frozen instead uses active charging time. Its base duration is 20 charging
+  seconds; menus, action animations, explicit pause, focus loss and results
+  do not consume it. The charging clock must still advance for its duration
+  when ATB progress is stopped by Frozen, so a frozen battle cannot deadlock.
+- Reapplying the same status refreshes duration rather than stacking identical
+  copies. Different statuses can coexist (for example Poison and Regen).
+  Same-stat buff/debuff combination precedence and refresh rules for
+  differently parameterized instances require explicit implementation
+  decisions rather than implicit multipliers.
+- All temporary statuses are battle-local. Preserve the current KO cleanup
+  for existing buffs/barriers and clear temporary effects at battle end;
+  broader KO/revival and persistence policy must be addressed when
+  implementing the system. Do not add new saved progression from status
+  effects or change existing entry-checkpoint/retry semantics.
+- Strong bosses should resist or be immune to hard crowd control. Boss
+  damage-over-time scaling must be designed separately so percent-of-max-HP
+  effects cannot trivialize encounters. Existing Provoke immunity for
+  minibosses and bosses remains in force unless deliberately changed.
+- No accuracy, evasion or critical-chance status is included because those
+  probability rules are not yet established in live combat.
+
+## ATB gauge and status presentation
+
+| Condition | Gauge appearance | Charge multiplier |
+| --- | --- | ---: |
+| Normal | Yellow | 1.00 |
+| Haste | Red | 1.50 |
+| Slow | Blue | 0.70 |
+| Frozen | White with animated ice particles | 0.00 |
+
+Haste/Slow multiply the normal charging rate, currently
+`0.12 + 0.004 × Speed` per second, without changing the exact readiness
+boundary or other actors' normal rate. At Speed 10, a full empty-to-ready
+charge takes 6.25 seconds normally, about 4.17 with Haste and 8.93 with Slow,
+before other charging modifiers. Frozen holds current gauge progress and
+takes presentation precedence. When Frozen ends, restore the appropriate
+remaining status color and charge rate, or normal yellow if none applies.
+
+Keep icons distinguishable by shape as well as color. Show remaining
+recipient turns (active charging seconds for Frozen) and provide accessible
+effect descriptions/tooltips. Draw ice particles around the white ATB gauge
+without obscuring its fill or nearby HP/MP values. Pause particles with battle
+time; Reduced Motion should retain the white icy appearance with restrained
+or static particles. Preserve current party-column and text-size behavior.
+Enemy ATB is not currently displayed; these gauge visuals apply to displayed
+gauges without requiring an enemy ATB HUD.
+
+## Harmful statuses (20)
+
+| Status | Intended effect |
+| --- | --- |
+| Poison | Lose 5% of maximum HP at the end of each turn. |
+| Burn | Take periodic Fire damage at the end of each turn, respecting elemental affinities. |
+| Bleed | Lose HP whenever performing an offensive action; Guard and healing do not trigger it. |
+| Slow | ATB charges 30% slower (×0.70). |
+| Stun | Forfeit the next ATB turn. |
+| Sleep | Unable to act for up to two turns; taking HP damage wakes the target. |
+| Frozen | ATB stops charging for 20 active charging seconds; Fire damage can thaw the target early. |
+| Silence | Prevents magicks and magical hybrid techniques such as Aqua Edge; physical attacks remain available. |
+| Jammed | Prevents changing character-specific combat configuration, such as Caelan's gem focus or Mira's rig allocation. Existing applied configuration remains usable. |
+| Weakened | Strength reduced by 50%. |
+| Dulled Aether | Magick reduced by 50%. |
+| Sundered | Physical Defense reduced by 50%. |
+| Unraveled | Magick Defense reduced by 50%. |
+| Wither | Healing received reduced by 50%. |
+| Aether Leak | Lose 5% of maximum MP at the end of each turn. |
+| Curse | Skill/spell MP costs increased by 50%. |
+| Exposed | Incoming damage increased by 50%. Equivalent in magnitude to existing boss exhaustion; do not double-count the same exposure. |
+| Elemental Fracture | Increases damage received from one specified element without turning an existing immunity or absorption response into damage. |
+| Guardbreak | Prevents the use of Guard. Existing barriers still function. |
+| Provoked | Directs single-target hostile actions toward the provoking combatant, consistent with Lucan's existing skill and its immunity rules. |
+
+## Beneficial statuses (25)
+
+| Status | Intended effect |
+| --- | --- |
+| Regen | Restore 5% of maximum HP at the end of each turn. |
+| Refresh | Restore 5% of maximum MP at the end of each turn. |
+| Haste | ATB charges 50% faster (×1.50). |
+| Inspire | Strength increased by 50%; already supported by Lucan's skill. |
+| Bolster | Physical Defense increased by 50%; already supported by Lucan's skill. |
+| Attunement | Magick increased by 50%. |
+| Aether Ward | Magick Defense increased by 50%. |
+| Grace | Spirit increased by 50%, improving Spirit-based healing. |
+| Barrier | Absorbs incoming damage up to a specified HP pool, as in Mira's Bulwark. |
+| Guarded | Halves damage from the next incoming damaging action, preserving the current Guard mechanic. |
+| Elemental Ward | Reduces damage received from one specified element by 50%. |
+| Clarity | Skill/spell MP costs reduced by 50%. |
+| Siphon | Restore HP equal to 20% of actual HP damage dealt. |
+| Resolve | Survive one otherwise fatal hit with 1 HP; consumed when activated. |
+| Purity | Prevents the next harmful status application; consumed on activation. |
+| Protect | Reduces incoming physical damage by 50%. |
+| Shell | Reduces incoming magical damage by 50%. |
+| Counterstance | Automatically retaliate against a landed physical attack with a half-potency physical strike, without spending ATB. |
+| Reflect | Redirects the next single-target, purely magical damaging attack back at its caster. |
+| Tenacity | Halves the duration of newly applied harmful statuses. |
+| Renewal | Removes one harmful status at the end of each turn. |
+| Mana Shield | Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. |
+| Elemental Imbuement | Basic attacks deal an additional magical hit of a specified element at 0.5 potency. This is distinct from the existing immediate-hit Spellblade Edges. |
+| Overcharge | Increases potency of the next offensive action by 50%; consumed on use. |
+| Second Wind | When HP first drops below 25%, restore 20% of maximum HP if the character survived the hit; consumed on activation. |
+
+## Integration boundaries and remaining decisions
+
+Existing Lucan Inspire/Bolster and Provoke, Guard, Mira's barrier pool and the
+cave bosses' authored exhaustion are the relevant current-runtime precedents.
+Keep their documented behavior until a migration into the shared model is
+implemented and tested. In particular Mira's barrier currently absorbs
+damage after Guard and expires after her second subsequent action, refreshes
+without stacking and retains the stronger remaining pool.
+
+Do not assume an automatic conversion from a named skill to an application
+source for the new statuses. Keep the current elemental roster and physical/
+magical component distinction: spells that absorb an element, ordinary
+physical components of hybrid Edges, and immunity must not inadvertently
+become damage through a new modifier. Aether Edge remains non-elemental and
+does not imbue subsequent attacks. Each new damage event uses the existing
+per-hit cap; periodic/resource/status arithmetic and component modifier
+ordering require explicit definitions before implementation.
+
+Open decisions for the implementation pass:
+
+- Exact Burn and Bleed tick values, Elemental Fracture strength, default
+  durations, application chances, immunity/resistance, cleanse categories,
+  boss ticks and skill/item/enemy sources.
+- Rounding of percentage HP/MP deltas and costs, combination of opposing
+  stat modifiers, status priority at simultaneous boundaries and duration
+  rounding (particularly one-turn effects under Tenacity).
+- Guard/Protect/Shell, elemental modifiers, damage caps, barrier, Mana Shield,
+  healing/absorption, lethal-hit prevention and the exact ordering of
+  reactions/consumption. No uncapped positive damage or resource values.
+- Define what counts as a landed hit versus HP damage for each trigger,
+  counter and reflection recursion prevention, target loss, multi-hit
+  resolution, and whether blocked/immune attempts consume one-use statuses.
+- Define Silence per ability metadata (not just MP cost), Jammed availability
+  for characters without configuration, Provoke targeting/expiry, and
+  cleanse selection when several harmful statuses coexist.
+- Status icons, tooltips, telegraphs, particles, combat logs/popups and
+  animation/audio feedback should reflect authoritative application and
+  expiration, not visual-only timers. Respect Reduced Motion and
+  deterministic pause/large-update vs small-update behavior.
+
+## Future implementation and acceptance
+
+Use small, focused changes. First introduce a battle-local shared status
+model and lifecycle tests, then effective-stat and ATB modifiers with the
+approved gauge presentation; migrate existing behavior deliberately. Follow
+with periodic/resource effects, control/targeting restrictions, damage and
+healing/reaction effects, and finally authored application sources and
+encounter-specific balance. Tests must cover both player and enemy recipients,
+refresh/non-stacking, forced skipped turns, KO/end cleanup, immunity,
+time-bound Frozen expiry, expected gauge color/particles including Reduced
+Motion, exact impact resolution and preservation of existing learned skills,
+items, entry checkpoints and rewards. Validate through the real battle entry
+point once behavior is implemented. No gameplay or art assets are changed by
+this design record.

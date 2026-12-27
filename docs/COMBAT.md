@@ -8,6 +8,10 @@ attributes, commands, HP/MP and ATB. Her rig uses six allocated power units. Mir
 The [arm-rig combat guide](MIRA_RIG_COMBAT.md) documents her current techniques,
 power requirements, barriers and save behavior.
 
+The [status-effect design](STATUS_EFFECTS.md) records the approved 45-status
+roster and ATB color rules for future implementation. It does not change the
+current runtime described here.
+
 The repeatable **test Bat** is available in Eldenmere independently of MQ02 or
 other quest progress. It contains one Bat and Caelan and hovers on the grass
 west of the well, at world position **336, 900**. Walk or run within 32 pixels to
