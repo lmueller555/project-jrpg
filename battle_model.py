@@ -27,7 +27,7 @@ from combat_defense import CAPABILITIES, DefensiveOutcome, roll_defense
 from combat_reactions import CounterReaction, counterattack_damage_percent
 from combat_stagger import STAGGER_ACTIONS, roll_stagger, reduce_atb
 from combat_atb_status import atb_status_multiplier
-from combat_periodic import periodic_damage_amount, periodic_resource_amount, OFFENSIVE_KINDS
+from combat_periodic import periodic_damage_amount, periodic_resource_amount, round_half_up, OFFENSIVE_KINDS
 from combat_healing import direct_healing_amount
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
@@ -287,6 +287,7 @@ class BattleAction:
     reaction: bool = False
     counterattack_percent: int | float = 0
     stagger_checked: tuple[str, ...] = ()
+    mp_spent: int = 0
 
 
 @dataclass
@@ -975,14 +976,22 @@ class BattleModel:
         return ''
 
     def action_mp_cost(self, identifier, actor_id=None):
-        """Teaching encounters waive elemental Edge costs, never other actions."""
-        actor = self._party_actor(actor_id)
+        """Use one effective cost for eligibility, display, preparation and spend."""
+        actor = self.combatant(actor_id) if actor_id is not None else self._party_actor()
         if actor is not None and actor.identifier == 'player':
             if self.elemental_tutorial and identifier in ELEMENTAL_EDGE_ACTIONS:return 0
             if identifier == 'aqua_edge' and (self.aqua_edge_stage is not None
                                              or self.spellblade_stage == 'first_edge'):return 0
-        action_id = self._action_id(identifier, actor) if actor is not None else identifier
-        return self.actions[action_id]['mp_cost']
+        action_id = self._action_id(identifier,actor) if actor is not None and not self.is_enemy(actor.identifier) else identifier
+        base = self.actions[action_id]['mp_cost']
+        factor = 100
+        if actor is not None:
+            factor += 50*('curse' in actor.statuses)-50*('clarity' in actor.statuses)
+        return round_half_up(Fraction(base*factor,100))
+
+    @staticmethod
+    def _healing_received_percent(target):
+        return 50 if 'wither' in target.statuses else 100
 
     def choose_action(self, identifier, actor_id=None, target_id=None, *, target=None):
         if target is not None:
@@ -1061,7 +1070,7 @@ class BattleModel:
                        and self.current_action.actor == enemy.identifier
                        and self.current_action.action == spell)
             if (not enemy.hp or not living or self.ended
-                    or not casting and (enemy.mp < self.actions[spell]['mp_cost']
+                    or not casting and (enemy.mp < self.action_mp_cost(spell,enemy.identifier)
                                         or self._silenced_action(enemy,spell))):
                 state.prepared_action = state.telegraphed_target = None
                 continue
@@ -1076,7 +1085,7 @@ class BattleModel:
                     # A target lost during the leap cannot turn its replacement
                     # into an unannounced hit. Restart the held strike only
                     # after the replacement has had its own command opportunity.
-                    enemy.mp = min(enemy.max_mp, enemy.mp+self.actions[spell]['mp_cost'])
+                    enemy.mp = min(enemy.max_mp, enemy.mp+self.current_action.mp_spent)
                     enemy.atb = 1.0
                     state.action_index = state.behavior['sequence'].index(spell)
                     self.last_action, self.current_action = self.current_action, None
@@ -1168,7 +1177,8 @@ class BattleModel:
                     and identifier == state.design['recovery']['ends_before_action']):
                 state.vulnerable = False
                 self.events.append({'type': 'recovery_ended', 'actor': actor_id, 'action': identifier})
-        actor.mp -= self.action_mp_cost(identifier, actor_id)
+        spent = self.action_mp_cost(identifier, actor_id)
+        actor.mp -= spent
         actor.atb = 0.0
         target = (self._enemy_target(identifier, actor_id) if enemy_actor
                   else self._living_target(target_id))
@@ -1193,6 +1203,7 @@ class BattleModel:
                                           active_gem=self.active_gem if actor_id == 'player' else None,
                                           choreography=choreography if timing else None,
                                           weapon_equipped=self.weapon_equipped if actor_id == 'player' else False)
+        self.current_action.mp_spent = spent
         self.current_action.element = (self._enemy_states[actor_id].element
             if enemy_actor and identifier == 'vespermaw_confluence_roar'
             else record.get('element'))
@@ -1249,11 +1260,11 @@ class BattleModel:
             state.action_index += 1
         prepared_spell = state.preparations.get(identifier)
         if (prepared_spell is not None
-                and enemy.mp < self.actions[prepared_spell]['mp_cost']):
+                and enemy.mp < self.action_mp_cost(prepared_spell,enemy_actor)):
             identifier = state.behavior['fallback']
             state.action_index = 0
             state.prepared_action = state.telegraphed_target = None
-        if enemy.mp < self.actions[identifier]['mp_cost']:
+        if enemy.mp < self.action_mp_cost(identifier,enemy_actor):
             identifier = (state.behavior['fallback'] if state.behavior is not None
                           else next(key for key in choices if self.actions[key]['mp_cost'] == 0
                                     and self.actions[key]['kind'] in ('physical', 'magical')))
@@ -1335,7 +1346,8 @@ class BattleModel:
                 missing = target.max_hp - target.hp
                 critical, crit_percent = self._roll_heal_critical(action, actor, nominal, missing)
                 amount = direct_healing_amount(nominal, missing, critical=critical,
-                                               critical_percent=crit_percent)
+                                               critical_percent=crit_percent,
+                                               received_percent=self._healing_received_percent(target))
                 target.hp += amount
                 if amount:self.rig_healing[target.identifier] = self.rig_healing.get(target.identifier, 0)+amount
                 event = {'type': 'skill_heal', 'actor': actor.identifier,
@@ -1357,6 +1369,9 @@ class BattleModel:
                 if target is not None and not target_reason(effect, target.hp, target.mp, target.max_hp, target.max_mp):
                     before_hp, before_mp = target.hp, target.mp
                     target.hp, target.mp = restore(effect, target.hp, target.mp, target.max_hp, target.max_mp)
+                    if effect['kind']=='restore_hp':
+                        target.hp = before_hp+direct_healing_amount(effect['amount'],target.max_hp-before_hp,
+                            received_percent=self._healing_received_percent(target))
                     if before_hp == 0:target.atb = 0.;target.guarded = False
                     amount = target.mp-before_mp if effect['kind'] == 'restore_mp' else target.hp-before_hp
                     self.events.append({'type': 'item_effect', 'actor': action.actor,
@@ -1642,7 +1657,7 @@ class BattleModel:
         amount = periodic_damage_amount(actor.max_hp,status_id, tier=tier, affinity=affinity)
         before = actor.hp
         if absorbed:
-            actor.hp = min(actor.max_hp,actor.hp+amount)
+            actor.hp = min(actor.max_hp,actor.hp+round_half_up(Fraction(amount*self._healing_received_percent(actor),100)))
         else:
             actor.hp = max(0,actor.hp-amount)
         actual_damage = max(0,before-actor.hp)
@@ -1660,7 +1675,7 @@ class BattleModel:
         if status_id not in ('regen','refresh','aether_leak'):return
         before_hp,before_mp = actor.hp,actor.mp
         if status_id == 'regen':
-            actor.hp = min(actor.max_hp,actor.hp+periodic_resource_amount(actor.max_hp))
+            actor.hp = min(actor.max_hp,actor.hp+periodic_resource_amount(actor.max_hp,received_percent=self._healing_received_percent(actor)))
         else:
             amount = periodic_resource_amount(actor.max_mp)
             actor.mp = max(0,min(actor.max_mp,actor.mp+(-amount if status_id=='aether_leak' else amount)))
@@ -1907,6 +1922,7 @@ class BattleModel:
                 'amount': blocked, 'remaining': target.barrier})
             if not target.barrier:self._clear_barrier(target, 'depleted')
         before_hp = target.hp
+        healing = round_half_up(Fraction(healing*self._healing_received_percent(target),100))
         target.hp = max(0, min(target.max_hp, target.hp-damage+healing))
         restored = max(0, target.hp-max(0, before_hp-damage))
         target.guarded = False

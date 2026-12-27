@@ -3,7 +3,7 @@ from fractions import Fraction
 import math
 
 
-def direct_healing_amount(nominal, missing_hp, *, critical=False, critical_percent=150):
+def direct_healing_amount(nominal, missing_hp, *, critical=False, critical_percent=150, received_percent=100):
     """Apply a bounded total multiplier, round half-up, then clamp to missing HP."""
     if (type(nominal) is not int or nominal < 0
             or type(missing_hp) is not int or missing_hp < 0):
@@ -17,6 +17,8 @@ def direct_healing_amount(nominal, missing_hp, *, critical=False, critical_perce
     percent = Fraction(str(critical_percent))
     if not 100 <= percent <= 200:
         raise ValueError('Critical healing percentage must be 100 to 200')
-    amount = Fraction(nominal) * (percent / 100 if critical else 1)
+    if type(received_percent) is not int or not 0 <= received_percent <= 100:
+        raise ValueError('Received healing percentage must be 0 to 100')
+    amount = Fraction(nominal) * (percent / 100 if critical else 1) * Fraction(received_percent,100)
     rounded = (2 * amount.numerator + amount.denominator) // (2 * amount.denominator)
     return min(missing_hp, rounded)
