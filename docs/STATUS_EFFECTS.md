@@ -173,11 +173,11 @@ gauges without requiring an enemy ATB HUD.
 | Protect | Reduces incoming physical damage by 50%, including the physical component of hybrid hits. |
 | Shell | Reduces incoming magical damage by 50%, including the magical component of hybrid hits; does not reduce elemental absorption. |
 | Counterstance | Automatically retaliate against a landed physical attack with a half-potency physical strike, without spending ATB. |
-| Reflect | Redirects the next single-target, purely magical damaging attack back at its caster. |
+| Reflect | Redirects the next single-target, purely magical damaging attack back at its caster before hit resolution; consumed once, with no recursive reflection. Hybrid and area attacks do not trigger it. |
 | Tenacity | Halves the duration of newly applied harmful statuses. |
 | Renewal | Removes one harmful status at the end of each turn. |
 | Mana Shield | Redirects HP damage remaining after barriers into MP, absorbing two damage per MP spent until MP is depleted. Odd damage spends one MP for the final point, and depletion consumes the status. |
-| Elemental Imbuement | Basic attacks deal an additional magical hit of a specified element at 0.5 potency. This is distinct from the existing immediate-hit Spellblade Edges. |
+| Elemental Imbuement | Normal basic attacks deal an additional magical component of a specified element at 0.5 potency, sharing the original hit outcome and damage cap. Elemental affinity, Ward/Fracture and magical protection apply to this component. Does not apply to free counters or Spellblade Edges. |
 | Overcharge | Increases all damaging components of the next normal offensive action by 50%; consumed when the action starts, including if it misses. A free counterattack or Guard does not consume it. |
 | Second Wind | When HP crosses from at least 25% to below 25%, restore 20% of maximum HP if the character survived the loss; consumed on activation. Wither reduces this heal. Resolve can save the target before Second Wind triggers. |
 | Precision | Accuracy increased by 50%. |
