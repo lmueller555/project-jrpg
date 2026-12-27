@@ -54,7 +54,10 @@ immunity always deals 0, including at zero Offense.
 
 Cap-breaking changes the ceiling only. It supplies no damage multiplier and
 does not change the attribute caps. Hit/evasion and critical-chance rules remain
-the future combat controller's responsibility.
+the future combat controller's responsibility; see the approved
+[combat RNG outcome design](COMBAT_OUTCOMES.md) for future chance, variance,
+critical and mitigation caps. Those targets do not change the backend's
+current API or runtime.
 
 ## Backend API
 
