@@ -1,7 +1,7 @@
 # Combat status effects
 
 **Status:** Approved design roster for future implementation (2026-12-27).
-This document defines the intended status system, not a claim that all 45
+This document defines the intended status system, not a claim that all 65
 effects are implemented. This change is documentation only.
 
 The [combat guide](COMBAT.md) owns the current Wait-ATB runtime, including
@@ -14,12 +14,13 @@ elemental affinity or equipment capability.
 
 ## Shared rules
 
-- The roster contains 20 harmful and 25 beneficial status effects. Effects may
+- The roster contains 30 harmful and 35 beneficial status effects. Effects may
   be assigned to party members and enemies as appropriate; application sources,
   chances, durations not specified below, resistance tables and encounter
   tuning are still implementation/design work.
 - Direct attribute modifiers use a standard 50% increase or decrease for
-  Strength (`str`), Defense (`def`), Magick, Magick Defense and Spirit. They
+  Strength (`str`), Defense (`def`), Magick, Magick Defense, Spirit,
+  Accuracy, Evasion and Luck. They
   modify effective battle ratings, not saved base growth or equipment.
   Retain the existing integer rounding and rating caps. The damage formula
   squares offense, so +50% Strength/Magick implies about 2.25 times damage
@@ -53,8 +54,13 @@ elemental affinity or equipment capability.
   damage-over-time scaling must be designed separately so percent-of-max-HP
   effects cannot trivialize encounters. Existing Provoke immunity for
   minibosses and bosses remains in force unless deliberately changed.
-- No accuracy, evasion or critical-chance status is included because those
-  probability rules are not yet established in live combat.
+- The [combat RNG design](COMBAT_OUTCOMES.md) owns chance and magnitude
+  baselines, hard caps, eligibility and outcome precedence. Accuracy, Evasion
+  and Luck modify effective ratings; other outcome modifiers use relative
+  50% changes to the specified chance or magnitude, not percentage points.
+  They do not grant otherwise ineligible outcomes. Apply final caps after
+  modifiers; exact rating-to-chance scaling and opposing status interactions
+  remain implementation decisions.
 
 ## ATB gauge and status presentation
 
@@ -82,7 +88,7 @@ or static particles. Preserve current party-column and text-size behavior.
 Enemy ATB is not currently displayed; these gauge visuals apply to displayed
 gauges without requiring an enemy ATB HUD.
 
-## Harmful statuses (20)
+## Harmful statuses (30)
 
 | Status | Intended effect |
 | --- | --- |
@@ -106,8 +112,18 @@ gauges without requiring an enemy ATB HUD.
 | Elemental Fracture | Increases damage received from one specified element without turning an existing immunity or absorption response into damage. |
 | Guardbreak | Prevents the use of Guard. Existing barriers still function. |
 | Provoked | Directs single-target hostile actions toward the provoking combatant, consistent with Lucan's existing skill and its immunity rules. |
+| Blinded | Accuracy reduced by 50%. |
+| Hindered | Evasion reduced by 50%. |
+| Jinxed | Luck reduced by 50%, decreasing critical hit and critical healing chances. |
+| Blunted | Critical damage bonus above the normal 100% hit reduced by 50%. |
+| Compromised | Block chance reduced by 50%. |
+| Battered Shield | Block damage mitigation reduced by 50%. |
+| Off-Balance | Parry chance reduced by 50%. |
+| Hesitant | Counterattack chance reduced by 50%. |
+| Unsteady | Incoming stagger chance and ATB loss increased by 50%. |
+| Susceptible | Harmful status resistance chance reduced by 50%. |
 
-## Beneficial statuses (25)
+## Beneficial statuses (35)
 
 | Status | Intended effect |
 | --- | --- |
@@ -136,6 +152,16 @@ gauges without requiring an enemy ATB HUD.
 | Elemental Imbuement | Basic attacks deal an additional magical hit of a specified element at 0.5 potency. This is distinct from the existing immediate-hit Spellblade Edges. |
 | Overcharge | Increases potency of the next offensive action by 50%; consumed on use. |
 | Second Wind | When HP first drops below 25%, restore 20% of maximum HP if the character survived the hit; consumed on activation. |
+| Precision | Accuracy increased by 50%. |
+| Nimble | Evasion increased by 50%. |
+| Fortune | Luck increased by 50%, improving critical hit and critical healing chances. |
+| Keen Edge | Critical damage bonus above the normal 100% hit increased by 50%. |
+| Shield Mastery | Block chance increased by 50%. |
+| Reinforced | Block damage mitigation increased by 50%. |
+| Deflection | Parry chance increased by 50%. |
+| Riposte | Counterattack chance increased by 50%. |
+| Unshakable | Incoming stagger chance and ATB loss reduced by 50%. |
+| Resilient | Harmful status resistance chance increased by 50%. |
 
 ## Integration boundaries and remaining decisions
 
@@ -158,7 +184,8 @@ ordering require explicit definitions before implementation.
 Open decisions for the implementation pass:
 
 - Exact Burn and Bleed tick values, Elemental Fracture strength, default
-  durations, application chances, immunity/resistance, cleanse categories,
+  durations, application chances, exact immunity/resistance interaction,
+  cleanse categories,
   boss ticks and skill/item/enemy sources.
 - Rounding of percentage HP/MP deltas and costs, combination of opposing
   stat modifiers, status priority at simultaneous boundaries and duration
@@ -167,7 +194,7 @@ Open decisions for the implementation pass:
   healing/absorption, lethal-hit prevention and the exact ordering of
   reactions/consumption. No uncapped positive damage or resource values.
 - Define what counts as a landed hit versus HP damage for each trigger,
-  counter and reflection recursion prevention, target loss, multi-hit
+  counter and reflection trigger ordering (without reaction recursion), target loss, multi-hit
   resolution, and whether blocked/immune attempts consume one-use statuses.
 - Define Silence per ability metadata (not just MP cost), Jammed availability
   for characters without configuration, Provoke targeting/expiry, and
