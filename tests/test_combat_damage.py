@@ -195,11 +195,11 @@ class CombatDamageTests(unittest.TestCase):
                 with self.assertRaises(ValueError):calculate_damage(10, 10, affinity=bad)
 
     def test_variance_requires_an_integer_percent_in_the_approved_range(self):
-        self.assertEqual((MIN_VARIANCE_PERCENT, MAX_VARIANCE_PERCENT), (95, 105))
+        self.assertEqual((MIN_VARIANCE_PERCENT, MAX_VARIANCE_PERCENT), (90, 110))
         for bad in (True, False, 100.0, '100', None, Fraction(100)):
             with self.subTest(bad=bad):
                 with self.assertRaises(TypeError):calculate_damage(10, 10, variance_percent=bad)
-        for bad in (-1, 0, 94, 106):
+        for bad in (-1, 0, 89, 111):
             with self.subTest(bad=bad):
                 with self.assertRaises(ValueError):calculate_damage(10, 10, variance_percent=bad)
 
@@ -214,7 +214,7 @@ class CombatDamageTests(unittest.TestCase):
             with self.subTest(zero=zero):
                 with self.assertRaises(ValueError):calculate_damage(1000, 10, **zero)
                 with self.assertRaises(ValueError):calculate_damage(10, 10, 0, **zero)
-                with self.assertRaises(ValueError):calculate_damage(10, 10, variance_percent=94, **zero)
+                with self.assertRaises(ValueError):calculate_damage(10, 10, variance_percent=89, **zero)
                 with self.assertRaises(TypeError):calculate_damage(10, 10, critical=1, **zero)
 
     def test_damage_increases_with_offense_and_decreases_with_defense(self):

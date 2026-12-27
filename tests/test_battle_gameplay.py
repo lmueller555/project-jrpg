@@ -142,6 +142,23 @@ class BattleGameplayTests(unittest.TestCase):
         self.assertFalse(any(p['text'] == '0' for p in scene._popups))
         game.draw()
 
+    def test_real_battle_critical_popup_matches_landed_damage(self):
+        game = self.game()
+        scene = self.start(game)
+        self.ready(game, scene)
+        class CriticalRNG:
+            def __init__(self):self.draws = iter((.99, 0.0))
+            def random(self):return next(self.draws)
+            def randint(self, low, high):return 100
+        scene.model.rng = CriticalRNG()
+        before = scene.model.enemy.hp
+        self.action(game, scene, 'attack')
+        scene.update(scene.model.current_action.impact_at)
+        lost = before - scene.model.enemy.hp
+        self.assertGreater(lost, 0)
+        self.assertTrue(any(p['text'] == 'Critical '+str(lost) for p in scene._popups))
+        game.draw()
+
     def test_opening_and_menus_block_an_encounter_without_consuming_resources(self):
         game = self.game()
         self.place_by_bat(game)

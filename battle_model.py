@@ -17,8 +17,11 @@ import random
 from character_attributes import ATTRIBUTE_IDS, ATTRIBUTE_CAPS
 from character_abilities import starting_abilities
 from combat_statuses import StatusBook
-from combat_avoidance import AVOIDANCE_ELIGIBILITY, roll_avoidance
+from combat_avoidance import (AVOIDANCE_ELIGIBILITY, CRITICAL_ELIGIBILITY,
+                             roll_avoidance, roll_chance)
 from combat_outcome_profiles import get_outcome_profile, load_outcome_profiles
+from combat_outcome_stats import clamp_outcome_stat
+from combat_probabilities import critical_chance
 from combat_status_modifiers import effective_primary_rating
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
@@ -1513,6 +1516,27 @@ class BattleModel:
             miss_base=attack_stats['miss_chance_percent'],
             dodge_base=target_stats['dodge_chance_percent'])
 
+    def _roll_damage_critical(self, action, actor, affinity, absorbed):
+        # Crit eligibility is independent from hit/avoidance eligibility.
+        # Authored heavy/AoE lesson strikes retain their old behavior.
+        if (not self.random_outcomes or self.lesson_guided or self.elemental_tutorial
+                or not CRITICAL_ELIGIBILITY.get(action.action, False)
+                or action.kind != 'spellblade' and (absorbed or not affinity)):
+            return False, 150
+        stats = self.outcome_profile(actor).stats
+        chance = critical_chance(actor.value('lck'), self.combat_level(actor),
+                                 base=stats['critical_chance_percent'])
+        return (roll_chance(self.rng, chance),
+                clamp_outcome_stat('critical_damage_percent', stats['critical_damage_percent']))
+
+    def _roll_damage_variance(self, actor):
+        if not self.random_outcomes or self.lesson_guided or self.elemental_tutorial:
+            return roll_variance(self.rng)
+        stats = self.outcome_profile(actor).stats
+        spread = int(clamp_outcome_stat('damage_variance_percent',
+                                       stats['damage_variance_percent']))
+        return roll_variance(self.rng, spread)
+
     def _damage_target(self, action, actor, target):
         """Resolve one hit; vulnerability modifies the complete hit once."""
         outcome = self._roll_hit_outcome(action, actor, target)
@@ -1526,27 +1550,31 @@ class BattleModel:
             return 0
         protected = target.guarded
         calculator = physical_damage if action.kind in ('physical', 'spellblade') else magical_damage
-        variance = roll_variance(self.rng)
         source = actor
         record = self.actions[action.action]
         element = action.element or record.get('element')
         affinity, absorbed = self._elemental_response(target, element)
+        critical, crit_percent = self._roll_damage_critical(action, actor, affinity, absorbed)
+        variance = self._roll_damage_variance(actor)
         # A spellblade's element belongs only to its magical component.
         damage = calculator(source, target, record['potency'],
                             affinity=1 if action.kind == 'spellblade' else affinity,
-                            protected=protected, variance_percent=variance)
+                            protected=protected, variance_percent=variance,
+                            critical=critical, critical_percent=crit_percent)
         healing = damage if absorbed and action.kind != 'spellblade' else 0
         if healing:damage = 0
         if action.kind == 'spellblade':
             bonus = magical_damage(source, target, record['magical_potency'],
-                                   affinity=affinity, protected=protected, variance_percent=variance)
+                                   affinity=affinity, protected=protected, variance_percent=variance,
+                                   critical=critical and not absorbed, critical_percent=crit_percent)
             if absorbed:healing = bonus
             else:damage = min(NORMAL_DAMAGE_CAP, damage+bonus)
         enchanted = (action.actor == 'player' and self.weapon_equipped
                      and action.kind == 'physical' and actor.aether_edge_hits > 0)
         if enchanted:
             bonus = magical_damage(actor, target, self.actions['aether_edge']['potency'],
-                                   protected=protected, variance_percent=variance)
+                                   protected=protected, variance_percent=variance,
+                                   critical=critical, critical_percent=crit_percent)
             damage = min(NORMAL_DAMAGE_CAP, damage+bonus)
             actor.aether_edge_hits -= 1
         if self.is_enemy(target.identifier):
@@ -1571,7 +1599,8 @@ class BattleModel:
         event = {'type': 'impact', 'actor': action.actor, 'action': action.action,
                  'target': target.identifier, 'damage': damage,
                  'remaining_hp': target.hp, 'guarded': protected}
-        if self.random_outcomes:event.update(hit=True, outcome='landed')
+        if self.random_outcomes:event.update(hit=True, outcome='landed', critical=critical,
+                                             variance_percent=variance)
         if absorbed:event.update(healing=restored, element=element, absorbed=True)
         if blocked:event['barrier_absorbed'] = blocked
         if enchanted:event.update(aether_edge=True, remaining_hits=actor.aether_edge_hits)

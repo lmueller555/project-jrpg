@@ -16,8 +16,9 @@ from character_attributes import ATTRIBUTE_CAPS
 
 NORMAL_DAMAGE_CAP = 9999
 BREAK_DAMAGE_CAP = 99999
-MIN_VARIANCE_PERCENT = 95
-MAX_VARIANCE_PERCENT = 105
+MIN_VARIANCE_PERCENT = 90
+MAX_VARIANCE_PERCENT = 110
+BASE_VARIANCE_SPREAD = 5
 MAX_ATTRIBUTE_RATING = ATTRIBUTE_CAPS['str']
 
 Scalar = int | float | Fraction
@@ -57,7 +58,8 @@ def _fraction(value: Scalar, name: str) -> Fraction:
 
 def calculate_damage(
         offense: int, defense: int, potency: Scalar = 1, *,
-        critical: bool = False, affinity: Scalar = 1, protected: bool = False,
+        critical: bool = False, critical_percent: Scalar = 150,
+        affinity: Scalar = 1, protected: bool = False,
         variance_percent: int = 100, hit: bool = True, immune: bool = False,
         break_damage_limit: bool = False) -> int:
     """Calculate one damaging hit without changing any character or resource.
@@ -65,8 +67,9 @@ def calculate_damage(
     Ratings are integers from 0 to 999; potency is positive and finite. Affinity
     is any finite multiplier from 0 (immune) through 2 (double damage).
     Critical hits apply
-    x1.5, matching protection applies x0.5, and variance is an integer percent
-    from 95 through 105. The deterministic default uses 100% variance.
+    the selected 100–200% multiplier (150% default); protection applies x0.5.
+    Variance is an integer percent from 90 through 110; the ordinary roll is
+    95–105. The deterministic default uses 100% variance.
 
     All inputs validate before a miss or immunity returns zero. Otherwise the
     result is floored once and has a minimum of one, even at zero offense. Its
@@ -81,10 +84,13 @@ def calculate_damage(
     element = _fraction(affinity, 'affinity')
     if not 0 <= element <= 2:
         raise ValueError('affinity must be between 0 and 2')
+    crit_factor = _fraction(critical_percent, 'critical_percent')
+    if not 100 <= crit_factor <= 200:
+        raise ValueError('critical_percent must be between 100 and 200')
     if type(variance_percent) is not int:
         raise TypeError('variance_percent must be an integer')
     if not MIN_VARIANCE_PERCENT <= variance_percent <= MAX_VARIANCE_PERCENT:
-        raise ValueError('variance_percent must be between 95 and 105')
+        raise ValueError('variance_percent must be between 90 and 110')
     for name, value in (('critical', critical), ('protected', protected),
                         ('hit', hit), ('immune', immune),
                         ('break_damage_limit', break_damage_limit)):
@@ -95,7 +101,7 @@ def calculate_damage(
 
     damage = Fraction(20*offense*offense, 100+defense)*power*element
     if critical:
-        damage *= Fraction(3, 2)
+        damage *= crit_factor / 100
     if protected:
         damage *= Fraction(1, 2)
     damage *= Fraction(variance_percent, 100)
@@ -133,8 +139,8 @@ def magical_damage(attacker: AttributeValues, defender: AttributeValues,
                             potency, **options)
 
 
-def roll_variance(rng: VarianceRandom) -> int:
-    """Roll one 95-105% per-hit variance using an explicit random source.
+def roll_variance(rng: VarianceRandom, spread_percent: int = BASE_VARIANCE_SPREAD) -> int:
+    """Roll one symmetric integer variance (95–105 by default, max 90–110).
 
     No random state is owned by this module. A battle can provide a seeded RNG
     and call this once per hit, passing the result as variance_percent.
@@ -142,9 +148,12 @@ def roll_variance(rng: VarianceRandom) -> int:
     roll = getattr(rng, 'randint', None)
     if not callable(roll):
         raise TypeError('rng must expose randint(minimum, maximum)')
-    result = roll(MIN_VARIANCE_PERCENT, MAX_VARIANCE_PERCENT)
+    if type(spread_percent) is not int or not 0 <= spread_percent <= MAX_VARIANCE_PERCENT - 100:
+        raise ValueError('Variance spread must be an integer between 0 and 10')
+    low, high = 100 - spread_percent, 100 + spread_percent
+    result = roll(low, high)
     if type(result) is not int:
         raise TypeError('rng must return an integer variance percent')
-    if not MIN_VARIANCE_PERCENT <= result <= MAX_VARIANCE_PERCENT:
-        raise ValueError('rng returned a variance outside 95-105')
+    if not low <= result <= high:
+        raise ValueError('rng returned a variance outside its selected range')
     return result

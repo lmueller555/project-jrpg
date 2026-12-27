@@ -35,14 +35,15 @@ named abilities.
 
 | Parameter | Effect |
 | --- | --- |
-| `critical=True` | ×1.5; the caller resolves critical eligibility/chance |
+| `critical=True` | Applies critical multiplier (×1.5 default); caller resolves eligibility/chance |
+| `critical_percent` | Total critical multiplier percentage, 100–200; applied only if critical |
 | `affinity=2` | Elemental weakness, ×2 |
 | `affinity=0.5` | Elemental resistance, ×0.5 |
 | `affinity=1` | Neutral element |
 | `affinity=1.5` | Intermediate response, ×1.5; any finite multiplier from 0 through 2 is accepted |
 | `affinity=0` or `immune=True` | Zero damage |
 | `protected=True` | Appropriate physical/magical protection, ×0.5 |
-| `variance_percent` | Integer 95–105, converted to a percentage multiplier |
+| `variance_percent` | Integer 90–110 (default roll 95–105), converted to a percentage multiplier |
 | `hit=False` | Miss: zero damage |
 | `break_damage_limit=True` | Raise the per-hit ceiling from 9,999 to 99,999 |
 
@@ -54,10 +55,9 @@ immunity always deals 0, including at zero Offense.
 
 Cap-breaking changes the ceiling only. It supplies no damage multiplier and
 does not change the attribute caps. Hit/evasion and critical-chance rules remain
-the future combat controller's responsibility; see the approved
-[combat RNG outcome design](COMBAT_OUTCOMES.md) for future chance, variance,
-critical and mitigation caps. Those targets do not change the backend's
-current API or runtime.
+the battle controller's responsibility; see the approved
+[combat RNG outcome design](COMBAT_OUTCOMES.md) for chance, variance,
+critical and future mitigation caps.
 
 ## Backend API
 
@@ -79,10 +79,10 @@ variance = roll_variance(battle_rng)
 physical_damage(attacker, defender, variance_percent=variance)
 ```
 
-`calculate_damage` accepts keyword-only `critical`, `affinity`, `protected`,
+`calculate_damage` accepts keyword-only `critical`, `critical_percent`, `affinity`, `protected`,
 `variance_percent`, `hit`, `immune` and `break_damage_limit` options. Its default
 variance is 100%, making explicit calculations deterministic. `roll_variance`
-uses the supplied object's `randint(95, 105)`; it never accesses global random
+uses the supplied object's `randint(95, 105)` by default (an optional spread widens or narrows the symmetric range to at most 90–110); it never accesses global random
 state. An actual battle controller will supply its owned RNG.
 
 Ratings and variance require integers, with booleans rejected. Potency accepts
