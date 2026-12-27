@@ -32,7 +32,7 @@ from combat_healing import direct_healing_amount
 from combat_damage_statuses import incoming_damage_multiplier
 from combat_elemental_statuses import validate_elemental_status, elemental_status_multiplier
 from combat_status_modifiers import effective_primary_rating
-from combat_secondary_statuses import effective_secondary_stats
+from combat_secondary_statuses import effective_secondary_stats, incoming_stagger_scale
 from battle_choreography import timing_override
 from combat_damage import (NORMAL_DAMAGE_CAP, magical_damage, physical_damage,
                            roll_variance)
@@ -1647,7 +1647,7 @@ class BattleModel:
                   or status_id == 'provoked' and self.is_enemy(target_id)
                   and self._provoke_immune(target_id))
         result = resolve_status_application(self.rng, source_chance,
-            harmful=harmful, resistance=profile.stats['status_resistance_chance_percent'],
+            harmful=harmful, resistance=self.effective_outcome_stats(target)['status_resistance_chance_percent'],
             immune=immune, guaranteed=guaranteed)
         if result.outcome != 'applied':
             self.events.append({'type':'status_'+result.outcome, 'actor':source_id,
@@ -1945,8 +1945,9 @@ class BattleModel:
                 or target.staggered_since_turn or target.identifier in action.stagger_checked):
             return
         action.stagger_checked += (target.identifier,)
+        scale = incoming_stagger_scale(target.statuses)
         magnitude = roll_stagger(self.rng, self.outcome_profile(actor).stats,
-                                 self._stagger_resistance(target))
+                                 self._stagger_resistance(target),chance_scale=scale,magnitude_scale=scale)
         if magnitude is None:return
         before = target.atb
         target.atb = reduce_atb(before, magnitude)

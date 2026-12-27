@@ -7,6 +7,7 @@ SECONDARY_PAIRS = {
     'block_mitigation_percent':('reinforced','battered_shield'),
     'parry_chance_percent':('deflection','off_balance'),
     'counterattack_chance_percent':('riposte','hesitant'),
+    'status_resistance_chance_percent':('resilient','susceptible'),
 }
 
 
@@ -18,3 +19,8 @@ def effective_secondary_stats(base, statuses):
         offset=100 if stat=='critical_damage_percent' else 0
         result[stat]=clamp_outcome_stat(stat,offset+(base[stat]-offset)*(1+delta))
     return result
+
+
+def incoming_stagger_scale(statuses):
+    """Unsteady/Unshakable act on incoming chance and full-gauge magnitude."""
+    return 1+0.5*(('unsteady' in statuses)-('unshakable' in statuses))
