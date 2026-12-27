@@ -41,6 +41,18 @@ additional bonus or a target every build should reach. Preserve the existing
 9,999 per-hit damage cap (99,999 only with the supported cap-break option);
 the variance cap above is a separate concept.
 
+## Authoring profiles
+
+The [outcome stat catalog](../assets/combat/outcome_stats.json) holds shared
+baselines and bounds. The [outcome profile catalog](../assets/combat/outcome_profiles.json)
+is a companion dictionary covering exactly the character and Bestiary rosters.
+It provides sparse baseline overrides and explicit passive parry/counterattack
+capabilities without changing eleven-attribute growth, fixed enemy records,
+ability unlocks or saves. All current entries inherit the approved defaults;
+individual balance tuning and actual ability/equipment eligibility are later
+integration work. Shield block still requires shield equipment and stagger
+requires an eligible action. The loader is not a live combat roll.
+
 ## Resolution rules
 
 ### Miss, Dodge and hit eligibility
