@@ -349,8 +349,8 @@ A pure Strength piece gives Caelan these approximate increases to
 | Level | Natural Strength | Armor Strength | Damage increase |
 | ---: | ---: | ---: | ---: |
 | 1 | 10 | 2 | 44.0% |
-| 25 | 63 | 11 | 37.9% |
-| 50 | 131 | 22 | 36.4% |
+| 25 | 63 | 11 | 38.0% |
+| 50 | 130 | 22 | 36.7% |
 | 75 | 203 | 35 | 37.5% |
 | 100 | 280 | 48 | 37.2% |
 
