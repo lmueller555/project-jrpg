@@ -8,6 +8,10 @@ attributes, commands, HP/MP and ATB. Her rig uses six allocated power units. Mir
 The [arm-rig combat guide](MIRA_RIG_COMBAT.md) documents her current techniques,
 power requirements, barriers and save behavior.
 
+The [equipment design](EQUIPMENT.md) specifies the planned armor and accessory
+slots, level-based attribute budgets and combat integration. Generic equipment
+is not implemented by that design.
+
 The [status-effect design](STATUS_EFFECTS.md) records the approved 65-status
 roster and ATB color rules for future implementation. It does not change the
 current runtime described here. The [combat RNG outcome design](COMBAT_OUTCOMES.md)
