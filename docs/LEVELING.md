@@ -359,7 +359,10 @@ python tools/preview_leveling.py --enemy-profiles --all-levels --format csv
 - Recruitment levels, story-absence catch-up and expected campaign levels.
 - Individual enemy levels, species adjustments and elite/boss tuning.
 - Damage, healing, accuracy/evasion, critical and ATB balance at the new ranges.
-- Elemental affinity assignment, equipment customization and Stagger design.
+- Elemental affinity assignment and Stagger design.
+- Generic equipment implementation and encounter tuning: see the approved
+  initial [equipment design](EQUIPMENT.md) for slots, armor budgets and
+  accessory categories.
 
 Live combat EXP payout, saved levels and the no-recovery rule are active.
 Signature progression remains separate from natural level growth.
