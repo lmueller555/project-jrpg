@@ -7,6 +7,7 @@ from pathlib import Path
 import pygame
 
 from combat_statuses import STATUS_DEFINITIONS
+from status_icon_art import status_icon, ICON_SIZE
 from ui_style import BRASS, FOREST_DARK, FOREST_LIGHT, GOLD, IVORY, MUTED
 
 PRESENTATION_PATH=Path(__file__).resolve().parent/'assets/combat/status_presentation.json'
@@ -43,6 +44,11 @@ class DisplayStatus:
     def time(self):
         return (f'{math.ceil(self.remaining)}s' if STATUS_DEFINITIONS[self.status_id].duration_unit=='charging_seconds'
                 else f'{self.remaining:g}t')
+    @property
+    def compact_time(self):
+        # Only the short HUD chip omits the turn unit. Frozen uses active seconds.
+        return self.time.removesuffix('t')
+
     @property
     def description(self):return PRESENTATION[self.status_id]['description']
 
@@ -154,11 +160,11 @@ class BattleStatusUI:
         if not candidates:return
         font=painter.font('small',bold=True)
         if bounds.width<20 or bounds.top<34:return
-        width=lambda label:font.size(label)[0]+14
+        width=lambda label:max(21,font.size(label)[0]+16)
         visible=[]
         used=0
         for i,s in candidates:
-            label=PRESENTATION[s.status_id]['code']+' '+s.time
+            label=s.compact_time
             size=width(label)
             remaining=len(candidates)-len(visible)-1
             reserve=font.size('+'+str(remaining))[0]+6 if remaining else 0
@@ -169,10 +175,11 @@ class BattleStatusUI:
         x=bounds.centerx-used//2
         for i,s,label,size in visible:
             box=pygame.Rect(x,bounds.top,size-1,bounds.height)
-            painter.rect(FOREST_DARK,box);painter.rect(BRASS,box,1)
-            self._icon(painter,box.left+6,box.centery,s.polarity)
-            painter.text(label,(box.left+11,box.centery),role='small',anchor='midleft',
-                         color=COLORS[s.polarity],bold=True)
+            painter.rect(FOREST_DARK,box);painter.rect(COLORS[s.polarity],box,1)
+            painter.image(status_icon(s.status_id),
+                          pygame.Rect(box.left+2,box.centery-5,*ICON_SIZE))
+            painter.text(label,(box.left+14,box.centery),role='small',anchor='midleft',
+                         color=IVORY,bold=True)
             self.chips.append((box,actor.identifier,i));x+=size
         if overflow:
             box=pygame.Rect(x,bounds.top,used-(x-(bounds.centerx-used//2)),bounds.height)
@@ -185,7 +192,7 @@ class BattleStatusUI:
         self.hovered=None
         self.button=pygame.Rect(0,0,0,0)
         if self.model.ended or scene.tutorial_active:return
-        h=painter.font('small').get_linesize()+4
+        h=max(14,painter.font('small').get_linesize()+4)
         active=any(display_statuses(self.model,a) for a in self._actors())
         if not active:return
         for actor in self.model.party:
