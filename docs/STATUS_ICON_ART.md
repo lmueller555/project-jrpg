@@ -1,0 +1,19 @@
+# Battle status icon art
+
+The Option B artwork approved on 2026-12-29 uses 65 distinct transparent
+11×11 pixel glyphs, one per canonical status in assets/combat/status_catalog.json.
+The frame, polarity indicator, counter and focus highlight are separate UI
+elements; do not bake them into the glyphs. Related strengths and weaknesses
+share semantic art motifs, but each glyph is unique.
+
+Asset bank: assets/ui/status_icons/manifest.json. The manifest maps each
+canonical status ID to its approved native PNG, a short visual motif and its
+SHA-256. The original approved glyph bytes are preserved. The builder is
+tools/build_status_icons.py (Pillow from tools/requirements-assets.txt);
+regeneration is independently byte-checked by tests/test_status_icon_assets.py.
+The game will use nearest-neighbor integer scaling and maintain the existing
+high-resolution text renderer.
+
+The asset-only change deliberately leaves the current status presentation
+registry and combat UI unchanged. Later UI PRs activate these glyphs, numeric
+turn counters (seconds retain s), grouped status rows, and the inspector.

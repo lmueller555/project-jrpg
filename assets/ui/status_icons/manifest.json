@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "pixel_size": [
+    11,
+    11
+  ],
+  "icons": {
+    "poison": {
+      "file": "poison.png",
+      "motif": "Toxic flask",
+      "sha256": "2668a5964fe030bda1568a2e1cf5107dc1796f0ee4d9a7b35a29e51c496fd51b"
+    },
+    "burn": {
+      "file": "burn.png",
+      "motif": "Flame",
+      "sha256": "f6767eb99f6a259f3511c496d34fc323e4c75f3ef1df40e66a912401b4357091"
+    },
+    "bleed": {
+      "file": "bleed.png",
+      "motif": "Blood droplet",
+      "sha256": "53a839c6512ceb73f190064f616a402b17ab1f0294a5c63c3c5ba83edfcd51fa"
+    },
+    "slow": {
+      "file": "slow.png",
+      "motif": "Hourglass",
+      "sha256": "f3058a366e8b438d834153e23de4f8977d74c084869ad6cdaff5d066e75edf4e"
+    },
+    "stun": {
+      "file": "stun.png",
+      "motif": "Impact stars",
+      "sha256": "7a7cbeb2bb0e55bb580979ec55406d4004ecfcf715ca33b14623102cd13950b9"
+    },
+    "sleep": {
+      "file": "sleep.png",
+      "motif": "Crescent moon",
+      "sha256": "cd423127f318dbc2dbaaf3193fd645ec224f6ef5566d8ddbea88066a96b79f4c"
+    },
+    "frozen": {
+      "file": "frozen.png",
+      "motif": "Ice crystal",
+      "sha256": "1189b085b063f7906b5204895872330db28321ef7d00b6680cc4ea773da469eb"
+    },
+    "silence": {
+      "file": "silence.png",
+      "motif": "Crossed spell bubble",
+      "sha256": "614d496a3c3dbbb438ec51d49ae05d5a8c9e737eb1aac64b413a53804b82aad5"
+    },
+    "jammed": {
+      "file": "jammed.png",
+      "motif": "Jammed gear",
+      "sha256": "17f0f0694187078db735d4f1ceea336e2f108f59c9eb4178888218bdaa96f5e9"
+    },
+    "weakened": {
+      "file": "weakened.png",
+      "motif": "Blade and down arrow",
+      "sha256": "cbde6269206469ba5ba20152b2f3bee7593b6c165e35a8516bba55ca7839cffe"
+    },
+    "dulled_aether": {
+      "file": "dulled_aether.png",
+      "motif": "Dim spell gem",
+      "sha256": "027f30f86f873bc0e2e8ab251959efba933154273718b5f366bd0ed965839979"
+    },
+    "sundered": {
+      "file": "sundered.png",
+      "motif": "Cracked armor",
+      "sha256": "75a650249f99d3da0ed10a44645148fc03236bfa36cadf48f3b3fb5167075cfa"
+    },
+    "unraveled": {
+      "file": "unraveled.png",
+      "motif": "Broken magical rune",
+      "sha256": "dd885c0795446b90d8f3a078163b7d84c4655e636e7f5c0ffd88aa31a0e71161"
+    },
+    "wither": {
+      "file": "wither.png",
+      "motif": "Wilting healing leaf",
+      "sha256": "c114243a702e544d5ce0d5618497860604529c7391b4490c9c29ed7363dd38ce"
+    },
+    "aether_leak": {
+      "file": "aether_leak.png",
+      "motif": "Dripping mana crystal",
+      "sha256": "6fc9b3e7d825ad46e90a6167e5d82cffc08e688dbb49ed5f4311ae30e5f73e7a"
+    },
+    "curse": {
+      "file": "curse.png",
+      "motif": "Cursed skull",
+      "sha256": "6f759ea557f26fd83d8a7bd5bedb6c00f8ca12c0d55713b28b5b2807d55c6be7"
+    },
+    "exposed": {
+      "file": "exposed.png",
+      "motif": "Unprotected target",
+      "sha256": "a4be0f984404a811f61ed28378bc83097eb93c1d3e84b7d6cdde1a9f48803ad5"
+    },
+    "elemental_fracture": {
+      "file": "elemental_fracture.png",
+      "motif": "Fractured prism",
+      "sha256": "b176333e4cf4ee8d00a0fea2072a6dabda2d4a3e37391fca74c937ef6ea54b84"
+    },
+    "guardbreak": {
+      "file": "guardbreak.png",
+      "motif": "Weapon through shield",
+      "sha256": "d00ef213b9f0103ca3d49cbc7c5254281ab5375956f9717be560501b9073b6d7"
+    },
+    "provoked": {
+      "file": "provoked.png",
+      "motif": "Angry challenge",
+      "sha256": "1bc23461023801e2f3cb22016fa36c9a13390d61788f5f754f9906b708211907"
+    },
+    "blinded": {
+      "file": "blinded.png",
+      "motif": "Crossed eye",
+      "sha256": "876133cd7e1618cf522115fbc6a0590c7ba1de1e6a970bcc56a4a2a810154363"
+    },
+    "hindered": {
+      "file": "hindered.png",
+      "motif": "Chained boot",
+      "sha256": "3919fcaf3aa2c299c1031431ebe0cfdb7a8c19a9b692eab419c30f5e245a0161"
+    },
+    "jinxed": {
+      "file": "jinxed.png",
+      "motif": "Split lucky clover",
+      "sha256": "dadfde83e57c8481a6b5b920ad463f3d704cf5ee83ff5504300021976b753fab"
+    },
+    "blunted": {
+      "file": "blunted.png",
+      "motif": "Broken sword tip",
+      "sha256": "a08680bf450fe348bcb9705d25e8b6a74ee0787816b784be55f4b848d82ab0f4"
+    },
+    "compromised": {
+      "file": "compromised.png",
+      "motif": "Shield with down arrow",
+      "sha256": "cbcf2b1a576fff3f2f21687cbb40cfdfd5c98c09f02fc6779ccba7de3e586d99"
+    },
+    "battered_shield": {
+      "file": "battered_shield.png",
+      "motif": "Dented shield",
+      "sha256": "b1af5e2ce270d137a940fdcd2641ad0fd9f958d235fc0191b712f64daa8b6290"
+    },
+    "off_balance": {
+      "file": "off_balance.png",
+      "motif": "Falling stance",
+      "sha256": "aedadbb89195d227ccce07e5d513c26a22222c3139396d48c649e857af5dcdb7"
+    },
+    "hesitant": {
+      "file": "hesitant.png",
+      "motif": "Broken return arrow",
+      "sha256": "e072f133f0dc0ba8b7a82ae19fa1e202455f78f383bbe9b3d9178384c3a60743"
+    },
+    "unsteady": {
+      "file": "unsteady.png",
+      "motif": "Cracking footing",
+      "sha256": "1bc85476ed5517ee785b23aef5f5d71a6b653d82d5129a4a629e05a2d2787797"
+    },
+    "susceptible": {
+      "file": "susceptible.png",
+      "motif": "Broken cleansing seal",
+      "sha256": "b02e9c72f3c1935abf0f2112066a7d260d8f8003680e9b3f5b08db155f26707a"
+    },
+    "regen": {
+      "file": "regen.png",
+      "motif": "Healing cross",
+      "sha256": "23e1d7a7faaeefdd17bd0058c46afcb6b791c48a5c0726b13e363d8a9b5f4558"
+    },
+    "refresh": {
+      "file": "refresh.png",
+      "motif": "Restored mana droplet",
+      "sha256": "6bebd83eec0562aa73ac50ef2bf75630d8319a86915d3c43f472dfbf3e04951e"
+    },
+    "haste": {
+      "file": "haste.png",
+      "motif": "Double speed chevrons",
+      "sha256": "2df9bf0e78b51150638f763336d69400e6bb7d3ea48d40a24921704c232228b6"
+    },
+    "inspire": {
+      "file": "inspire.png",
+      "motif": "Strength sword up",
+      "sha256": "d8ca8945b4a64a16695f763436621884fda299e1e4e8f81bed74e62f7409d4e7"
+    },
+    "bolster": {
+      "file": "bolster.png",
+      "motif": "Armor up",
+      "sha256": "eae2589a140127c30aed78630e1578ab6f5b22c96685433d2318d6ffd54567e4"
+    },
+    "attunement": {
+      "file": "attunement.png",
+      "motif": "Empowered spell gem",
+      "sha256": "a2363985996b395b493b681c73fde338d56bd84ec8d2c35513ff82bb986deb58"
+    },
+    "aether_ward": {
+      "file": "aether_ward.png",
+      "motif": "Runic magic seal",
+      "sha256": "562e043618ccd036d553d92df2c2f6f4ecaa8b2ace675b7949e1ed4ddd4d45a3"
+    },
+    "grace": {
+      "file": "grace.png",
+      "motif": "Blessed feather",
+      "sha256": "62e1072f7411a2835dcd248f04943b6da79f325f88227d2dd202b75f9bf34e86"
+    },
+    "barrier": {
+      "file": "barrier.png",
+      "motif": "Protective bubble",
+      "sha256": "705449342dab2e4a06e753c3778a850d5efad8e9bf01aea9de03cdda2a113c49"
+    },
+    "guarded": {
+      "file": "guarded.png",
+      "motif": "Locked shield",
+      "sha256": "0004e0698f7fb3910129144035894529a2b5f464a8433d892c4843afc7d9e4da"
+    },
+    "elemental_ward": {
+      "file": "elemental_ward.png",
+      "motif": "Prism shield",
+      "sha256": "257633c909b452c2a93eecc14cb1637249d0f56a422433295ac06dd6c0c122cd"
+    },
+    "clarity": {
+      "file": "clarity.png",
+      "motif": "Clear mana spark",
+      "sha256": "c3aef7cd2da3b30357d3c4f2e9d44acbcd09805caef021763f60992d8c02126c"
+    },
+    "siphon": {
+      "file": "siphon.png",
+      "motif": "Life draining into heart",
+      "sha256": "ce35e0d55ff3bfdc359c3a2619e6b80f90f6da8170038d108f0c69dc95096353"
+    },
+    "resolve": {
+      "file": "resolve.png",
+      "motif": "Heart and last stand",
+      "sha256": "7eb3f9489b301d4ea3e688ba5a7395910dcc7e6aede9fbfa656796198a922bcd"
+    },
+    "purity": {
+      "file": "purity.png",
+      "motif": "Cleanse star in seal",
+      "sha256": "66767cc8e1a92d47ce3d5acceb1f665fc730727290b666ded9ac436609742a53"
+    },
+    "protect": {
+      "file": "protect.png",
+      "motif": "Crossed plate shield",
+      "sha256": "ddf7c8d10a96cac9b8cc3577170b11d4d4c76cba20aeb46726e8c81da85710bd"
+    },
+    "shell": {
+      "file": "shell.png",
+      "motif": "Arcane shell",
+      "sha256": "af34e75cecf16e79425e3421c4f191ff9bd62209d5f9a5c8b5b02af7d096ed93"
+    },
+    "counterstance": {
+      "file": "counterstance.png",
+      "motif": "Paired crossed blades",
+      "sha256": "27e843c60e3ff2a963c4465f430dca2f900c09999da80dfe9a8f068c079c2727"
+    },
+    "reflect": {
+      "file": "reflect.png",
+      "motif": "Mirror and return ray",
+      "sha256": "7af1cec74ce8a159af99b339d963a7191d3c54686f469c018d3bbcc6366a2caf"
+    },
+    "tenacity": {
+      "file": "tenacity.png",
+      "motif": "Hourglass with lock",
+      "sha256": "f0fbf13fea6bdd2526acfc54c99cc5927d36890c25b69f642b2c1c208be3746b"
+    },
+    "renewal": {
+      "file": "renewal.png",
+      "motif": "Cleansing cycle",
+      "sha256": "69d2c2e122ef86c1270ae8d932fb3d1b42010355a4ce4c72783e004832b7b55f"
+    },
+    "mana_shield": {
+      "file": "mana_shield.png",
+      "motif": "Mana-filled shield",
+      "sha256": "54e5b8d427ccee30a2ae71d7e7bc7dbc7049db2a7647adf16dcb0cee46a1c2e0"
+    },
+    "elemental_imbuement": {
+      "file": "elemental_imbuement.png",
+      "motif": "Element-infused sword",
+      "sha256": "6e2e3af2b3f5be9d2a4d69bfb3c685dd8b72d1f9dbcbb6a5e6391fb9baa940a2"
+    },
+    "overcharge": {
+      "file": "overcharge.png",
+      "motif": "Charged lightning",
+      "sha256": "0b3c5dda2a955e0bfd27a5a1b5caa1c0547083408ffc59ed23d80dfd8616cb18"
+    },
+    "second_wind": {
+      "file": "second_wind.png",
+      "motif": "Heart with rising gust",
+      "sha256": "57555fb7a2d33b2eb9fc7d05ee8739b7e2af05cc902892885c82ce86bfc94064"
+    },
+    "precision": {
+      "file": "precision.png",
+      "motif": "Crosshair",
+      "sha256": "7d704aae1b09c6b70f4c3d2fc1046c575b099b4e538c7a15eea01fafd64bf2b1"
+    },
+    "nimble": {
+      "file": "nimble.png",
+      "motif": "Winged boot",
+      "sha256": "6bcba0ead03f71d9750ec947fa7120c6c3a3394d6f806cc6b99b5174278c2c9e"
+    },
+    "fortune": {
+      "file": "fortune.png",
+      "motif": "Four-leaf clover",
+      "sha256": "d41180988370e4c5d3062151e2f0b5723c24546a6c6ddca894325cac9a296800"
+    },
+    "keen_edge": {
+      "file": "keen_edge.png",
+      "motif": "Sparkling sharpened blade",
+      "sha256": "46332c5f506d901f6172a412fb361eee399872d0d6b3644e87724e952e580404"
+    },
+    "shield_mastery": {
+      "file": "shield_mastery.png",
+      "motif": "Shield and up arrow",
+      "sha256": "eaae85140ac30057045549be686d5a403040cc26a7f76ac0a497674f5d45b247"
+    },
+    "reinforced": {
+      "file": "reinforced.png",
+      "motif": "Riveted plate shield",
+      "sha256": "3544f16f56cab2cb32b70d0c22b738ae9552427d84f83da015b3c2fa0d1a04c3"
+    },
+    "deflection": {
+      "file": "deflection.png",
+      "motif": "Deflected blade and arc",
+      "sha256": "8757ddcab90eced12ba755469e793bac7a4f82c21c91dcccb5be5e6054e78028"
+    },
+    "riposte": {
+      "file": "riposte.png",
+      "motif": "Returning strike arrow",
+      "sha256": "0923c4ac762e2053664f5ca0d7594fba19fd9dcecbabd52477b76e421224a1ce"
+    },
+    "unshakable": {
+      "file": "unshakable.png",
+      "motif": "Steady anchored footing",
+      "sha256": "7cc0a7b5634da421925a42b4ef0e116bab92d5ae867118926dd7fa07b2a1e276"
+    },
+    "resilient": {
+      "file": "resilient.png",
+      "motif": "Protective cleansing seal",
+      "sha256": "a0e88ae52586518c84c1183d46575ad63ac42ace496c2810e33347e637ee35d2"
+    }
+  }
+}
