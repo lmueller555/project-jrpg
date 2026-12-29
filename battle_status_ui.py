@@ -69,6 +69,13 @@ class DisplayStatus:
         return self.time.removesuffix('t')
 
     @property
+    def duration_label(self):
+        value=self.compact_time.removesuffix('s')
+        if STATUS_DEFINITIONS[self.status_id].duration_unit=='charging_seconds':
+            return value+' charging '+('second' if value=='1' else 'seconds')
+        return value+' recipient '+('turn' if value=='1' else 'turns')
+
+    @property
     def description(self):return PRESENTATION[self.status_id]['description']
 
 
@@ -94,6 +101,11 @@ class BattleStatusUI:
         self.status_index=0
         self.detail_page=0
         self.detail_pages=1
+        self.list_page=0
+        self.list_pages=1
+        self._list_page_indices=[]
+        self.group_headers=[]
+        self.hover_label=''
         self.chips=[]
         self.overflow={}
         self.hovered=None
@@ -125,6 +137,12 @@ class BattleStatusUI:
         self.status_index=0
         self.detail_page=0
 
+    def _list_step(self,delta):
+        page=max(0,min(len(self._list_page_indices)-1,self.list_page+delta))
+        if self._list_page_indices and page!=self.list_page:
+            self.status_index=self._list_page_indices[page][0]
+            self.detail_page=0
+
     def handle(self,event,point,*,enabled=True):
         if not enabled:return False
         if self.open:
@@ -142,6 +160,8 @@ class BattleStatusUI:
                 if self.controls.get('close',pygame.Rect(0,0,0,0)).collidepoint(point):self.open=False
                 elif self.controls.get('prev',pygame.Rect(0,0,0,0)).collidepoint(point):self._cycle_actor(-1)
                 elif self.controls.get('next',pygame.Rect(0,0,0,0)).collidepoint(point):self._cycle_actor(1)
+                elif self.controls.get('list_prev',pygame.Rect(0,0,0,0)).collidepoint(point):self._list_step(-1)
+                elif self.controls.get('list_next',pygame.Rect(0,0,0,0)).collidepoint(point):self._list_step(1)
                 elif self.controls.get('detail_prev',pygame.Rect(0,0,0,0)).collidepoint(point):self.detail_page=max(0,self.detail_page-1)
                 elif self.controls.get('detail_next',pygame.Rect(0,0,0,0)).collidepoint(point):self.detail_page=min(self.detail_pages-1,self.detail_page+1)
                 else:
@@ -254,6 +274,7 @@ class BattleStatusUI:
         self.chips=[]
         self.overflow={}
         self.hovered=None
+        self.hover_label=''
         self.button=pygame.Rect(0,0,0,0)
         if self.model.ended or scene.tutorial_active:return
         h=chip_height(painter)
@@ -302,11 +323,21 @@ class BattleStatusUI:
                 if index>=len(statuses):break
                 s=statuses[index]
                 self.hovered=(actor,index)
-                label=f'{s.label} · {s.time} — Inspect [I]'
-                w=painter.font('small',bold=True).size(label)[0]+14
-                box=pygame.Rect(rect.centerx-w//2,rect.top-h-2,w,h+2).clamp(pygame.Rect(4,33,472,scene.panel_rect.top-35))
+                hidden=next(((pol,indices) for (who,pol),(r,indices) in self.overflow.items()
+                             if who==actor and r==rect),None)
+                if hidden:
+                    pol,indices=hidden
+                    label=f'{len(indices)} hidden '+('' if pol=='all' else pol+' ')+'effect'+('' if len(indices)==1 else 's')+' · Inspect [I]'
+                else:label=f'{s.label} · {s.duration_label} · Inspect [I]'
+                self.hover_label=label
+                lines=painter.wrap(label,452,role='small',bold=True)
+                font=painter.font('small',bold=True)
+                w=min(472,max(font.size(line)[0] for line in lines)+14)
+                height=len(lines)*font.get_linesize()+6
+                box=pygame.Rect(rect.centerx-w//2,rect.top-height-2,w,height).clamp(pygame.Rect(4,33,472,max(height,scene.panel_rect.top-35)))
                 painter.rect(FOREST_DARK,box);painter.rect(BRASS,box,1)
-                painter.text(label,box.center,role='small',color=IVORY,anchor='center',bold=True)
+                for i,line in enumerate(lines):
+                    painter.text(line,(box.centerx,box.top+3+i*font.get_linesize()),role='small',color=IVORY,anchor='midtop',bold=True)
                 break
 
     def draw_inspector(self,painter):
@@ -322,29 +353,69 @@ class BattleStatusUI:
         painter.button(self.controls['next'],'›')
         painter.button(self.controls['close'],'Close')
         painter.text(actor.name+' · Status effects',(240,27),role='heading',color=GOLD,anchor='midtop',bold=True)
-        painter.text(f'{self.actor_index+1}/{len(self._actors())} combatants · {len(statuses)} effects',(240,51),
+        painter.text(f'BATTLE PAUSED · {self.actor_index+1}/{len(self._actors())} · {len(statuses)} effects',(240,51),
                      role='small',anchor='midtop',color=MUTED)
         left=pygame.Rect(30,72,168,194);right=pygame.Rect(205,72,245,194)
         painter.rect(FOREST_DARK,left);painter.rect(BRASS,left,1)
         painter.rect(FOREST_DARK,right);painter.rect(BRASS,right,1)
         self.rows={};self.detail_bounds=[];self.detail_pages=1
+        self.group_headers=[];self._list_page_indices=[];self.list_pages=1;self.list_page=0
         if not statuses:
             painter.text('No active effects',left.center,role='small',anchor='center',color=IVORY)
         else:
-            row_h=max(19,small+5);capacity=max(1,(left.height-6)//row_h)
-            first=(self.status_index//capacity)*capacity
-            for index in range(first,min(len(statuses),first+capacity)):
-                s=statuses[index]
-                rect=pygame.Rect(left.left+3,left.top+3+(index-first)*row_h,left.width-6,row_h-1)
+            row_h=max(14,small+4)
+            header_h=max(13,small+3)
+            grouped=[(pol,[(i,s) for i,s in enumerate(statuses) if s.polarity==pol])
+                     for pol in ('harmful','beneficial')]
+            grouped=[(pol,items) for pol,items in grouped if items]
+            total=len(statuses)*row_h+len(grouped)*header_h
+            footer=max(20,small+5) if total>left.height-6 else 0
+            available=left.height-6-footer
+            pages=[[]];used=0
+            for pol,items in grouped:
+                for j,(index,s) in enumerate(items):
+                    new_header=j==0
+                    if used+(header_h if new_header else 0)+row_h>available and pages[-1]:
+                        pages.append([]);used=0;new_header=True
+                    if new_header:
+                        pages[-1].append(('header',pol,len(items)));used+=header_h
+                    pages[-1].append(('status',index,s));used+=row_h
+            self._list_page_indices=[[row[1] for row in page if row[0]=='status'] for page in pages]
+            self.list_pages=len(pages)
+            self.list_page=next(i for i,indices in enumerate(self._list_page_indices) if self.status_index in indices)
+            y=left.top+3
+            for kind,key,value in pages[self.list_page]:
+                if kind=='header':
+                    self.group_headers.append((key,value))
+                    painter.text(key.upper()+' · '+str(value),(left.left+6,y),
+                                 role='small',color=COLORS[key],bold=True)
+                    y+=header_h
+                    continue
+                index,s=key,value
+                rect=pygame.Rect(left.left+3,y,left.width-6,row_h-1)
                 self.rows[index]=rect
                 if index==self.status_index:painter.rect(FOREST_LIGHT,rect);painter.rect(GOLD,rect,1)
-                self._icon(painter,rect.left+8,rect.centery,s.polarity)
-                text=s.label+' '+s.time
-                while painter.font('small').size(text)[0]>rect.width-18 and len(text)>4:text=text[:-2]+'…'
-                painter.text(text,(rect.left+15,rect.centery),role='small',anchor='midleft',color=COLORS[s.polarity])
+                painter.image(status_icon(s.status_id),pygame.Rect(rect.left+3,rect.centery-5,*ICON_SIZE))
+                font=painter.font('small')
+                time=s.compact_time
+                time_width=painter.font('small',bold=True).size(time)[0]
+                text=s.label
+                limit=rect.width-20-time_width
+                while font.size(text)[0]>limit and len(text)>4:text=text[:-2]+'…'
+                painter.text(text,(rect.left+17,rect.centery),role='small',anchor='midleft',color=IVORY)
+                painter.text(time,(rect.right-3,rect.centery),role='small',anchor='midright',
+                             color=COLORS[s.polarity],bold=True)
+                y+=row_h
+            if footer:
+                self.controls['list_prev']=pygame.Rect(left.left+5,left.bottom-footer+2,25,footer-4)
+                self.controls['list_next']=pygame.Rect(left.right-30,left.bottom-footer+2,25,footer-4)
+                painter.button(self.controls['list_prev'],'‹',disabled=self.list_page==0)
+                painter.button(self.controls['list_next'],'›',disabled=self.list_page==self.list_pages-1)
+                painter.text(f'{self.list_page+1}/{self.list_pages}',(left.centerx,left.bottom-footer//2),
+                             role='small',anchor='center',color=MUTED)
             s=statuses[self.status_index];y=right.top+7
             detail=[(s.label,'body',COLORS[s.polarity],True),
-                    (s.polarity.title()+' · '+('charging seconds' if s.time.endswith('s') else 'recipient turns')+' · '+s.time,'small',MUTED,False)]
+                    (s.polarity.title()+' · '+s.duration_label,'small',MUTED,False)]
             if s.source_id:
                 source=self.model.combatant(s.source_id)
                 detail.append(('Source: '+(source.name if source else s.source_id),'small',IVORY,False))

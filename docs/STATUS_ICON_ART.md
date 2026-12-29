@@ -36,3 +36,14 @@ each party column, reserving space outside the rig and gear controls. Enemy
 cards can use a combined inspector count when too narrow for two summaries.
 All effects remain available in the inspector. The normal layout keeps the
 two rows and native art; guided tutorial scenes retain their original staging.
+
+The paused status inspector lists harmful and beneficial groups, with the
+same native glyphs and compact duration numbers. Full duration units,
+source, element, shield pool and effect description remain in the detail
+pane. Group headings and page buttons remain readable at larger text; the
+selected effect's page follows keyboard navigation. Overflow hover identifies
+the actual number and polarity of hidden effects, not an arbitrary hidden
+effect. Clicking an overflow count opens its combatant on the first hidden
+effect. Pointer and keyboard share the existing paused inspector controls.
+There is no existing gamepad event adapter in the game; global controller
+support is not introduced by this status-only change.
