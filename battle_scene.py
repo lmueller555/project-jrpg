@@ -8,7 +8,7 @@ from pathlib import Path
 import pygame
 
 from combat_atb_status import ATB_STATUS_COLORS, atb_status
-from battle_status_ui import BattleStatusUI
+from battle_status_ui import BattleStatusUI, chip_height, display_statuses
 from combat_statuses import STATUS_DEFINITIONS
 
 from gear_widget import GearWidget
@@ -153,6 +153,12 @@ class BattleScene:
             raise ValueError('Unknown battlefield')
         self.game, self.model = game, model
         self.status_ui = BattleStatusUI(model)
+        self.status_rail_compact = False
+        self._status_rail_reserve = 0
+        self._status_enemy_reserve = 0
+        self._status_seen = False
+        self._enemy_status_seen = False
+        self._enemy_status_rows_seen = 0
         model.set_item_inventory(getattr(game, 'inventory', None))
         self.battlefield = battlefield
         self._cave_field = CaveBattlefield(battlefield) if battlefield in CAVE_BATTLEFIELDS else None
@@ -290,6 +296,7 @@ class BattleScene:
     def _enemy_header_columns(self):
         count = len(self._enemy_members())
         height = getattr(self, '_enemy_label_height', 21)
+        if self.status_rail_compact and self._enemy_status_seen:return count
         space = self.panel_rect.top-5-(35+math.ceil(count/2)*height+4)
         # Large text keeps all HP/ATB cards, using one row so bodies and the
         # pointing glove still have room below the header.
@@ -299,9 +306,10 @@ class BattleScene:
         members = self._enemy_members()
         height = getattr(self, '_enemy_label_height', 21)
         columns = self._enemy_header_columns()
-        return {enemy.identifier: pygame.Rect(10+round(index % columns*260/columns),
+        span=460 if self.status_rail_compact and self._enemy_status_seen else 260
+        return {enemy.identifier: pygame.Rect(10+round(index % columns*span/columns),
                     35+index//columns*height,
-                    round((index % columns+1)*260/columns)-round(index % columns*260/columns)-4, height-2)
+                    round((index % columns+1)*span/columns)-round(index % columns*span/columns)-4, height-2)
                 for index, enemy in enumerate(members)}
 
     @staticmethod
@@ -385,10 +393,30 @@ class BattleScene:
         height = 3*self._status_height
         self.panel_rect = pygame.Rect(8, 312-height, 464, height)
         top = self.panel_rect.top
+        # Latch the rail for the remainder of an encounter once effects appear;
+        # expiry/reapplication must not move actors every turn. Guided teaching
+        # sequences retain the original staging (their status HUD is hidden).
+        self._status_seen |= any(display_statuses(self.model, a) for a in
+                                 (*self.model.party,*self._enemy_members()))
+        self._enemy_status_rows_seen = max(self._enemy_status_rows_seen,
+            *(len({s.polarity for s in display_statuses(self.model,a)}) for a in self._enemy_members()))
+        self._enemy_status_seen = bool(self._enemy_status_rows_seen)
+        h=chip_height(painter)
+        self.status_rail_compact = top < 180
+        rail = h if self.status_rail_compact else 2*h+2
+        self._status_rail_reserve = rail+4 if self._status_seen and not self.tutorial_active and not self.status_rail_compact else 0
+        compact_inset = rail+4 if self._status_seen and not self.tutorial_active and self.status_rail_compact else 0
+        self._status_enemy_reserve = 0
+        if self._enemy_status_seen and not self.tutorial_active:
+            if self._group and not self.status_rail_compact:
+                self._status_enemy_reserve = rail+3
+            elif not self.status_rail_compact:
+                self._status_enemy_reserve = max(0,self._enemy_status_rows_seen-1)*(h+2)
         command_width = max(80, painter.font('small', bold=True).size('COMMANDS')[0]+12)
         self.commands_panel = pygame.Rect(self.panel_rect.right-command_width, top, command_width, height)
         party_width = self.commands_panel.left-self.panel_rect.left
         self.party_rows = {}
+        self.status_party_rows = {}
         for index, member in enumerate(self.model.party):
             left = 8+round(party_width*index/count)
             right = 8+round(party_width*(index+1)/count)
@@ -424,7 +452,10 @@ class BattleScene:
                 'hp': hp_bar,
                 'mp': mp_bar,
                 'interactable': pygame.Rect(left+4, top+self._status_height+2,
-                                            column.width-8, interactable_height-6)}
+                                            column.width-8, interactable_height-6-compact_inset)}
+            self.status_party_rows[member.identifier] = (
+                pygame.Rect(left+3,column.bottom-3-rail,column.width-6,rail) if compact_inset else
+                pygame.Rect(left+3,column.top-3-rail,column.width-6,rail))
         player_row = self.party_rows['player']
         self.name_rect, self.atb_rect = player_row['name'], player_row['atb']
         self.hp_rect, self.mp_rect = player_row['hp'], player_row['mp']
@@ -451,7 +482,8 @@ class BattleScene:
                                                         self.commands_panel.width-16, role='small')
                                for identifier in actions}
         row_heights = [max(16, len(self._command_lines[item])*small+5) for item in actions]
-        available = height-small-15
+        command_inset=compact_inset if self.command_menu=='root' and self._target_command is None else 0
+        available = height-small-15-command_inset
         if self.command_menu == 'root':
             # Keep all five primary commands visible without growing the HUD.
             primary = min(5, len(actions))
@@ -469,18 +501,23 @@ class BattleScene:
         y = top+small+10
         for index in range(self._command_scroll, len(actions)):
             row_height = row_heights[index]
-            if y+row_height > self.panel_rect.bottom-5:break
+            if y+row_height > self.panel_rect.bottom-5-command_inset:break
             self.command_rects[actions[index]] = pygame.Rect(self.commands_panel.left+6, y, self.commands_panel.width-12, row_height)
             y += row_height
         self.enemy_rows = {}
-        self._enemy_label_height = small+13
+        self._enemy_label_height = small+13+(self._status_enemy_reserve if self._group else 0)
         if self._group:
             for identifier, slot in self._group_slots().items():
+                compact_card=self.status_rail_compact and self._enemy_status_seen
+                summary_width=min(66,slot.width//2) if compact_card else 0
+                data_width=slot.width-8-summary_width
                 self.enemy_rows[identifier] = {'row': slot,
-                    'name': pygame.Rect(slot.left+4, slot.top+1, slot.width-8, small+1),
-                    'hp': pygame.Rect(slot.left+4, slot.top+small+3, slot.width-8, 3),
-                    'atb': pygame.Rect(slot.left+4, slot.top+small+7, slot.width-8, 2),
-                    'body': self._group_body_area(identifier)}
+                    'name': pygame.Rect(slot.left+4, slot.top+1, data_width, small+1),
+                    'hp': pygame.Rect(slot.left+4, slot.top+small+3, data_width, 3),
+                    'atb': pygame.Rect(slot.left+4, slot.top+small+7, data_width, 2),
+                    'body': self._group_body_area(identifier),
+                    'status': (pygame.Rect(slot.right-summary_width-2,slot.top+1,summary_width,rail)
+                               if compact_card else pygame.Rect(slot.left+4,slot.top+small+10,slot.width-8,rail))}
         else:
             enemy_x = 119 if len(self.model.party) > 1 else 126
             width, height = painter.font('name', bold=True).size(self.model.enemy.name)
@@ -493,7 +530,9 @@ class BattleScene:
                 bar=pygame.Rect(165,117,150,5)
                 atb=pygame.Rect(165,124,150,2)
             self.enemy_rows['enemy'] = {'row': name_rect.union(bar).union(atb).inflate(6, 4),
-                'name': name_rect, 'hp': bar, 'atb': atb}
+                'name': name_rect, 'hp': bar, 'atb': atb,
+                'status': (pygame.Rect(bar.right+4,bar.top-3,96,rail) if self.status_rail_compact else
+                           pygame.Rect(bar.x,atb.bottom+3,bar.width,rail))}
         return small, name
 
     @property
@@ -1379,13 +1418,20 @@ class BattleScene:
             self.action_audio.play('mira_clack')
 
     def _home_positions(self):
-        offset = max(0, 202-self.panel_rect.top)
+        reserve = self._status_rail_reserve
+        field_bottom = self.panel_rect.top-reserve
+        offset = max(0, 202-self.panel_rect.top)+reserve
         if len(self.model.party) == 3:
             # Three native-size silhouettes step upward toward the right edge.
             # Reduce the stagger at the largest native-resolution text setting
             # so the topmost silhouette also remains inside the battlefield.
-            stagger = min(1, max(0, (self.panel_rect.top-108)/47))
-            positions = {member.identifier: pygame.Vector2(x, self.panel_rect.top-6-(y-6)*stagger)
+            stagger = min(1, max(0, (field_bottom-108)/47))
+            if self.status_rail_compact and self._status_seen and not self.tutorial_active:
+                safe_top = (35+getattr(self,'_enemy_label_height',21)+3
+                            if self._group and self._enemy_status_seen else 35)
+                room=field_bottom-safe_top-8
+                stagger=min(stagger,max(0,(room-54*self._actor_scale('player'))/47))
+            positions = {member.identifier: pygame.Vector2(x, field_bottom-6-(y-6)*stagger)
                          for member, (x, y) in zip(self.model.party,
                                                   ((329, 6), (385, 29), (439, 53)))}
             positions['enemy'] = pygame.Vector2(119, 196-offset)
@@ -1396,6 +1442,12 @@ class BattleScene:
         else:
             positions = {'player': pygame.Vector2(354, 184-offset),
                          'enemy': pygame.Vector2(126, 170-offset)}
+        if self.status_rail_compact and self._status_seen and not self.tutorial_active:
+            safe_top=(35+getattr(self,'_enemy_label_height',21)+3
+                      if self._group and self._enemy_status_seen else 35)
+            for member in self.model.party:
+                point=positions[member.identifier]
+                point.y=min(field_bottom-6,max(point.y,safe_top+54*self._actor_scale(member.identifier)))
         if self._group:
             positions.pop('enemy', None)
             for enemy in self._enemy_members():
@@ -1415,7 +1467,7 @@ class BattleScene:
         index = next(index for index, enemy in enumerate(members) if enemy.identifier == actor)
         label = getattr(self, '_enemy_label_height', 21)
         top = 35+math.ceil(len(members)/self._enemy_header_columns())*label+4
-        bottom = self.panel_rect.top-5
+        bottom = self.panel_rect.top-self._status_rail_reserve-5
         columns = (len(members) if bottom-top < 100 or all(self._sprite(enemy.identifier) == 'bat' for enemy in members)
                    else min(2, len(members)))
         rows = math.ceil(len(members)/columns)
@@ -1432,13 +1484,13 @@ class BattleScene:
 
     def _enemy_body_area(self, actor):
         if self._group:return self._group_body_area(actor)
-        top = (70 if self._cave_field is not None else 65)+FINGER_SIZE[1]+FINGER_GAP
-        return pygame.Rect(5, top, 470, max(1, self.panel_rect.top-top-3))
+        top = (70 if self._cave_field is not None else 65)+FINGER_SIZE[1]+FINGER_GAP+self._status_enemy_reserve
+        return pygame.Rect(5, top, 470, max(1, self.panel_rect.top-self._status_rail_reserve-top-3))
 
     def _target_marker_bounds(self, actor):
         if self._group:return self._group_body_zone(actor)
-        top = 70 if self._cave_field is not None else 65
-        return pygame.Rect(5, top, 470, max(1, self.panel_rect.top-top-3))
+        top = (70 if self._cave_field is not None else 65)+self._status_enemy_reserve
+        return pygame.Rect(5, top, 470, max(1, self.panel_rect.top-self._status_rail_reserve-top-3))
 
     def _marked_enemy(self):
         if (self.model.phase != 'ready' or self.paused or not self.focused
@@ -1460,7 +1512,13 @@ class BattleScene:
         their established 2x presentation; compact accessibility layouts can
         reduce larger species without clipping wings, stone plates or boss poses.
         """
-        if not self._is_enemy(actor):return 2.
+        if not self._is_enemy(actor):
+            if self.status_rail_compact and self._status_seen and not self.tutorial_active:
+                safe_top = (35+getattr(self,'_enemy_label_height',21)+3
+                            if self._group and self._enemy_status_seen else 35)
+                return min(2.,max(.75,(self.panel_rect.top-safe_top-8)/54))
+            if not self._status_rail_reserve:return 2.
+            return min(2., max(.75, (self.panel_rect.top-self._status_rail_reserve-40)/48))
         if self._group:
             bounds, area = self._enemy_art(actor)['bounds'], self._group_body_area(actor)
             inset = 2 if self._sprite(actor) in ('vespermaw', *ELEMENTALS) else 0
@@ -1499,7 +1557,7 @@ class BattleScene:
                 offset = pygame.Vector2(art['idle_bounds'].center)-art['anchor']
                 return point+offset*self._actor_scale(actor)
             return point+((54, -38) if self._sprite(actor) == 'ridgeback_tusker' else (8, -32))
-        return point+(0, -36)
+        return point+(0, -18*self._actor_scale(actor))
 
     def _bolt_hit_point(self, actor, positions=None):
         """Incoming near shoulder, independent of idle breathing and recoil.
@@ -1543,7 +1601,7 @@ class BattleScene:
         strike = local.get('strike_point', local['blade_tip'])
         floor = local.get('floor', (32, 56))
         reach = pygame.Vector2(strike)-floor
-        return self._hit_point(action.target, positions)-reach*2
+        return self._hit_point(action.target, positions)-reach*self._actor_scale(action.actor)
 
     def _ground_positions(self):
         positions = self._home_positions()
@@ -1575,7 +1633,7 @@ class BattleScene:
                 image, anchor = self.sprites.frame(self._sprite(action.actor), action.animation,
                                                     action.impact_at*1000)
                 bounds = image.get_bounding_rect()
-                reach = pygame.Vector2(bounds.left+3-anchor[0], bounds.centery-anchor[1])*2
+                reach = pygame.Vector2(bounds.left+3-anchor[0], bounds.centery-anchor[1])*self._actor_scale(action.actor)
                 target = self._hit_point(action.target, positions)
                 contact = -reach
             else:contact = pygame.Vector2(83, -4)
@@ -2409,10 +2467,10 @@ class BattleScene:
         for member in model.party:
             if not member.hp or not getattr(member, 'barrier', 0):continue
             point = self._project(positions[member.identifier])
-            label = 'Shield '+str(member.barrier)+' · '+str(member.barrier_turns)+'t'
+            label = 'Shield '+str(member.barrier)+((' · '+str(member.barrier_turns)+'t') if self.tutorial_active else '')
             width, height = painter.font('small', bold=True).size(label)
             x = max(width/2+3, min(477-width/2, point.x))
-            y = min(self.panel_rect.top-3, point.y+10)
+            y = min(self.panel_rect.top-self._status_rail_reserve-3, point.y+10)
             badge = pygame.Rect(round(x-width/2-3), round(y-height-2), width+6, height+3)
             painter.rect(FOREST_DARK, badge);painter.rect(MP_BLUE, badge, 1)
             self.barrier_badges[member.identifier] = painter.text(label, (x, y), role='small',
@@ -2426,7 +2484,8 @@ class BattleScene:
             painter.text(cue, (cue_point[0]+1, cue_point[1]+1), role='small',
                          color=FOREST_DARK, anchor='midbottom', bold=True)
             painter.text(cue, cue_point, role='small', color=MP_BLUE, anchor='midbottom', bold=True)
-        self._draw_support_status(painter,positions)
+        self.support_badges = {}
+        if self.tutorial_active:self._draw_support_status(painter,positions)
         if model.phase == 'victory':
             # The encounter owner advances this celebration to Spoils of Battle.
             # Rewards and an exit command belong to that separate screen.
@@ -2511,7 +2570,7 @@ class BattleScene:
                            or self.rig is not None and self.rig.focused) and (
                     self._hovered_enemy is None or self._notice):
                 lines = painter.wrap(detail, 270, role='small')
-                box = pygame.Rect(192, top-len(lines)*small-12, 280, len(lines)*small+8)
+                box = pygame.Rect(192, max(35,top-self._status_rail_reserve-len(lines)*small-12), 280, len(lines)*small+8)
                 painter.panel(box)
                 for index, line in enumerate(lines):
                     painter.text(line, (box.x+5, box.y+4+index*small), role='small', color=IVORY)
