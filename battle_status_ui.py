@@ -28,6 +28,25 @@ def load_status_presentation(path=PRESENTATION_PATH):
 
 PRESENTATION=load_status_presentation()
 
+# Fixed semantic urgency prevents badges jumping as individual timers tick.
+PRIORITY = (
+    'frozen', 'stun', 'sleep', 'silence', 'jammed', 'guardbreak', 'wither',
+    'poison', 'bleed', 'burn', 'exposed', 'curse', 'aether_leak', 'sundered',
+    'weakened', 'slow', 'haste', 'regen', 'refresh', 'resilient',
+    'shield_mastery', 'keen_edge', 'precision', 'fortune',
+)
+_PRIORITY_RANK = {key: i for i, key in enumerate(PRIORITY)}
+
+
+def chip_height(painter):
+    return max(14, painter.font('small').get_linesize()+4)
+
+
+def ordered_candidates(statuses, polarity):
+    return sorted(((i, s) for i, s in enumerate(statuses) if s.polarity == polarity),
+                  key=lambda row: (_PRIORITY_RANK.get(row[1].status_id, len(PRIORITY)), row[0]))
+
+
 
 @dataclass(frozen=True)
 class DisplayStatus:
@@ -76,6 +95,7 @@ class BattleStatusUI:
         self.detail_page=0
         self.detail_pages=1
         self.chips=[]
+        self.overflow={}
         self.hovered=None
         self.button=pygame.Rect(0,0,0,0)
         self.controls={}
@@ -154,64 +174,123 @@ class BattleStatusUI:
             painter.line(color,(x-3,y),(x+3,y),2)
             painter.line(color,(x,y-3),(x,y+3),2)
 
-    def _strip(self,painter,actor,bounds,*,skip=()):
-        statuses=display_statuses(self.model,actor)
-        candidates=[(i,s) for i,s in enumerate(statuses) if s.status_id not in skip]
-        if not candidates:return
-        font=painter.font('small',bold=True)
-        if bounds.width<20 or bounds.top<34:return
-        width=lambda label:max(21,font.size(label)[0]+16)
-        visible=[]
-        used=0
-        for i,s in candidates:
-            label=s.compact_time
-            size=width(label)
-            remaining=len(candidates)-len(visible)-1
-            reserve=font.size('+'+str(remaining))[0]+6 if remaining else 0
-            if used+size+reserve>bounds.width:break
-            visible.append((i,s,label,size));used+=size
-        overflow=len(candidates)-len(visible)
-        if overflow:used+=font.size('+'+str(overflow))[0]+6
-        x=bounds.centerx-used//2
-        for i,s,label,size in visible:
-            box=pygame.Rect(x,bounds.top,size-1,bounds.height)
-            painter.rect(FOREST_DARK,box);painter.rect(COLORS[s.polarity],box,1)
-            painter.image(status_icon(s.status_id),
+    def _strip(self,painter,actor,bounds,*,polarity,summary=False):
+        statuses = display_statuses(self.model, actor)
+        candidates = ordered_candidates(statuses, polarity)
+        if not candidates or bounds.width < 20 or bounds.top < 34:return
+        font = painter.font('small', bold=True)
+        label_width = 8
+        color = COLORS[polarity]
+        width = lambda label: max(21, font.size(label)[0]+16)
+        overflow_width = lambda n: max(17, font.size('+'+str(n))[0]+6)
+        visible = []
+        used = 0
+        limit = bounds.width-label_width
+        if not summary:
+            for i, status in candidates:
+                if len(visible) == 4:break
+                label = status.compact_time
+                size = width(label)
+                remaining = len(candidates)-len(visible)-1
+                reserve = 1+overflow_width(remaining) if remaining else 0
+                if used+size+reserve > limit:break
+                visible.append((i,status,label,size));used += size+1
+        overflow = len(candidates)-len(visible)
+        if overflow:
+            if overflow_width(overflow) > limit-used:return
+            used += overflow_width(overflow)
+        elif used:used -= 1
+        self._icon(painter,bounds.left+4,bounds.centery,polarity)
+        x = bounds.left+label_width+max(0,(limit-used)//2)
+        for i,status,label,size in visible:
+            box = pygame.Rect(x,bounds.top,size,bounds.height)
+            painter.rect(FOREST_DARK,box);painter.rect(color,box,1)
+            painter.image(status_icon(status.status_id),
                           pygame.Rect(box.left+2,box.centery-5,*ICON_SIZE))
             painter.text(label,(box.left+14,box.centery),role='small',anchor='midleft',
                          color=IVORY,bold=True)
-            self.chips.append((box,actor.identifier,i));x+=size
+            if status.status_id in ('frozen','silence','sleep','stun'):
+                painter.rect(color,(box.left+1,box.top+1,1,box.height-2))
+            self.chips.append((box,actor.identifier,i))
+            x += size+1
         if overflow:
-            box=pygame.Rect(x,bounds.top,used-(x-(bounds.centerx-used//2)),bounds.height)
+            box = pygame.Rect(x,bounds.top,overflow_width(overflow),bounds.height)
             painter.rect(FOREST_DARK,box);painter.rect(BRASS,box,1)
-            painter.text('+'+str(overflow),box.center,role='small',anchor='center',color=IVORY,bold=True)
+            painter.text('+'+str(overflow),box.center,role='small',anchor='center',color=GOLD,bold=True)
             self.chips.append((box,actor.identifier,candidates[len(visible)][0]))
+            self.overflow[actor.identifier,polarity] = (box, tuple(i for i,_ in candidates[len(visible):]))
+
+    def _rows(self,painter,actor,bounds,*,compact=False,collapse_empty=False):
+        statuses = display_statuses(self.model,actor)
+        if compact:
+            half = bounds.width//2
+            font = painter.font('small',bold=True)
+            counts = [sum(s.polarity==p for s in statuses) for p in ('beneficial','harmful')]
+            if any(n and half < 8+font.size('+'+str(n))[0]+6 for n in counts):
+                # Very narrow enemy cards retain one real inspector entry rather
+                # than clipping or silently dropping a polarity's statuses.
+                if not statuses:return
+                width = font.size('+'+str(len(statuses)))[0]+6
+                if width > bounds.width:return
+                box=pygame.Rect(bounds.centerx-width//2,bounds.top,width,bounds.height)
+                painter.rect(FOREST_DARK,box);painter.rect(BRASS,box,1)
+                painter.text('+'+str(len(statuses)),box.center,role='small',anchor='center',color=GOLD,bold=True)
+                self.chips.append((box,actor.identifier,0))
+                self.overflow[actor.identifier,'all']=(box,tuple(range(len(statuses))))
+            else:
+                for i,polarity in enumerate(('beneficial','harmful')):
+                    row = pygame.Rect(bounds.left+i*half,bounds.top,half,bounds.height)
+                    self._strip(painter,actor,row,polarity=polarity,summary=True)
+            return
+        h = chip_height(painter)
+        groups = ('beneficial','harmful')
+        if collapse_empty:
+            groups = tuple(p for p in groups if any(s.polarity == p for s in statuses))
+        for index,polarity in enumerate(groups):
+            row = pygame.Rect(bounds.left,bounds.top+index*(h+2),bounds.width,h)
+            self._strip(painter,actor,row,polarity=polarity)
 
     def draw_badges(self,painter,scene):
         self.chips=[]
+        self.overflow={}
         self.hovered=None
         self.button=pygame.Rect(0,0,0,0)
         if self.model.ended or scene.tutorial_active:return
-        h=max(14,painter.font('small').get_linesize()+4)
+        h=chip_height(painter)
         active=any(display_statuses(self.model,a) for a in self._actors())
         if not active:return
+        compact=scene.status_rail_compact
         for actor in self.model.party:
             if not actor.hp:continue
             col=scene.party_rows[actor.identifier]['column']
-            # Existing support and shield badges already display these.
-            skip=tuple(actor.buffs)+(('barrier',) if actor.barrier else ())
-            self._strip(painter,actor,pygame.Rect(col.left+3,col.top-h-3,col.width-6,h),skip=skip)
+            self._rows(painter,actor,scene.status_party_rows[actor.identifier],compact=compact)
+        action=self.model.current_action
+        moving_group = scene._group and action is not None and action.kind in ('physical','spellblade')
+        moving_enemy = (action.target if moving_group and scene._is_enemy(action.target)
+                        else action.actor if moving_group else None)
         for actor in self.model.enemies:
             if not actor.hp:continue
             row=scene.enemy_rows.get(actor.identifier)
             if row is None:continue
-            y=row['atb'].bottom+3
-            if y+h>scene.panel_rect.top-3:y=row['name'].top-h-3
-            self._strip(painter,actor,pygame.Rect(row['atb'].left,y,row['atb'].width,h),
-                        skip=('provoked',) if actor.identifier in self.model.enemy_provocations else ())
+            if moving_group:
+                # The production field temporarily replaces formation nameplates
+                # with the engaged enemy header. Keep its status card attached.
+                if actor.identifier!=moving_enemy:continue
+                rect=(pygame.Rect(264,36,102,h) if compact else pygame.Rect(14,61,246,2*h+2))
+            else:rect=row.get('status')
+            if rect is not None:
+                self._rows(painter,actor,rect,compact=compact,collapse_empty=True)
+        # Retire duplicate legacy status emblems from ordinary battles while
+        # retaining compatibility readouts of the actual rendered chip bounds.
+        for box,actor_id,index in self.chips:
+            statuses=display_statuses(self.model,self.model.combatant(actor_id))
+            if statuses[index].status_id in ('inspire','bolster','provoked'):
+                if actor_id in scene.support_badges:
+                    scene.support_badges[actor_id].union_ip(box)
+                else:scene.support_badges[actor_id]=box.copy()
         if scene.command_menu=='root' and not scene._notice and scene._target_command is None:
             col=scene.commands_panel
-            self.button=pygame.Rect(col.left+3,col.top-h-3,col.width-6,h)
+            self.button=pygame.Rect(col.left+3,col.bottom-h-3 if compact else col.top-h-3,col.width-6,h)
             painter.rect(FOREST_DARK,self.button);painter.rect(BRASS,self.button,1)
             painter.text('Status [I]',self.button.center,role='small',color=GOLD,anchor='center')
         if self.open:return

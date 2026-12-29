@@ -78,8 +78,8 @@ class LucanSkillSceneTests(unittest.TestCase):
                     scene.draw(canvas,game.ui_surface)
                     self.assertEqual(set(scene.support_badges),{'player','mira','lucan'})
                     for member in scene.model.party:self.assertEqual(member.buffs[skill],5)
-                    for badge in scene.support_badges.values():
-                        self.assertLessEqual(badge.bottom,scene.panel_rect.top)
+                    for actor_id,badge in scene.support_badges.items():
+                        self.assertTrue(scene.status_party_rows[actor_id].contains(badge))
                         self.assertGreaterEqual(badge.left,0)
                         self.assertLessEqual(badge.right,480)
                     self.assertIn(skill.title(),scene.announcements.current['text'])

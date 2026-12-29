@@ -17,3 +17,22 @@ high-resolution text renderer.
 The asset-only change deliberately leaves the current status presentation
 registry and combat UI unchanged. Later UI PRs activate these glyphs, numeric
 turn counters (seconds retain s), grouped status rows, and the inspector.
+
+## Option B battlefield layout
+
+Party cards use aligned beneficial (plus) and harmful (diamond) rows above the
+character panel, four glyphs per polarity where the measured counter widths
+permit. Reserve layout space for the encounter once effects appear. A stable
+semantic priority puts action restrictions and survival-critical effects ahead
+of ordinary modifiers; expiry and refresh do not resequence equal-priority
+effects. Overflow counts are per polarity and open the correct combatant.
+Existing Inspire, Bolster, Provoke and Barrier are represented by their
+registered icons, not duplicate floating turn badges; the shield pool remains
+a separate HP readout.
+
+At cramped maximum-text layouts, keep the text size and battle field rather
+than overlapping characters. Summarize the two polarities in the bottom of
+each party column, reserving space outside the rig and gear controls. Enemy
+cards can use a combined inspector count when too narrow for two summaries.
+All effects remain available in the inspector. The normal layout keeps the
+two rows and native art; guided tutorial scenes retain their original staging.
