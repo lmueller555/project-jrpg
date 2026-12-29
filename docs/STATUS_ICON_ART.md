@@ -47,3 +47,33 @@ effect. Clicking an overflow count opens its combatant on the first hidden
 effect. Pointer and keyboard share the existing paused inspector controls.
 There is no existing gamepad event adapter in the game; global controller
 support is not introduced by this status-only change.
+
+## Integrated verification
+
+Run the reproducible visual review (generated images stay outside the repo):
+
+```sh
+python tools/render_status_hud_review.py --output /tmp/status-hud-review
+```
+
+This renders the approved three-party Veylume windup (11 effects on Caelan,
+Frozen Mira, Slow Lucan), plus a four-enemy cave stress encounter. Each has
+100%/125%/150% layouts at 1440×960, 960×640 and native 480×320 respectively,
+normal/Reduced Motion and battlefield/paused inspector frames. The fixture
+intentionally stages already-authorized status applications; it is not new
+ability/source content.
+
+At 125% or maximum text with several enemies, the compact status summaries
+preserve battlefield visibility. If an inset summary would compress the
+rig below its required header/three rows/footer, its single rail stays
+above the panel. Extreme-width enemy cards retain one accurate combined
+count instead of silently dropping hidden statuses. A rendered chip stores
+the status identity (and overflow identities), so if an earlier effect
+expires before input, selecting the chip still targets the correct effect
+or the first surviving hidden effect on the same combatant.
+
+The integrated tests render all 65 registered glyphs through both compact
+chips and inspector, verify all actual scene matrices, pause without
+resource/time advancement, no overlapping chips, intact command targets,
+target ring and Haste/Slow/Frozen gauge colors. The original battle model,
+status catalog and effect formulas are unchanged.
