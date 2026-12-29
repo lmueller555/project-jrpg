@@ -107,9 +107,11 @@ before other charging modifiers. Frozen holds current gauge progress and
 takes presentation precedence. When Frozen ends, restore the appropriate
 remaining status color and charge rate, or normal yellow if none applies.
 
-Keep icons distinguishable by shape as well as color. Show remaining
-recipient turns (active charging seconds for Frozen) and provide accessible
-effect descriptions/tooltips. Draw ice particles around the white ATB gauge
+The shipped [Option B status HUD](STATUS_ICON_ART.md) uses the 65 approved
+pixel-art glyphs, separate beneficial and harmful rails, numeric turn counters
+(active charging seconds with an s for Frozen), measured overflow and a
+paused grouped inspector. Icons use distinct shapes as well as color, and
+accessible effect descriptions/tooltips retain explicit duration units. Draw ice particles around the white ATB gauge
 without obscuring its fill or nearby HP/MP values. Pause particles with battle
 time; Reduced Motion should retain the white icy appearance with restrained
 or static particles. Preserve current party-column and text-size behavior.

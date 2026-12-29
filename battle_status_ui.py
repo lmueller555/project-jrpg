@@ -107,6 +107,7 @@ class BattleStatusUI:
         self.group_headers=[]
         self.hover_label=''
         self.chips=[]
+        self._chip_status_ids={}
         self.overflow={}
         self.hovered=None
         self.button=pygame.Rect(0,0,0,0)
@@ -131,6 +132,17 @@ class BattleStatusUI:
         self.status_index=status_index
         self.detail_page=0
         self.open=True
+
+    def _show_chip(self,actor_id,index):
+        # A recipient turn can expire effects between the painted frame and a
+        # pointer or keyboard event. Resolve the original status ID, not the
+        # now-shifted list index; overflow chooses the first still-hidden ID.
+        actor=self.model.combatant(actor_id)
+        current=display_statuses(self.model,actor) if actor is not None else ()
+        wanted=self._chip_status_ids.get((actor_id,index),())
+        positions={s.status_id:i for i,s in enumerate(current)}
+        selected=next((positions[key] for key in wanted if key in positions),0)
+        self.show(actor_id,selected)
 
     def _cycle_actor(self,delta):
         self.actor_index=(self.actor_index+delta)%len(self._actors())
@@ -173,13 +185,13 @@ class BattleStatusUI:
                 self.detail_page=0
             return True
         if event.type==pygame.KEYDOWN and event.key==pygame.K_i and not getattr(event,'repeat',False):
-            if self.hovered is not None:self.show(*self.hovered)
+            if self.hovered is not None:self._show_chip(*self.hovered)
             else:self.show(self.model.ready_actor or 'player')
             return True
         if event.type==pygame.MOUSEBUTTONDOWN and event.button==1 and point is not None:
             if self.button.collidepoint(point):self.show(self.model.ready_actor or 'player');return True
             for rect,actor,index in self.chips:
-                if rect.collidepoint(point):self.show(actor,index);return True
+                if rect.collidepoint(point):self._show_chip(actor,index);return True
         return False
 
     @staticmethod
@@ -272,6 +284,7 @@ class BattleStatusUI:
 
     def draw_badges(self,painter,scene):
         self.chips=[]
+        self._chip_status_ids={}
         self.overflow={}
         self.hovered=None
         self.hover_label=''
@@ -305,6 +318,9 @@ class BattleStatusUI:
         # retaining compatibility readouts of the actual rendered chip bounds.
         for box,actor_id,index in self.chips:
             statuses=display_statuses(self.model,self.model.combatant(actor_id))
+            hidden=next((indices for (who,_),(rect,indices) in self.overflow.items()
+                         if who==actor_id and rect==box),None)
+            self._chip_status_ids[actor_id,index]=tuple(statuses[i].status_id for i in hidden) if hidden else (statuses[index].status_id,)
             if statuses[index].status_id in ('inspire','bolster','provoked'):
                 if actor_id in scene.support_badges:
                     scene.support_badges[actor_id].union_ip(box)

@@ -402,10 +402,17 @@ class BattleScene:
             *(len({s.polarity for s in display_statuses(self.model,a)}) for a in self._enemy_members()))
         self._enemy_status_seen = bool(self._enemy_status_rows_seen)
         h=chip_height(painter)
-        self.status_rail_compact = top < 180
+        self.status_rail_compact = (top < 180 or
+            (top < 200 and len(self._enemy_members()) >= 3 and self._enemy_status_seen))
         rail = h if self.status_rail_compact else 2*h+2
-        self._status_rail_reserve = rail+4 if self._status_seen and not self.tutorial_active and not self.status_rail_compact else 0
-        compact_inset = rail+4 if self._status_seen and not self.tutorial_active and self.status_rail_compact else 0
+        active_rail = self._status_seen and not self.tutorial_active
+        # Preserve the rig's header, footer and three minimum-height rows.
+        # If there is insufficient space inside a compact card, keep its one
+        # summary rail above the panel instead of compressing the controls.
+        min_rig=max(11,small+2)+max(12,small+3)+30
+        inset_fits=self.rig is None or interactable_height-6-rail-4>=min_rig
+        compact_inset = rail+4 if active_rail and self.status_rail_compact and inset_fits else 0
+        self._status_rail_reserve = rail+4 if active_rail and not compact_inset else 0
         self._status_enemy_reserve = 0
         if self._enemy_status_seen and not self.tutorial_active:
             if self._group and not self.status_rail_compact:
@@ -482,7 +489,8 @@ class BattleScene:
                                                         self.commands_panel.width-16, role='small')
                                for identifier in actions}
         row_heights = [max(16, len(self._command_lines[item])*small+5) for item in actions]
-        command_inset=compact_inset if self.command_menu=='root' and self._target_command is None else 0
+        command_inset=(h+4 if self.status_rail_compact and active_rail and self.command_menu=='root'
+                       and self._target_command is None else 0)
         available = height-small-15-command_inset
         if self.command_menu == 'root':
             # Keep all five primary commands visible without growing the HUD.
@@ -1426,11 +1434,12 @@ class BattleScene:
             # Reduce the stagger at the largest native-resolution text setting
             # so the topmost silhouette also remains inside the battlefield.
             stagger = min(1, max(0, (field_bottom-108)/47))
-            if self.status_rail_compact and self._status_seen and not self.tutorial_active:
+            if self._status_seen and not self.tutorial_active:
                 safe_top = (35+getattr(self,'_enemy_label_height',21)+3
                             if self._group and self._enemy_status_seen else 35)
-                room=field_bottom-safe_top-8
-                stagger=min(stagger,max(0,(room-54*self._actor_scale('player'))/47))
+                room=field_bottom-safe_top-6
+                height=54 if self.status_rail_compact else 43
+                stagger=min(stagger,max(0,(room-height*self._actor_scale('player'))/47))
             positions = {member.identifier: pygame.Vector2(x, field_bottom-6-(y-6)*stagger)
                          for member, (x, y) in zip(self.model.party,
                                                   ((329, 6), (385, 29), (439, 53)))}
@@ -1513,10 +1522,10 @@ class BattleScene:
         reduce larger species without clipping wings, stone plates or boss poses.
         """
         if not self._is_enemy(actor):
-            if self.status_rail_compact and self._status_seen and not self.tutorial_active:
+            if self._status_seen and not self.tutorial_active:
                 safe_top = (35+getattr(self,'_enemy_label_height',21)+3
                             if self._group and self._enemy_status_seen else 35)
-                return min(2.,max(.75,(self.panel_rect.top-safe_top-8)/54))
+                return min(2.,max(.75,(self.panel_rect.top-self._status_rail_reserve-safe_top-8)/54))
             if not self._status_rail_reserve:return 2.
             return min(2., max(.75, (self.panel_rect.top-self._status_rail_reserve-40)/48))
         if self._group:
