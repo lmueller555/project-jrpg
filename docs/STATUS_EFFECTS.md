@@ -61,9 +61,15 @@ and is not a substitute for evaluating an ordinary new ability source.
   for positive damage. Regen, Refresh and Aether Leak use 5% of maximum
   HP/MP without a minimum and clamp to the actual resource bounds. They
   resolve in registry order with other ticks, cannot crit, and Regen cannot
-  revive someone who was KO’d by an earlier tick. Final-party KO takes precedence over simultaneous
-  enemy KO at this boundary. A
-  newly applied status must not accidentally tick or expire twice.
+  revive someone who was KO’d by an earlier tick. If an action has already
+  decided the outcome (final enemy defeated, final party KO, or successful
+  escape), finish its animation and resolve the result before any end-of-turn
+  status effects; clear them through the normal battle-end cleanup instead.
+  A lethal Bleed, Poison or Burn tick must not turn a finishing blow into a
+  defeat. If combat is still ongoing, ticks and KO resolve normally, including
+  on skipped turns; final-party KO takes precedence over a genuinely
+  simultaneous enemy KO. A newly applied status must not accidentally tick
+  or expire twice.
 - Frozen instead uses active charging time. Its base duration is 20 charging
   seconds; menus, action animations, explicit pause, focus loss and results
   do not consume it. The charging clock must still advance for its duration

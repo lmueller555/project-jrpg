@@ -318,6 +318,29 @@ class BattleGameplayTests(unittest.TestCase):
         self.assertFalse(restored.combat.active)
         self.assertEqual(self.snapshot(restored), committed)
 
+    def test_finishing_blow_at_one_hp_with_bleed_awards_victory_and_saves_hp(self):
+        game = self.game()
+        scene = self.start(game)
+        self.ready(game, scene)
+
+        class LandedRNG:
+            def random(self):return .99
+            def randint(self, low, high):return 100
+
+        scene.model.rng = LandedRNG()
+        scene.model.player.hp = scene.model.enemy.hp = 1
+        self.assertTrue(scene.model.apply_status('player', 'bleed'))
+        self.action(game, scene, 'attack')
+        self.advance_until(game, lambda: scene.model.ended)
+        self.assertEqual(scene.model.phase, 'victory')
+        self.assertEqual(scene.model.player.hp, 1)
+        self.assertFalse(scene.model.player.statuses.active())
+        self.dismiss(game, scene)
+        self.assertEqual(game.attributes.current_hp, 1)
+        self.assertEqual(game.inventory.quantity('aether_emerald'), 1)
+        self.assertEqual(len(game.battle_rewards.to_dict()['receipts']), 1)
+        self.assertEqual(json.loads(self.path.read_text())['character_attributes']['current_hp'], 1)
+
     def test_guard_then_flee_commits_damage_without_reward_receipt(self):
         game = self.game()
         self.assertTrue(game.attributes.set_current(hp=100, mp=17))

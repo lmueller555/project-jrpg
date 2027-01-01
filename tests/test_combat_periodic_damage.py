@@ -1,5 +1,7 @@
 from fractions import Fraction
 import random
+
+import pytest
 from battle_model import BattleModel
 from character_attributes import CharacterAttributes
 from combat_periodic import periodic_damage_amount
@@ -117,3 +119,59 @@ def test_live_boss_tick_uses_bestiary_tier_and_enemy_ko_resolves():
     normal.update(0)
     assert normal.phase=='victory' and normal.enemy.hp==0
     assert normal.selected_target is None
+
+
+@pytest.mark.parametrize('status', ('bleed', 'poison', 'burn'))
+def test_lethal_periodic_damage_cannot_overturn_final_blow(status):
+    b = model()
+    b.player.hp = b.enemy.hp = 1
+    assert b.apply_status('player', status)
+    b.player.atb = 1.
+    b.update(0)
+    assert b.choose_action('attack')
+    action = b.current_action
+    # Preserve the finishing animation, but never run a post-victory tick.
+    b.update(action.impact_at)
+    assert b.enemy.hp == 0 and b.player.hp == 1
+    b.update(action.duration - action.impact_at)
+    assert b.phase == 'victory' and b.player.hp == 1
+    assert b.last_action is action and b.current_action is None
+    assert not b.player.statuses.active()
+    b.update(100)
+    events = b.drain_events()
+    assert not any(e['type'] == 'status_tick' for e in events)
+    assert [e['outcome'] for e in events if e['type'] == 'result'] == ['victory']
+
+
+@pytest.mark.parametrize('status', ('bleed', 'poison', 'burn'))
+def test_periodic_damage_still_resolves_if_another_enemy_survives(status):
+    b = BattleModel.from_bestiary_group(
+        CharacterAttributes(), [{'enemy_id': 'cave_bat', 'level': 2}]*2,
+        initial_atb=False, rng=random.Random(3))
+    b.player.hp = b.enemy.hp = 1
+    assert b.apply_status('player', status)
+    turn(b, 'attack')
+    assert b.enemy.hp == 0 and b.enemies[1].hp > 0
+    assert b.phase == 'defeat' and b.player.hp == 0
+    events = b.drain_events()
+    assert [e['status'] for e in events if e['type'] == 'status_tick'] == [status]
+
+
+def test_successful_flee_ends_before_pending_periodic_damage():
+    b = model()
+    b.player.hp = 1
+    assert b.apply_status('player', 'poison')
+    turn(b, 'flee')
+    assert b.phase == 'fled' and b.player.hp == 1
+    assert not b.player.statuses.active()
+    assert not any(e['type'] == 'status_tick' for e in b.drain_events())
+
+
+def test_terminal_action_does_not_process_periodic_healing_either():
+    b = model()
+    b.player.hp = 50
+    b.enemy.hp = 1
+    assert b.apply_status('player', 'regen')
+    turn(b, 'attack')
+    assert b.phase == 'victory' and b.player.hp == 50
+    assert not any(e['type'] == 'status_tick' for e in b.drain_events())
