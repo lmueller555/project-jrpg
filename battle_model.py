@@ -2327,7 +2327,10 @@ class BattleModel:
                             event['frame_age'] = remaining
                 if action.elapsed+EPSILON >= action.duration:
                     action.elapsed = action.duration
-                    if not action.reaction:
+                    # A terminal impact (or successful escape) ends combat
+                    # before end-of-turn effects. Finish its animation, then
+                    # clear battle-local statuses through the normal result.
+                    if not action.reaction and self._pending_outcome is None:
                         self._complete_rig_turn(action)
                         self._complete_status_turn(action)
                     self.last_action, self.current_action = action, None

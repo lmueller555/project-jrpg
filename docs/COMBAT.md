@@ -529,7 +529,10 @@ When the final enemy is defeated, combat shows a centered **VICTORY** banner
 and immediately replaces Kindled Courage with the user-supplied **Triumphal
 Fanfare**. The fanfare plays once. The banner leads through a brief fade into a
 separate **Spoils of Battle** screen; reward amounts and a victory Continue
-button no longer appear in the battlefield.
+button no longer appear in the battlefield. A battle-ending action finishes
+its animation and resolves the result before end-of-turn status effects. A
+finishing blow cannot be overturned by pending Bleed, Poison or Burn damage;
+if opponents remain, status ticks still resolve normally.
 
 Spoils awards the encounter's actual item drops on entry. The Bat and MQ02's
 Tusker each grant one Aether Emerald, subject to inventory capacity. The screen
